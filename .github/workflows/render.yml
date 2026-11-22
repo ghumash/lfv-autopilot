@@ -1,0 +1,76 @@
+# Монтаж клипа на сервере GitHub (исходник - pipeline/cloud/render.yml в репозитории Claude).
+# Задание = jobs/<папка>/clip.json (+ words.json по желанию) в репозитории и <папка>_src.mp4 в релизе «jobs».
+# Результат: релиз «clips» - <папка>_full.mp4 (YouTube), <папка>.mp4 (Instagram/Facebook/TikTok), обложки;
+# в репозиторий - jobs/<папка>/check.json, story.jpg, check.jpg, cover.jpg (для проверки Claude).
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      folder:
+        description: "папка клипа, например gta6_40_name"
+        required: true
+  push:
+    branches: [main]
+    paths: ["jobs/*/clip.json"]
+permissions:
+  contents: write
+concurrency:
+  group: render
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: render/requirements.txt
+      - name: tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q -r render/requirements.txt
+          mkdir -p ~/models && [ -f ~/models/rvm.onnx ] || curl -sL -o ~/models/rvm.onnx \
+            https://github.com/PeterL1n/RobustVideoMatting/releases/download/v1.0.0/rvm_mobilenetv3_fp32.onnx
+      - name: which clips
+        id: list
+        run: |
+          if [ -n "${{ github.event.inputs.folder }}" ]; then echo "folders=${{ github.event.inputs.folder }}" >> $GITHUB_OUTPUT
+          else echo "folders=$(git diff --name-only HEAD~1 HEAD -- 'jobs/*/clip.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
+      - name: render
+        env:
+          GROQ_API_KEY: ${{ secrets.LFV_GROQ_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          LFV_DEMUCS_PY: python
+          LFV_RVM_MODEL: /home/runner/models/rvm.onnx
+        run: |
+          for f in ${{ steps.list.outputs.folders }}; do
+            echo "=== $f"; w="work/$f"; mkdir -p "$w"
+            cp jobs/$f/* "$w/"
+            gh release download jobs -p "${f}_src.mp4" -O "$w/src.mp4"
+            python -X utf8 render/make_clip.py "$w/clip.json" || { echo "render failed: $f"; continue; }
+            python -X utf8 - "$w" "$f" <<'PY'
+          import sys; sys.path.insert(0, "render"); from pathlib import Path
+          from ig_cloud import social_copy
+          w, f = Path(sys.argv[1]), sys.argv[2]
+          social_copy(w / "clip.mp4", w / f"{f}.mp4")
+          PY
+            cp "$w/clip.mp4" "$w/${f}_full.mp4"; cp "$w/cover.jpg" "$w/${f}.jpg"; cp "$w/cover_yt.jpg" "$w/${f}_yt.jpg"
+            gh release upload clips "$w/${f}_full.mp4" "$w/${f}.mp4" "$w/${f}.jpg" "$w/${f}_yt.jpg" --clobber
+            for x in check.json story.jpg check.jpg cover.jpg words.json; do [ -f "$w/$x" ] && cp "$w/$x" "jobs/$f/"; done
+            date -u +%FT%TZ > "jobs/$f/rendered.txt"
+          done
+      - name: save results
+        run: |
+          git config user.name "lfv-render"
+          git config user.email "lfv-render@users.noreply.github.com"
+          git add jobs
+          git diff --cached --quiet && exit 0
+          git commit -m "render: ${{ steps.list.outputs.folders }}"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
