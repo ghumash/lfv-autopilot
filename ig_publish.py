@@ -15,6 +15,7 @@ import os
 import subprocess
 import sys
 import time
+import uuid
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -67,6 +68,37 @@ def cover_offset(clip: Path) -> int:
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
                          capture_output=True, text=True, check=True).stdout
     return max(0, int(float(out) * 1000) - 50)
+
+
+def cover_path(folder: str) -> Path | None:
+    """cover.jpg клипа: локально - clips/<папка>/cover.jpg, в облаке - <папка>.jpg из релиза."""
+    videos = os.environ.get("LFV_VIDEOS")
+    if not videos:
+        p = ROOT / "clips" / folder / "cover.jpg"
+        return p if p.exists() else None
+    p = Path(videos) / f"{folder}.jpg"
+    if not p.exists() and os.environ.get("LFV_RELEASE"):
+        subprocess.run(["gh", "release", "download", os.environ["LFV_RELEASE"], "-p", p.name, "-D", videos])
+    return p if p.exists() else None
+
+
+def fb_thumbnail(video_id: str, folder: str, page: str):
+    """Своя обложка у Reels страницы Facebook (POST /{video}/thumbnails)."""
+    cover = cover_path(folder)
+    if not cover:
+        return
+    b = uuid.uuid4().hex
+    crlf = "\r\n"
+    body = (f"--{b}{crlf}Content-Disposition: form-data; name=\"access_token\"{crlf}{crlf}{page}{crlf}"
+            f"--{b}{crlf}Content-Disposition: form-data; name=\"is_preferred\"{crlf}{crlf}true{crlf}"
+            f"--{b}{crlf}Content-Disposition: form-data; name=\"source\"; filename=\"cover.jpg\"{crlf}"
+            f"Content-Type: image/jpeg{crlf}{crlf}").encode() + cover.read_bytes() + f"{crlf}--{b}--{crlf}".encode()
+    req = urllib.request.Request(f"{API}/{video_id}/thumbnails", data=body, method="POST",
+                                 headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+    try:
+        urllib.request.urlopen(req, timeout=120).read()
+    except urllib.error.HTTPError as e:                     # обложка - не повод ронять публикацию
+        print("  facebook обложка не встала:", e.code, e.read().decode(errors="replace")[:150])
 
 
 def clip_path(folder: str) -> Path:
@@ -136,6 +168,7 @@ def fb_upload(folder: str, thumb: int | None = None) -> str:
             break
         if phase == "error":
             sys.exit(f"Facebook не принял видео: {st}")
+    fb_thumbnail(s["video_id"], folder, page)
     link = st.get("permalink_url") or s["video_id"]
     link = link if link.startswith("http") else f"https://www.facebook.com{link}"
     print(json.dumps({"ok": True, "facebook": link}, ensure_ascii=False))

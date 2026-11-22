@@ -5,6 +5,7 @@
   python yt_upload.py slots                         # занятые и свободные слоты на 3 дня вперёд
   python yt_upload.py up <папка клипа> [--at "2026-11-22 14:00"] [--dry]
      --at - время по Нью-Йорку; без --at - ближайший свободный слот из SLOTS_ET.
+  python yt_upload.py thumbs                        # поставить новые обложки (cover.jpg) всем роликам, лимит ~10 в сутки
   python yt_upload.py queue                         # очередь upload_queue.json: грузит, пока YouTube пускает
      (Claude запускает сразу после монтажа; на лимите YouTube остаток ждёт следующего запуска); строку в Публикации.md
      обновляет сам, тот же клип ставит в облачную очередь Instagram/Facebook (ig_cloud.py).
@@ -132,7 +133,32 @@ def upload(yt, folder: Path, at: datetime, dry: bool) -> str:
         st, resp = req.next_chunk()
         if st:
             print(f"  {int(st.progress() * 100)}%", flush=True)
+    set_thumb(yt, resp["id"], folder)
     return resp["id"]
+
+
+THUMBS = Path(__file__).with_name("thumbs_done.json")     # какие обложки (id: хеш cover.jpg) уже стоят на YouTube
+
+
+def set_thumb(yt, vid: str, folder: Path) -> bool:
+    """Своя обложка (cover.jpg) - видна в поиске, на странице канала, в подписках. Лимит YouTube ~10 в сутки (429)."""
+    import hashlib
+    import ig_publish
+    cover = folder / "cover.jpg" if (folder / "cover.jpg").exists() else ig_publish.cover_path(folder.name)  # облако: из релиза
+    if not cover:
+        return False
+    mark = hashlib.sha1(cover.read_bytes()).hexdigest()[:12]
+    done = json.loads(THUMBS.read_text(encoding="utf-8")) if THUMBS.exists() else {}
+    if done.get(vid) == mark:
+        return True
+    try:
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
+    except Exception as e:  # noqa: BLE001 - лимит обложек: доставит `thumbs` в следующий раз
+        print(f"  обложка не встала ({folder.name}): {str(e)[:80]}")
+        return False
+    done[vid] = mark
+    THUMBS.write_text(json.dumps(done, indent=1), encoding="utf-8")
+    return True
 
 
 QUEUE = Path(__file__).with_name("upload_queue.json")
@@ -188,7 +214,7 @@ def run_queue(yt):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["auth", "slots", "up", "queue"])
+    ap.add_argument("cmd", choices=["auth", "slots", "up", "queue", "thumbs"])
     ap.add_argument("folder", nargs="?")
     ap.add_argument("--at", help="время по Нью-Йорку, 'YYYY-MM-DD HH:MM'")
     ap.add_argument("--dry", action="store_true")
@@ -199,6 +225,11 @@ def main():
         return
     if a.cmd == "queue":
         run_queue(yt)
+        return
+    if a.cmd == "thumbs":                                 # доставить новые/изменённые обложки всем роликам
+        import analytics
+        res = [set_thumb(yt, vid, Path(__file__).parent.parent / "clips" / f) for vid, f in analytics.yt_folders().items()]
+        print(f"обложки: {sum(res)} стоят, {len(res) - sum(res)} ждут (лимит YouTube - повторить завтра)")
         return
     taken = scheduled(yt)
     now = datetime.now(timezone.utc) + timedelta(hours=1)
