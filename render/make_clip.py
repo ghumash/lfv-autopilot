@@ -478,7 +478,8 @@ def main(cfg_path: str):
     cover_text = cov.get("text") or " ".join(cfg["hook"].replace("*", "").split()[:3]).upper()
     sys.path.insert(0, str(ROOT))
     from make_cover import make_cover
-    make_cover(".", cover_t, cover_text, game_center_x=cfg.get("game_center_x", 960))
+    make_cover(".", cover_t, cover_text, game_center_x=cfg.get("game_center_x", 960),
+               face=cov.get("face", "center"), face_scale=cov.get("face_scale", 1.0))
 
     # Видео: игра 9:16 на весь экран (+наезд на punch) → подложка окна → стример → рамка → текст → эффект
     gw = round(1080 * W / H) // 2 * 2                       # ширина куска игры в исходнике (608 из 1920)

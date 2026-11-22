@@ -23,6 +23,7 @@ W, H = 1080, 1920
 # Сетка профиля Instagram и TikTok показывает обложку 3:4 по центру: видно только y 240-1680.
 # Текст и лицо - внутри 300-1640 (скилл ig-reel: безопасная зона; Тигран 2026-11-22: текст срезался).
 SAFE_TOP, SAFE_BOTTOM = 300, 1640
+SAFE_X0, SAFE_X1 = 110, 970                       # телефоны срезают ~97 px по бокам
 PINK, NIGHT = (255, 79, 184), (11, 4, 32)
 
 
@@ -86,7 +87,8 @@ def sharpen_face(person: Image.Image) -> Image.Image:
     return up
 
 
-def make_cover(folder, t: float, text: str, cam_box=(40, 230), game_center_x=960) -> Path:
+def make_cover(folder, t: float, text: str, cam_box=(40, 230), game_center_x=960, face="center", face_scale=1.0) -> Path:
+    """face: center | left | right, face_scale < 1 - стример меньше, чтобы ключевой момент на фоне был виден (правило обложки п.1)."""
     d = Path(folder)
     # фон: кусок 9:16 из кадра игры, как в клипе
     frame = grab(d / "edit.mp4", t)
@@ -112,7 +114,7 @@ def make_cover(folder, t: float, text: str, cam_box=(40, 230), game_center_x=960
     ys, xs = np.nonzero(a > 40)
     if len(xs):
         person = sharpen_face(cam.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)))
-        k = min(800 / person.width, 840 / person.height)            # в безопасной зоне 110-970 px
+        k = min(800 / person.width, 840 / person.height) * face_scale  # в безопасной зоне 110-970 px
         person = person.resize((int(person.width * k), int(person.height * k)), Image.LANCZOS)
         alpha = person.getchannel("A")
         outline = alpha.filter(ImageFilter.MaxFilter(23))
@@ -122,7 +124,8 @@ def make_cover(folder, t: float, text: str, cam_box=(40, 230), game_center_x=960
         sticker.alpha_composite(person, (20, 20))
         shadow = Image.new("RGBA", sticker.size, (0, 0, 0, 0))
         shadow.paste(Image.new("RGBA", sticker.size, (*NIGHT, 200)), (0, 0), sticker.getchannel("A"))
-        px, py = (W - sticker.width) // 2, SAFE_BOTTOM - sticker.height   # низ стикера внутри сетки 3:4
+        px = {"left": SAFE_X0 - 20, "right": SAFE_X1 + 20 - sticker.width}.get(face, (W - sticker.width) // 2)
+        py = SAFE_BOTTOM - sticker.height                             # низ стикера внутри сетки 3:4
         cover.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(28)), (px + 10, py + 24))
         cover.alpha_composite(sticker, (px, py))
 
