@@ -45,9 +45,10 @@ def main():
         enc.stdin.write(fr.tobytes())
     enc.stdin.close()
     enc.wait()
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=0x0B0420:s={W}x{H}:r=30:d=2",
-                    "-i", str(OUT), "-filter_complex", "[0][1]overlay=eof_action=pass,format=yuv420p", "-t", "2",
-                    "-c:v", "libx264", "-crf", "16", "-movflags", "+faststart", str(PREVIEW)], check=True)
+    if PREVIEW.parent.exists():                           # на сервере GitHub папки Оформление нет - превью не нужно
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i", f"color=c=0x0B0420:s={W}x{H}:r=30:d=2",
+                        "-i", str(OUT), "-filter_complex", "[0][1]overlay=eof_action=pass,format=yuv420p", "-t", "2",
+                        "-c:v", "libx264", "-crf", "16", "-movflags", "+faststart", str(PREVIEW)], check=True)
     print(f"ok: {OUT} - {len(frames)} кадров ({len(frames) / FPS:.2f} с); превью {PREVIEW}")
 
 
