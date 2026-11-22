@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "3,33 * * * *"         # :03 и :33 - вне пиковых :00/:30 (GitHub по расписанию может опаздывать)
   workflow_dispatch:
+  push:                           # будильник: облачный Claude каждый час пушит tick.txt (расписание GitHub ненадёжно)
+    branches: [main]
+    paths: [tick.txt]
 permissions:
   contents: write
 concurrency:
