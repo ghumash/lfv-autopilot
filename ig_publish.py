@@ -70,13 +70,13 @@ def cover_offset(clip: Path) -> int:
     return max(0, int(float(out) * 1000) - 150)          # середина последних 0,3 с с обложкой
 
 
-def cover_path(folder: str) -> Path | None:
-    """cover.jpg клипа: локально - clips/<папка>/cover.jpg, в облаке - <папка>.jpg из релиза."""
+def cover_path(folder: str, yt: bool = False) -> Path | None:
+    """Обложка клипа: локально - clips/<папка>/cover.jpg (cover_yt.jpg - для YouTube), в облаке - <папка>[_yt].jpg из релиза."""
     videos = os.environ.get("LFV_VIDEOS")
     if not videos:
-        p = ROOT / "clips" / folder / "cover.jpg"
+        p = ROOT / "clips" / folder / ("cover_yt.jpg" if yt else "cover.jpg")
         return p if p.exists() else None
-    p = Path(videos) / f"{folder}.jpg"
+    p = Path(videos) / f"{folder}{'_yt' if yt else ''}.jpg"
     if not p.exists() and os.environ.get("LFV_RELEASE"):
         subprocess.run(["gh", "release", "download", os.environ["LFV_RELEASE"], "-p", p.name, "-D", videos])
     return p if p.exists() else None
@@ -190,16 +190,21 @@ def run_queue():
     """Каждый запуск - не больше одного Reels на площадку (Instagram, Facebook), только то, чему пришло время."""
     q = json.loads(QUEUE.read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
+    failed = False
     for key, post in (("url", upload), ("fb", fb_upload)):
         for item in q:
             at = datetime.strptime(item["at"], "%Y-%m-%d %H:%M").replace(tzinfo=ET)
             if item.get(key) or at > now:
                 continue
-            if key == "url":
-                item["url"] = upload(item["folder"], False, thumb=item.get("thumb_ms"))
-                item["posted"] = now.strftime("%Y-%m-%d %H:%M UTC")
-            else:
-                item["fb"] = fb_upload(item["folder"])
+            try:                                         # сбой одной площадки не останавливает другую
+                if key == "url":
+                    item["url"] = upload(item["folder"], False, thumb=item.get("thumb_ms"))
+                    item["posted"] = now.strftime("%Y-%m-%d %H:%M UTC")
+                else:
+                    item["fb"] = fb_upload(item["folder"])
+            except (SystemExit, Exception) as e:  # noqa: BLE001 - повторит следующий запуск
+                print(f"  {key} {item['folder']}: не вышло ({str(e)[:150]}) - повторю в следующий раз")
+                failed = True
             QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
             break
 

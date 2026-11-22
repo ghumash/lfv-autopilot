@@ -151,7 +151,8 @@ def set_thumb(yt, vid: str, folder: Path) -> bool:
     """Своя обложка (cover.jpg) - видна в поиске, на странице канала, в подписках. Лимит YouTube ~10 в сутки (429)."""
     import hashlib
     import ig_publish
-    cover = folder / "cover.jpg" if (folder / "cover.jpg").exists() else ig_publish.cover_path(folder.name)  # облако: из релиза
+    cover = (next((folder / n for n in ("cover_yt.jpg", "cover.jpg") if (folder / n).exists()), None)
+             or ig_publish.cover_path(folder.name, yt=True))                  # облако: из релиза
     if not cover:
         return False
     mark = hashlib.sha1(cover.read_bytes()).hexdigest()[:12]
