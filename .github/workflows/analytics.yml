@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: "17 6 * * *"          # 10:17 по Еревану (не ровный час - GitHub реже опаздывает)
   workflow_dispatch:
+  push:                           # будильник (облачный Claude пушит tick.txt каждый час) - расписание GitHub не срабатывает
+    branches: [main]
+    paths: [tick.txt]
 permissions:
   contents: write
 concurrency:
@@ -28,7 +31,8 @@ jobs:
           LFV_ANALYTICS_OUT: analytics
         run: |
           mkdir -p ~/.config/lfv && printf '%s' "$LFV_YT_TOKEN" > ~/.config/lfv/yt_token.json
-          python -X utf8 analytics.py
+          [ "$(date -u +%H)" -lt 8 ] && exit 0        # лимиты YouTube обновляются в 00:00 по Калифорнии = 08:00 UTC
+          [ -f "analytics/данные/$(date -u +%F).json" ] || python -X utf8 analytics.py   # снимок - раз в день
           mkdir -p videos && LFV_VIDEOS=videos LFV_RELEASE=clips GH_TOKEN=${{ github.token }} python -X utf8 yt_upload.py thumbs || true   # обложки YouTube, лимит ~10 в сутки - добивает по дням
       - name: save
         run: |

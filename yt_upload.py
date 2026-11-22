@@ -133,8 +133,15 @@ def upload(yt, folder: Path, at: datetime, dry: bool) -> str:
         st, resp = req.next_chunk()
         if st:
             print(f"  {int(st.progress() * 100)}%", flush=True)
-    set_thumb(yt, resp["id"], folder)
+    try:
+        set_thumb(yt, resp["id"], folder)
+    except LimitReached:
+        pass                                              # поставит `thumbs` завтра
     return resp["id"]
+
+
+class LimitReached(Exception):
+    """Суточный лимит своих обложек YouTube (~10) - дальше не пытаться до завтра."""
 
 
 THUMBS = Path(__file__).with_name("thumbs_done.json")     # какие обложки (id: хеш cover.jpg) уже стоят на YouTube
@@ -155,6 +162,8 @@ def set_thumb(yt, vid: str, folder: Path) -> bool:
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
     except Exception as e:  # noqa: BLE001 - лимит обложек: доставит `thumbs` в следующий раз
         print(f"  обложка не встала ({folder.name}): {str(e)[:80]}")
+        if "429" in str(e) or "uploadRateLimitExceeded" in str(e):
+            raise LimitReached() from e
         return False
     done[vid] = mark
     THUMBS.write_text(json.dumps(done, indent=1), encoding="utf-8")
@@ -228,8 +237,13 @@ def main():
         return
     if a.cmd == "thumbs":                                 # доставить новые/изменённые обложки всем роликам
         import analytics
-        res = [set_thumb(yt, vid, Path(__file__).parent.parent / "clips" / f) for vid, f in analytics.yt_folders().items()]
-        print(f"обложки: {sum(res)} стоят, {len(res) - sum(res)} ждут (лимит YouTube - повторить завтра)")
+        res = []
+        try:
+            for vid, f in analytics.yt_folders().items():
+                res.append(set_thumb(yt, vid, Path(__file__).parent.parent / "clips" / f))
+        except LimitReached:
+            print("лимит обложек YouTube на сегодня - остальные завтра")
+        print(f"обложки: {sum(res)} поставлены/стоят, проверено {len(res)} из {len(analytics.yt_folders())}")
         return
     taken = scheduled(yt)
     now = datetime.now(timezone.utc) + timedelta(hours=1)
