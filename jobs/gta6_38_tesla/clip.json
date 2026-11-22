@@ -1,0 +1,39 @@
+{
+ "src": "src.mp4",
+ "game_center_x": 960,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "out": "clip.mp4",
+ "word_fixes": {
+  "#99": "Teslas."
+ },
+ "streamer": "Lucky Chamu",
+ "platform": "twitch",
+ "source_url": "https://www.instagram.com/reel/DgBqcgpuucg/",
+ "clip_no": 38,
+ "start": 8.3,
+ "end": 54.0,
+ "cuts": [
+  [
+   28.83,
+   47.5
+  ]
+ ],
+ "hook": "Never steal a *Tesla* in GTA 6",
+ "punches": [
+  12.9,
+  19.3,
+  42.2
+ ],
+ "title": "Never Steal a Tesla in GTA 6... It Locks You In 😭",
+ "cover": {
+  "text": "*SNITCH* CAR",
+  "t": 12.7
+ },
+ "cam": [
+  0,
+  0,
+  480,
+  276
+ ]
+}

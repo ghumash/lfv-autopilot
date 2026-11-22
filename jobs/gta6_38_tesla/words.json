@@ -1,0 +1,506 @@
+{
+ "start": 8.3,
+ "end": 54.0,
+ "words": [
+  {
+   "word": "Theft",
+   "start": 0.02,
+   "end": 0.44
+  },
+  {
+   "word": "detected.",
+   "start": 0.44,
+   "end": 1.64
+  },
+  {
+   "word": "Autonomous",
+   "start": 1.64,
+   "end": 1.9
+  },
+  {
+   "word": "security",
+   "start": 1.9,
+   "end": 2.16
+  },
+  {
+   "word": "system",
+   "start": 2.16,
+   "end": 2.78
+  },
+  {
+   "word": "activated.",
+   "start": 2.78,
+   "end": 4.1
+  },
+  {
+   "word": "Please",
+   "start": 4.1,
+   "end": 4.12
+  },
+  {
+   "word": "sit",
+   "start": 4.12,
+   "end": 4.56
+  },
+  {
+   "word": "back",
+   "start": 4.56,
+   "end": 4.84
+  },
+  {
+   "word": "and",
+   "start": 4.84,
+   "end": 5.12
+  },
+  {
+   "word": "enjoy",
+   "start": 5.12,
+   "end": 5.5
+  },
+  {
+   "word": "the",
+   "start": 5.5,
+   "end": 5.68
+  },
+  {
+   "word": "ASS",
+   "start": 5.68,
+   "end": 6.24
+  },
+  {
+   "word": "experience.",
+   "start": 6.24,
+   "end": 7.2
+  },
+  {
+   "word": "I'm",
+   "start": 7.56,
+   "end": 7.74
+  },
+  {
+   "word": "sorry.",
+   "start": 7.74,
+   "end": 8.12
+  },
+  {
+   "word": "Doors",
+   "start": 8.12,
+   "end": 8.8
+  },
+  {
+   "word": "and",
+   "start": 8.8,
+   "end": 8.94
+  },
+  {
+   "word": "windows",
+   "start": 8.94,
+   "end": 9.22
+  },
+  {
+   "word": "are",
+   "start": 9.22,
+   "end": 9.42
+  },
+  {
+   "word": "locked",
+   "start": 9.42,
+   "end": 9.64
+  },
+  {
+   "word": "for",
+   "start": 9.64,
+   "end": 9.84
+  },
+  {
+   "word": "your",
+   "start": 9.84,
+   "end": 9.98
+  },
+  {
+   "word": "safety.",
+   "start": 9.98,
+   "end": 11.06
+  },
+  {
+   "word": "Please",
+   "start": 11.06,
+   "end": 11.16
+  },
+  {
+   "word": "remain",
+   "start": 11.16,
+   "end": 11.6
+  },
+  {
+   "word": "seated.",
+   "start": 11.6,
+   "end": 12.12
+  },
+  {
+   "word": "Did",
+   "start": 12.6,
+   "end": 12.72
+  },
+  {
+   "word": "the",
+   "start": 12.72,
+   "end": 12.88
+  },
+  {
+   "word": "Tesla",
+   "start": 12.88,
+   "end": 13.12
+  },
+  {
+   "word": "just",
+   "start": 13.12,
+   "end": 13.46
+  },
+  {
+   "word": "lock?",
+   "start": 13.46,
+   "end": 13.8
+  },
+  {
+   "word": "What?",
+   "start": 13.8,
+   "end": 14.94
+  },
+  {
+   "word": "Please",
+   "start": 14.7,
+   "end": 15.32
+  },
+  {
+   "word": "fasten",
+   "start": 15.32,
+   "end": 15.6
+  },
+  {
+   "word": "your",
+   "start": 15.6,
+   "end": 15.9
+  },
+  {
+   "word": "seatbelt",
+   "start": 15.9,
+   "end": 16.26
+  },
+  {
+   "word": "while",
+   "start": 16.26,
+   "end": 16.56
+  },
+  {
+   "word": "we",
+   "start": 16.56,
+   "end": 16.7
+  },
+  {
+   "word": "proceed",
+   "start": 16.7,
+   "end": 16.96
+  },
+  {
+   "word": "to",
+   "start": 16.96,
+   "end": 17.18
+  },
+  {
+   "word": "the",
+   "start": 17.18,
+   "end": 17.3
+  },
+  {
+   "word": "rendezvous",
+   "start": 17.3,
+   "end": 17.7
+  },
+  {
+   "word": "location.",
+   "start": 17.7,
+   "end": 18.6
+  },
+  {
+   "word": "Bro,",
+   "start": 19.2,
+   "end": 19.4
+  },
+  {
+   "word": "I'm",
+   "start": 19.4,
+   "end": 19.56
+  },
+  {
+   "word": "not",
+   "start": 19.56,
+   "end": 19.6
+  },
+  {
+   "word": "even",
+   "start": 19.6,
+   "end": 19.74
+  },
+  {
+   "word": "controlling",
+   "start": 19.74,
+   "end": 20.14
+  },
+  {
+   "word": "it.",
+   "start": 20.14,
+   "end": 20.46
+  },
+  {
+   "word": "Manual",
+   "start": 20.6,
+   "end": 20.96
+  },
+  {
+   "word": "control",
+   "start": 20.96,
+   "end": 21.38
+  },
+  {
+   "word": "has",
+   "start": 21.38,
+   "end": 21.66
+  },
+  {
+   "word": "been",
+   "start": 21.66,
+   "end": 21.84
+  },
+  {
+   "word": "deactivated",
+   "start": 21.84,
+   "end": 22.58
+  },
+  {
+   "word": "for",
+   "start": 22.58,
+   "end": 22.8
+  },
+  {
+   "word": "your",
+   "start": 22.8,
+   "end": 23
+  },
+  {
+   "word": "safety",
+   "start": 23,
+   "end": 23.4
+  },
+  {
+   "word": "and",
+   "start": 23.4,
+   "end": 23.72
+  },
+  {
+   "word": "security.",
+   "start": 23.72,
+   "end": 24.24
+  },
+  {
+   "word": "Please",
+   "start": 24.64,
+   "end": 24.8
+  },
+  {
+   "word": "refrain",
+   "start": 24.8,
+   "end": 25.24
+  },
+  {
+   "word": "from",
+   "start": 25.24,
+   "end": 25.52
+  },
+  {
+   "word": "touching",
+   "start": 25.52,
+   "end": 25.8
+  },
+  {
+   "word": "the",
+   "start": 25.8,
+   "end": 26.04
+  },
+  {
+   "word": "wheel",
+   "start": 26.04,
+   "end": 26.28
+  },
+  {
+   "word": "while",
+   "start": 26.28,
+   "end": 26.54
+  },
+  {
+   "word": "anti-network",
+   "start": 26.54,
+   "end": 27.06
+  },
+  {
+   "word": "protocol",
+   "start": 27.06,
+   "end": 27.38
+  },
+  {
+   "word": "is",
+   "start": 27.38,
+   "end": 27.82
+  },
+  {
+   "word": "activated.",
+   "start": 27.82,
+   "end": 28.64
+  },
+  {
+   "word": "The",
+   "start": 28.44,
+   "end": 28.96
+  },
+  {
+   "word": "use",
+   "start": 28.96,
+   "end": 29.2
+  },
+  {
+   "word": "of",
+   "start": 29.2,
+   "end": 29.42
+  },
+  {
+   "word": "force",
+   "start": 29.42,
+   "end": 29.7
+  },
+  {
+   "word": "may",
+   "start": 29.7,
+   "end": 30
+  },
+  {
+   "word": "scuff",
+   "start": 30,
+   "end": 30.32
+  },
+  {
+   "word": "the",
+   "start": 30.32,
+   "end": 30.54
+  },
+  {
+   "word": "microfiber",
+   "start": 30.54,
+   "end": 31.1
+  },
+  {
+   "word": "pile",
+   "start": 31.1,
+   "end": 31.52
+  },
+  {
+   "word": "your",
+   "start": 31.52,
+   "end": 32.46
+  },
+  {
+   "word": "heart",
+   "start": 32.46,
+   "end": 32.68
+  },
+  {
+   "word": "rate",
+   "start": 32.68,
+   "end": 32.88
+  },
+  {
+   "word": "is",
+   "start": 32.88,
+   "end": 33.04
+  },
+  {
+   "word": "elevating.",
+   "start": 33.04,
+   "end": 33.74
+  },
+  {
+   "word": "Please",
+   "start": 33.74,
+   "end": 34.26
+  },
+  {
+   "word": "remain",
+   "start": 34.26,
+   "end": 34.7
+  },
+  {
+   "word": "calm.",
+   "start": 34.7,
+   "end": 35.44
+  },
+  {
+   "word": "Get",
+   "start": 35.44,
+   "end": 35.96
+  },
+  {
+   "word": "me",
+   "start": 35.96,
+   "end": 36.06
+  },
+  {
+   "word": "out",
+   "start": 36.06,
+   "end": 36.26
+  },
+  {
+   "word": "of",
+   "start": 36.26,
+   "end": 36.32
+  },
+  {
+   "word": "here,",
+   "start": 36.32,
+   "end": 36.6
+  },
+  {
+   "word": "bro",
+   "start": 36.6,
+   "end": 36.72
+  },
+  {
+   "word": "My",
+   "start": 40.66,
+   "end": 41.72
+  },
+  {
+   "word": "god",
+   "start": 41.72,
+   "end": 42.04
+  },
+  {
+   "word": "Do",
+   "start": 43.44,
+   "end": 43.64
+  },
+  {
+   "word": "not",
+   "start": 43.64,
+   "end": 43.96
+  },
+  {
+   "word": "steal",
+   "start": 43.96,
+   "end": 44.46
+  },
+  {
+   "word": "Tesla's",
+   "start": 44.46,
+   "end": 45.32
+  }
+ ]
+}
