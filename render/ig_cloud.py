@@ -84,7 +84,7 @@ def sync_code():
     """Код и сценарии Actions - из pipeline/ (один исходник), плюс videos.json."""
     if not (CLONE / "thumbs_done.json").exists() and (HERE / "thumbs_done.json").exists():
         shutil.copy2(HERE / "thumbs_done.json", CLONE / "thumbs_done.json")   # дальше ведёт облако
-    for f in ("ig_publish.py", "yt_upload.py", "analytics.py"):
+    for f in ("ig_publish.py", "yt_upload.py", "analytics.py", "cloud_publish.py"):
         shutil.copy2(HERE / f, CLONE / f)
     wf = CLONE / ".github" / "workflows"
     wf.mkdir(parents=True, exist_ok=True)

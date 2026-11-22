@@ -1,0 +1,49 @@
+# Публикация проверенных клипов с сервера (исходник - pipeline/cloud/publish.yml в репозитории Claude):
+# YouTube (отложенный выход) + очередь Instagram/Facebook на то же время. Скрипт - cloud_publish.py.
+name: publish
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["jobs/*/approved.txt", "tick.txt"]      # одобрение Claude или будильник (повтор после лимита YouTube)
+permissions:
+  contents: write
+concurrency:
+  group: instagram                # одна очередь записи с выкладкой и аналитикой
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - name: anything to publish?
+        id: check
+        run: |
+          n=0; for a in jobs/*/approved.txt; do [ -f "$a" ] || continue; d=$(dirname "$a"); [ -f "$d/published.json" ] || n=$((n+1)); done
+          echo "n=$n" >> $GITHUB_OUTPUT; echo "к публикации: $n"
+      - uses: actions/setup-python@v6
+        if: steps.check.outputs.n != '0'
+        with:
+          python-version: "3.12"
+      - name: publish
+        if: steps.check.outputs.n != '0'
+        env:
+          LFV_IG_TOKEN: ${{ secrets.LFV_IG_TOKEN }}
+          LFV_YT_TOKEN: ${{ secrets.LFV_YT_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q google-api-python-client google-auth google-auth-oauthlib
+          mkdir -p ~/.config/lfv && printf '%s' "$LFV_YT_TOKEN" > ~/.config/lfv/yt_token.json
+          python -X utf8 cloud_publish.py
+      - name: save
+        if: steps.check.outputs.n != '0'
+        run: |
+          git config user.name "lfv-publish"
+          git config user.email "lfv-publish@users.noreply.github.com"
+          git add queue.json captions videos.json jobs; [ -f thumbs_done.json ] && git add thumbs_done.json
+          git diff --cached --quiet && exit 0
+          git commit -m "publish: new clips queued"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
