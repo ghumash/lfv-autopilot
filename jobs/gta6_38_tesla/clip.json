@@ -28,7 +28,9 @@
  "title": "Never Steal a Tesla in GTA 6... It Locks You In 😭",
  "cover": {
   "text": "*SNITCH* CAR",
-  "t": 12.7
+  "t": 2.0,
+  "face": "right",
+  "face_scale": 0.72
  },
  "cam": [
   0,
