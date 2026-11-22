@@ -1,0 +1,38 @@
+# Выкладка Reels @livefromvice по очереди queue.json (исходник - pipeline/cloud/instagram.yml в репозитории Claude).
+name: instagram
+on:
+  schedule:
+    - cron: "*/30 * * * *"        # каждые 30 мин (GitHub может запустить на 5-15 мин позже)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: instagram                # никогда два запуска сразу - без двойных публикаций
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: post due reel
+        env:
+          LFV_IG_TOKEN: ${{ secrets.LFV_IG_TOKEN }}
+          LFV_QUEUE: queue.json
+          LFV_CAPTIONS: captions
+          LFV_VIDEOS: videos
+          LFV_RELEASE: clips
+          GH_TOKEN: ${{ github.token }}
+        run: mkdir -p videos && python -X utf8 ig_publish.py queue
+      - name: save queue
+        run: |
+          git config user.name "lfv-bot"
+          git config user.email "lfv-bot@users.noreply.github.com"
+          git add queue.json
+          git diff --cached --quiet && exit 0
+          git commit -m "posted"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1                  # отметка не сохранилась - запуск красный, видно в Actions

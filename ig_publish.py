@@ -1,0 +1,144 @@
+"""Выкладка клипа в Instagram Reels (@livefromvice) через Instagram Graph API (вход через Facebook, системный пользователь).
+
+Запуск (Python из venv %LOCALAPPDATA%/claude-venvs/yt - там requests не нужен, всё на urllib):
+  python ig_publish.py check                       # токен и аккаунт
+  python ig_publish.py up <папка клипа> [--dry]   # выложить clip.mp4 сейчас, подпись из Документы/instagram/<папка>.txt
+  python ig_publish.py queue                       # очередь ig_queue.json: выкладывает то, у чего наступило время (ET)
+Instagram API не умеет откладывать публикацию - время держит очередь, её запускает Планировщик Windows
+(задача LFV_Instagram_Queue). Файл грузится напрямую (resumable upload на rupload.facebook.com), без публичной ссылки.
+Токен - бессрочный токен системного пользователя «LFV Publisher Bot» (бизнес-портфолио Tigran Ghumashyan):
+переменная LFV_IG_TOKEN или файл ~/.config/lfv/ig_token.txt (вне git; копия - в Доступы.md).
+"""
+import argparse
+import json
+import os
+import subprocess
+import sys
+import time
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+IG_USER = "17841429263285122"                      # @livefromvice
+API = "https://graph.facebook.com/v21.0"
+ET = ZoneInfo("America/New_York")
+ROOT = Path(__file__).parent.parent
+# В облаке (GitHub Actions, репозиторий ghumash/lfv-autopilot) пути задают переменные окружения:
+# LFV_QUEUE - очередь, LFV_CAPTIONS - подписи, LFV_VIDEOS - папка видео <папка>.mp4, LFV_RELEASE - релиз с видео.
+QUEUE = Path(os.environ.get("LFV_QUEUE") or Path(__file__).with_name("ig_queue.json"))
+CAPTIONS = Path(os.environ.get("LFV_CAPTIONS") or ROOT / "Документы" / "instagram")
+TOKEN_FILE = Path.home() / ".config" / "lfv" / "ig_token.txt"
+
+
+def token() -> str:
+    t = os.environ.get("LFV_IG_TOKEN") or (TOKEN_FILE.read_text(encoding="utf-8").strip() if TOKEN_FILE.exists() else "")
+    if not t:
+        sys.exit(f"нет токена: LFV_IG_TOKEN или {TOKEN_FILE}")
+    return t
+
+
+def call(method: str, path: str, **params) -> dict:
+    params["access_token"] = token()
+    data = urllib.parse.urlencode(params).encode()
+    url = f"{API}/{path}"
+    req = urllib.request.Request(url + ("?" + data.decode() if method == "GET" else ""),
+                                 data=None if method == "GET" else data, method=method)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        sys.exit(f"API {path}: {e.code} {e.read().decode(errors='replace')[:400]}")
+
+
+def caption(folder: str) -> str:
+    f = CAPTIONS / f"{folder}.txt"
+    if f.exists():
+        return f.read_text(encoding="utf-8").strip()
+    c = json.loads((ROOT / "clips" / folder / "clip.json").read_text(encoding="utf-8"))
+    title = c["title"].replace("#GTA6", "").strip()
+    return (f"{title}\n\nFollow for daily GTA 6 finds 🎮\n\nCredit: {c['streamer']}\n\n"
+            "#gta6 #gtavi #gta6clips #gaming #streamer")
+
+
+def cover_offset(clip: Path) -> int:
+    """Миллисекунда обложки: make_clip.py ставит cover.jpg в последние 0,1 с клипа - берём кадр за 50 мс до конца."""
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
+                         capture_output=True, text=True, check=True).stdout
+    return max(0, int(float(out) * 1000) - 50)
+
+
+def clip_path(folder: str) -> Path:
+    videos = os.environ.get("LFV_VIDEOS")
+    if not videos:
+        return ROOT / "clips" / folder / "clip.mp4"
+    p = Path(videos) / f"{folder}.mp4"
+    if not p.exists() and os.environ.get("LFV_RELEASE"):       # облако: видео лежит в релизе репозитория
+        subprocess.run(["gh", "release", "download", os.environ["LFV_RELEASE"], "-p", p.name, "-D", videos], check=True)
+    return p
+
+
+def upload(folder: str, dry: bool, no_publish: bool = False, thumb: int | None = None) -> str:
+    clip = clip_path(folder)
+    cap = caption(folder)
+    thumb = cover_offset(clip) if thumb is None else thumb
+    print(json.dumps({"file": str(clip), "caption": cap, "thumb_offset_ms": thumb}, ensure_ascii=False, indent=1))
+    if dry:
+        return ""
+    c = call("POST", f"{IG_USER}/media", media_type="REELS", upload_type="resumable", caption=cap, share_to_feed="true",
+             thumb_offset=str(thumb))
+    cid, uri = c["id"], c["uri"]
+    size = clip.stat().st_size
+    req = urllib.request.Request(uri, data=clip.read_bytes(), method="POST", headers={
+        "Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(size)})
+    with urllib.request.urlopen(req, timeout=600) as r:
+        print("  загружено:", r.read().decode()[:200])
+    for _ in range(60):                                   # обработка видео у Instagram до ~5 мин
+        st = call("GET", cid, fields="status_code,status")
+        if st.get("status_code") == "FINISHED":
+            break
+        if st.get("status_code") == "ERROR":
+            sys.exit(f"Instagram не принял видео: {st}")
+        time.sleep(5)
+    if no_publish:
+        print(json.dumps({"ok": True, "container": cid, "status": "FINISHED, не опубликовано (--no-publish)"}))
+        return ""
+    pub = call("POST", f"{IG_USER}/media_publish", creation_id=cid)
+    link = call("GET", pub["id"], fields="permalink").get("permalink", "")
+    print(json.dumps({"ok": True, "id": pub["id"], "url": link}, ensure_ascii=False))
+    return link or pub["id"]
+
+
+def run_queue():
+    q = json.loads(QUEUE.read_text(encoding="utf-8"))
+    now = datetime.now(timezone.utc)
+    for item in q:
+        if item.get("url"):
+            continue
+        at = datetime.strptime(item["at"], "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+        if at > now:
+            continue
+        item["url"] = upload(item["folder"], False, thumb=item.get("thumb_ms"))
+        item["posted"] = now.strftime("%Y-%m-%d %H:%M UTC")
+        QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+        break                                            # не больше одного за запуск - ровный темп
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("cmd", choices=["check", "up", "queue"])
+    ap.add_argument("folder", nargs="?")
+    ap.add_argument("--dry", action="store_true")
+    ap.add_argument("--no-publish", action="store_true", help="загрузить и дождаться обработки, но не публиковать (тест)")
+    a = ap.parse_args()
+    if a.cmd == "check":
+        print(call("GET", IG_USER, fields="username,name,followers_count,media_count"))
+    elif a.cmd == "up":
+        upload(a.folder, a.dry, a.no_publish)
+    else:
+        run_queue()
+
+
+if __name__ == "__main__":
+    main()
