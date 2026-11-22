@@ -67,7 +67,7 @@ def cover_offset(clip: Path) -> int:
     """Миллисекунда обложки: make_clip.py ставит cover.jpg в последние 0,1 с клипа - берём кадр за 50 мс до конца."""
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
                          capture_output=True, text=True, check=True).stdout
-    return max(0, int(float(out) * 1000) - 50)
+    return max(0, int(float(out) * 1000) - 150)          # середина последних 0,3 с с обложкой
 
 
 def cover_path(folder: str) -> Path | None:
@@ -112,8 +112,13 @@ def clip_path(folder: str) -> Path:
 
 
 def upload(folder: str, dry: bool, no_publish: bool = False, thumb: int | None = None) -> str:
-    clip = clip_path(folder)
     cap = caption(folder)
+    if not dry and not no_publish:                          # уже вышел (отметка в очереди потерялась) - не дублировать
+        for m in call("GET", f"{IG_USER}/media", fields="caption,permalink", limit="50").get("data", []):
+            if (m.get("caption") or "").strip() == cap:
+                print("  instagram: уже есть, не дублирую")
+                return m.get("permalink") or m["id"]
+    clip = clip_path(folder)
     thumb = cover_offset(clip) if thumb is None else thumb
     print(json.dumps({"file": str(clip), "caption": cap, "thumb_offset_ms": thumb}, ensure_ascii=False, indent=1))
     if dry:
@@ -147,8 +152,14 @@ PAGE_ID = "1532903209898895"                         # страница Facebook
 
 def fb_upload(folder: str, thumb: int | None = None) -> str:
     """Тот же клип - Reels на странице Facebook (video_reels: start -> загрузка файла -> finish)."""
-    clip = clip_path(folder)
     page = call("GET", PAGE_ID, fields="access_token")["access_token"]
+    cap = caption(folder)
+    for v in call("GET", f"{PAGE_ID}/video_reels", _token=page, fields="description,permalink_url", limit="50").get("data", []):
+        if (v.get("description") or "").strip() == cap:     # уже вышел (отметка в очереди потерялась) - не дублировать
+            print("  facebook: уже есть, не дублирую")
+            link = v.get("permalink_url") or v["id"]
+            return link if link.startswith("http") else f"https://www.facebook.com{link}"
+    clip = clip_path(folder)
     s = call("POST", f"{PAGE_ID}/video_reels", _token=page, upload_phase="start")
     req = urllib.request.Request(s["upload_url"], data=clip.read_bytes(), method="POST", headers={
         "Authorization": f"OAuth {page}", "offset": "0", "file_size": str(clip.stat().st_size)})
