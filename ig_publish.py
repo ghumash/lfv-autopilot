@@ -124,14 +124,18 @@ def fb_upload(folder: str, thumb: int | None = None) -> str:
         print("  facebook загружено:", r.read().decode()[:200])
     call("POST", f"{PAGE_ID}/video_reels", _token=page, upload_phase="finish", video_id=s["video_id"],
          video_state="PUBLISHED", description=caption(folder))
-    for _ in range(60):                                   # обработка у Facebook до ~5 мин
-        st = call("GET", s["video_id"], _token=page, fields="status,permalink_url")
+    st = {}
+    for _ in range(60):                                   # обработка у Facebook до ~5 мин; сразу после finish ролик ещё «не существует»
+        time.sleep(5)
+        try:
+            st = call("GET", s["video_id"], _token=page, fields="status,permalink_url")
+        except SystemExit:
+            continue
         phase = st.get("status", {}).get("video_status")
         if phase in ("ready", "published") or st.get("status", {}).get("publishing_phase", {}).get("status") == "complete":
             break
         if phase == "error":
             sys.exit(f"Facebook не принял видео: {st}")
-        time.sleep(5)
     link = st.get("permalink_url") or s["video_id"]
     link = link if link.startswith("http") else f"https://www.facebook.com{link}"
     print(json.dumps({"ok": True, "facebook": link}, ensure_ascii=False))

@@ -28,6 +28,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: mkdir -p videos && python -X utf8 ig_publish.py queue
       - name: save queue
+        if: always()                # отметки сохраняются, даже если вторая площадка упала - иначе дубли
         run: |
           git config user.name "lfv-bot"
           git config user.email "lfv-bot@users.noreply.github.com"
