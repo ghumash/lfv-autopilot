@@ -1,0 +1,211 @@
+{
+ "start": 0.0,
+ "end": 12.5,
+ "words": [
+  {
+   "word": "Yo,",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "word": "I",
+   "start": 0.24,
+   "end": 0.32
+  },
+  {
+   "word": "think",
+   "start": 0.32,
+   "end": 0.42
+  },
+  {
+   "word": "I",
+   "start": 0.42,
+   "end": 0.54
+  },
+  {
+   "word": "just",
+   "start": 0.54,
+   "end": 0.66
+  },
+  {
+   "word": "found",
+   "start": 0.66,
+   "end": 0.84
+  },
+  {
+   "word": "a",
+   "start": 0.84,
+   "end": 0.98
+  },
+  {
+   "word": "ghost.",
+   "start": 0.98,
+   "end": 1.26
+  },
+  {
+   "word": "What",
+   "start": 1.98,
+   "end": 2.1
+  },
+  {
+   "word": "is",
+   "start": 2.1,
+   "end": 2.26
+  },
+  {
+   "word": "this?",
+   "start": 2.26,
+   "end": 2.5
+  },
+  {
+   "word": "They're",
+   "start": 2.74,
+   "end": 2.94
+  },
+  {
+   "word": "fighting.",
+   "start": 2.94,
+   "end": 3.46
+  },
+  {
+   "word": "What",
+   "start": 3.72,
+   "end": 4.6
+  },
+  {
+   "word": "is",
+   "start": 4.6,
+   "end": 4.74
+  },
+  {
+   "word": "going",
+   "start": 4.74,
+   "end": 4.92
+  },
+  {
+   "word": "on",
+   "start": 4.92,
+   "end": 5.18
+  },
+  {
+   "word": "here?",
+   "start": 5.18,
+   "end": 5.5
+  },
+  {
+   "word": "Oh",
+   "start": 6.16,
+   "end": 6.34
+  },
+  {
+   "word": "my",
+   "start": 6.34,
+   "end": 6.5
+  },
+  {
+   "word": "god,",
+   "start": 6.5,
+   "end": 6.76
+  },
+  {
+   "word": "one",
+   "start": 6.76,
+   "end": 6.88
+  },
+  {
+   "word": "of",
+   "start": 6.88,
+   "end": 7.02
+  },
+  {
+   "word": "them",
+   "start": 7.02,
+   "end": 7.04
+  },
+  {
+   "word": "fell",
+   "start": 7.04,
+   "end": 7.24
+  },
+  {
+   "word": "over.",
+   "start": 7.24,
+   "end": 7.58
+  },
+  {
+   "word": "No",
+   "start": 7.88,
+   "end": 8.04
+  },
+  {
+   "word": "way",
+   "start": 8.04,
+   "end": 8.28
+  },
+  {
+   "word": "there's",
+   "start": 8.28,
+   "end": 8.48
+  },
+  {
+   "word": "a",
+   "start": 8.48,
+   "end": 8.6
+  },
+  {
+   "word": "ghost",
+   "start": 8.6,
+   "end": 8.82
+  },
+  {
+   "word": "ship",
+   "start": 8.82,
+   "end": 9
+  },
+  {
+   "word": "in",
+   "start": 9,
+   "end": 9.16
+  },
+  {
+   "word": "the",
+   "start": 9.16,
+   "end": 9.24
+  },
+  {
+   "word": "distance.",
+   "start": 9.24,
+   "end": 9.54
+  },
+  {
+   "word": "Dude,",
+   "start": 9.86,
+   "end": 10.22
+  },
+  {
+   "word": "what?",
+   "start": 10.22,
+   "end": 10.44
+  },
+  {
+   "word": "This",
+   "start": 11.14,
+   "end": 11.34
+  },
+  {
+   "word": "is",
+   "start": 11.34,
+   "end": 11.48
+  },
+  {
+   "word": "so",
+   "start": 11.48,
+   "end": 11.7
+  },
+  {
+   "word": "creepy.",
+   "start": 11.7,
+   "end": 12.42
+  }
+ ]
+}

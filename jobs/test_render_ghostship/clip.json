@@ -1,0 +1,29 @@
+{
+ "src": "src.mp4",
+ "game_center_x": 960,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "out": "clip.mp4",
+ "word_fixes": {},
+ "cam": [
+  0,
+  0,
+  480,
+  296
+ ],
+ "streamer": "Formula",
+ "platform": "youtube",
+ "source_url": "https://www.instagram.com/reel/DgBjObzPCe2/",
+ "clip_no": 36,
+ "start": 0.0,
+ "end": 12.5,
+ "hook": "GTA 6 has a *ghost ship* easter egg",
+ "punches": [
+  7.4
+ ],
+ "title": "Formula Found a Ghost Ship in GTA 6 👻",
+ "cover": {
+  "text": "*CURSED* SHIP",
+  "t": 8.6
+ }
+}
