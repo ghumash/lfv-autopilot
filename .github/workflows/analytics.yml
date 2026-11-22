@@ -2,7 +2,7 @@
 name: analytics
 on:
   schedule:
-    - cron: "0 6 * * *"           # 10:00 по Еревану
+    - cron: "17 6 * * *"          # 10:17 по Еревану (не ровный час - GitHub реже опаздывает)
   workflow_dispatch:
 permissions:
   contents: write

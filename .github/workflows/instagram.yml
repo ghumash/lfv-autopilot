@@ -2,7 +2,7 @@
 name: instagram
 on:
   schedule:
-    - cron: "*/30 * * * *"        # каждые 30 мин (GitHub может запустить на 5-15 мин позже)
+    - cron: "3,33 * * * *"         # :03 и :33 - вне пиковых :00/:30 (GitHub по расписанию может опаздывать)
   workflow_dispatch:
 permissions:
   contents: write
