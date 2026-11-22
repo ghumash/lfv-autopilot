@@ -1,0 +1,40 @@
+# Сбор аналитики YouTube + Instagram раз в день (исходник - pipeline/cloud/analytics.yml в репозитории Claude).
+name: analytics
+on:
+  schedule:
+    - cron: "0 6 * * *"           # 10:00 по Еревану
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: instagram                # одна очередь записи с выкладкой - без конфликтов
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q google-api-python-client google-auth google-auth-oauthlib
+      - name: collect
+        env:
+          LFV_IG_TOKEN: ${{ secrets.LFV_IG_TOKEN }}
+          LFV_YT_TOKEN: ${{ secrets.LFV_YT_TOKEN }}
+          LFV_META: videos.json
+          LFV_QUEUE: queue.json
+          LFV_ANALYTICS_OUT: analytics
+        run: |
+          mkdir -p ~/.config/lfv && printf '%s' "$LFV_YT_TOKEN" > ~/.config/lfv/yt_token.json
+          python -X utf8 analytics.py
+      - name: save
+        run: |
+          git config user.name "lfv-bot"
+          git config user.email "lfv-bot@users.noreply.github.com"
+          git add analytics
+          git diff --cached --quiet && exit 0
+          git commit -m "analytics $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
