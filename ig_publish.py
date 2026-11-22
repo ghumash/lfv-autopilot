@@ -1,4 +1,4 @@
-"""Выкладка клипа в Instagram Reels (@livefromvice) через Instagram Graph API (вход через Facebook, системный пользователь).
+"""Выкладка клипа в Instagram Reels (@livefromvice) и Reels страницы Facebook «Live From Vice» через Instagram Graph API (вход через Facebook, системный пользователь).
 
 Запуск (Python из venv %LOCALAPPDATA%/claude-venvs/yt - там requests не нужен, всё на urllib):
   python ig_publish.py check                       # токен и аккаунт
@@ -39,8 +39,8 @@ def token() -> str:
     return t
 
 
-def call(method: str, path: str, **params) -> dict:
-    params["access_token"] = token()
+def call(method: str, path: str, _token: str | None = None, **params) -> dict:
+    params["access_token"] = _token or token()
     data = urllib.parse.urlencode(params).encode()
     url = f"{API}/{path}"
     req = urllib.request.Request(url + ("?" + data.decode() if method == "GET" else ""),
@@ -110,19 +110,50 @@ def upload(folder: str, dry: bool, no_publish: bool = False, thumb: int | None =
     return link or pub["id"]
 
 
+PAGE_ID = "1532903209898895"                         # страница Facebook «Live From Vice»
+
+
+def fb_upload(folder: str, thumb: int | None = None) -> str:
+    """Тот же клип - Reels на странице Facebook (video_reels: start -> загрузка файла -> finish)."""
+    clip = clip_path(folder)
+    page = call("GET", PAGE_ID, fields="access_token")["access_token"]
+    s = call("POST", f"{PAGE_ID}/video_reels", _token=page, upload_phase="start")
+    req = urllib.request.Request(s["upload_url"], data=clip.read_bytes(), method="POST", headers={
+        "Authorization": f"OAuth {page}", "offset": "0", "file_size": str(clip.stat().st_size)})
+    with urllib.request.urlopen(req, timeout=600) as r:
+        print("  facebook загружено:", r.read().decode()[:200])
+    call("POST", f"{PAGE_ID}/video_reels", _token=page, upload_phase="finish", video_id=s["video_id"],
+         video_state="PUBLISHED", description=caption(folder))
+    for _ in range(60):                                   # обработка у Facebook до ~5 мин
+        st = call("GET", s["video_id"], _token=page, fields="status,permalink_url")
+        phase = st.get("status", {}).get("video_status")
+        if phase in ("ready", "published") or st.get("status", {}).get("publishing_phase", {}).get("status") == "complete":
+            break
+        if phase == "error":
+            sys.exit(f"Facebook не принял видео: {st}")
+        time.sleep(5)
+    link = st.get("permalink_url") or s["video_id"]
+    link = link if link.startswith("http") else f"https://www.facebook.com{link}"
+    print(json.dumps({"ok": True, "facebook": link}, ensure_ascii=False))
+    return link
+
+
 def run_queue():
+    """Каждый запуск - не больше одного Reels на площадку (Instagram, Facebook), только то, чему пришло время."""
     q = json.loads(QUEUE.read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
-    for item in q:
-        if item.get("url"):
-            continue
-        at = datetime.strptime(item["at"], "%Y-%m-%d %H:%M").replace(tzinfo=ET)
-        if at > now:
-            continue
-        item["url"] = upload(item["folder"], False, thumb=item.get("thumb_ms"))
-        item["posted"] = now.strftime("%Y-%m-%d %H:%M UTC")
-        QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
-        break                                            # не больше одного за запуск - ровный темп
+    for key, post in (("url", upload), ("fb", fb_upload)):
+        for item in q:
+            at = datetime.strptime(item["at"], "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+            if item.get(key) or at > now:
+                continue
+            if key == "url":
+                item["url"] = upload(item["folder"], False, thumb=item.get("thumb_ms"))
+                item["posted"] = now.strftime("%Y-%m-%d %H:%M UTC")
+            else:
+                item["fb"] = fb_upload(item["folder"])
+            QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
+            break
 
 
 def main():
