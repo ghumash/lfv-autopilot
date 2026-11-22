@@ -6,7 +6,8 @@
   python yt_upload.py up <папка клипа> [--at "2026-11-22 14:00"] [--dry]
      --at - время по Нью-Йорку; без --at - ближайший свободный слот из SLOTS_ET.
   python yt_upload.py queue                         # очередь upload_queue.json: грузит, пока YouTube пускает
-     (запускает Планировщик Windows каждый час - задача LFV_YouTube_Queue); строку в Публикации.md обновляет сам.
+     (Claude запускает сразу после монтажа; на лимите YouTube остаток ждёт следующего запуска); строку в Публикации.md
+     обновляет сам, тот же клип ставит в облачную очередь Instagram/Facebook (ig_cloud.py).
 Название, описание, хэштеги - из clip.json (title, streamer, platform, source_url) по шаблону Настройки_канала.md.
 Файл - clip.mp4 в полном качестве (у API нет предела 10 МБ, как у браузерной загрузки).
 Ключ OAuth - client_secret_*.json из «Загрузок» (или LFV_CLIENT_SECRET), токен - ~/.config/lfv/yt_token.json (вне git).
@@ -57,7 +58,7 @@ def service(interactive: bool = True):
     if creds and creds.expired and creds.refresh_token:
         creds.refresh(Request())
     if not creds or not creds.valid:
-        if not interactive:  # Планировщик: браузер некому открыть - не виснуть, а сказать
+        if not interactive:  # без человека (очередь, облако): браузер некому открыть - не виснуть, а сказать
             sys.exit("нужен вход в YouTube: python yt_upload.py auth (Тигран жмёт «Разрешить»)")
         creds = InstalledAppFlow.from_client_secrets_file(client_secret(), SCOPES).run_local_server(
             port=0, prompt="consent", login_hint="livefromvice@gmail.com",

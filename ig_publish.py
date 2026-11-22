@@ -3,9 +3,9 @@
 Запуск (Python из venv %LOCALAPPDATA%/claude-venvs/yt - там requests не нужен, всё на urllib):
   python ig_publish.py check                       # токен и аккаунт
   python ig_publish.py up <папка клипа> [--dry]   # выложить clip.mp4 сейчас, подпись из Документы/instagram/<папка>.txt
-  python ig_publish.py queue                       # очередь ig_queue.json: выкладывает то, у чего наступило время (ET)
-Instagram API не умеет откладывать публикацию - время держит очередь, её запускает Планировщик Windows
-(задача LFV_Instagram_Queue). Файл грузится напрямую (resumable upload на rupload.facebook.com), без публичной ссылки.
+  python ig_publish.py queue                       # очередь queue.json: выкладывает то, у чего наступило время (ET)
+Instagram API не умеет откладывать публикацию - время держит очередь; `queue` запускает облако (GitHub Actions,
+ghumash/lfv-autopilot), локально не запускать - будут дубли. Файл грузится напрямую (resumable upload на rupload.facebook.com), без публичной ссылки.
 Токен - бессрочный токен системного пользователя «LFV Publisher Bot» (бизнес-портфолио Tigran Ghumashyan):
 переменная LFV_IG_TOKEN или файл ~/.config/lfv/ig_token.txt (вне git; копия - в Доступы.md).
 """
@@ -27,7 +27,7 @@ ET = ZoneInfo("America/New_York")
 ROOT = Path(__file__).parent.parent
 # В облаке (GitHub Actions, репозиторий ghumash/lfv-autopilot) пути задают переменные окружения:
 # LFV_QUEUE - очередь, LFV_CAPTIONS - подписи, LFV_VIDEOS - папка видео <папка>.mp4, LFV_RELEASE - релиз с видео.
-QUEUE = Path(os.environ.get("LFV_QUEUE") or Path(__file__).with_name("ig_queue.json"))
+QUEUE = Path(os.environ.get("LFV_QUEUE") or "queue.json")
 CAPTIONS = Path(os.environ.get("LFV_CAPTIONS") or ROOT / "Документы" / "instagram")
 TOKEN_FILE = Path.home() / ".config" / "lfv" / "ig_token.txt"
 

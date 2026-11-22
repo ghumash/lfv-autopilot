@@ -1,8 +1,8 @@
 """Сбор аналитики Live From Vice: YouTube (Analytics API) + Instagram (Graph API insights) по каждому клипу.
 
   python analytics.py            # снимок на сегодня -> Документы/Аналитика/данные/<дата>.json + Сводка.md
-Запускает Планировщик Windows раз в день (задача LFV_Analytics). Выводы по данным - еженедельный разбор
-Claude (скиллы yt-audit, yt-retention, ig-audit), см. Документы/Аналитика/README.md.
+Каждый день запускается в облаке (GitHub Actions `analytics`, репозиторий ghumash/lfv-autopilot); выводы - еженедельный
+разбор облачного Claude (скиллы yt-audit, yt-retention, ig-audit), см. Документы/Аналитика/README.md.
 Python - venv %LOCALAPPDATA%/claude-venvs/yt (google-api-python-client).
 """
 import json
@@ -132,7 +132,7 @@ def instagram() -> tuple:
 
 def summary(snap: dict) -> str:
     lines = [f"# Сводка аналитики - {snap['date']}", "",
-             "Собирает `pipeline/analytics.py` (Планировщик, раз в день). Выводы - `Выводы.md`.", ""]
+             "Собирает `pipeline/analytics.py` (облако, раз в день). Выводы - `Выводы.md`.", ""]
     yt = sorted(snap["youtube"], key=lambda x: -x["views_public"])
     if yt:
         med = statistics.median([x["views_public"] for x in yt]) or 1
