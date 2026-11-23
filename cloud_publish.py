@@ -51,7 +51,7 @@ def publish(yt, folder: str) -> bool:
                                 str(d / "clip.mp4")], capture_output=True, text=True).stdout)
     q = json.loads((REPO / "queue.json").read_text(encoding="utf-8"))
     if not any(i["folder"] == folder for i in q):
-        q.append({"folder": folder, "at": at_et, "thumb_ms": max(0, int(dur * 1000) - 150)})
+        q.append({"folder": folder, "at": at_et})
         q.sort(key=lambda i: i["at"])
         (REPO / "queue.json").write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
     (REPO / "captions").mkdir(exist_ok=True)

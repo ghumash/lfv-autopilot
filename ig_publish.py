@@ -67,7 +67,7 @@ def cover_offset(clip: Path) -> int:
     """Миллисекунда обложки: make_clip.py ставит cover.jpg в последние 0,1 с клипа - берём кадр за 50 мс до конца."""
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
                          capture_output=True, text=True, check=True).stdout
-    return max(0, int(float(out) * 1000) - 150)          # середина последних 0,3 с с обложкой
+    return max(0, int(float(out) * 1000) - 50)           # обложка - последние 0,1 с, берём кадр внутри них
 
 
 def cover_path(folder: str, yt: bool = False) -> Path | None:
@@ -111,7 +111,7 @@ def clip_path(folder: str) -> Path:
     return p
 
 
-def upload(folder: str, dry: bool, no_publish: bool = False, thumb: int | None = None) -> str:
+def upload(folder: str, dry: bool, no_publish: bool = False) -> str:
     cap = caption(folder)
     if not dry and not no_publish:                          # уже вышел (отметка в очереди потерялась) - не дублировать
         for m in call("GET", f"{IG_USER}/media", fields="caption,permalink", limit="50").get("data", []):
@@ -119,7 +119,9 @@ def upload(folder: str, dry: bool, no_publish: bool = False, thumb: int | None =
                 print("  instagram: уже есть, не дублирую")
                 return m.get("permalink") or m["id"]
     clip = clip_path(folder)
-    thumb = cover_offset(clip) if thumb is None else thumb
+    # кадр обложки - всегда по файлу, который уходит в Instagram: длина копии для соцсетей отличается от clip.mp4,
+    # и старое thumb_ms из очереди промахивалось мимо обложки (Тигран 2026-11-23: «зачем вышел ролик без обложки»)
+    thumb = cover_offset(clip)
     print(json.dumps({"file": str(clip), "caption": cap, "thumb_offset_ms": thumb}, ensure_ascii=False, indent=1))
     if dry:
         return ""
@@ -150,7 +152,7 @@ def upload(folder: str, dry: bool, no_publish: bool = False, thumb: int | None =
 PAGE_ID = "1532903209898895"                         # страница Facebook «Live From Vice»
 
 
-def fb_upload(folder: str, thumb: int | None = None) -> str:
+def fb_upload(folder: str) -> str:
     """Тот же клип - Reels на странице Facebook (video_reels: start -> загрузка файла -> finish)."""
     page = call("GET", PAGE_ID, fields="access_token")["access_token"]
     cap = caption(folder)
@@ -198,7 +200,7 @@ def run_queue():
                 continue
             try:                                         # сбой одной площадки не останавливает другую
                 if key == "url":
-                    item["url"] = upload(item["folder"], False, thumb=item.get("thumb_ms"))
+                    item["url"] = upload(item["folder"], False)
                     item["posted"] = now.strftime("%Y-%m-%d %H:%M UTC")
                 else:
                     item["fb"] = fb_upload(item["folder"])

@@ -148,7 +148,7 @@ def push(folder: str, at: str, q: list | None = None, commit: bool = True) -> li
         run(GH, "release", "upload", RELEASE, *files, "--clobber", "-R", REPO)
     (CLONE / "captions").mkdir(exist_ok=True)
     shutil.copy2(cap, CLONE / "captions" / cap.name)
-    q.append({"folder": folder, "at": at, "thumb_ms": ig_publish.cover_offset(clip)})
+    q.append({"folder": folder, "at": at})
     if commit:
         sync_code()
         save(q, f"queue: {folder} {at}")
@@ -199,7 +199,6 @@ def main():
                 social_copy(clip, named)
                 shutil.copy2(clip.with_name("cover.jpg"), cover)
                 run(GH, "release", "upload", RELEASE, str(named), str(cover), "--clobber", "-R", REPO)
-            i["thumb_ms"] = ig_publish.cover_offset(clip)
             print("ok:", i["folder"])
         sync_code()
         save(q, "refresh videos and covers")
