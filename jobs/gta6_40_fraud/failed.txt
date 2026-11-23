@@ -1,0 +1,8 @@
+ok: /home/runner/work/lfv-autopilot/lfv-autopilot/render/assets/intro_fx.mov - 42 кадров (0.70 с); превью /home/runner/work/lfv-autopilot/lfv-autopilot/Оформление/intro_fx_preview.mp4
+Traceback (most recent call last):
+  File "/home/runner/work/lfv-autopilot/lfv-autopilot/render/make_clip.py", line 547, in <module>
+    main(sys.argv[1])
+  File "/home/runner/work/lfv-autopilot/lfv-autopilot/render/make_clip.py", line 449, in main
+    run(["ffmpeg", "-v", "error", "-y", "-ss", str(start), "-to", str(end), "-i", cfg["src"],
+                                                                                  ~~~^^^^^^^
+KeyError: 'src'
