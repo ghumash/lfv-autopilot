@@ -95,27 +95,27 @@
   "url": "https://www.twitch.tv/videos/2936518555"
  },
  "ig_DgEggT7tsVg": {
-  "status": "new",
+  "status": "skip: сюжетная сцена (Lucia в красном, акцент на фигуре - сомнение), крупная чужая надпись",
   "found": "2026-11-23T22:03:31+00:00",
   "url": "https://www.instagram.com/reel/DgEggT7tsVg/"
  },
  "ig_DgDXb1IiTT2": {
-  "status": "new",
+  "status": "skip: акцент на фигуре NPC, сексуальный подтекст (сомнение)",
   "found": "2026-11-23T22:03:31+00:00",
   "url": "https://www.instagram.com/reel/DgDXb1IiTT2/"
  },
  "ig_DgFRsTjqbpZ": {
-  "status": "error",
+  "status": "skip: ошибка загрузки, нет материалов",
   "found": "2026-11-23T22:03:31+00:00",
   "url": "https://www.instagram.com/reel/DgFRsTjqbpZ/"
  },
  "ig_DgDpu4rzUIQ": {
-  "status": "new",
+  "status": "skip: гайд money method 68 с, не находка",
   "found": "2026-11-23T22:03:31+00:00",
   "url": "https://www.instagram.com/reel/DgDpu4rzUIQ/"
  },
  "tw_2936160211_0m": {
-  "status": "new",
+  "status": "skip: эфир jasontheween - финал/концовка сюжета (миссии, вертолёты), находок нет",
   "found": "2026-11-23T22:03:31+00:00",
   "url": "https://www.twitch.tv/videos/2936160211"
  }
