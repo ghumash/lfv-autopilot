@@ -135,17 +135,22 @@ def upload(folder: str, dry: bool, no_publish: bool = False) -> str:
     print(json.dumps({"file": str(clip), "caption": cap, "thumb_offset_ms": thumb}, ensure_ascii=False, indent=1))
     if dry:
         return ""
-    c = call("POST", f"{IG_USER}/media", media_type="REELS", upload_type="resumable", caption=cap, share_to_feed="true",
-             thumb_offset=str(thumb))
-    cid, uri = c["id"], c["uri"]
-    size = clip.stat().st_size
-    req = urllib.request.Request(uri, data=clip.read_bytes(), method="POST", headers={
-        "Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(size)})
-    try:
-        with urllib.request.urlopen(req, timeout=600) as r:
-            print("  загружено:", r.read().decode()[:200])
-    except urllib.error.HTTPError as e:                   # текст ошибки Instagram - в лог, иначе не понять причину
-        raise RuntimeError(f"загрузка файла: {e.code} {e.read().decode(errors='replace')[:300]}") from e
+    for attempt in range(3):          # Instagram иногда отвечает ProcessingFailedError (bear, frog) - новый контейнер
+        c = call("POST", f"{IG_USER}/media", media_type="REELS", upload_type="resumable", caption=cap,
+                 share_to_feed="true", thumb_offset=str(thumb))
+        cid, uri = c["id"], c["uri"]
+        req = urllib.request.Request(uri, data=clip.read_bytes(), method="POST", headers={
+            "Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(clip.stat().st_size)})
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                print("  загружено:", r.read().decode()[:200])
+            break
+        except urllib.error.HTTPError as e:               # текст ошибки Instagram - в лог, иначе не понять причину
+            err = f"загрузка файла: {e.code} {e.read().decode(errors='replace')[:300]}"
+            print(f"  попытка {attempt + 1}: {err}")
+            if attempt == 2:
+                raise RuntimeError(err) from e
+            time.sleep(30)
     for _ in range(60):                                   # обработка видео у Instagram до ~5 мин
         st = call("GET", cid, fields="status_code,status")
         if st.get("status_code") == "FINISHED":
