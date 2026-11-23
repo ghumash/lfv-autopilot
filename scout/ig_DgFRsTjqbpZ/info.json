@@ -1,0 +1,21 @@
+{
+ "id": "ig_DgFRsTjqbpZ",
+ "kind": "reel",
+ "handle": "tyrone1mc",
+ "url": "https://www.instagram.com/reel/DgFRsTjqbpZ/",
+ "caption": "GTA 6 has been updated! #gta6 #rockstar #tyrone",
+ "likes": 4401,
+ "comments": 138,
+ "posted": "2026-11-23T11:31:16+0000",
+ "vs_usual": 9.73,
+ "followers": 396609,
+ "duration_s": 61.3,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_DgFRsTjqbpZ.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '61.266667', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_DgFRsTjqbpZ.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-11-23T22:03:31+00:00"
+}
