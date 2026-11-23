@@ -12,6 +12,7 @@ ghumash/lfv-autopilot), локально не запускать - будут д
 import argparse
 import json
 import os
+import struct
 import subprocess
 import sys
 import time
@@ -63,11 +64,20 @@ def caption(folder: str) -> str:
             "#gta6 #gtavi #gta6clips #gaming #streamer")
 
 
+def mp4_duration(clip: Path) -> float:
+    """Длина mp4 из заголовка mvhd (без ffprobe: на сервере выкладки ffmpeg не ставим)."""
+    data = clip.read_bytes()
+    i = data.find(b"mvhd") + 4
+    if data[i] == 1:                                      # версия 1: 64-битные времена
+        scale, dur = struct.unpack(">IQ", data[i + 20:i + 32])
+    else:
+        scale, dur = struct.unpack(">II", data[i + 12:i + 20])
+    return dur / scale
+
+
 def cover_offset(clip: Path) -> int:
     """Миллисекунда обложки: make_clip.py ставит cover.jpg в последние 0,1 с клипа - берём кадр за 50 мс до конца."""
-    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(clip)],
-                         capture_output=True, text=True, check=True).stdout
-    return max(0, int(float(out) * 1000) - 50)           # обложка - последние 0,1 с, берём кадр внутри них
+    return max(0, int(mp4_duration(clip) * 1000) - 50)
 
 
 def cover_path(folder: str, yt: bool = False) -> Path | None:
