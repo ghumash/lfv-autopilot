@@ -1,0 +1,116 @@
+{
+ "id": "tw_2936518555_752m",
+ "base": "tw_2936518555",
+ "kind": "vod",
+ "streamer": "lacy",
+ "platform": "twitch",
+ "title": "🌴️ GTA 6 MARATHON 🍹 GIVING AWAY GTA 6 TO VIEWERS 🦩️ 80% FINISHED 🍹️ IN VICE CITY 🌴️ LIVE 24/7 🦩️ !CLIPPING !COM",
+ "t0": 45130,
+ "t1": 73930,
+ "url": "https://www.twitch.tv/videos/2936518555",
+ "src_url": "https://www.twitch.tv/videos/2936518555",
+ "windows": [
+  {
+   "n": 1,
+   "start": 73850.0,
+   "end": 73910.0,
+   "score": 1.56,
+   "music": 0,
+   "sheet": "w1.jpg",
+   "text": "w1.txt",
+   "first_words": "[73851.0] What percent are you on?\n[73852.2] 96.\n[73852.3] Oh, shoot.\n[73853.3] I don't care if it's disgusting, chat.\n[73863.6] I don't think we can open for a"
+  },
+  {
+   "n": 2,
+   "start": 73805.0,
+   "end": 73865.0,
+   "score": 0.93,
+   "music": 0,
+   "sheet": "w2.jpg",
+   "text": "w2.txt",
+   "first_words": "[73805.0] Oh my gosh.\n[73828.2] So hot?\n[73829.2] No, but it's so hot.\n[73831.4] Yeah, I know.\n[73835.0] It's like I've literally been playing this game and tha"
+  },
+  {
+   "n": 3,
+   "start": 55155.0,
+   "end": 55215.0,
+   "score": 0.83,
+   "music": 0,
+   "sheet": "w3.jpg",
+   "text": "w3.txt",
+   "first_words": "[55155.0] Thank you.\n[55185.0] Thank you."
+  },
+  {
+   "n": 4,
+   "start": 60470.0,
+   "end": 60530.0,
+   "score": 0.73,
+   "music": 0,
+   "sheet": "w4.jpg",
+   "text": "w4.txt",
+   "first_words": "[60470.0] Thank you.\n[60500.0] Thank you."
+  },
+  {
+   "n": 5,
+   "start": 49010.0,
+   "end": 49070.0,
+   "score": 0.69,
+   "music": 0,
+   "sheet": "w5.jpg",
+   "text": "w5.txt",
+   "first_words": "[49010.0] Thank you.\n[49040.0] Thank you."
+  },
+  {
+   "n": 6,
+   "start": 53770.0,
+   "end": 53830.0,
+   "score": 0.69,
+   "music": 0,
+   "sheet": "w6.jpg",
+   "text": "w6.txt",
+   "first_words": "[53770.0] .\n[53800.0] Thank you."
+  },
+  {
+   "n": 7,
+   "start": 49740.0,
+   "end": 49800.0,
+   "score": 0.67,
+   "music": 0,
+   "sheet": "w7.jpg",
+   "text": "w7.txt",
+   "first_words": "[49740.0] Thank you.\n[49770.0] Thank you."
+  },
+  {
+   "n": 8,
+   "start": 47025.0,
+   "end": 47085.0,
+   "score": 0.66,
+   "music": 0,
+   "sheet": "w8.jpg",
+   "text": "w8.txt",
+   "first_words": "[47025.0] Thank you.\n[47055.0] Thank you."
+  },
+  {
+   "n": 9,
+   "start": 73750.0,
+   "end": 73810.0,
+   "score": 0.65,
+   "music": 0,
+   "sheet": "w9.jpg",
+   "text": "w9.txt",
+   "first_words": "[73777.7] I'm not going to die.\n[73780.0] normal.\n[73780.5] Linda walk in here.\n[73781.3] Come here.\n[73789.7] Walk in his room and feel the difference.\n[73792."
+  },
+  {
+   "n": 10,
+   "start": 56050.0,
+   "end": 56110.0,
+   "score": 0.64,
+   "music": 0,
+   "sheet": "w10.jpg",
+   "text": "w10.txt",
+   "first_words": "[56050.0] Thank you.\n[56080.0] Thank you."
+  }
+ ],
+ "status": "new",
+ "found": "2026-11-23T16:04:39+00:00"
+}
