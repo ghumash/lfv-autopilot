@@ -1,5 +1,6 @@
 # Монтаж клипа на сервере GitHub (исходник - pipeline/cloud/render.yml в репозитории Claude).
-# Задание = jobs/<папка>/clip.json (+ words.json по желанию) в репозитории и <папка>_src.mp4 в релизе «jobs».
+# Задание = jobs/<папка>/clip.json (+ words.json по желанию). Исходник: "src_url"+"src_section" (кусок стрима),
+# "src_asset" (файл автопоиска в релизе «jobs») или <папка>_src.mp4 там же; "prep" - вертикальный Reels -> 1920x1080.
 # Результат: релиз «clips» - <папка>_full.mp4 (YouTube), <папка>.mp4 (Instagram/Facebook/TikTok), обложки;
 # в репозиторий - jobs/<папка>/check.json, story.jpg, check.jpg, cover.jpg (для проверки Claude).
 name: render
@@ -24,7 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          fetch-depth: 2
+          fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -41,7 +42,7 @@ jobs:
         id: list
         run: |
           if [ -n "${{ github.event.inputs.folder }}" ]; then echo "folders=${{ github.event.inputs.folder }}" >> $GITHUB_OUTPUT
-          else echo "folders=$(git diff --name-only HEAD~1 HEAD -- 'jobs/*/clip.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
+          else echo "folders=$(git diff --name-only $(git cat-file -e ${{ github.event.before }} 2>/dev/null && echo ${{ github.event.before }} || echo HEAD~1) HEAD -- 'jobs/*/clip.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')" >> $GITHUB_OUTPUT; fi
       - name: render
         env:
           GROQ_API_KEY: ${{ secrets.LFV_GROQ_KEY }}
@@ -51,9 +52,36 @@ jobs:
         run: |
           for f in ${{ steps.list.outputs.folders }}; do
             echo "=== $f"; w="work/$f"; mkdir -p "$w"
-            cp jobs/$f/* "$w/"
-            gh release download jobs -p "${f}_src.mp4" -O "$w/src.mp4"
-            python -X utf8 render/make_clip.py "$w/clip.json" || { echo "render failed: $f"; continue; }
+            cp jobs/$f/* "$w/"; rm -f "jobs/$f/failed.txt"
+            # исходник: src_url + src_section (кусок стрима) | src_asset (файл автопоиска) | <папка>_src.mp4
+            python -X utf8 - "$w" "$f" <<'PY' > "$w/fetch.log" 2>&1 || { tail -20 "$w/fetch.log" > "jobs/$f/failed.txt"; echo "fetch failed: $f"; continue; }
+          import json, subprocess, sys; from pathlib import Path
+          w, f = Path(sys.argv[1]), sys.argv[2]
+          c = json.loads((w / "clip.json").read_text(encoding="utf-8"))
+          raw = w / ("raw.mp4" if c.get("prep") else "src.mp4")
+          if c.get("src_url"):
+              s, e = c["src_section"]
+              subprocess.run(["yt-dlp", "-q", "-f", "bv*[height<=1080]+ba/b[height<=1080]/b", "--download-sections",
+                              f"*{s}-{e}", "--force-keyframes-at-cuts", "--merge-output-format", "mp4", "-o", str(raw),
+                              c["src_url"]], check=True)
+          else:
+              subprocess.run(["gh", "release", "download", "jobs", "-p", c.get("src_asset") or f"{f}_src.mp4",
+                              "-O", str(raw)], check=True)
+          if c.get("prep"):                       # вертикальный Reels -> кадр 1920x1080 (игра + вебка)
+              p = c["prep"]
+              cmd = [sys.executable, "-X", "utf8", "render/vertical_to_wide.py", str(raw), str(w / "src.mp4"),
+                     "--game", p["game"], "--cam", p["cam"]]
+              for x in p.get("clean", []):
+                  cmd += ["--clean", x]
+              subprocess.run(cmd, check=True)
+              cx, cy, cw, ch = map(int, p["cam"].split(","))          # вебка в новом кадре - левый верхний угол
+              c["cam"] = [0, 0, 480, round(480 * ch / cw) // 2 * 2]
+              (w / "clip.json").write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding="utf-8")
+          PY
+            if ! python -X utf8 render/make_clip.py "$w/clip.json" > "$w/render.log" 2>&1; then
+              cat "$w/render.log"; tail -30 "$w/render.log" > "jobs/$f/failed.txt"; echo "render failed: $f"; continue
+            fi
+            cat "$w/render.log"
             python -X utf8 - "$w" "$f" <<'PY'
           import sys; sys.path.insert(0, "render"); from pathlib import Path
           from ig_cloud import social_copy

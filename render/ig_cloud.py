@@ -94,8 +94,15 @@ def sync_code():
     (render / "fonts").mkdir(parents=True, exist_ok=True)
     (render / "assets").mkdir(parents=True, exist_ok=True)
     for f in ("make_clip.py", "check_clip.py", "cutout_cam.py", "mute_music.py", "make_cover.py", "make_intro_fx.py",
-              "ig_cloud.py", "ig_publish.py"):
+              "ig_cloud.py", "ig_publish.py", "scout.py", "find_moments.py", "vertical_to_wide.py"):
         shutil.copy2(HERE / f, render / f)
+    docs = CLONE / "docs"                                     # правила для облачного Claude (автопоиск, LFV scout)
+    docs.mkdir(exist_ok=True)
+    shutil.copy2(HERE / "cloud" / "scout_guide.md", docs / "scout_guide.md")
+    for f in ("Формат_клипа.md", "Стиль_канала.md"):
+        shutil.copy2(ROOT / "Документы" / f, docs / f)
+    (CLONE / "scout").mkdir(exist_ok=True)                    # список источников ведётся здесь, находки - облако
+    shutil.copy2(HERE / "cloud" / "scout_sources.json", CLONE / "scout" / "sources.json")
     shutil.copy2(HERE / "cloud" / "render_requirements.txt", render / "requirements.txt")
     for f in (HERE / "fonts").glob("*"):
         shutil.copy2(f, render / "fonts" / f.name)

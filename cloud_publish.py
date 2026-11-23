@@ -59,7 +59,7 @@ def publish(yt, folder: str) -> bool:
     c = json.loads((job / "clip.json").read_text(encoding="utf-8"))
     meta = json.loads((REPO / "videos.json").read_text(encoding="utf-8")) if (REPO / "videos.json").exists() else {}
     meta[folder] = {"yt": vid, "streamer": c.get("streamer"), "hook": (c.get("hook") or "").replace("*", ""),
-                    "duration_s": round(dur, 1)}
+                    "duration_s": round(dur, 1), "source_url": c.get("source_url")}
     (REPO / "videos.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     (job / "published.json").write_text(json.dumps({"youtube": vid, "at_et": at_et, "title": c.get("title"),
                                                     "uploaded": datetime.now(timezone.utc).isoformat(timespec="seconds")},
