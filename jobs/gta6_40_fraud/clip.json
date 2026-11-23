@@ -2,7 +2,8 @@
  "src_asset": "ig_DgCF7SXBDMm.mp4",
  "prep": {
   "game": "0,505,720,775",
-  "clean": []
+  "clean": [],
+  "cam": "0,0,720,500"
  },
  "out": "clip.mp4",
  "start": 5.6,
