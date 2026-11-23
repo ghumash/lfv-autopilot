@@ -1,5 +1,5 @@
 # Автопоиск находок (исходник - pipeline/cloud/scout.yml в репозитории Claude). Скрипт - render/scout.py.
-# 2 раза в день (будильник tick.txt в 04:02 и 16:02 UTC): новые Reels авторов и эфиры стримеров из scout/sources.json
+# 4 раза в день (будильник tick.txt в 04:02, 10:02, 16:02, 22:02 UTC): новые Reels авторов и эфиры стримеров из scout/sources.json
 # -> scout/<id>/ (кадры, расшифровка, сетка координат). Отбирает и монтирует облачный Claude (LFV scout, через час).
 name: scout
 on:
@@ -15,16 +15,16 @@ concurrency:
 jobs:
   scout:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - name: time?
         id: gate
         env:
           COMMITS: ${{ toJson(github.event.commits) }}
         run: |
-          # ручной запуск, 04/16 UTC или правка списка источников - работаем; остальные часы будильника - нет
+          # ручной запуск, 04/10/16/22 UTC или правка списка источников - работаем; остальные часы будильника - нет
           h=$(date -u +%H); go=0
-          [ "${{ github.event_name }}" != "push" ] || [ "$h" = "04" ] || [ "$h" = "16" ] && go=1
+          case "$h" in 04|10|16|22) go=1;; esac; [ "${{ github.event_name }}" != "push" ] && go=1
           echo "$COMMITS" | grep -q 'scout/sources.json' && go=1
           echo "go=$go" >> $GITHUB_OUTPUT
       - uses: actions/checkout@v5

@@ -2,7 +2,9 @@
 
 Источники - scout/sources.json в репозитории ghumash/lfv-autopilot:
   instagram - Reels авторов (API Business Discovery через токен @livefromvice): только GTA, за 3 дня;
-  kick / twitch - записи стримов (VOD) с GTA: громкие моменты (find_moments.py), их расшифровка и кадры.
+  kick / twitch - записи стримов (VOD) с GTA, в том числе идущий эфир Twitch: каждый запуск - только новая часть
+  (не больше 8 ч с конца, seen.json помнит, до какой секунды разобрано): громкие моменты (find_moments.py),
+  их расшифровка и кадры. Стримы - главный источник: режем свежее раньше других.
 Не повторяемся: scout/seen.json (всё, что уже видели) + ссылки из videos.json и jobs/*/clip.json.
 Для каждого нового кандидата - папка scout/<id>/:
   info.json (откуда, лайки, во сколько раз выше обычного у автора), transcript.txt (слова с секундами),
@@ -33,7 +35,9 @@ SCOUT = REPO / "scout"
 WORK = REPO / "work" / "scout"
 GTA = re.compile(r"gta|grand ?theft|vice ?city", re.I)
 FRESH = timedelta(days=3)
-MAX_VOD_H = 16                      # длиннее - пропускаем (звук качать часами)
+VOD_FRESH = timedelta(days=2)
+CHUNK = 8 * 3600                    # за раз разбираем не больше 8 ч эфира (последние)
+MIN_NEW = 20 * 60                   # меньше 20 мин нового - ждём следующего запуска
 FONT = ImageFont.truetype(str(HERE / "fonts" / "LuckiestGuy-Regular.ttf"), 28)
 
 
@@ -187,6 +191,14 @@ def prep_reel(c: dict) -> dict:
 
 
 # ---------- стримы (Kick / Twitch) ----------
+def vod_part(base: str, hours: float, seen: dict) -> tuple[float, float] | None:
+    """Какой кусок эфира разбирать: от разобранного (или последние 8 ч) до конца; None - нового мало."""
+    dur = hours * 3600
+    until = seen.get(base, {}).get("until", 0) if isinstance(seen.get(base), dict) else 0
+    t0 = max(until, dur - CHUNK, 0)
+    return (round(t0), round(dur)) if dur - t0 >= MIN_NEW else None
+
+
 def vod_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
     now = datetime.now(timezone.utc)
     out = []
@@ -199,44 +211,47 @@ def vod_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
             print(f"kick {ch}: {e}")
             continue
         for v in vids:
-            cid = f"kick_{v['video']['uuid'][:8]}"
+            base = f"kick_{v['video']['uuid'][:8]}"
             ts = datetime.fromisoformat(v["created_at"]).replace(tzinfo=timezone.utc)
             gta = GTA.search(json.dumps(v.get("categories", [])) + v.get("session_title", ""))
-            hours = (v.get("duration") or 0) / 3_600_000
-            if cid in seen or not gta or now - ts > FRESH or hours > MAX_VOD_H or v["source"] in known:
+            part = vod_part(base, (v.get("duration") or 0) / 3_600_000, seen)
+            if not gta or now - ts > VOD_FRESH or not part or v["source"] in known:
                 continue
-            out.append({"id": cid, "kind": "vod", "streamer": ch, "platform": "kick", "title": v.get("session_title"),
+            out.append({"id": f"{base}_{part[0] // 60}m", "base": base, "kind": "vod", "streamer": ch,
+                        "platform": "kick", "title": v.get("session_title"), "t0": part[0], "t1": part[1],
                         "url": f"https://kick.com/{ch}/videos/{v['video']['uuid']}", "src_url": v["source"],
-                        "posted": v["created_at"], "hours": round(hours, 1), "views": v.get("views")})
+                        "posted": v["created_at"], "views": v.get("views")})
     for ch in src.get("twitch", []):
-        r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "4",
+        r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "2",
                             f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True)
         if r.returncode:
             print(f"twitch {ch}: {r.stderr[-300:]}")
             continue
         for e in json.loads(r.stdout).get("entries", []):
-            cid = f"tw_{e['id'].lstrip('v')}"
-            url = f"https://www.twitch.tv/videos/{e['id'].lstrip('v')}"
-            hours = (e.get("duration") or 0) / 3600
-            if cid in seen or not GTA.search(e.get("title") or "") or hours > MAX_VOD_H or url in known:
+            vid = e["id"].lstrip("v")
+            base, url = f"tw_{vid}", f"https://www.twitch.tv/videos/{vid}"
+            part = vod_part(base, (e.get("duration") or 0) / 3600, seen)
+            if not GTA.search(e.get("title") or "") or not part:
                 continue
-            out.append({"id": cid, "kind": "vod", "streamer": ch, "platform": "twitch", "title": e.get("title"),
-                        "url": url, "src_url": url, "hours": round(hours, 1)})
-            break                                    # у канала - только последний новый эфир
+            out.append({"id": f"{base}_{part[0] // 60}m", "base": base, "kind": "vod", "streamer": ch,
+                        "platform": "twitch", "title": e.get("title"), "t0": part[0], "t1": part[1],
+                        "url": url, "src_url": url})
+            break                                    # у канала - только последний эфир с новым куском
     return out
 
 
 def prep_vod(c: dict) -> dict:
-    """Громкие окна стрима -> по каждому: расшифровка и кадры (720p кусок с запасом 15 с)."""
+    """Громкие окна новой части эфира -> по каждому: расшифровка и кадры (720p кусок с запасом 15 с)."""
     d = SCOUT / c["id"]
     w = WORK / c["id"]
     d.mkdir(parents=True, exist_ok=True)
     w.mkdir(parents=True, exist_ok=True)
+    t0, t1 = c["t0"], c["t1"]
     run(sys.executable, "-X", "utf8", HERE / "find_moments.py", c["src_url"], "--out", w / "moments.json",
-        "--top", "8", "--workdir", w)
+        "--top", "10", "--workdir", w, "--from", t0, "--to", t1)
     moments = load(w / "moments.json", [])
     moments = moments.get("moments", moments) if isinstance(moments, dict) else moments
-    audio = next(p for p in w.glob("audio.*") if not p.name.endswith(".part"))
+    audio = next(p for p in w.glob("audio*") if not p.name.endswith(".part") and p.suffix != ".json")
     c["windows"] = []
     for i, m in enumerate(moments, 1):
         s0, e0 = max(0, m["start"] - 15), m["end"] + 15
@@ -245,9 +260,9 @@ def prep_vod(c: dict) -> dict:
                             "--download-sections", f"*{s0:.0f}-{e0:.0f}", "-o", str(sec), c["src_url"]])
         if r.returncode or not sec.exists():
             continue
-        text = transcript(audio, d / f"w{i}.txt", offset=s0, t0=s0, t1=e0)
+        text = transcript(audio, d / f"w{i}.txt", offset=s0, t0=s0 - t0, t1=e0 - t0)   # звук начинается с t0
         frames(sec, d / f"w{i}.jpg", [t for t in range(0, int(e0 - s0), 2)], label0=s0, cols=6, w=320)
-        if i == 1:
+        if not (d / "grid.jpg").exists():
             grid(sec, d / "grid.jpg", 5, size=(1920, 1080))
         c["windows"].append({"n": i, "start": round(s0, 1), "end": round(e0, 1), "score": m.get("score"),
                              "music": m.get("music"), "sheet": f"w{i}.jpg", "text": f"w{i}.txt",
@@ -257,8 +272,8 @@ def prep_vod(c: dict) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--ig", type=int, default=6, help="сколько новых Reels подготовить за запуск")
-    ap.add_argument("--vod", type=int, default=1, help="сколько новых эфиров разобрать за запуск")
+    ap.add_argument("--ig", type=int, default=4, help="сколько новых Reels подготовить за запуск")
+    ap.add_argument("--vod", type=int, default=2, help="сколько эфиров (новых кусков) разобрать за запуск")
     a = ap.parse_args()
     src = load(SCOUT / "sources.json", {})
     seen = load(SCOUT / "seen.json", {})
@@ -279,6 +294,8 @@ def main():
         save(SCOUT / c["id"] / "info.json", c)
         index[c["id"]] = {"status": c["status"], "found": now, "url": c["url"]}
         seen[c["id"]] = now
+        if c.get("base"):                            # эфир: запомнить, до какой секунды разобран
+            seen[c["base"]] = {"until": c["t1"], "at": now}
         shutil.rmtree(WORK / c["id"], ignore_errors=True)
         (WORK / f"{c['id']}.mp4").unlink(missing_ok=True)
     save(SCOUT / "seen.json", seen)
