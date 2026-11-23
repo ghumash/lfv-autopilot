@@ -1,0 +1,41 @@
+{
+ "src_asset": "ig_DgCF7SXBDMm.mp4",
+ "prep": {
+  "game": "0,505,720,775",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "start": 5.6,
+ "end": 59.5,
+ "cuts": [
+  [
+   16.6,
+   22.2
+  ],
+  [
+   45.0,
+   53.8
+  ]
+ ],
+ "streamer": "Nixstah",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgCF7SXBDMm/",
+ "clip_no": 40,
+ "hook": "GTA 6 NPCs commit *insurance fraud*",
+ "punches": [
+  7.2,
+  12.5,
+  25.9,
+  58.3
+ ],
+ "title": "GTA 6 NPCs Commit INSURANCE FRAUD \ud83d\ude02",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 360,
+ "word_fixes": {},
+ "cover": {
+  "text": "SCAM *NPC*",
+  "t": 22.5,
+  "face": "left"
+ }
+}
