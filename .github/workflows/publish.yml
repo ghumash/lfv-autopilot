@@ -9,7 +9,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: instagram                # одна очередь записи с выкладкой и аналитикой
+  group: instagram                # одна очередь записи queue.json с выкладкой (аналитика - отдельно)
   cancel-in-progress: false
 jobs:
   publish:

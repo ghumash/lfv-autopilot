@@ -10,7 +10,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: instagram                # одна очередь записи с выкладкой - без конфликтов
+  group: analytics               # своя очередь: в общей GitHub отменял ожидающий запуск Instagram (2026-11-23)
   cancel-in-progress: false
 jobs:
   collect:
