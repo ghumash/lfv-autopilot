@@ -124,11 +124,25 @@ def sync_two_way():
         print("ВНИМАНИЕ: изменены и здесь, и в облаке - свести вручную:", ", ".join(conflicts))
 
 
+def pull_reports():
+    """Отчёты облака -> Документы/Аналитика (только оттуда сюда): сводка, снимки по дням, разборы по понедельникам."""
+    an = ROOT / "Документы" / "Аналитика"
+    for src, dst in ((CLONE / "analytics" / "Сводка.md", an / "Сводка.md"),):
+        if src.exists():
+            shutil.copy2(src, dst)
+    for folder, target in ((CLONE / "analytics" / "данные", an / "данные"), (CLONE / "reviews", an / "Разборы")):
+        target.mkdir(parents=True, exist_ok=True)
+        for f in folder.glob("*"):
+            if not (target / f.name).exists() or f.read_bytes() != (target / f.name).read_bytes():
+                shutil.copy2(f, target / f.name)
+
+
 def sync_code():
     """Код, правила и сценарии Actions - в обе стороны (sync_two_way), плюс шрифты, звуки, videos.json, подписи."""
     if not (CLONE / "thumbs_done.json").exists() and (HERE / "thumbs_done.json").exists():
         shutil.copy2(HERE / "thumbs_done.json", CLONE / "thumbs_done.json")   # дальше ведёт облако
     sync_two_way()
+    pull_reports()
     render = CLONE / "render"
     (render / "fonts").mkdir(parents=True, exist_ok=True)
     (render / "assets").mkdir(parents=True, exist_ok=True)
