@@ -49,6 +49,7 @@ FONT = ImageFont.truetype(str(HERE / "fonts" / "LuckiestGuy-Regular.ttf"), 28)
 
 
 def run(*cmd, **kw):
+    kw.setdefault("timeout", 1800)                 # зависшая загрузка не должна держать очередь часами
     return subprocess.run([str(c) for c in cmd], check=True, **kw)
 
 
@@ -217,7 +218,8 @@ def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
                         "url": url, "dl": x["video_url"], "posted": x["created_at"]})
     for ch in src.get("twitch", []):
         r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "6",
-                            f"https://www.twitch.tv/{ch}/clips?filter=clips&range=24hr"], capture_output=True, text=True)
+                            f"https://www.twitch.tv/{ch}/clips?filter=clips&range=24hr"], capture_output=True, text=True,
+                           timeout=180)
         if r.returncode:
             print(f"twitch clips {ch}: {r.stderr[-200:]}")
             continue
@@ -225,7 +227,7 @@ def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
             cid = f"tc_{e['id']}"
             if cid in seen or e.get("url") in known or (e.get("duration") or 0) < 8:
                 continue
-            j = subprocess.run(["yt-dlp", "-J", "--skip-download", e["url"]], capture_output=True, text=True)
+            j = subprocess.run(["yt-dlp", "-J", "--skip-download", e["url"]], capture_output=True, text=True, timeout=120)
             if j.returncode:
                 continue
             info = json.loads(j.stdout)                # в списке нет игры и даты - смотрим сам клип
@@ -300,7 +302,8 @@ def vod_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
                         "posted": v["created_at"], "views": v.get("views")})
     for ch in src.get("twitch", []):
         r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "2",
-                            f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True)
+                            f"https://www.twitch.tv/{ch}/videos?filter=archives&sort=time"], capture_output=True, text=True,
+                           timeout=180)
         if r.returncode:
             print(f"twitch {ch}: {r.stderr[-300:]}")
             continue
@@ -334,7 +337,7 @@ def prep_vod(c: dict) -> dict:
         s0, e0 = max(0, m["start"] - 15), m["end"] + 15
         sec = w / f"w{i}.mp4"
         r = subprocess.run(["yt-dlp", "-q", "--no-warnings", "-f", "b[height<=720]/bv[height<=720]+ba/worst",
-                            "--download-sections", f"*{s0:.0f}-{e0:.0f}", "-o", str(sec), c["src_url"]])
+                            "--download-sections", f"*{s0:.0f}-{e0:.0f}", "-o", str(sec), c["src_url"]], timeout=600)
         if r.returncode or not sec.exists():
             continue
         text = transcript(audio, d / f"w{i}.txt", offset=s0, t0=s0 - t0, t1=e0 - t0)   # звук начинается с t0
@@ -361,10 +364,20 @@ def main():
     # порядок (Тигран 2026-11-25): Reels - priority (akaformula) первыми, потом остальные авторы, потом стримы
     pri = src.get("priority", [])                   # akaformula -> подписки @livefromvice -> остальные авторы
     handles = list(dict.fromkeys(pri + src.get("instagram", []) + src.get("instagram_extra", [])))
-    todo = (ig_candidates(handles, seen, known, pri, index)[:a.ig]
-            + clip_candidates(src, seen, known)[:a.clips] + vod_candidates(src, seen, known)[:a.vod])
+    def safe(fn, *args):                            # один источник упал или завис - остальные работают
+        try:
+            return fn(*args)
+        except Exception as e:  # noqa: BLE001
+            print(f"{fn.__name__}: {e}")
+            return []
+    todo = (safe(ig_candidates, handles, seen, known, pri, index)[:a.ig]
+            + safe(clip_candidates, src, seen, known)[:a.clips] + safe(vod_candidates, src, seen, known)[:a.vod])
     print(f"новых кандидатов: {len(todo)}")
+    started = datetime.now(timezone.utc)
     for c in todo:
+        if datetime.now(timezone.utc) - started > timedelta(minutes=70):
+            print("время вышло - остальное в следующий запуск")   # очередь не держим: следующий запуск подхватит
+            break
         print(f"- {c['id']} {c.get('handle') or c.get('streamer')} {c['url']}")
         try:
             c = prep_vod(c) if c["kind"] == "vod" else prep_reel(c)
