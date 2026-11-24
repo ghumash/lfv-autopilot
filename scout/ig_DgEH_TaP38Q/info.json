@@ -4,11 +4,16 @@
  "handle": "akaformula",
  "url": "https://www.instagram.com/reel/DgEH_TaP38Q/",
  "caption": "Fake Tunnel in GTA 6 😭\n\n#gta6 #gaming",
- "likes": 63976,
- "comments": 399,
+ "views": 9096953,
+ "likes": 146528,
+ "comments": 996,
  "posted": "2026-11-23T00:46:48+0000",
- "vs_usual": 24.64,
- "followers": 395043,
+ "hours": 45.8,
+ "views_per_hour": 198806,
+ "views_vs_usual": 27.98,
+ "rocket": true,
+ "again": true,
+ "followers": 394497,
  "duration_s": 12.8,
  "size": [
   720,
@@ -16,5 +21,5 @@
  ],
  "src_asset": "ig_DgEH_TaP38Q.mp4",
  "status": "new",
- "found": "2026-11-23T10:03:24+00:00"
+ "found": "2026-11-24T22:32:16+00:00"
 }

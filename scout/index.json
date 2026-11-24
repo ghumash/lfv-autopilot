@@ -40,9 +40,10 @@
   "url": "https://www.instagram.com/reel/DgCF7SXBDMm/"
  },
  "ig_DgEH_TaP38Q": {
-  "status": "skip: 12 с, чужая надпись \"Do NOT fall for this\" поверх игры, в конце сбитая героиня с кровью - сомнение; берём только 1 Reels за запуск",
-  "found": "2026-11-23T10:03:24+00:00",
-  "url": "https://www.instagram.com/reel/DgEH_TaP38Q/"
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://www.instagram.com/reel/DgEH_TaP38Q/",
+  "again": true
  },
  "ig_DgBpv2gBzH3": {
   "status": "skip: игуаны, слабая находка, автор 402 подписчика",
@@ -95,9 +96,10 @@
   "url": "https://www.twitch.tv/videos/2936518555"
  },
  "ig_DgEggT7tsVg": {
-  "status": "skip: сюжетная сцена (Lucia в красном, акцент на фигуре - сомнение), крупная чужая надпись",
-  "found": "2026-11-23T22:03:31+00:00",
-  "url": "https://www.instagram.com/reel/DgEggT7tsVg/"
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://www.instagram.com/reel/DgEggT7tsVg/",
+  "again": true
  },
  "ig_DgDXb1IiTT2": {
   "status": "skip: акцент на фигуре NPC, сексуальный подтекст (сомнение)",
@@ -180,13 +182,59 @@
   "url": "https://www.instagram.com/reel/DgCSQ13qofX/"
  },
  "ig_DgG9ktDN4D4": {
-  "status": "skip: поезд на мосту - дубль темы поездов, лимит 1 Reels",
-  "found": "2026-11-24T16:03:51+00:00",
-  "url": "https://www.instagram.com/reel/DgG9ktDN4D4/"
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://www.instagram.com/reel/DgG9ktDN4D4/",
+  "again": true
  },
  "ig_DgCSqhUiQwJ": {
   "status": "skip: гайд 71 с, не находка",
   "found": "2026-11-24T16:03:51+00:00",
   "url": "https://www.instagram.com/reel/DgCSqhUiQwJ/"
+ },
+ "ig_DgImcJko0h8": {
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://www.instagram.com/reel/DgImcJko0h8/"
+ },
+ "ig_DgI-4gBPds0": {
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://www.instagram.com/reel/DgI-4gBPds0/"
+ },
+ "ig_DgILjegIMF4": {
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://www.instagram.com/reel/DgILjegIMF4/"
+ },
+ "kc_JBKYJYZG88C3": {
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://kick.com/asmongold/clips/clip_01M85DCD0FCM1EJBKYJYZG88C3"
+ },
+ "kc_CJDZ41HETV4J": {
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://kick.com/asmongold/clips/clip_01M85EVPK3ACDWCJDZ41HETV4J"
+ },
+ "tc_1603004476": {
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://www.twitch.tv/jynxzi/clip/SparklingDeliciousElephantDuDudu-7ZtEIG3eWcRoA8BV"
+ },
+ "kc_N2WXXMAZ7WRY": {
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://kick.com/freak_22/clips/clip_01M83D53PTPPM8N2WXXMAZ7WRY"
+ },
+ "kc_YMNHFP91WYGY": {
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://kick.com/kaneljoseph/clips/clip_01M8321P5N9BFXYMNHFP91WYGY"
+ },
+ "tw_2939504732_0m": {
+  "status": "new",
+  "found": "2026-11-24T22:32:16+00:00",
+  "url": "https://www.twitch.tv/videos/2939504732"
  }
 }
