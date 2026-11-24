@@ -80,30 +80,58 @@ def videos_meta() -> dict:
     return {f: {"yt": vid, **analytics.clip_meta(f)} for vid, f in analytics.yt_folders().items()}
 
 
+SYNC_STATE = HERE / "cloud" / "sync_state.json"   # отпечатки файлов на момент прошлой синхронизации
+
+
+def sync_pairs() -> list[tuple[Path, Path]]:
+    """(файл на компьютере, файл в облаке). Облачный Claude (разбор, доктор) правит облачную копию - она приезжает сюда."""
+    render = CLONE / "render"
+    pairs = [(HERE / f, CLONE / f) for f in ("ig_publish.py", "yt_upload.py", "analytics.py", "cloud_publish.py")]
+    pairs += [(f, CLONE / ".github" / "workflows" / f.name) for f in sorted((HERE / "cloud").glob("*.yml"))]
+    pairs += [(HERE / f, render / f) for f in ("make_clip.py", "check_clip.py", "cutout_cam.py", "mute_music.py",
+                                               "make_cover.py", "make_intro_fx.py", "ig_cloud.py", "ig_publish.py",
+                                               "scout.py", "find_moments.py", "vertical_to_wide.py")]
+    pairs += [(HERE / "cloud" / "render_requirements.txt", render / "requirements.txt"),
+              (HERE / "cloud" / "scout_guide.md", CLONE / "docs" / "scout_guide.md"),
+              (HERE / "cloud" / "scout_sources.json", CLONE / "scout" / "sources.json")]
+    pairs += [(ROOT / "Документы" / f, CLONE / "docs" / f) for f in ("Формат_клипа.md", "Стиль_канала.md")]
+    return pairs
+
+
+def sync_two_way():
+    """Каждый файл - в ту сторону, где он менялся с прошлой синхронизации. Менялся с обеих сторон - не трогаем, говорим."""
+    import hashlib
+    sha = lambda p: hashlib.sha1(p.read_bytes()).hexdigest() if p.exists() else None  # noqa: E731
+    state = json.loads(SYNC_STATE.read_text(encoding="utf-8")) if SYNC_STATE.exists() else {}
+    conflicts = []
+    for local, cloud in sync_pairs():
+        key = cloud.relative_to(CLONE).as_posix()
+        l, c, s = sha(local), sha(cloud), state.get(key)
+        if l == c:
+            pass
+        elif c is None or c == s or (s is None and l is not None):     # облако не меняли -> отсюда туда
+            cloud.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(local, cloud)
+        elif l == s or l is None:                                       # здесь не меняли -> из облака сюда
+            shutil.copy2(cloud, local)
+            print(f"из облака: {key} -> {local.relative_to(ROOT)}")
+        else:
+            conflicts.append(key)
+            continue
+        state[key] = sha(local)
+    SYNC_STATE.write_text(json.dumps(state, indent=1, sort_keys=True), encoding="utf-8")
+    if conflicts:
+        print("ВНИМАНИЕ: изменены и здесь, и в облаке - свести вручную:", ", ".join(conflicts))
+
+
 def sync_code():
-    """Код и сценарии Actions - из pipeline/ (один исходник), плюс videos.json."""
+    """Код, правила и сценарии Actions - в обе стороны (sync_two_way), плюс шрифты, звуки, videos.json, подписи."""
     if not (CLONE / "thumbs_done.json").exists() and (HERE / "thumbs_done.json").exists():
         shutil.copy2(HERE / "thumbs_done.json", CLONE / "thumbs_done.json")   # дальше ведёт облако
-    for f in ("ig_publish.py", "yt_upload.py", "analytics.py", "cloud_publish.py"):
-        shutil.copy2(HERE / f, CLONE / f)
-    wf = CLONE / ".github" / "workflows"
-    wf.mkdir(parents=True, exist_ok=True)
-    for f in (HERE / "cloud").glob("*.yml"):
-        shutil.copy2(f, wf / f.name)
-    render = CLONE / "render"                                 # монтаж на сервере GitHub (render.yml)
+    sync_two_way()
+    render = CLONE / "render"
     (render / "fonts").mkdir(parents=True, exist_ok=True)
     (render / "assets").mkdir(parents=True, exist_ok=True)
-    for f in ("make_clip.py", "check_clip.py", "cutout_cam.py", "mute_music.py", "make_cover.py", "make_intro_fx.py",
-              "ig_cloud.py", "ig_publish.py", "scout.py", "find_moments.py", "vertical_to_wide.py"):
-        shutil.copy2(HERE / f, render / f)
-    docs = CLONE / "docs"                                     # правила для облачного Claude (автопоиск, LFV scout)
-    docs.mkdir(exist_ok=True)
-    shutil.copy2(HERE / "cloud" / "scout_guide.md", docs / "scout_guide.md")
-    for f in ("Формат_клипа.md", "Стиль_канала.md"):
-        shutil.copy2(ROOT / "Документы" / f, docs / f)
-    (CLONE / "scout").mkdir(exist_ok=True)                    # список источников ведётся здесь, находки - облако
-    shutil.copy2(HERE / "cloud" / "scout_sources.json", CLONE / "scout" / "sources.json")
-    shutil.copy2(HERE / "cloud" / "render_requirements.txt", render / "requirements.txt")
     for f in (HERE / "fonts").glob("*"):
         shutil.copy2(f, render / "fonts" / f.name)
     for f in ("whoosh.wav", "pop.wav", "boom.wav", "intro_src.mov", "win_bg.png", "win_border.png"):
