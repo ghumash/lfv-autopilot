@@ -1,0 +1,46 @@
+# Ловец сбоев (исходник - pipeline/cloud/health.yml в репозитории Claude).
+# Любой запуск выкладки, публикации, монтажа, автопоиска или аналитики упал -> health/open/<дата>_<сценарий>_<id>.md
+# с концом лога ошибки. Чинит облачный Claude-доктор (pipeline/cloud/doctor_routine.md), закрытое - в health/closed/.
+name: health
+on:
+  workflow_run:
+    workflows: [instagram, publish, render, scout, analytics]
+    types: [completed]
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: health
+  cancel-in-progress: false
+jobs:
+  record:
+    if: github.event.workflow_run.conclusion == 'failure'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: record failure
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ github.event.workflow_run.id }}
+          WF: ${{ github.event.workflow_run.name }}
+          URL: ${{ github.event.workflow_run.html_url }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          mkdir -p health/open
+          f="health/open/$(date -u +%F_%H%M)_${WF}_${RUN_ID}.md"
+          {
+            echo "# Сбой: $WF"
+            echo "- запуск: $URL"
+            echo "- время: $(date -u +%FT%TZ), коммит: $SHA"
+            echo
+            echo '## Конец лога упавших шагов'
+            echo '```'
+            gh run view "$RUN_ID" --log-failed 2>&1 | sed -E 's/^[^\t]*\t[^\t]*\t[0-9T:.-]+Z //' | tail -120
+            echo '```'
+          } > "$f"
+          git config user.name "lfv-health"
+          git config user.email "lfv-health@users.noreply.github.com"
+          git add health
+          git commit -m "health: $WF failed"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
