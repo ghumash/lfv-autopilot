@@ -40,6 +40,8 @@ FRESH = timedelta(days=3)
 VOD_FRESH = timedelta(days=2)
 CHUNK = 8 * 3600                    # за раз разбираем не больше 8 ч эфира (последние)
 MIN_NEW = 20 * 60                   # меньше 20 мин нового - ждём следующего запуска
+ROCKET = 500_000                    # Reels «взлетел»: столько просмотров (Тигран 2026-11-25: 500K-800K за сутки)
+YOUNG_H = 6                         # Reels моложе - рано судить по скорости
 CLIP_FRESH = timedelta(days=2)
 BLOCKED = {"ishowspeed", "adinross", "xqc"}    # страйки клип-каналам (Документы/Источники.md)
 GTA6 = re.compile(r"grand theft auto vi\b|gta ?(vi|6)\b", re.I)
@@ -147,34 +149,46 @@ def upload_asset(path: Path):
 
 
 # ---------- Instagram ----------
-def ig_candidates(handles: list[str], seen: dict, known: set[str], priority: list[str] | None = None) -> list[dict]:
+def ig_candidates(handles: list[str], seen: dict, known: set[str], priority: list[str] | None = None,
+                  index: dict | None = None) -> list[dict]:
+    """Reels авторов, по скорости роста (Тигран 2026-11-25: брать то, что за короткое время взлетело - 500K-800K за сутки).
+    view_count отдаёт Business Discovery. Моложе 6 ч - ждём (скорость ещё не видна), кроме уже взлетевших.
+    Пропущенный раньше Reels, который потом набрал ROCKET просмотров, - показываем редактору ещё раз (один раз)."""
     now = datetime.now(timezone.utc)
+    index = index or {}
     out = []
     for h in handles:
         try:
             r = ig_publish.call("GET", ig_publish.IG_USER, fields=(
                 f"business_discovery.username({h}){{followers_count,media.limit(25)"
-                "{id,media_product_type,like_count,comments_count,timestamp,permalink,caption,media_url}}"))
+                "{id,media_product_type,like_count,comments_count,view_count,timestamp,permalink,caption,media_url}}"))
         except BaseException as e:  # noqa: BLE001 - один автор не должен ронять весь поиск
             print(f"instagram {h}: {e}")
             continue
         media = [m for m in r["business_discovery"]["media"]["data"] if m.get("media_product_type") == "REELS"]
-        likes = [m.get("like_count") or 0 for m in media]
-        med = max(statistics.median(likes) if likes else 1, 1)
+        views = [m.get("view_count") or 0 for m in media]
+        med = max(statistics.median(views) if views else 1, 1)
         for m in media:
             code = m["permalink"].rstrip("/").split("/")[-1]
             cid = f"ig_{code}"
             ts = datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00"))
-            if (cid in seen or now - ts > FRESH or not GTA.search(m.get("caption") or "")
+            hours = max((now - ts).total_seconds() / 3600, 0.1)
+            v = m.get("view_count") or 0
+            again = (cid in seen and v >= ROCKET and str(index.get(cid, {}).get("status", "")).startswith("skip")
+                     and not index.get(cid, {}).get("again"))
+            if ((cid in seen and not again) or now - ts > FRESH or not GTA.search(m.get("caption") or "")
                     or not m.get("media_url") or any(code in k for k in known)):
                 continue
+            if hours < YOUNG_H and v < ROCKET / 5:
+                continue                                   # рано судить - вернёмся в следующий запуск
             out.append({"id": cid, "kind": "reel", "handle": h, "url": m["permalink"], "media_url": m["media_url"],
-                        "caption": (m.get("caption") or "")[:500], "likes": m.get("like_count") or 0,
-                        "comments": m.get("comments_count") or 0, "posted": m["timestamp"],
-                        "vs_usual": round((m.get("like_count") or 0) / med, 2),
+                        "caption": (m.get("caption") or "")[:500], "views": v, "likes": m.get("like_count") or 0,
+                        "comments": m.get("comments_count") or 0, "posted": m["timestamp"], "hours": round(hours, 1),
+                        "views_per_hour": int(v / hours), "views_vs_usual": round(v / med, 2),
+                        "rocket": v >= ROCKET and hours <= 48, "again": again,
                         "followers": r["business_discovery"].get("followers_count")})
-    first = set(priority or [])                     # akaformula и др. из priority - всегда первыми (Тигран 2026-11-25)
-    return sorted(out, key=lambda c: (c["handle"] not in first, -c["vs_usual"]))
+    first = set(priority or [])                     # akaformula и взлетевшие (rocket) - первыми, внутри - по скорости
+    return sorted(out, key=lambda c: (not (c["handle"] in first or c["rocket"]), -c["views_per_hour"]))
 
 
 # ---------- клипы зрителей (Kick, Twitch) ----------
@@ -345,8 +359,9 @@ def main():
     known = known_sources()
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
     # порядок (Тигран 2026-11-25): Reels - priority (akaformula) первыми, потом остальные авторы, потом стримы
-    handles = src.get("priority", []) + [h for h in src.get("instagram", []) if h not in src.get("priority", [])]
-    todo = (ig_candidates(handles, seen, known, src.get("priority"))[:a.ig]
+    pri = src.get("priority", [])                   # akaformula -> подписки @livefromvice -> остальные авторы
+    handles = list(dict.fromkeys(pri + src.get("instagram", []) + src.get("instagram_extra", [])))
+    todo = (ig_candidates(handles, seen, known, pri, index)[:a.ig]
             + clip_candidates(src, seen, known)[:a.clips] + vod_candidates(src, seen, known)[:a.vod])
     print(f"новых кандидатов: {len(todo)}")
     for c in todo:
@@ -359,7 +374,7 @@ def main():
             c = {**{k: v for k, v in c.items() if k not in ("media_url", "dl")}, "status": "error", "error": str(e)[:300]}
         c["found"] = now
         save(SCOUT / c["id"] / "info.json", c)
-        index[c["id"]] = {"status": c["status"], "found": now, "url": c["url"]}
+        index[c["id"]] = {"status": c["status"], "found": now, "url": c["url"], **({"again": True} if c.get("again") else {})}
         seen[c["id"]] = now
         if c.get("base"):                            # эфир: запомнить, до какой секунды разобран
             seen[c["base"]] = {"until": c["t1"], "at": now}

@@ -1,11 +1,18 @@
 {
- "_": "Источники автопоиска (scout.py). Порядок (Тигран 2026-11-25): сначала Reels priority (akaformula - лучшие ролики), потом остальные instagram (на кого подписан @livefromvice), потом стримы (клипы зрителей kick/twitch, эфиры). instagram - только бизнес/автор-аккаунты (Business Discovery). Не добавлять: IShowSpeed, Adin Ross, xQc (страйки, Документы/Источники.md).",
+ "_": "Источники автопоиска (scout.py). Порядок (Тигран 2026-11-25): priority (akaformula - лучшие ролики) -> instagram (подписки @livefromvice, скриншот 2026-11-25; windpresslive не читается API - не бизнес-аккаунт) -> instagram_extra (другие авторы) -> стримы (kick/twitch). Reels ранжируются по скорости просмотров. Не добавлять: IShowSpeed, Adin Ross, xQc (страйки).",
  "priority": [
   "akaformula"
  ],
  "instagram": [
   "akaformula",
+  "1chr1zz",
+  "naymapr",
+  "samham",
   "nixstahh",
+  "tyrone1mc",
+  "its_egg24"
+ ],
+ "instagram_extra": [
   "ohnepixel",
   "leopardstealth",
   "eyszo",
@@ -14,10 +21,6 @@
   "itshipe_",
   "siidv2",
   "luckychamuu",
-  "naymapr",
-  "tyrone1mc",
-  "its_egg24",
-  "1chr1zz",
   "stractgaming",
   "kaicenat",
   "jasontheween"
