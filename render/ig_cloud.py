@@ -109,7 +109,11 @@ def sync_code():
     for f in ("whoosh.wav", "pop.wav", "boom.wav", "intro_src.mov", "win_bg.png", "win_border.png"):
         if (HERE / "assets" / f).exists():
             shutil.copy2(HERE / "assets" / f, render / "assets" / f)
-    (CLONE / "videos.json").write_text(json.dumps(videos_meta(), ensure_ascii=False, indent=1), encoding="utf-8")
+    vj = CLONE / "videos.json"                                # дописываем, не затираем: облако само добавляет новые
+    meta = json.loads(vj.read_text(encoding="utf-8")) if vj.exists() else {}
+    for f, m in videos_meta().items():
+        meta[f] = {**meta.get(f, {}), **m}
+    vj.write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
     (CLONE / "captions").mkdir(exist_ok=True)                 # подпись каждого ролика очереди - иначе облако падает
     q = json.loads((CLONE / "queue.json").read_text(encoding="utf-8")) if (CLONE / "queue.json").exists() else []
     for i in q:
