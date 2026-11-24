@@ -163,9 +163,13 @@ def accounts() -> dict:
     try:
         page = ig_publish.call("GET", ig_publish.PAGE_ID, fields="access_token,fan_count,followers_count")
         reels = ig_publish.call("GET", f"{ig_publish.PAGE_ID}/video_reels", _token=page["access_token"],
-                                fields="id,created_time,permalink_url,description", limit="100").get("data", [])
+                                fields="id,created_time,permalink_url,views,likes.summary(true).limit(0)",
+                                limit="100").get("data", [])
         out["facebook"] = {"followers_count": page.get("followers_count"), "fan_count": page.get("fan_count"),
-                           "reels": [{"url": r.get("permalink_url"), "published": r.get("created_time")} for r in reels]}
+                           "reels": [{"id": r["id"], "url": "https://www.facebook.com" + (r.get("permalink_url") or ""),
+                                      "published": r.get("created_time"), "views": r.get("views"),
+                                      "likes": (r.get("likes") or {}).get("summary", {}).get("total_count")}
+                                     for r in reels]}
     except SystemExit as e:                            # Facebook не должен ронять сбор
         out["facebook"] = {"error": str(e)[:200]}
     return out
