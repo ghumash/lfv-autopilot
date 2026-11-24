@@ -238,13 +238,29 @@ def main():
         return
     if a.cmd == "thumbs":                                 # доставить новые/изменённые обложки всем роликам
         import analytics
-        res = []
+        import ig_publish
+        res, missing = [], []
         try:
             for vid, f in analytics.yt_folders().items():
-                res.append(set_thumb(yt, vid, Path(__file__).parent.parent / "clips" / f))
+                folder = Path(__file__).parent.parent / "clips" / f
+                if not any((folder / n).exists() for n in ("cover_yt.jpg", "cover.jpg"))\
+                        and not ig_publish.cover_path(f, yt=True):
+                    missing.append(f)                      # нет файла обложки - это сбой, а не «пропустить молча»
+                    continue
+                res.append(set_thumb(yt, vid, folder))
         except LimitReached:
             print("лимит обложек YouTube на сегодня - остальные завтра")
         print(f"обложки: {sum(res)} поставлены/стоят, проверено {len(res)} из {len(analytics.yt_folders())}")
+        if missing:
+            print("НЕТ ФАЙЛА ОБЛОЖКИ YouTube:", ", ".join(missing))
+            health = os.environ.get("LFV_HEALTH_DIR")      # в облаке - запись для доктора (одна в день)
+            if health:
+                h = Path(health) / f"{datetime.now(timezone.utc):%Y-%m-%d}_thumbs_missing.md"
+                h.parent.mkdir(parents=True, exist_ok=True)
+                text = "# Сбой: обложки YouTube\n\nВ релизе clips нет <папка>_yt.jpg и <папка>.jpg - обложка не ставится:\n"
+                text += "".join(f"- {m}\n" for m in missing)
+                text += "\nЧто сделать: залить обложки в релиз clips (в сессии: ig_cloud.py refresh или gh release upload).\n"
+                h.write_text(text, encoding="utf-8")
         return
     taken = scheduled(yt)
     now = datetime.now(timezone.utc) + timedelta(hours=1)

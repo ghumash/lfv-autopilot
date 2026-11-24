@@ -230,7 +230,11 @@ def main():
                 named, cover = Path(tmp) / f"{i['folder']}.mp4", Path(tmp) / f"{i['folder']}.jpg"
                 social_copy(clip, named)
                 shutil.copy2(clip.with_name("cover.jpg"), cover)
-                run(GH, "release", "upload", RELEASE, str(named), str(cover), "--clobber", "-R", REPO)
+                files = [str(named), str(cover)]
+                if clip.with_name("cover_yt.jpg").exists():      # обложка YouTube - всегда вместе (иначе thumbs её не найдёт)
+                    shutil.copy2(clip.with_name("cover_yt.jpg"), Path(tmp) / f"{i['folder']}_yt.jpg")
+                    files.append(str(Path(tmp) / f"{i['folder']}_yt.jpg"))
+                run(GH, "release", "upload", RELEASE, *files, "--clobber", "-R", REPO)
             print("ok:", i["folder"])
         sync_code()
         save(q, "refresh videos and covers")
