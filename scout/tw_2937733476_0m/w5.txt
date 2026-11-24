@@ -1,0 +1,16 @@
+[9065.0] the game.
+[9066.0] In this position, White's best move is pushing the pawn to d5
+[9070.2] as the pawn cannot be taken due to the hanging queen on
+[9074.2] c7.
+[9075.1] Instead, Magnus plays queen to c5, attacking the knight.
+[9079.6] Black defends with his rook, but Magnus takes advantage of this and
+[9083.7] is about to win the pawn on c6.
+[9086.2] The best move in this position for Gary is to offer a
+[9089.8] queen trade.
+[9090.8] However, that would probably lead to a draw.
+[9093.7] So, Gary being the number one rated player in the world, instead
+[9097.6] plays rook to e8, keeping the tension on the board.
+[9101.6] It's now the 28th move of the game, and Gary still hasn't
+[9106.1] moved his light square bishop.
+[9118.6] Unfortunately, White's next move, rook to d1, allows Black to develop his
+[9123.6] last piece and
