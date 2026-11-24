@@ -1,0 +1,576 @@
+{
+ "start": 0.0,
+ "end": 36.5,
+ "words": [
+  {
+   "word": "There",
+   "start": 0.04,
+   "end": 0.28
+  },
+  {
+   "word": "is",
+   "start": 0.28,
+   "end": 0.46
+  },
+  {
+   "word": "no",
+   "start": 0.46,
+   "end": 0.66
+  },
+  {
+   "word": "way",
+   "start": 0.66,
+   "end": 0.86
+  },
+  {
+   "word": "you",
+   "start": 0.86,
+   "end": 1.02
+  },
+  {
+   "word": "actually",
+   "start": 1.02,
+   "end": 1.38
+  },
+  {
+   "word": "have",
+   "start": 1.38,
+   "end": 1.66
+  },
+  {
+   "word": "to",
+   "start": 1.66,
+   "end": 1.78
+  },
+  {
+   "word": "charge",
+   "start": 1.78,
+   "end": 2.26
+  },
+  {
+   "word": "your",
+   "start": 2.26,
+   "end": 2.44
+  },
+  {
+   "word": "Tesla",
+   "start": 2.44,
+   "end": 2.82
+  },
+  {
+   "word": "in",
+   "start": 2.82,
+   "end": 3.12
+  },
+  {
+   "word": "GTA",
+   "start": 3.12,
+   "end": 3.62
+  },
+  {
+   "word": "6.",
+   "start": 3.62,
+   "end": 4.26
+  },
+  {
+   "word": "Let's",
+   "start": 4.78,
+   "end": 4.96
+  },
+  {
+   "word": "see",
+   "start": 4.96,
+   "end": 5.08
+  },
+  {
+   "word": "what",
+   "start": 5.08,
+   "end": 5.2
+  },
+  {
+   "word": "it",
+   "start": 5.2,
+   "end": 5.3
+  },
+  {
+   "word": "looks",
+   "start": 5.3,
+   "end": 5.48
+  },
+  {
+   "word": "like.",
+   "start": 5.48,
+   "end": 5.84
+  },
+  {
+   "word": "Oh,",
+   "start": 6.06,
+   "end": 6.12
+  },
+  {
+   "word": "my",
+   "start": 6.12,
+   "end": 6.22
+  },
+  {
+   "word": "God.",
+   "start": 6.22,
+   "end": 6.42
+  },
+  {
+   "word": "There's",
+   "start": 5.92,
+   "end": 6.5
+  },
+  {
+   "word": "other",
+   "start": 6.5,
+   "end": 6.68
+  },
+  {
+   "word": "people",
+   "start": 6.68,
+   "end": 6.9
+  },
+  {
+   "word": "charging,",
+   "start": 6.9,
+   "end": 7.44
+  },
+  {
+   "word": "bro.",
+   "start": 7.44,
+   "end": 7.56
+  },
+  {
+   "word": "All",
+   "start": 8.4,
+   "end": 8.58
+  },
+  {
+   "word": "right.",
+   "start": 8.58,
+   "end": 8.86
+  },
+  {
+   "word": "Do",
+   "start": 8.8,
+   "end": 8.94
+  },
+  {
+   "word": "I",
+   "start": 8.94,
+   "end": 8.96
+  },
+  {
+   "word": "just",
+   "start": 8.96,
+   "end": 9.1
+  },
+  {
+   "word": "got",
+   "start": 9.1,
+   "end": 9.2
+  },
+  {
+   "word": "to",
+   "start": 9.2,
+   "end": 9.28
+  },
+  {
+   "word": "back",
+   "start": 9.28,
+   "end": 9.54
+  },
+  {
+   "word": "it",
+   "start": 9.54,
+   "end": 9.68
+  },
+  {
+   "word": "in",
+   "start": 9.68,
+   "end": 9.82
+  },
+  {
+   "word": "here?",
+   "start": 9.82,
+   "end": 10.06
+  },
+  {
+   "word": "I",
+   "start": 10.24,
+   "end": 10.4
+  },
+  {
+   "word": "don't",
+   "start": 10.4,
+   "end": 10.56
+  },
+  {
+   "word": "have",
+   "start": 10.56,
+   "end": 10.76
+  },
+  {
+   "word": "an",
+   "start": 10.76,
+   "end": 10.88
+  },
+  {
+   "word": "EV,",
+   "start": 10.88,
+   "end": 11.22
+  },
+  {
+   "word": "bro,",
+   "start": 11.22,
+   "end": 11.34
+  },
+  {
+   "word": "so",
+   "start": 11.34,
+   "end": 11.56
+  },
+  {
+   "word": "I",
+   "start": 11.56,
+   "end": 11.64
+  },
+  {
+   "word": "don't",
+   "start": 11.64,
+   "end": 11.74
+  },
+  {
+   "word": "know",
+   "start": 11.74,
+   "end": 11.84
+  },
+  {
+   "word": "how",
+   "start": 11.84,
+   "end": 11.94
+  },
+  {
+   "word": "this",
+   "start": 11.94,
+   "end": 12.06
+  },
+  {
+   "word": "works.",
+   "start": 12.06,
+   "end": 12.78
+  },
+  {
+   "word": "Let's",
+   "start": 12.4,
+   "end": 12.56
+  },
+  {
+   "word": "see.",
+   "start": 12.56,
+   "end": 12.74
+  },
+  {
+   "word": "Okay.",
+   "start": 13.8,
+   "end": 14
+  },
+  {
+   "word": "Charge",
+   "start": 15,
+   "end": 15.48
+  },
+  {
+   "word": "a",
+   "start": 15.48,
+   "end": 15.68
+  },
+  {
+   "word": "value",
+   "start": 15.68,
+   "end": 16.02
+  },
+  {
+   "word": "of $13.",
+   "start": 16.02,
+   "end": 16.7
+  },
+  {
+   "word": "That's",
+   "start": 17.36,
+   "end": 17.64
+  },
+  {
+   "word": "going",
+   "start": 17.64,
+   "end": 17.72
+  },
+  {
+   "word": "to",
+   "start": 17.72,
+   "end": 17.76
+  },
+  {
+   "word": "save",
+   "start": 17.76,
+   "end": 18
+  },
+  {
+   "word": "us",
+   "start": 18,
+   "end": 18.14
+  },
+  {
+   "word": "some",
+   "start": 18.14,
+   "end": 18.3
+  },
+  {
+   "word": "cash.",
+   "start": 18.3,
+   "end": 18.72
+  },
+  {
+   "word": "Oh.",
+   "start": 18.2,
+   "end": 18.82
+  },
+  {
+   "word": "Oh.",
+   "start": 20.14,
+   "end": 20.32
+  },
+  {
+   "word": "Oh,",
+   "start": 21.16,
+   "end": 21.3
+  },
+  {
+   "word": "that",
+   "start": 21.3,
+   "end": 21.44
+  },
+  {
+   "word": "was",
+   "start": 21.44,
+   "end": 21.58
+  },
+  {
+   "word": "fast.",
+   "start": 21.58,
+   "end": 22.14
+  },
+  {
+   "word": "Oh,",
+   "start": 22.94,
+   "end": 23.18
+  },
+  {
+   "word": "my",
+   "start": 23.18,
+   "end": 23.42
+  },
+  {
+   "word": "God.",
+   "start": 23.42,
+   "end": 23.66
+  },
+  {
+   "word": "And",
+   "start": 24.88,
+   "end": 25.08
+  },
+  {
+   "word": "I",
+   "start": 25.08,
+   "end": 25.24
+  },
+  {
+   "word": "think",
+   "start": 25.24,
+   "end": 25.38
+  },
+  {
+   "word": "it",
+   "start": 25.38,
+   "end": 25.52
+  },
+  {
+   "word": "gives",
+   "start": 25.52,
+   "end": 25.76
+  },
+  {
+   "word": "us",
+   "start": 25.76,
+   "end": 25.94
+  },
+  {
+   "word": "our",
+   "start": 25.94,
+   "end": 26.14
+  },
+  {
+   "word": "boost",
+   "start": 26.14,
+   "end": 26.56
+  },
+  {
+   "word": "as",
+   "start": 26.56,
+   "end": 26.86
+  },
+  {
+   "word": "well.",
+   "start": 26.86,
+   "end": 27.66
+  },
+  {
+   "word": "Let's",
+   "start": 27.2,
+   "end": 27.38
+  },
+  {
+   "word": "test",
+   "start": 27.38,
+   "end": 27.58
+  },
+  {
+   "word": "it",
+   "start": 27.58,
+   "end": 27.74
+  },
+  {
+   "word": "out.",
+   "start": 27.74,
+   "end": 27.88
+  },
+  {
+   "word": "Let",
+   "start": 27.36,
+   "end": 27.94
+  },
+  {
+   "word": "me",
+   "start": 27.94,
+   "end": 27.98
+  },
+  {
+   "word": "see.",
+   "start": 27.98,
+   "end": 28.2
+  },
+  {
+   "word": "I",
+   "start": 28.72,
+   "end": 28.86
+  },
+  {
+   "word": "go",
+   "start": 28.86,
+   "end": 29
+  },
+  {
+   "word": "out",
+   "start": 29,
+   "end": 29.18
+  },
+  {
+   "word": "here.",
+   "start": 29.18,
+   "end": 29.98
+  },
+  {
+   "word": "Go",
+   "start": 30.56,
+   "end": 30.66
+  },
+  {
+   "word": "out",
+   "start": 30.66,
+   "end": 30.9
+  },
+  {
+   "word": "in",
+   "start": 30.9,
+   "end": 31.08
+  },
+  {
+   "word": "the",
+   "start": 31.08,
+   "end": 31.2
+  },
+  {
+   "word": "open.",
+   "start": 31.2,
+   "end": 32.02
+  },
+  {
+   "word": "And",
+   "start": 32.24,
+   "end": 32.52
+  },
+  {
+   "word": "I",
+   "start": 32.52,
+   "end": 32.7
+  },
+  {
+   "word": "think",
+   "start": 32.7,
+   "end": 32.82
+  },
+  {
+   "word": "it's",
+   "start": 32.82,
+   "end": 33.02
+  },
+  {
+   "word": "time",
+   "start": 33.02,
+   "end": 33.16
+  },
+  {
+   "word": "we",
+   "start": 33.16,
+   "end": 33.32
+  },
+  {
+   "word": "just",
+   "start": 33.32,
+   "end": 33.5
+  },
+  {
+   "word": "kick",
+   "start": 33.5,
+   "end": 33.76
+  },
+  {
+   "word": "it.",
+   "start": 33.76,
+   "end": 34.02
+  },
+  {
+   "word": "Oh",
+   "start": 34.64,
+   "end": 35.1
+  },
+  {
+   "word": "my",
+   "start": 35.1,
+   "end": 35.44
+  },
+  {
+   "word": "god,",
+   "start": 35.44,
+   "end": 36.4
+  },
+  {
+   "word": "bro.",
+   "start": 36.4,
+   "end": 36.98
+  }
+ ]
+}
