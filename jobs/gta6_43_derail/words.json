@@ -1,0 +1,186 @@
+{
+ "start": 0.0,
+ "end": 13.1,
+ "words": [
+  {
+   "word": "Wait,",
+   "start": 0,
+   "end": 0.14
+  },
+  {
+   "word": "the",
+   "start": 0.14,
+   "end": 0.24
+  },
+  {
+   "word": "train's",
+   "start": 0.24,
+   "end": 0.52
+  },
+  {
+   "word": "coming.",
+   "start": 0.52,
+   "end": 0.74
+  },
+  {
+   "word": "Hold",
+   "start": 1,
+   "end": 1.14
+  },
+  {
+   "word": "on.",
+   "start": 1.14,
+   "end": 1.36
+  },
+  {
+   "word": "Can",
+   "start": 1.62,
+   "end": 1.74
+  },
+  {
+   "word": "I",
+   "start": 1.74,
+   "end": 1.8
+  },
+  {
+   "word": "derail",
+   "start": 1.8,
+   "end": 2.06
+  },
+  {
+   "word": "it?",
+   "start": 2.06,
+   "end": 2.26
+  },
+  {
+   "word": "Please.",
+   "start": 2.32,
+   "end": 2.52
+  },
+  {
+   "word": "Yo,",
+   "start": 4.58,
+   "end": 4.92
+  },
+  {
+   "word": "it",
+   "start": 4.92,
+   "end": 5.04
+  },
+  {
+   "word": "actually",
+   "start": 5.04,
+   "end": 5.36
+  },
+  {
+   "word": "worked.",
+   "start": 5.36,
+   "end": 6.04
+  },
+  {
+   "word": "No",
+   "start": 6.96,
+   "end": 7.12
+  },
+  {
+   "word": "way.",
+   "start": 7.12,
+   "end": 7.46
+  },
+  {
+   "word": "Bro,",
+   "start": 7.88,
+   "end": 8.16
+  },
+  {
+   "word": "I",
+   "start": 8.16,
+   "end": 8.26
+  },
+  {
+   "word": "just",
+   "start": 8.26,
+   "end": 8.4
+  },
+  {
+   "word": "derailed",
+   "start": 8.4,
+   "end": 8.72
+  },
+  {
+   "word": "the",
+   "start": 8.72,
+   "end": 8.9
+  },
+  {
+   "word": "whole",
+   "start": 8.9,
+   "end": 9.08
+  },
+  {
+   "word": "train.",
+   "start": 9.08,
+   "end": 9.46
+  },
+  {
+   "word": "Nah,",
+   "start": 9.84,
+   "end": 10.04
+  },
+  {
+   "word": "this",
+   "start": 10.04,
+   "end": 10.22
+  },
+  {
+   "word": "is",
+   "start": 10.22,
+   "end": 10.34
+  },
+  {
+   "word": "my",
+   "start": 10.34,
+   "end": 10.44
+  },
+  {
+   "word": "train",
+   "start": 10.44,
+   "end": 10.74
+  },
+  {
+   "word": "now.",
+   "start": 10.74,
+   "end": 11.06
+  },
+  {
+   "word": "I'm",
+   "start": 11.68,
+   "end": 11.86
+  },
+  {
+   "word": "taking",
+   "start": 11.86,
+   "end": 12.02
+  },
+  {
+   "word": "this",
+   "start": 12.02,
+   "end": 12.24
+  },
+  {
+   "word": "train",
+   "start": 12.24,
+   "end": 12.42
+  },
+  {
+   "word": "with",
+   "start": 12.42,
+   "end": 12.66
+  },
+  {
+   "word": "me.",
+   "start": 12.66,
+   "end": 12.98
+  }
+ ]
+}
