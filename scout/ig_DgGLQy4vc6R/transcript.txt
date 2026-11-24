@@ -1,0 +1,9 @@
+[0.0] Wait, the train's coming.
+[1.0] Hold on.
+[1.6] Can I derail it?
+[2.3] Please.
+[4.6] Yo, it actually worked.
+[7.0] No way.
+[7.9] Bro, I just derailed the whole train.
+[9.8] Nah, this is my train now.
+[11.7] I'm taking this train with me.
