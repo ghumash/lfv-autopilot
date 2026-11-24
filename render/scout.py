@@ -5,6 +5,8 @@
   kick / twitch - записи стримов (VOD) с GTA, в том числе идущий эфир Twitch: каждый запуск - только новая часть
   (не больше 8 ч с конца, seen.json помнит, до какой секунды разобрано): громкие моменты (find_moments.py),
   их расшифровка и кадры. Стримы - главный источник: режем свежее раньше других.
+  клипы зрителей (главный источник с 2026-11-25): лучшие клипы суток категории GTA VI на Kick (все стримеры)
+  и каналов из kick/twitch - моменты, которые зрители уже нарезали из идущих эфиров.
 Не повторяемся: scout/seen.json (всё, что уже видели) + ссылки из videos.json и jobs/*/clip.json.
 Для каждого нового кандидата - папка scout/<id>/:
   info.json (откуда, лайки, во сколько раз выше обычного у автора), transcript.txt (слова с секундами),
@@ -38,6 +40,9 @@ FRESH = timedelta(days=3)
 VOD_FRESH = timedelta(days=2)
 CHUNK = 8 * 3600                    # за раз разбираем не больше 8 ч эфира (последние)
 MIN_NEW = 20 * 60                   # меньше 20 мин нового - ждём следующего запуска
+CLIP_FRESH = timedelta(days=2)
+BLOCKED = {"ishowspeed", "adinross", "xqc"}    # страйки клип-каналам (Документы/Источники.md)
+GTA6 = re.compile(r"grand theft auto vi\b|gta ?(vi|6)\b", re.I)
 FONT = ImageFont.truetype(str(HERE / "fonts" / "LuckiestGuy-Regular.ttf"), 28)
 
 
@@ -171,12 +176,69 @@ def ig_candidates(handles: list[str], seen: dict, known: set[str]) -> list[dict]
     return sorted(out, key=lambda c: c["vs_usual"], reverse=True)
 
 
+# ---------- клипы зрителей (Kick, Twitch) ----------
+def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
+    now = datetime.now(timezone.utc)
+    out = []
+    feeds = ["https://kick.com/api/v2/categories/grand-theft-auto-vi/clips?sort=view&time=day"]
+    feeds += [f"https://kick.com/api/v2/channels/{ch}/clips?sort=view&time=day" for ch in src.get("kick", [])]
+    for feed in feeds:
+        try:
+            req = urllib.request.Request(feed, headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"})
+            clips = json.load(urllib.request.urlopen(req, timeout=30)).get("clips", [])
+        except Exception as e:  # noqa: BLE001
+            print(f"kick clips {feed}: {e}")
+            continue
+        for x in clips:
+            ch = x["channel"]["slug"]
+            cid = f"kc_{x['id'][-12:]}"
+            url = f"https://kick.com/{ch}/clips/{x['id']}"
+            ts = datetime.fromisoformat(x["created_at"].replace("Z", "+00:00"))
+            if (cid in seen or ch.lower() in BLOCKED or not GTA6.search(x["category"]["name"])
+                    or now - ts > CLIP_FRESH or url in known or any(c["id"] == cid for c in out)):
+                continue
+            out.append({"id": cid, "kind": "clip", "platform": "kick", "streamer": x["channel"]["username"],
+                        "title": x.get("title"), "views": x.get("views") or 0, "duration_s": x.get("duration"),
+                        "url": url, "dl": x["video_url"], "posted": x["created_at"]})
+    for ch in src.get("twitch", []):
+        r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "6",
+                            f"https://www.twitch.tv/{ch}/clips?filter=clips&range=24hr"], capture_output=True, text=True)
+        if r.returncode:
+            print(f"twitch clips {ch}: {r.stderr[-200:]}")
+            continue
+        for e in json.loads(r.stdout).get("entries", []):
+            cid = f"tc_{e['id']}"
+            if cid in seen or e.get("url") in known or (e.get("duration") or 0) < 8:
+                continue
+            j = subprocess.run(["yt-dlp", "-J", "--skip-download", e["url"]], capture_output=True, text=True)
+            if j.returncode:
+                continue
+            info = json.loads(j.stdout)                # в списке нет игры и даты - смотрим сам клип
+            ts = datetime.fromtimestamp(info.get("timestamp") or 0, timezone.utc)
+            if not any(GTA6.search(g) for g in info.get("categories") or []) or now - ts > CLIP_FRESH:
+                seen[cid] = "not-gta6-or-old"
+                continue
+            out.append({"id": cid, "kind": "clip", "platform": "twitch", "streamer": info.get("channel") or ch,
+                        "title": info.get("title"), "views": info.get("view_count") or 0,
+                        "duration_s": info.get("duration"), "url": e["url"], "dl": e["url"], "posted": ts.isoformat()})
+    return sorted(out, key=lambda c: c["views"], reverse=True)
+
+
 def prep_reel(c: dict) -> dict:
+    """Короткое видео (Reels автора или клип зрителя) -> кадры, расшифровка, сетка, исходник в релиз «jobs»."""
     d = SCOUT / c["id"]
     d.mkdir(parents=True, exist_ok=True)
     WORK.mkdir(parents=True, exist_ok=True)
     video = WORK / f"{c['id']}.mp4"
-    urllib.request.urlretrieve(c.pop("media_url"), video)
+    if c["kind"] == "reel":
+        urllib.request.urlretrieve(c.pop("media_url"), video)
+    else:                                              # клип стрима -> 1920x1080 (координаты вебки по grid.jpg)
+        raw = WORK / f"{c['id']}_raw.mp4"
+        run("yt-dlp", "-q", "--no-warnings", "-f", "b[height<=1080]/b", "-o", raw, c.pop("dl"))
+        run("ffmpeg", "-v", "error", "-y", "-i", raw, "-vf",
+            "scale=1920:1080:force_original_aspect_ratio=decrease,pad=1920:1080:(ow-iw)/2:(oh-ih)/2,fps=30",
+            "-c:v", "libx264", "-crf", "17", "-preset", "fast", "-c:a", "aac", "-ar", "48000", video)
+        raw.unlink(missing_ok=True)
     dur = duration(video)
     p = json.loads(subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                                    "stream=width,height", "-of", "json", str(video)],
@@ -273,23 +335,25 @@ def prep_vod(c: dict) -> dict:
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ig", type=int, default=4, help="сколько новых Reels подготовить за запуск")
-    ap.add_argument("--vod", type=int, default=2, help="сколько эфиров (новых кусков) разобрать за запуск")
+    ap.add_argument("--vod", type=int, default=1, help="сколько эфиров (новых кусков) разобрать за запуск")
+    ap.add_argument("--clips", type=int, default=8, help="сколько клипов зрителей подготовить за запуск")
     a = ap.parse_args()
     src = load(SCOUT / "sources.json", {})
     seen = load(SCOUT / "seen.json", {})
     index = load(SCOUT / "index.json", {})
     known = known_sources()
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    todo = ig_candidates(src.get("instagram", []), seen, known)[:a.ig] + vod_candidates(src, seen, known)[:a.vod]
+    todo = (clip_candidates(src, seen, known)[:a.clips] + vod_candidates(src, seen, known)[:a.vod]
+            + ig_candidates(src.get("instagram", []), seen, known)[:a.ig])
     print(f"новых кандидатов: {len(todo)}")
     for c in todo:
         print(f"- {c['id']} {c.get('handle') or c.get('streamer')} {c['url']}")
         try:
-            c = prep_reel(c) if c["kind"] == "reel" else prep_vod(c)
+            c = prep_vod(c) if c["kind"] == "vod" else prep_reel(c)
             c["status"] = "new"
         except Exception as e:  # noqa: BLE001
             print(f"  не вышло: {e}")
-            c = {**{k: v for k, v in c.items() if k != "media_url"}, "status": "error", "error": str(e)[:300]}
+            c = {**{k: v for k, v in c.items() if k not in ("media_url", "dl")}, "status": "error", "error": str(e)[:300]}
         c["found"] = now
         save(SCOUT / c["id"] / "info.json", c)
         index[c["id"]] = {"status": c["status"], "found": now, "url": c["url"]}
