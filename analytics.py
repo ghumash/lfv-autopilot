@@ -154,8 +154,26 @@ def summary(snap: dict) -> str:
     return "\n".join(lines) + "\n"
 
 
+def accounts() -> dict:
+    """Итоги каналов для ежедневного отчёта: подписчики и просмотры YouTube, подписчики страницы Facebook и её Reels."""
+    creds = Credentials.from_authorized_user_file(str(yt_upload.TOKEN))
+    yt = build("youtube", "v3", credentials=creds, cache_discovery=False)
+    st = yt.channels().list(part="statistics", id=yt_upload.CHANNEL_ID).execute()["items"][0]["statistics"]
+    out = {"youtube": {k: int(st.get(k, 0)) for k in ("subscriberCount", "viewCount", "videoCount")}}
+    try:
+        page = ig_publish.call("GET", ig_publish.PAGE_ID, fields="access_token,fan_count,followers_count")
+        reels = ig_publish.call("GET", f"{ig_publish.PAGE_ID}/video_reels", _token=page["access_token"],
+                                fields="id,created_time,permalink_url,description", limit="100").get("data", [])
+        out["facebook"] = {"followers_count": page.get("followers_count"), "fan_count": page.get("fan_count"),
+                           "reels": [{"url": r.get("permalink_url"), "published": r.get("created_time")} for r in reels]}
+    except SystemExit as e:                            # Facebook не должен ронять сбор
+        out["facebook"] = {"error": str(e)[:200]}
+    return out
+
+
 def main():
     snap = {"date": date.today().isoformat(), "collected": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+    snap["accounts"] = accounts()
     snap["youtube"] = youtube()
     snap["instagram_account"], snap["instagram"] = instagram()
     (OUT / "данные").mkdir(parents=True, exist_ok=True)

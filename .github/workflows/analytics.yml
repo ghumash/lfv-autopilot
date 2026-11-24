@@ -31,8 +31,10 @@ jobs:
           LFV_ANALYTICS_OUT: analytics
         run: |
           mkdir -p ~/.config/lfv && printf '%s' "$LFV_YT_TOKEN" > ~/.config/lfv/yt_token.json
-          [ "$(date -u +%H)" -lt 8 ] && exit 0        # лимиты YouTube обновляются в 00:00 по Калифорнии = 08:00 UTC
-          [ -f "analytics/данные/$(date -u +%F).json" ] || python -X utf8 analytics.py   # снимок - раз в день
+          h=$(date -u +%H)
+          [ "$h" -lt 4 ] && exit 0                    # снимок - раз в день с 04:00 UTC (08:00 Ереван), к утреннему отчёту
+          [ -f "analytics/данные/$(date -u +%F).json" ] || python -X utf8 analytics.py
+          [ "$h" -lt 8 ] && exit 0                    # обложки - после 08:00 UTC: лимиты YouTube обновляются в 00:00 по Калифорнии
           mkdir -p videos && LFV_VIDEOS=videos LFV_RELEASE=clips LFV_HEALTH_DIR=health/open GH_TOKEN=${{ github.token }} python -X utf8 yt_upload.py thumbs || true   # обложки YouTube, лимит ~10 в сутки - добивает по дням
       - name: save
         run: |
