@@ -40,7 +40,7 @@
   "url": "https://www.instagram.com/reel/DgCF7SXBDMm/"
  },
  "ig_DgEH_TaP38Q": {
-  "status": "new",
+  "status": "skip: akaformula fake tunnel - уже пропущен 11-23, чужая надпись поверх игры, в конце героиня в красном платье (сомнение)",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://www.instagram.com/reel/DgEH_TaP38Q/",
   "again": true
@@ -96,7 +96,7 @@
   "url": "https://www.twitch.tv/videos/2936518555"
  },
  "ig_DgEggT7tsVg": {
-  "status": "new",
+  "status": "skip: Saw Trap - сюжетная сцена с акцентом на героине, чужая надпись (как 11-23)",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://www.instagram.com/reel/DgEggT7tsVg/",
   "again": true
@@ -132,7 +132,7 @@
   "url": "https://www.instagram.com/reel/DgEjpJ4uK4Q/"
  },
  "ig_DgEZ7rOoiot": {
-  "status": "error",
+  "status": "skip: ошибка обработки, 69 с, нет данных",
   "found": "2026-11-24T04:03:41+00:00",
   "url": "https://www.instagram.com/reel/DgEZ7rOoiot/"
  },
@@ -182,7 +182,7 @@
   "url": "https://www.instagram.com/reel/DgCSQ13qofX/"
  },
  "ig_DgG9ktDN4D4": {
-  "status": "new",
+  "status": "skip: дубль темы поезда (gta6_43_derail)",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://www.instagram.com/reel/DgG9ktDN4D4/",
   "again": true
@@ -193,47 +193,47 @@
   "url": "https://www.instagram.com/reel/DgCSqhUiQwJ/"
  },
  "ig_DgImcJko0h8": {
-  "status": "new",
+  "status": "skip: ohnepixel QR/seized - крупные чужие субтитры поверх игры, тёмный кадр",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://www.instagram.com/reel/DgImcJko0h8/"
  },
  "ig_DgI-4gBPds0": {
-  "status": "new",
+  "status": "skip: Breaking Bad - 6.7 с, героиня в центре кадра, vs_usual 0.31",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://www.instagram.com/reel/DgI-4gBPds0/"
  },
  "ig_DgILjegIMF4": {
-  "status": "new",
+  "status": "skip: зеркало/спортзал, дубль gym, vs_usual 0.76",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://www.instagram.com/reel/DgILjegIMF4/"
  },
  "kc_JBKYJYZG88C3": {
-  "status": "new",
+  "status": "skip: не GTA, драма",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://kick.com/asmongold/clips/clip_01M85DCD0FCM1EJBKYJYZG88C3"
  },
  "kc_CJDZ41HETV4J": {
-  "status": "new",
+  "status": "skip: не GTA, реакция на новости",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://kick.com/asmongold/clips/clip_01M85EVPK3ACDWCJDZ41HETV4J"
  },
  "tc_1603004476": {
-  "status": "new",
+  "status": "skip: нет находки",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://www.twitch.tv/jynxzi/clip/SparklingDeliciousElephantDuDudu-7ZtEIG3eWcRoA8BV"
  },
  "kc_N2WXXMAZ7WRY": {
-  "status": "new",
+  "status": "skip: не англ., нет находки",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://kick.com/freak_22/clips/clip_01M83D53PTPPM8N2WXXMAZ7WRY"
  },
  "kc_YMNHFP91WYGY": {
-  "status": "new",
+  "status": "skip: нет находки, сомнительный контент",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://kick.com/kaneljoseph/clips/clip_01M8321P5N9BFXYMNHFP91WYGY"
  },
  "tw_2939504732_0m": {
-  "status": "new",
+  "status": "skip: Kai vs IShowSpeed - запрещённый стример",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://www.twitch.tv/videos/2939504732"
  }
