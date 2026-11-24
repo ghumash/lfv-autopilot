@@ -1,8 +1,34 @@
 {
- "_": "Источники автопоиска (scout.py). instagram - ники авторов Reels (Business Discovery, только бизнес/автор-аккаунты); kick, twitch - каналы стримеров (берём записи эфиров с GTA). Не добавлять: IShowSpeed, Adin Ross, xQc (страйки, Документы/Источники.md).",
- "instagram": ["akaformula", "nixstahh", "ohnepixel", "leopardstealth", "eyszo", "thefwosty", "nicoinfinite", "itshipe_",
-               "siidv2", "luckychamuu", "naymapr", "tyrone1mc", "its_egg24", "1chr1zz", "stractgaming", "kaicenat",
-               "jasontheween"],
- "kick": ["n3on"],
- "twitch": ["kaicenat", "lacy", "jasontheween", "jynxzi"]
+ "_": "Источники автопоиска (scout.py). Порядок (Тигран 2026-11-25): сначала Reels priority (akaformula - лучшие ролики), потом остальные instagram (на кого подписан @livefromvice), потом стримы (клипы зрителей kick/twitch, эфиры). instagram - только бизнес/автор-аккаунты (Business Discovery). Не добавлять: IShowSpeed, Adin Ross, xQc (страйки, Документы/Источники.md).",
+ "priority": [
+  "akaformula"
+ ],
+ "instagram": [
+  "akaformula",
+  "nixstahh",
+  "ohnepixel",
+  "leopardstealth",
+  "eyszo",
+  "thefwosty",
+  "nicoinfinite",
+  "itshipe_",
+  "siidv2",
+  "luckychamuu",
+  "naymapr",
+  "tyrone1mc",
+  "its_egg24",
+  "1chr1zz",
+  "stractgaming",
+  "kaicenat",
+  "jasontheween"
+ ],
+ "kick": [
+  "n3on"
+ ],
+ "twitch": [
+  "kaicenat",
+  "lacy",
+  "jasontheween",
+  "jynxzi"
+ ]
 }

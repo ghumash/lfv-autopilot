@@ -147,7 +147,7 @@ def upload_asset(path: Path):
 
 
 # ---------- Instagram ----------
-def ig_candidates(handles: list[str], seen: dict, known: set[str]) -> list[dict]:
+def ig_candidates(handles: list[str], seen: dict, known: set[str], priority: list[str] | None = None) -> list[dict]:
     now = datetime.now(timezone.utc)
     out = []
     for h in handles:
@@ -173,7 +173,8 @@ def ig_candidates(handles: list[str], seen: dict, known: set[str]) -> list[dict]
                         "comments": m.get("comments_count") or 0, "posted": m["timestamp"],
                         "vs_usual": round((m.get("like_count") or 0) / med, 2),
                         "followers": r["business_discovery"].get("followers_count")})
-    return sorted(out, key=lambda c: c["vs_usual"], reverse=True)
+    first = set(priority or [])                     # akaformula и др. из priority - всегда первыми (Тигран 2026-11-25)
+    return sorted(out, key=lambda c: (c["handle"] not in first, -c["vs_usual"]))
 
 
 # ---------- клипы зрителей (Kick, Twitch) ----------
@@ -334,17 +335,19 @@ def prep_vod(c: dict) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--ig", type=int, default=4, help="сколько новых Reels подготовить за запуск")
+    ap.add_argument("--ig", type=int, default=6, help="сколько новых Reels подготовить за запуск")
     ap.add_argument("--vod", type=int, default=1, help="сколько эфиров (новых кусков) разобрать за запуск")
-    ap.add_argument("--clips", type=int, default=8, help="сколько клипов зрителей подготовить за запуск")
+    ap.add_argument("--clips", type=int, default=5, help="сколько клипов зрителей подготовить за запуск")
     a = ap.parse_args()
     src = load(SCOUT / "sources.json", {})
     seen = load(SCOUT / "seen.json", {})
     index = load(SCOUT / "index.json", {})
     known = known_sources()
     now = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    todo = (clip_candidates(src, seen, known)[:a.clips] + vod_candidates(src, seen, known)[:a.vod]
-            + ig_candidates(src.get("instagram", []), seen, known)[:a.ig])
+    # порядок (Тигран 2026-11-25): Reels - priority (akaformula) первыми, потом остальные авторы, потом стримы
+    handles = src.get("priority", []) + [h for h in src.get("instagram", []) if h not in src.get("priority", [])]
+    todo = (ig_candidates(handles, seen, known, src.get("priority"))[:a.ig]
+            + clip_candidates(src, seen, known)[:a.clips] + vod_candidates(src, seen, known)[:a.vod])
     print(f"новых кандидатов: {len(todo)}")
     for c in todo:
         print(f"- {c['id']} {c.get('handle') or c.get('streamer')} {c['url']}")
