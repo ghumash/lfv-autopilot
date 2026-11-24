@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_DgEbqJeOTza.mp4",
+ "prep": {"game": "0,530,720,690", "clean": [], "cam": "0,0,720,420"},
+ "out": "clip.mp4",
+ "start": 0.0,
+ "end": 26.4,
+ "streamer": "LuckyChamu",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgEbqJeOTza/",
+ "clip_no": 41,
+ "hook": "*Jimmy* from GTA 5 is back in GTA 6",
+ "punches": [12.3, 20.0],
+ "title": "Jimmy From GTA 5 Is BACK in GTA 6 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "*JIMMY* IS BACK", "t": 13.0},
+ "src": "src.mp4"
+}
