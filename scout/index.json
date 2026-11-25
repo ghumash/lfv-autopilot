@@ -138,9 +138,10 @@
   "url": "https://www.instagram.com/reel/DgEZ7rOoiot/"
  },
  "ig_DgGjbzAPajc": {
-  "status": "skip: гайд-список 63 с, не находка",
-  "found": "2026-11-24T04:03:41+00:00",
-  "url": "https://www.instagram.com/reel/DgGjbzAPajc/"
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://www.instagram.com/reel/DgGjbzAPajc/",
+  "again": true
  },
  "tw_2938664561_0m": {
   "status": "skip: jynxzi - эфир про шахматы, GTA нет в окнах, находок нет",
@@ -153,9 +154,10 @@
   "url": "https://www.instagram.com/reel/DgG5DaJuBRL/"
  },
  "ig_DgEqg3IClNu": {
-  "status": "skip: наушники - механика норм, но сцена ограбления с акцентом на фигуре героини (сомнение), лимит 1 Reels",
-  "found": "2026-11-24T10:03:33+00:00",
-  "url": "https://www.instagram.com/reel/DgEqg3IClNu/"
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://www.instagram.com/reel/DgEqg3IClNu/",
+  "again": true
  },
  "ig_DgBlF9COb4L": {
   "status": "skip: ЛГБТ-контекст в репликах (gay cop), мат",
@@ -357,5 +359,50 @@
   "status": "taken: gta6_55_backrooms",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgJTFKJtfKR/"
+ },
+ "ig_DgJECt3vgdn": {
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://www.instagram.com/reel/DgJECt3vgdn/"
+ },
+ "ig_DgD3GuXPvtk": {
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://www.instagram.com/reel/DgD3GuXPvtk/"
+ },
+ "ig_DgHIi77RJkL": {
+  "status": "error",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://www.instagram.com/reel/DgHIi77RJkL/"
+ },
+ "ig_DgLT4aouFkq": {
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://www.instagram.com/reel/DgLT4aouFkq/"
+ },
+ "kc_2CPYR97TD3R9": {
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://kick.com/xmerghani/clips/clip_01M87ERQG3YW852CPYR97TD3R9"
+ },
+ "kc_CN9XWGXAP920": {
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://kick.com/robertovstheworld/clips/clip_01M88NCD91TN0YCN9XWGXAP920"
+ },
+ "kc_5VZVMHDQQAB8": {
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://kick.com/hearteyes7/clips/clip_01M87K9G4PXZZT5VZVMHDQQAB8"
+ },
+ "kc_MGAH8G4JYX8K": {
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://kick.com/eray/clips/clip_01M85ENFXTB8K2MGAH8G4JYX8K"
+ },
+ "kc_0QW9BPY5S2T2": {
+  "status": "new",
+  "found": "2026-11-25T22:03:52+00:00",
+  "url": "https://kick.com/erlizzy/clips/clip_01M85H3ESDB5RG0QW9BPY5S2T2"
  }
 }
