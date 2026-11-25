@@ -1,0 +1,7 @@
+[0.0] Wait, is he blind?
+[0.8] I think he's actually blind.
+[2.1] I think I found a blind cop.
+[3.8] This guy actually can't detect me.
+[5.5] Does this guy actually not even see me here?
+[7.9] I have three star wanted.
+[9.0] He's not doing anything.

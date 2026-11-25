@@ -1,0 +1,13 @@
+[0.0] Wait, why are there balloons in this elevator?
+[1.5] Hold up.
+[1.9] Yo, the balloons.
+[3.2] They're moving around.
+[4.3] Why am I hearing creepy clown music?
+[7.6] Um, why are the lights flickering?
+[10.4] Yo, I don't like this.
+[12.7] The lights just- OH MY GOD!
+[13.8] There's a killer clown!
+[16.4] Yo!
+[18.1] Was that Pennywise?
+[19.1] Dude, that was so creepy!
+[21.9] Oh my god, the balloons just popped.
