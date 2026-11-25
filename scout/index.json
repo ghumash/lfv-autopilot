@@ -127,9 +127,10 @@
   "url": "https://www.instagram.com/reel/DgEbqJeOTza/"
  },
  "ig_DgEjpJ4uK4Q": {
-  "status": "skip: слабая находка (аварии на дороге), лимит 1 Reels",
-  "found": "2026-11-24T04:03:41+00:00",
-  "url": "https://www.instagram.com/reel/DgEjpJ4uK4Q/"
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://www.instagram.com/reel/DgEjpJ4uK4Q/",
+  "again": true
  },
  "ig_DgEZ7rOoiot": {
   "status": "skip: ошибка обработки, 69 с, нет данных",
@@ -193,9 +194,10 @@
   "url": "https://www.instagram.com/reel/DgCSqhUiQwJ/"
  },
  "ig_DgImcJko0h8": {
-  "status": "skip: ohnepixel QR/seized - крупные чужие субтитры поверх игры, тёмный кадр",
-  "found": "2026-11-24T22:32:16+00:00",
-  "url": "https://www.instagram.com/reel/DgImcJko0h8/"
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://www.instagram.com/reel/DgImcJko0h8/",
+  "again": true
  },
  "ig_DgI-4gBPds0": {
   "status": "skip: Breaking Bad - 6.7 с, героиня в центре кадра, vs_usual 0.31",
@@ -203,9 +205,10 @@
   "url": "https://www.instagram.com/reel/DgI-4gBPds0/"
  },
  "ig_DgILjegIMF4": {
-  "status": "skip: зеркало/спортзал, дубль gym, vs_usual 0.76",
-  "found": "2026-11-24T22:32:16+00:00",
-  "url": "https://www.instagram.com/reel/DgILjegIMF4/"
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://www.instagram.com/reel/DgILjegIMF4/",
+  "again": true
  },
  "kc_JBKYJYZG88C3": {
   "status": "skip: не GTA, драма",
@@ -236,5 +239,50 @@
   "status": "skip: Kai vs IShowSpeed - запрещённый стример",
   "found": "2026-11-24T22:32:16+00:00",
   "url": "https://www.twitch.tv/videos/2939504732"
+ },
+ "ig_DgI7NDYPgzY": {
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://www.instagram.com/reel/DgI7NDYPgzY/"
+ },
+ "ig_DgIjlxkx8R-": {
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://www.instagram.com/reel/DgIjlxkx8R-/"
+ },
+ "ig_DgGb--NPuXI": {
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://www.instagram.com/reel/DgGb--NPuXI/"
+ },
+ "tc_395630095": {
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://www.twitch.tv/kaicenat/clip/MistyFastChickpeaBatChest-1l50Cnz_nbghKxmh"
+ },
+ "tc_3744947398": {
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://www.twitch.tv/kaicenat/clip/BitterStylishLemurSSSsss-bthG6IGi-VdPRf1u"
+ },
+ "kc_3G2P2ETBY19Q": {
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://kick.com/paymoneywubby/clips/clip_01M85Z3CAACFS13G2P2ETBY19Q"
+ },
+ "kc_6G3WP1RHHZFM": {
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://kick.com/asmongold/clips/clip_01M87YQQT7TY5D6G3WP1RHHZFM"
+ },
+ "kc_0A1AD6ZAF1CD": {
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://kick.com/affiwillcarry/clips/clip_01M861X8E772XP0A1AD6ZAF1CD"
+ },
+ "tw_2939550825_0m": {
+  "status": "new",
+  "found": "2026-11-25T04:03:41+00:00",
+  "url": "https://www.twitch.tv/videos/2939550825"
  }
 }
