@@ -1,0 +1,29 @@
+{
+ "src_asset": "ig_DgEjpJ4uK4Q.mp4",
+ "prep": {
+  "game": "0,545,720,735",
+  "cam": "60,0,600,400",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 6.0,
+ "end": 19.0,
+ "streamer": "LuckyChamu",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgEjpJ4uK4Q/",
+ "clip_no": 51,
+ "hook": "*Never* hit civilians in GTA 6",
+ "punches": [
+  10.0
+ ],
+ "title": "Never Hit Civilians in GTA 6... They Fight Back 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "DON'T HIT *CIVILIANS*",
+  "t": 5.0
+ }
+}

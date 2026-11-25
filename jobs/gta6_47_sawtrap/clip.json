@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DgEggT7tsVg.mp4",
+ "prep": {
+  "game": "0,520,720,760",
+  "cam": "0,0,720,420",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0,
+ "end": 18.4,
+ "streamer": "Formula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgEggT7tsVg/",
+ "clip_no": 47,
+ "hook": "GTA 6 has a *Saw trap* in the woods",
+ "punches": [
+  8.2,
+  13.0
+ ],
+ "title": "Formula Got Caught in a SAW Trap in GTA 6 💀",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*SAW* TRAP",
+  "t": 12.0
+ }
+}

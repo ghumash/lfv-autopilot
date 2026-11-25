@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DgEH_TaP38Q.mp4",
+ "prep": {
+  "game": "0,545,720,735",
+  "cam": "0,0,720,420",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0,
+ "end": 12.8,
+ "streamer": "Formula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgEH_TaP38Q/",
+ "clip_no": 46,
+ "hook": "Formula found a *fake tunnel* in GTA 6",
+ "punches": [
+  4.0,
+  8.7
+ ],
+ "title": "Formula Found a FAKE Tunnel in GTA 6 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "FAKE *TUNNEL*",
+  "t": 6.0
+ }
+}

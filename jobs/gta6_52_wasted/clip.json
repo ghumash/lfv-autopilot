@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DgHQ0IeuDz4.mp4",
+ "prep": {
+  "game": "0,430,720,850",
+  "cam": "60,0,600,420",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0,
+ "end": 22.3,
+ "streamer": "LuckyChamu",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgHQ0IeuDz4/",
+ "clip_no": 52,
+ "hook": "GTA 6 *wasted* him before he could shoot",
+ "punches": [
+  5.0,
+  12.5,
+  20.0
+ ],
+ "title": "GTA 6 Killed Him Before He Could Even Shoot 💀",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*WASTED* IN SECONDS",
+  "t": 12.5
+ }
+}

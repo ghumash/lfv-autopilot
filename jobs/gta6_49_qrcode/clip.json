@@ -1,0 +1,32 @@
+{
+ "src_asset": "ig_DgImcJko0h8.mp4",
+ "prep": {
+  "game": "0,430,720,850",
+  "cam": "0,0,720,400",
+  "clean": [],
+  "hide": [
+   "60,640,600,90@0-19"
+  ]
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 3.0,
+ "end": 18.8,
+ "streamer": "ohnepixel",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgImcJko0h8/",
+ "clip_no": 49,
+ "hook": "He scanned a *QR code* in GTA 6",
+ "punches": [
+  9.0
+ ],
+ "title": "He Scanned a QR Code in GTA 6 and It Opened This 😳",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "SCAN THE *QR*",
+  "t": 6.0
+ }
+}
