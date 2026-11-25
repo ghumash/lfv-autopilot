@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgGjbzAPajc.mp4",
+ "prep": {"game": "0,430,720,800", "cam": "100,0,520,330", "clean": [], "hide": ["40,950,640,80"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 7.0, "end": 31.0,
+ "streamer": "eyszo", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgGjbzAPajc/", "clip_no": 59,
+ "hook": "Do this in GTA 6 *before* chapter 2 ends", "punches": [10.8, 18.0, 27.0],
+ "title": "Do This BEFORE Finishing Chapter 2 in GTA 6 ‼️", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "SECRET *RIFLE*", "t": 17.0}
+}

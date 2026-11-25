@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgEqg3IClNu.mp4",
+ "prep": {"game": "0,570,720,710", "cam": "0,0,720,465", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 32.0,
+ "streamer": "Nixstah", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgEqg3IClNu/", "clip_no": 60,
+ "hook": "Headphones in GTA 6 *actually work*", "punches": [10.3, 29.5],
+ "title": "Headphones in GTA 6 Actually WORK 🎧", "mute_music": "mute", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "GTA 6 *HEADPHONES*", "t": 13.0}
+}
