@@ -4,7 +4,9 @@
 угол шириной 480. Надписи и водяные знаки чужого монтажа в кадр игры не попадают, если game - только игра.
 Запуск: python -X utf8 vertical_to_wide.py raw.mp4 src.mp4 --game x,y,w,h --cam x,y,w,h [--clean x,y,w,h[@t0-t1] ...]
 --clean - чужая надпись или значок внутри игры: ffmpeg delogo замазывает прямоугольник (координаты исходника),
-@t0-t1 - только в эти секунды. Большие надписи лучше не замазывать, а не брать в --game или вырезать кусок (cuts).
+@t0-t1 - только в эти секунды. Большие надписи - сначала не брать в --game или вырезать кусок (cuts); если надпись
+посреди игры - --hide x,y,w,h[@t0-t1]: прямоугольник сильно размывается, текст не читается (Тигран 2026-11-25:
+ролик с чужой надписью не пропускать, а прятать надпись).
 Печатает "cam": [...] для clip.json.
 """
 import argparse
@@ -20,17 +22,28 @@ def main():
     ap.add_argument("--game", required=True, help="x,y,w,h игры в исходнике")
     ap.add_argument("--cam", required=True, help="x,y,w,h вебки в исходнике")
     ap.add_argument("--clean", action="append", default=[], help="x,y,w,h[@t0-t1] - замазать чужую надпись/значок")
+    ap.add_argument("--hide", action="append", default=[], help="x,y,w,h[@t0-t1] - размыть крупную чужую надпись")
     a = ap.parse_args()
     gx, gy, gw, gh = map(int, a.game.split(","))
     cx, cy, cw, ch = map(int, a.cam.split(","))
     cam_h = round(CAM_W * ch / cw) // 2 * 2
+
+    def box_span(c):
+        box, _, span = c.partition("@")
+        return [int(v) // 2 * 2 for v in box.split(",")], (f":enable='between(t,{span.replace('-', ',')})'" if span else "")
+
     clean = ""
     for c in a.clean:
-        box, _, span = c.partition("@")
-        x, y, w, h = map(int, box.split(","))
-        en = f":enable='between(t,{span.replace('-', ',')})'" if span else ""
+        (x, y, w, h), en = box_span(c)
         clean += f"delogo=x={x}:y={y}:w={w}:h={h}{en},"
-    vf = (f"[0:v]{clean}split[g][c];"
+    hide, src = "", "[0:v]"
+    for i, c in enumerate(a.hide):                  # кусок кадра -> сильное размытие -> обратно на место
+        (x, y, w, h), en = box_span(c)
+        r = max(2, min(20, min(w, h) // 5))         # радиус размытия ограничен размером прямоугольника
+        hide += (f"{src}split[h{i}a][h{i}b];[h{i}b]crop={w}:{h}:{x}:{y},boxblur={r}:4:{max(1, r // 2)}:4[h{i}c];"
+                 f"[h{i}a][h{i}c]overlay={x}:{y}{en}[h{i}];")
+        src = f"[h{i}]"
+    vf = (f"{hide}{src}{clean}split[g][c];"
           f"[g]crop={gw}:{gh}:{gx}:{gy},scale=-2:1080:flags=lanczos[game];"
           f"[c]crop={cw}:{ch}:{cx}:{cy},scale={CAM_W}:{cam_h}:flags=lanczos[cam];"
           f"color=black:s=1920x1080[bg];[bg][game]overlay=(W-w)/2:0:shortest=1[b];[b][cam]overlay=0:0,setsar=1[v]")

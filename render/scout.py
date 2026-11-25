@@ -370,8 +370,9 @@ def main():
         except Exception as e:  # noqa: BLE001
             print(f"{fn.__name__}: {e}")
             return []
-    todo = (safe(ig_candidates, handles, seen, known, pri, index)[:a.ig]
-            + safe(clip_candidates, src, seen, known)[:a.clips] + safe(vod_candidates, src, seen, known)[:a.vod])
+    todo = (safe(ig_candidates, handles, seen, known, pri, index)[:a.ig]   # --clips 0 --vod 0 - быстрый запуск только Reels
+            + (safe(clip_candidates, src, seen, known)[:a.clips] if a.clips else [])
+            + (safe(vod_candidates, src, seen, known)[:a.vod] if a.vod else []))
     print(f"новых кандидатов: {len(todo)}")
     started = datetime.now(timezone.utc)
     for c in todo:

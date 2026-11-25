@@ -1,6 +1,7 @@
 # Автопоиск находок (исходник - pipeline/cloud/scout.yml в репозитории Claude). Скрипт - render/scout.py.
-# 4 раза в день (будильник tick.txt в 04:02, 10:02, 16:02, 22:02 UTC): новые Reels авторов и эфиры стримеров из scout/sources.json
-# -> scout/<id>/ (кадры, расшифровка, сетка координат). Отбирает и монтирует облачный Claude (LFV scout, через час).
+# Каждые 2 часа (будильник tick.txt, чётные часы UTC): Reels авторов из scout/sources.json; в 04/10/16/22 UTC ещё клипы зрителей
+# и эфиры (полный запуск). -> scout/<id>/ (кадры, расшифровка, сетка координат). Отбирает и монтирует облачный Claude
+# (LFV scout, в :35 нечётных часов). Тигран 2026-11-25: находки - в тот же вечер, раньше других каналов.
 name: scout
 on:
   workflow_dispatch:
@@ -22,11 +23,13 @@ jobs:
         env:
           COMMITS: ${{ toJson(github.event.commits) }}
         run: |
-          # ручной запуск, 04/10/16/22 UTC или правка списка источников - работаем; остальные часы будильника - нет
-          h=$(date -u +%H); go=0
-          case "$h" in 04|10|16|22) go=1;; esac; [ "${{ github.event_name }}" != "push" ] && go=1
-          echo "$COMMITS" | grep -q 'scout/sources.json' && go=1
-          echo "go=$go" >> $GITHUB_OUTPUT
+          # чётный час UTC - Reels (быстро); 04/10/16/22, ручной запуск или правка источников - полный запуск
+          h=$(date -u +%H); go=0; full=0
+          [ $((10#$h % 2)) -eq 0 ] && go=1
+          case "$h" in 04|10|16|22) full=1;; esac
+          [ "${{ github.event_name }}" != "push" ] && go=1 && full=1
+          echo "$COMMITS" | grep -q 'scout/sources.json' && go=1 && full=1
+          echo "go=$go" >> $GITHUB_OUTPUT; echo "full=$full" >> $GITHUB_OUTPUT
       - uses: actions/checkout@v5
         if: steps.gate.outputs.go != '0'
       - uses: actions/setup-python@v6
@@ -40,9 +43,9 @@ jobs:
           GROQ_API_KEY: ${{ secrets.LFV_GROQ_KEY }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          sudo apt-get install -y -qq ffmpeg > /dev/null
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           pip install -q numpy pillow yt-dlp
-          python -X utf8 render/scout.py
+          if [ "${{ steps.gate.outputs.full }}" = "1" ]; then python -X utf8 render/scout.py; else python -X utf8 render/scout.py --clips 0 --vod 0; fi
       - name: save
         if: steps.gate.outputs.go != '0'
         run: |

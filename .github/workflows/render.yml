@@ -73,6 +73,8 @@ jobs:
                      "--game", p["game"], "--cam", p["cam"]]
               for x in p.get("clean", []):
                   cmd += ["--clean", x]
+              for x in p.get("hide", []):          # крупная чужая надпись поверх игры - сильное размытие
+                  cmd += ["--hide", x]
               subprocess.run(cmd, check=True)
               cx, cy, cw, ch = map(int, p["cam"].split(","))          # вебка в новом кадре - левый верхний угол
               c["cam"] = [0, 0, 480, round(480 * ch / cw) // 2 * 2]

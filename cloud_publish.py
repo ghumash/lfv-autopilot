@@ -3,7 +3,8 @@
 Клип готов к выходу, когда в jobs/<папка>/ есть approved.txt (его ставит Claude после проверки кадров) и
 caption.txt (подпись для Instagram/Facebook/TikTok), а в релизе «clips» - <папка>_full.mp4, <папка>.mp4 и обложки.
 Скрипт для каждого такого клипа без published.json:
-  1) грузит <папка>_full.mp4 на YouTube в ближайший свободный слот (обложка - <папка>_yt.jpg);
+  1) грузит <папка>_full.mp4 на YouTube на ближайший свободный час 9-23 ET (fast_slot, не ждёт сетку 5 слотов;
+     обложка - <папка>_yt.jpg);
   2) ставит тот же клип в очередь Instagram/Facebook (queue.json) на то же время, подпись -> captions/;
   3) дописывает videos.json (для аналитики) и jobs/<папка>/published.json.
 На суточном лимите загрузок YouTube тихо останавливается - следующий час будильник запустит снова.
@@ -34,11 +35,27 @@ def download(folder: str) -> Path:
     return d
 
 
+FAST_HOURS_ET = range(9, 24)          # свежая находка выходит в ближайший час с 9:00 до 23:00 по Нью-Йорку
+
+
+def fast_slot(taken: dict) -> datetime:
+    """Тигран 2026-11-25: актуальное - в тот же вечер, а не через 2 дня после очереди старых клипов.
+    Ближайший целый час (не раньше чем через 50 мин), в который не выходит другой ролик (±25 мин); ночью - с 9:00 ET.
+    Сетка 5 слотов в день (yt_upload.SLOTS_ET) - только для клипов, сделанных на компьютере."""
+    t = (datetime.now(timezone.utc) + timedelta(minutes=50)).astimezone(yt_upload.ET)
+    t = t.replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)
+    for _ in range(72):
+        if t.hour in FAST_HOURS_ET and not any(abs((t - x).total_seconds()) < 1500 for x in taken):
+            return t
+        t += timedelta(hours=1)
+    return yt_upload.free_slot(taken, datetime.now(timezone.utc) + timedelta(hours=1))
+
+
 def publish(yt, folder: str) -> bool:
     job = REPO / "jobs" / folder
     d = download(folder)
     taken = yt_upload.scheduled(yt)
-    at = yt_upload.free_slot(taken, datetime.now(timezone.utc) + timedelta(hours=1))
+    at = fast_slot(taken)
     try:
         vid = yt_upload.upload(yt, d, at, False)
     except Exception as e:  # noqa: BLE001
