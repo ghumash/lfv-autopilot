@@ -1,0 +1,41 @@
+{
+ "start": 6.0,
+ "end": 19.0,
+ "words": [
+  {
+   "word": "Hey,",
+   "start": 2.22,
+   "end": 2.64
+  },
+  {
+   "word": "stop",
+   "start": 2.64,
+   "end": 2.76
+  },
+  {
+   "word": "that",
+   "start": 2.76,
+   "end": 3.06
+  },
+  {
+   "word": "shit!",
+   "start": 3.06,
+   "end": 3.5
+  },
+  {
+   "word": "What",
+   "start": 4.2,
+   "end": 4.46
+  },
+  {
+   "word": "the",
+   "start": 4.46,
+   "end": 4.84
+  },
+  {
+   "word": "fuck?!",
+   "start": 4.84,
+   "end": 5.72
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "start": 3.0,
+ "end": 18.8,
+ "words": [
+  {
+   "word": "Oh",
+   "start": 2.5,
+   "end": 2.56
+  },
+  {
+   "word": "my",
+   "start": 2.56,
+   "end": 2.66
+  },
+  {
+   "word": "god.",
+   "start": 2.66,
+   "end": 3
+  },
+  {
+   "word": "RSG.MS.",
+   "start": 3.38,
+   "end": 5.04
+  },
+  {
+   "word": "It",
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "word": "goes",
+   "start": 4.8,
+   "end": 4.96
+  },
+  {
+   "word": "to",
+   "start": 4.96,
+   "end": 5.12
+  },
+  {
+   "word": "Rockstar",
+   "start": 5.12,
+   "end": 5.52
+  },
+  {
+   "word": "Games.",
+   "start": 5.52,
+   "end": 6.02
+  },
+  {
+   "word": "This",
+   "start": 6.26,
+   "end": 9.18
+  },
+  {
+   "word": "website",
+   "start": 9.18,
+   "end": 9.58
+  },
+  {
+   "word": "has",
+   "start": 9.58,
+   "end": 9.94
+  },
+  {
+   "word": "been",
+   "start": 9.94,
+   "end": 10.16
+  },
+  {
+   "word": "seized",
+   "start": 10.16,
+   "end": 10.6
+  },
+  {
+   "word": "by",
+   "start": 10.6,
+   "end": 10.86
+  },
+  {
+   "word": "the",
+   "start": 10.86,
+   "end": 11.02
+  },
+  {
+   "word": "Federal",
+   "start": 11.02,
+   "end": 11.32
+  },
+  {
+   "word": "Investigation",
+   "start": 11.32,
+   "end": 11.98
+  },
+  {
+   "word": "Bureau.",
+   "start": 11.98,
+   "end": 12.84
+  },
+  {
+   "word": "Vice",
+   "start": 12.46,
+   "end": 12.76
+  },
+  {
+   "word": "City",
+   "start": 12.76,
+   "end": 13
+  },
+  {
+   "word": "Department",
+   "start": 13,
+   "end": 13.5
+  },
+  {
+   "word": "seized",
+   "start": 13.5,
+   "end": 14
+  },
+  {
+   "word": "the",
+   "start": 14,
+   "end": 14.18
+  },
+  {
+   "word": "website.",
+   "start": 14.18,
+   "end": 14.5
+  }
+ ]
+}
