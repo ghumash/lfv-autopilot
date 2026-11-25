@@ -1,0 +1,32 @@
+{
+ "src_asset": "ig_DgKJRAPo9Wf.mp4",
+ "prep": {
+  "game": "330,0,390,720",
+  "cam": "0,0,300,250",
+  "clean": [],
+  "hide": [
+   "330,440,290,55"
+  ]
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 6.2,
+ "end": 16.9,
+ "streamer": "ohnepixel",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgKJRAPo9Wf/",
+ "clip_no": 57,
+ "hook": "GTA 6 lets you *doomscroll* while driving",
+ "punches": [
+  10.5
+ ],
+ "title": "GTA 6 Lets You DOOMSCROLL Behind the Wheel 💀",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*DOOMSCROLL* IN GTA",
+  "t": 4.0
+ }
+}

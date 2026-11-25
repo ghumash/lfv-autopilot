@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DgJTFKJtfKR.mp4",
+ "prep": {
+  "game": "0,520,720,760",
+  "cam": "100,0,560,440",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 6.5,
+ "end": 31.5,
+ "streamer": "Formula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgJTFKJtfKR/",
+ "clip_no": 55,
+ "hook": "Formula found the *backrooms* in GTA 6",
+ "punches": [
+  10.6,
+  19.3,
+  28.9
+ ],
+ "title": "Formula Found the BACKROOMS in GTA 6 😳",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "GTA 6 *BACKROOMS*",
+  "t": 12.0
+ }
+}

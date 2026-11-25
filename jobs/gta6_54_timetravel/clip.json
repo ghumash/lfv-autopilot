@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DgGTz02PVNZ.mp4",
+ "prep": {
+  "game": "0,520,720,760",
+  "cam": "100,0,560,440",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0,
+ "end": 18.8,
+ "streamer": "Formula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgGTz02PVNZ/",
+ "clip_no": 54,
+ "hook": "Formula *time traveled* to OG Vice City",
+ "punches": [
+  3.5,
+  9.0,
+  13.4
+ ],
+ "title": "Formula TIME TRAVELED to OG Vice City in GTA 6 😱",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*TIME* TRAVEL",
+  "t": 5.0
+ }
+}

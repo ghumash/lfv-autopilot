@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DgJCoSBio2Z.mp4",
+ "prep": {
+  "game": "0,395,720,885",
+  "cam": "100,0,520,395",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 7.9,
+ "end": 36.0,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgJCoSBio2Z/",
+ "clip_no": 56,
+ "hook": "How to get the *full black tactical* outfit",
+ "punches": [
+  17.4,
+  26.5
+ ],
+ "title": "How to Get the FULL BLACK Tactical Outfit in GTA 6 🔥",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*TACTICAL* OUTFIT",
+  "t": 15.0
+ }
+}

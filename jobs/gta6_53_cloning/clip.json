@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DgJzJoICjHF.mp4",
+ "prep": {
+  "game": "0,545,720,735",
+  "cam": "0,0,720,495",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 12.5,
+ "end": 47.5,
+ "streamer": "Nixstah",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgJzJoICjHF/",
+ "clip_no": 53,
+ "hook": "Nixstah found a *cloning conspiracy* in GTA 6",
+ "punches": [
+  27.3,
+  41.5
+ ],
+ "title": "Nixstah Uncovered a GTA 6 CLONING Conspiracy 😳",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*CLONING* CONSPIRACY",
+  "t": 29.0
+ }
+}
