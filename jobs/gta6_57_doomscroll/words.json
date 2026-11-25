@@ -1,0 +1,26 @@
+{
+ "start": 6.2,
+ "end": 16.9,
+ "words": [
+  {
+   "word": "Hurry,",
+   "start": 9.28,
+   "end": 9.64
+  },
+  {
+   "word": "hurry,",
+   "start": 9.64,
+   "end": 9.88
+  },
+  {
+   "word": "hurry,",
+   "start": 9.88,
+   "end": 10.16
+  },
+  {
+   "word": "hurry!",
+   "start": 10.16,
+   "end": 10.66
+  }
+ ]
+}

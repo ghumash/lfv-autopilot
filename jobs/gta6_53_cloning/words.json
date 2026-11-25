@@ -1,0 +1,336 @@
+{
+ "start": 12.5,
+ "end": 47.5,
+ "words": [
+  {
+   "word": "Merle",
+   "start": 0,
+   "end": 0.38
+  },
+  {
+   "word": "O'Shaughnessy,",
+   "start": 0.38,
+   "end": 1.16
+  },
+  {
+   "word": "research",
+   "start": 1.16,
+   "end": 1.44
+  },
+  {
+   "word": "suggests",
+   "start": 1.44,
+   "end": 2.04
+  },
+  {
+   "word": "that",
+   "start": 2.04,
+   "end": 2.46
+  },
+  {
+   "word": "the",
+   "start": 2.46,
+   "end": 2.6
+  },
+  {
+   "word": "DNA",
+   "start": 2.6,
+   "end": 2.86
+  },
+  {
+   "word": "siphoning",
+   "start": 2.86,
+   "end": 3.32
+  },
+  {
+   "word": "facility",
+   "start": 3.32,
+   "end": 3.72
+  },
+  {
+   "word": "has",
+   "start": 3.72,
+   "end": 4.02
+  },
+  {
+   "word": "to",
+   "start": 4.02,
+   "end": 4.2
+  },
+  {
+   "word": "be",
+   "start": 4.2,
+   "end": 4.34
+  },
+  {
+   "word": "near",
+   "start": 4.34,
+   "end": 4.5
+  },
+  {
+   "word": "this",
+   "start": 4.5,
+   "end": 4.76
+  },
+  {
+   "word": "location.",
+   "start": 4.76,
+   "end": 5.32
+  },
+  {
+   "word": "The",
+   "start": 5.34,
+   "end": 5.58
+  },
+  {
+   "word": "siphoning",
+   "start": 5.58,
+   "end": 6.1
+  },
+  {
+   "word": "of",
+   "start": 6.1,
+   "end": 6.36
+  },
+  {
+   "word": "the",
+   "start": 6.36,
+   "end": 6.5
+  },
+  {
+   "word": "fecal",
+   "start": 6.5,
+   "end": 6.86
+  },
+  {
+   "word": "DNA.",
+   "start": 6.86,
+   "end": 7.54
+  },
+  {
+   "word": "And",
+   "start": 7.46,
+   "end": 7.7
+  },
+  {
+   "word": "I'm",
+   "start": 7.7,
+   "end": 7.92
+  },
+  {
+   "word": "going",
+   "start": 7.92,
+   "end": 8.08
+  },
+  {
+   "word": "to",
+   "start": 8.08,
+   "end": 8.2
+  },
+  {
+   "word": "flush",
+   "start": 8.2,
+   "end": 8.44
+  },
+  {
+   "word": "my",
+   "start": 8.44,
+   "end": 8.72
+  },
+  {
+   "word": "bodily",
+   "start": 8.72,
+   "end": 9.16
+  },
+  {
+   "word": "product",
+   "start": 9.16,
+   "end": 9.58
+  },
+  {
+   "word": "and",
+   "start": 9.58,
+   "end": 9.94
+  },
+  {
+   "word": "the",
+   "start": 9.94,
+   "end": 10.2
+  },
+  {
+   "word": "tracking",
+   "start": 10.2,
+   "end": 10.48
+  },
+  {
+   "word": "device",
+   "start": 10.48,
+   "end": 10.86
+  },
+  {
+   "word": "into",
+   "start": 10.86,
+   "end": 11.42
+  },
+  {
+   "word": "the",
+   "start": 11.42,
+   "end": 11.62
+  },
+  {
+   "word": "federally",
+   "start": 11.62,
+   "end": 12.1
+  },
+  {
+   "word": "controlled",
+   "start": 12.1,
+   "end": 12.62
+  },
+  {
+   "word": "sewers.",
+   "start": 12.62,
+   "end": 13.8
+  },
+  {
+   "word": "Oh",
+   "start": 13.34,
+   "end": 14.26
+  },
+  {
+   "word": "god.",
+   "start": 14.26,
+   "end": 14.72
+  },
+  {
+   "word": "The",
+   "start": 16.18,
+   "end": 16.76
+  },
+  {
+   "word": "tracker",
+   "start": 16.76,
+   "end": 17.14
+  },
+  {
+   "word": "is",
+   "start": 17.14,
+   "end": 17.6
+  },
+  {
+   "word": "moving.",
+   "start": 17.6,
+   "end": 18.38
+  },
+  {
+   "word": "Okay.",
+   "start": 18.32,
+   "end": 18.78
+  },
+  {
+   "word": "Huh?",
+   "start": 19.36,
+   "end": 20.36
+  },
+  {
+   "word": "Huh?",
+   "start": 21.92,
+   "end": 22.54
+  },
+  {
+   "word": "What?",
+   "start": 24.42,
+   "end": 25.1
+  },
+  {
+   "word": "What",
+   "start": 26.74,
+   "end": 26.92
+  },
+  {
+   "word": "was",
+   "start": 26.92,
+   "end": 27.1
+  },
+  {
+   "word": "that?",
+   "start": 27.1,
+   "end": 27.64
+  },
+  {
+   "word": "No,",
+   "start": 27.7,
+   "end": 28.04
+  },
+  {
+   "word": "where",
+   "start": 28.04,
+   "end": 28.2
+  },
+  {
+   "word": "are",
+   "start": 28.2,
+   "end": 28.3
+  },
+  {
+   "word": "you",
+   "start": 28.3,
+   "end": 28.36
+  },
+  {
+   "word": "going?",
+   "start": 28.36,
+   "end": 28.82
+  },
+  {
+   "word": "I",
+   "start": 30,
+   "end": 31.24
+  },
+  {
+   "word": "need",
+   "start": 31.24,
+   "end": 31.68
+  },
+  {
+   "word": "to",
+   "start": 31.68,
+   "end": 31.92
+  },
+  {
+   "word": "take",
+   "start": 31.92,
+   "end": 32.22
+  },
+  {
+   "word": "a",
+   "start": 32.22,
+   "end": 32.58
+  },
+  {
+   "word": "final",
+   "start": 32.58,
+   "end": 33.08
+  },
+  {
+   "word": "step!",
+   "start": 33.08,
+   "end": 33.74
+  },
+  {
+   "word": "I",
+   "start": 33.8,
+   "end": 34.06
+  },
+  {
+   "word": "got",
+   "start": 34.06,
+   "end": 34.26
+  },
+  {
+   "word": "you!",
+   "start": 34.26,
+   "end": 34.64
+  }
+ ]
+}

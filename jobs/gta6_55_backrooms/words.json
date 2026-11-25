@@ -1,0 +1,431 @@
+{
+ "start": 6.5,
+ "end": 31.5,
+ "words": [
+  {
+   "word": "Bro,",
+   "start": 0.48,
+   "end": 0.76
+  },
+  {
+   "word": "what",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "word": "is",
+   "start": 0.88,
+   "end": 1.04
+  },
+  {
+   "word": "this?",
+   "start": 1.04,
+   "end": 1.34
+  },
+  {
+   "word": "I",
+   "start": 1.34,
+   "end": 1.64
+  },
+  {
+   "word": "think",
+   "start": 1.64,
+   "end": 1.8
+  },
+  {
+   "word": "I",
+   "start": 1.8,
+   "end": 1.94
+  },
+  {
+   "word": "just",
+   "start": 1.94,
+   "end": 2.1
+  },
+  {
+   "word": "entered",
+   "start": 2.1,
+   "end": 2.34
+  },
+  {
+   "word": "the",
+   "start": 2.34,
+   "end": 2.5
+  },
+  {
+   "word": "back",
+   "start": 2.5,
+   "end": 2.72
+  },
+  {
+   "word": "rooms.",
+   "start": 2.72,
+   "end": 3.04
+  },
+  {
+   "word": "I'm",
+   "start": 3.04,
+   "end": 3.1
+  },
+  {
+   "word": "not",
+   "start": 3.1,
+   "end": 3.26
+  },
+  {
+   "word": "even",
+   "start": 3.26,
+   "end": 3.38
+  },
+  {
+   "word": "kidding.",
+   "start": 3.38,
+   "end": 3.68
+  },
+  {
+   "word": "Where",
+   "start": 3.68,
+   "end": 4.24
+  },
+  {
+   "word": "am",
+   "start": 4.24,
+   "end": 4.52
+  },
+  {
+   "word": "I",
+   "start": 4.52,
+   "end": 4.66
+  },
+  {
+   "word": "right",
+   "start": 4.66,
+   "end": 4.86
+  },
+  {
+   "word": "now?",
+   "start": 4.86,
+   "end": 5.2
+  },
+  {
+   "word": "Nah,",
+   "start": 5.2,
+   "end": 5.46
+  },
+  {
+   "word": "this",
+   "start": 5.46,
+   "end": 5.62
+  },
+  {
+   "word": "has",
+   "start": 5.62,
+   "end": 5.82
+  },
+  {
+   "word": "to",
+   "start": 5.82,
+   "end": 5.96
+  },
+  {
+   "word": "be",
+   "start": 5.96,
+   "end": 6.08
+  },
+  {
+   "word": "a",
+   "start": 6.08,
+   "end": 6.2
+  },
+  {
+   "word": "fever",
+   "start": 6.2,
+   "end": 6.44
+  },
+  {
+   "word": "dream",
+   "start": 6.44,
+   "end": 6.7
+  },
+  {
+   "word": "or",
+   "start": 6.7,
+   "end": 6.86
+  },
+  {
+   "word": "a",
+   "start": 6.86,
+   "end": 6.98
+  },
+  {
+   "word": "bad",
+   "start": 6.98,
+   "end": 7.2
+  },
+  {
+   "word": "trip.",
+   "start": 7.2,
+   "end": 7.62
+  },
+  {
+   "word": "I",
+   "start": 7.62,
+   "end": 7.72
+  },
+  {
+   "word": "don't",
+   "start": 7.72,
+   "end": 7.84
+  },
+  {
+   "word": "know",
+   "start": 7.84,
+   "end": 7.94
+  },
+  {
+   "word": "what's",
+   "start": 7.94,
+   "end": 8.12
+  },
+  {
+   "word": "going",
+   "start": 8.12,
+   "end": 8.28
+  },
+  {
+   "word": "on.",
+   "start": 8.28,
+   "end": 8.76
+  },
+  {
+   "word": "Oh",
+   "start": 8.76,
+   "end": 9.02
+  },
+  {
+   "word": "my",
+   "start": 9.02,
+   "end": 9.74
+  },
+  {
+   "word": "god,",
+   "start": 9.74,
+   "end": 11
+  },
+  {
+   "word": "bro.",
+   "start": 11,
+   "end": 11.2
+  },
+  {
+   "word": "Yo,",
+   "start": 11.48,
+   "end": 11.64
+  },
+  {
+   "word": "I'm",
+   "start": 11.64,
+   "end": 11.82
+  },
+  {
+   "word": "actually",
+   "start": 11.82,
+   "end": 12.08
+  },
+  {
+   "word": "in",
+   "start": 12.08,
+   "end": 12.28
+  },
+  {
+   "word": "the",
+   "start": 12.28,
+   "end": 12.38
+  },
+  {
+   "word": "back",
+   "start": 12.38,
+   "end": 12.62
+  },
+  {
+   "word": "rooms.",
+   "start": 12.62,
+   "end": 12.86
+  },
+  {
+   "word": "This",
+   "start": 12.86,
+   "end": 13
+  },
+  {
+   "word": "is",
+   "start": 13,
+   "end": 13.12
+  },
+  {
+   "word": "not",
+   "start": 13.12,
+   "end": 13.24
+  },
+  {
+   "word": "a",
+   "start": 13.24,
+   "end": 13.38
+  },
+  {
+   "word": "joke.",
+   "start": 13.38,
+   "end": 13.84
+  },
+  {
+   "word": "Bro,",
+   "start": 13.84,
+   "end": 14.12
+  },
+  {
+   "word": "what?",
+   "start": 14.12,
+   "end": 14.52
+  },
+  {
+   "word": "Oh",
+   "start": 14.52,
+   "end": 14.9
+  },
+  {
+   "word": "my",
+   "start": 14.9,
+   "end": 15.28
+  },
+  {
+   "word": "gosh,",
+   "start": 15.28,
+   "end": 15.78
+  },
+  {
+   "word": "bro.",
+   "start": 15.78,
+   "end": 15.98
+  },
+  {
+   "word": "It",
+   "start": 15.98,
+   "end": 16.46
+  },
+  {
+   "word": "just",
+   "start": 16.46,
+   "end": 16.64
+  },
+  {
+   "word": "doesn't",
+   "start": 16.64,
+   "end": 17.02
+  },
+  {
+   "word": "end.",
+   "start": 17.02,
+   "end": 17.36
+  },
+  {
+   "word": "It",
+   "start": 16.88,
+   "end": 17.56
+  },
+  {
+   "word": "keeps",
+   "start": 17.56,
+   "end": 17.78
+  },
+  {
+   "word": "going.",
+   "start": 17.78,
+   "end": 18.5
+  },
+  {
+   "word": "Wait,",
+   "start": 18.5,
+   "end": 18.82
+  },
+  {
+   "word": "I'm",
+   "start": 18.82,
+   "end": 18.96
+  },
+  {
+   "word": "seeing",
+   "start": 18.96,
+   "end": 19.26
+  },
+  {
+   "word": "myself",
+   "start": 19.26,
+   "end": 19.74
+  },
+  {
+   "word": "again.",
+   "start": 19.74,
+   "end": 20.6
+  },
+  {
+   "word": "She",
+   "start": 20.6,
+   "end": 20.74
+  },
+  {
+   "word": "is",
+   "start": 20.74,
+   "end": 20.94
+  },
+  {
+   "word": "tweaking",
+   "start": 20.94,
+   "end": 21.4
+  },
+  {
+   "word": "down",
+   "start": 21.4,
+   "end": 21.7
+  },
+  {
+   "word": "there.",
+   "start": 21.7,
+   "end": 22.36
+  },
+  {
+   "word": "Making",
+   "start": 22.36,
+   "end": 22.6
+  },
+  {
+   "word": "the",
+   "start": 22.6,
+   "end": 22.82
+  },
+  {
+   "word": "jump.",
+   "start": 22.82,
+   "end": 23.04
+  },
+  {
+   "word": "I",
+   "start": 23.04,
+   "end": 24.64
+  },
+  {
+   "word": "think",
+   "start": 24.64,
+   "end": 24.76
+  },
+  {
+   "word": "I",
+   "start": 24.76,
+   "end": 24.86
+  },
+  {
+   "word": "just",
+   "start": 24.86,
+   "end": 25.02
+  }
+ ]
+}
