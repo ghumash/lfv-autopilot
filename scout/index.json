@@ -288,9 +288,10 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: ohnepixel зал, камера на ягодицах, сексуальный подтекст (сомнение по never-list), дубль gym",
-  "found": "2026-11-25T10:03:35+00:00",
-  "url": "https://www.instagram.com/reel/DgGQ0OnTewf/"
+  "status": "new",
+  "found": "2026-11-25T20:04:12+00:00",
+  "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
+  "again": true
  },
  "ig_DgHQ0IeuDz4": {
   "status": "taken: gta6_52_wasted",
@@ -331,5 +332,30 @@
   "status": "skip: не англ., нет находки",
   "found": "2026-11-25T10:03:35+00:00",
   "url": "https://kick.com/faceless-gg/clips/clip_01M86YHKKG4179FPE95R7AGD9V"
+ },
+ "ig_DgJzJoICjHF": {
+  "status": "new",
+  "found": "2026-11-25T20:04:12+00:00",
+  "url": "https://www.instagram.com/reel/DgJzJoICjHF/"
+ },
+ "ig_DgKJRAPo9Wf": {
+  "status": "new",
+  "found": "2026-11-25T20:04:12+00:00",
+  "url": "https://www.instagram.com/reel/DgKJRAPo9Wf/"
+ },
+ "ig_DgJCoSBio2Z": {
+  "status": "new",
+  "found": "2026-11-25T20:04:12+00:00",
+  "url": "https://www.instagram.com/reel/DgJCoSBio2Z/"
+ },
+ "ig_DgGTz02PVNZ": {
+  "status": "new",
+  "found": "2026-11-25T20:04:12+00:00",
+  "url": "https://www.instagram.com/reel/DgGTz02PVNZ/"
+ },
+ "ig_DgJTFKJtfKR": {
+  "status": "new",
+  "found": "2026-11-25T20:04:12+00:00",
+  "url": "https://www.instagram.com/reel/DgJTFKJtfKR/"
  }
 }
