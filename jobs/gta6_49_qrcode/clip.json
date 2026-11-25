@@ -2,7 +2,7 @@
  "src_asset": "ig_DgImcJko0h8.mp4",
  "prep": {
   "game": "0,430,720,850",
-  "cam": "0,0,720,365",
+  "cam": "0,0,720,330",
   "clean": [],
   "hide": [
    "60,640,600,90@0-19"
@@ -27,6 +27,6 @@
  "word_fixes": {},
  "cover": {
   "text": "SCAN THE *QR*",
-  "t": 6.0
+  "t": 9.0
  }
 }
