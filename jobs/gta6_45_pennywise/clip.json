@@ -2,5 +2,5 @@
  "start": 2.9, "end": 19.6, "streamer": "Formula", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgGlkLyNoMU/", "clip_no": 45,
  "hook": "*Pennywise* is hiding in a GTA 6 elevator", "punches": [13.6, 18.2],
- "title": "PENNYWISE Is Hiding in a GTA 6 Elevator 🤡", "mute_music": "keep_sfx", "tighten": false,
+ "title": "PENNYWISE Is Hiding in a GTA 6 Elevator 🤡", "cuts": [[12.3, 13.0]], "mute_music": "keep_sfx", "tighten": false,
  "game_center_x": 960, "word_fixes": {}, "cover": {"text": "KILLER *CLOWN*", "t": 11.0}}
