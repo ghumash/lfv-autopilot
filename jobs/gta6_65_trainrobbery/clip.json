@@ -1,6 +1,6 @@
 {
  "src_asset": "ig_DgLi4YAtY2i.mp4",
- "prep": {"game": "0,410,720,870", "cam": "0,410,230,290", "clean": [], "hide": ["200,950,320,80@0-28"]},
+ "prep": {"game": "180,430,540,850", "cam": "0,415,230,290", "clean": [], "hide": ["200,950,320,80@0-28"]},
  "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 24.0,
  "streamer": "NickEh30", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgLi4YAtY2i/", "clip_no": 65,
