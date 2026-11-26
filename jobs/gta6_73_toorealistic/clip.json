@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgNXkLsoYvs.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,450", "clean": [], "hide": ["80,630,560,110@13.5-19.9"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 19.6,
+ "streamer": "ohnepixel", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgNXkLsoYvs/", "clip_no": 73,
+ "hook": "GTA 6 is *too* realistic",
+ "punches": [9.5, 14.0],
+ "title": "GTA 6 Is a Little TOO Realistic and Ohnepixel Can't Stop Laughing 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "TOO *REAL*", "t": 14.5}
+}

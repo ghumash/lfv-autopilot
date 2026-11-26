@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_DgNfKqNRbgA.mp4",
+ "prep": {"game": "0,490,720,790", "cam": "0,0,720,370", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 36.0,
+ "cuts": [[5.0, 19.0]],
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgNfKqNRbgA/", "clip_no": 74,
+ "hook": "*John Wick's* car is in GTA 6",
+ "punches": [3.8, 22.0],
+ "title": "John Wick's Car Is HIDDEN in GTA 6 👀", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "JOHN *WICK*?", "t": 3.0}
+}

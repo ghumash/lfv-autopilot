@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgIxUoGvurj.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,440", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 10.0,
+ "streamer": "Formula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgIxUoGvurj/", "clip_no": 72,
+ "hook": "Formula found a *blind cop* in GTA 6",
+ "punches": [3.8, 7.9],
+ "title": "Formula Found a BLIND COP in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BLIND *COP*", "t": 5.5}
+}
