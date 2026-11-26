@@ -1,0 +1,241 @@
+{
+ "start": 3.0,
+ "end": 22.2,
+ "words": [
+  {
+   "word": "You",
+   "start": 0,
+   "end": 0.64
+  },
+  {
+   "word": "will",
+   "start": 0.64,
+   "end": 1.1
+  },
+  {
+   "word": "never",
+   "start": 1.1,
+   "end": 1.42
+  },
+  {
+   "word": "guess",
+   "start": 1.42,
+   "end": 1.82
+  },
+  {
+   "word": "where",
+   "start": 1.82,
+   "end": 2
+  },
+  {
+   "word": "we've",
+   "start": 2,
+   "end": 2.24
+  },
+  {
+   "word": "ended",
+   "start": 2.24,
+   "end": 2.5
+  },
+  {
+   "word": "up.",
+   "start": 2.5,
+   "end": 3.08
+  },
+  {
+   "word": "You",
+   "start": 3.66,
+   "end": 4.14
+  },
+  {
+   "word": "are",
+   "start": 4.14,
+   "end": 5.22
+  },
+  {
+   "word": "very",
+   "start": 5.22,
+   "end": 5.64
+  },
+  {
+   "word": "old,",
+   "start": 5.64,
+   "end": 6.1
+  },
+  {
+   "word": "private",
+   "start": 6.1,
+   "end": 6.3
+  },
+  {
+   "word": "island.",
+   "start": 6.3,
+   "end": 6.56
+  },
+  {
+   "word": "Now",
+   "start": 6.64,
+   "end": 6.8
+  },
+  {
+   "word": "remember",
+   "start": 6.8,
+   "end": 7.08
+  },
+  {
+   "word": "to",
+   "start": 7.08,
+   "end": 7.3
+  },
+  {
+   "word": "like",
+   "start": 7.3,
+   "end": 7.54
+  },
+  {
+   "word": "and",
+   "start": 7.54,
+   "end": 8.04
+  },
+  {
+   "word": "hit",
+   "start": 8.04,
+   "end": 8.26
+  },
+  {
+   "word": "that",
+   "start": 8.26,
+   "end": 8.4
+  },
+  {
+   "word": "subscribe",
+   "start": 8.4,
+   "end": 8.66
+  },
+  {
+   "word": "button",
+   "start": 8.66,
+   "end": 9
+  },
+  {
+   "word": "for",
+   "start": 9,
+   "end": 9.22
+  },
+  {
+   "word": "more",
+   "start": 9.22,
+   "end": 9.32
+  },
+  {
+   "word": "behind",
+   "start": 9.32,
+   "end": 9.58
+  },
+  {
+   "word": "the",
+   "start": 9.58,
+   "end": 9.7
+  },
+  {
+   "word": "scenes",
+   "start": 9.7,
+   "end": 9.84
+  },
+  {
+   "word": "content.",
+   "start": 9.84,
+   "end": 10.78
+  },
+  {
+   "word": "Yeah,",
+   "start": 11.7,
+   "end": 11.98
+  },
+  {
+   "word": "babe.",
+   "start": 11.98,
+   "end": 12.34
+  },
+  {
+   "word": "What",
+   "start": 12.5,
+   "end": 12.66
+  },
+  {
+   "word": "the",
+   "start": 12.66,
+   "end": 12.84
+  },
+  {
+   "word": "f***",
+   "start": 12.84,
+   "end": 12.94
+  },
+  {
+   "word": "is",
+   "start": 12.94,
+   "end": 13.18
+  },
+  {
+   "word": "that?",
+   "start": 13.18,
+   "end": 13.54
+  },
+  {
+   "word": "What?",
+   "start": 13.56,
+   "end": 13.74
+  },
+  {
+   "word": "I'm",
+   "start": 14.6,
+   "end": 14.98
+  },
+  {
+   "word": "tired.",
+   "start": 14.98,
+   "end": 15
+  },
+  {
+   "word": "A",
+   "start": 14.74,
+   "end": 17.36
+  },
+  {
+   "word": "gator?",
+   "start": 17.36,
+   "end": 17.74
+  },
+  {
+   "word": "I",
+   "start": 18.02,
+   "end": 18.2
+  },
+  {
+   "word": "didn't",
+   "start": 18.2,
+   "end": 18.26
+  },
+  {
+   "word": "see",
+   "start": 18.26,
+   "end": 18.4
+  },
+  {
+   "word": "a",
+   "start": 18.4,
+   "end": 18.56
+  },
+  {
+   "word": "single",
+   "start": 18.56,
+   "end": 18.84
+  },
+  {
+   "word": "gator.",
+   "start": 18.84,
+   "end": 19.68
+  }
+ ]
+}
