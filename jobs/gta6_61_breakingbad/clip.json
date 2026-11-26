@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgI-4gBPds0.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,450", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 6.7,
+ "streamer": "Formula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgI-4gBPds0/", "clip_no": 61,
+ "hook": "The *Breaking Bad* house is in GTA 6", "punches": [3.4],
+ "title": "The BREAKING BAD House Is in GTA 6 😳", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BREAKING *BAD*", "t": 5.0}
+}

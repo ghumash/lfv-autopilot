@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgGIL5Zx7OM.mp4",
+ "prep": {"game": "0,400,720,880", "cam": "0,0,720,400", "clean": [], "hide": ["100,400,520,150@0-9"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 7.0, "end": 29.0,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgGIL5Zx7OM/", "clip_no": 62,
+ "hook": "A *Mario* Easter egg in GTA 6?", "punches": [10.5, 18.1, 27.9],
+ "title": "A MARIO Easter Egg Hidden in GTA 6 🍄", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "MARIO *EGG*", "t": 12.0}
+}
