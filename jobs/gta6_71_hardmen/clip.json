@@ -1,6 +1,6 @@
 {
  "src_asset": "ig_DgM21ddNem8.mp4",
- "prep": {"game": "0,440,720,840", "cam": "0,0,720,430", "clean": [], "hide": ["40,345,640,70@0-17.3"]},
+ "prep": {"game": "0,470,720,810", "cam": "0,0,720,430", "clean": [], "hide": ["0,340,720,135@0-17.3"]},
  "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 16.8,
  "streamer": "ohnepixel", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgM21ddNem8/", "clip_no": 71,
