@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgL-cyoiWg-.mp4",
+ "prep": {"game": "0,490,720,790", "cam": "0,0,720,370", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 30.8,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgL-cyoiWg-/", "clip_no": 75,
+ "hook": "A *free* Mitsubishi Eclipse is hiding in GTA 6",
+ "punches": [2.5, 10.5, 22.5],
+ "title": "Hidden FREE Mitsubishi Eclipse in GTA 6 🚗", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *ECLIPSE*", "t": 8.0}
+}

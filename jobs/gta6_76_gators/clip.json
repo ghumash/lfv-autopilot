@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgN9039vmrF.mp4",
+ "prep": {"game": "0,530,720,750", "cam": "0,0,720,440", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 14.0,
+ "streamer": "Formula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgN9039vmrF/", "clip_no": 76,
+ "hook": "*Gators* are wrestling in GTA 6",
+ "punches": [5.8, 9.0],
+ "title": "Animals Are WRESTLING in GTA 6 🐊", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "GATOR *FIGHT*", "t": 7.0}
+}
