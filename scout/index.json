@@ -307,9 +307,10 @@
   "url": "https://www.instagram.com/reel/DgGlkLyNoMU/"
  },
  "ig_DgIxUoGvurj": {
-  "status": "skip: akaformula Blind Cop, 10 с, vs_usual 0.59, не rocket",
-  "found": "2026-11-25T10:03:35+00:00",
-  "url": "https://www.instagram.com/reel/DgIxUoGvurj/"
+  "status": "new",
+  "found": "2026-11-26T20:04:27+00:00",
+  "url": "https://www.instagram.com/reel/DgIxUoGvurj/",
+  "again": true
  },
  "tc_311302491": {
   "status": "skip: нет находки",
@@ -676,9 +677,10 @@
   "url": "https://www.instagram.com/reel/DgGyFTmxMSz/"
  },
  "ig_DgNXkLsoYvs": {
-  "status": "skip: ohnepixel story chase, vs_usual 0.21, not rocket yet (181K/1.1h); no find, profanity in game subs",
-  "found": "2026-11-26T16:04:16+00:00",
-  "url": "https://www.instagram.com/reel/DgNXkLsoYvs/"
+  "status": "new",
+  "found": "2026-11-26T20:04:27+00:00",
+  "url": "https://www.instagram.com/reel/DgNXkLsoYvs/",
+  "again": true
  },
  "ig_DgK7FD2C5Js": {
   "status": "skip: 95s, vs_usual 0.14, 4K views, not rocket",
@@ -759,5 +761,15 @@
   "status": "skip: small account, vs_usual<2, not rocket",
   "found": "2026-11-26T18:03:51+00:00",
   "url": "https://www.instagram.com/reel/DgGftscPjoC/"
+ },
+ "ig_DgNfKqNRbgA": {
+  "status": "new",
+  "found": "2026-11-26T20:04:27+00:00",
+  "url": "https://www.instagram.com/reel/DgNfKqNRbgA/"
+ },
+ "ig_DgH58y0hVkx": {
+  "status": "new",
+  "found": "2026-11-26T20:04:27+00:00",
+  "url": "https://www.instagram.com/reel/DgH58y0hVkx/"
  }
 }
