@@ -620,9 +620,10 @@
   "url": "https://kick.com/blowketing/clips/clip_01M889QWG63V84904SZNHX73JS"
  },
  "ig_DgM21ddNem8": {
-  "status": "skip: story-quote joke, no find, vs_usual 0.38, \"hot men\" wording = never-list doubt",
-  "found": "2026-11-26T12:04:09+00:00",
-  "url": "https://www.instagram.com/reel/DgM21ddNem8/"
+  "status": "new",
+  "found": "2026-11-26T14:04:31+00:00",
+  "url": "https://www.instagram.com/reel/DgM21ddNem8/",
+  "again": true
  },
  "ig_DgMoOIzhrLJ": {
   "status": "skip: how-to guide (PS5 cache fix), not a find, vs_usual 0.63",
@@ -648,5 +649,30 @@
   "status": "skip: 99s story dialogue, vs_usual 0.07, no find",
   "found": "2026-11-26T12:04:09+00:00",
   "url": "https://www.instagram.com/reel/DgLjbIzvKaC/"
+ },
+ "ig_DgJolDdoN-U": {
+  "status": "new",
+  "found": "2026-11-26T14:04:31+00:00",
+  "url": "https://www.instagram.com/reel/DgJolDdoN-U/"
+ },
+ "ig_DgIdVt9Cy2L": {
+  "status": "new",
+  "found": "2026-11-26T14:04:31+00:00",
+  "url": "https://www.instagram.com/reel/DgIdVt9Cy2L/"
+ },
+ "ig_DgLlrrfRH8D": {
+  "status": "new",
+  "found": "2026-11-26T14:04:31+00:00",
+  "url": "https://www.instagram.com/reel/DgLlrrfRH8D/"
+ },
+ "ig_DgHCK8puho3": {
+  "status": "new",
+  "found": "2026-11-26T14:04:31+00:00",
+  "url": "https://www.instagram.com/reel/DgHCK8puho3/"
+ },
+ "ig_DgGyFTmxMSz": {
+  "status": "new",
+  "found": "2026-11-26T14:04:31+00:00",
+  "url": "https://www.instagram.com/reel/DgGyFTmxMSz/"
  }
 }

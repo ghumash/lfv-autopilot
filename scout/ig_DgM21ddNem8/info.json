@@ -4,16 +4,16 @@
  "handle": "ohnepixel",
  "url": "https://www.instagram.com/reel/DgM21ddNem8/",
  "caption": "this quote makes NO sense 😭\n\n#ohnepixel #gta6",
- "views": 323866,
- "likes": 10560,
- "comments": 99,
+ "views": 617826,
+ "likes": 19125,
+ "comments": 157,
  "posted": "2026-11-26T10:10:06+0000",
- "hours": 1.9,
- "views_per_hour": 170359,
- "views_vs_usual": 0.38,
- "rocket": false,
- "again": false,
- "followers": 1689874,
+ "hours": 3.9,
+ "views_per_hour": 158126,
+ "views_vs_usual": 0.71,
+ "rocket": true,
+ "again": true,
+ "followers": 1689711,
  "duration_s": 17.3,
  "size": [
   720,
@@ -21,5 +21,5 @@
  ],
  "src_asset": "ig_DgM21ddNem8.mp4",
  "status": "new",
- "found": "2026-11-26T12:04:09+00:00"
+ "found": "2026-11-26T14:04:31+00:00"
 }
