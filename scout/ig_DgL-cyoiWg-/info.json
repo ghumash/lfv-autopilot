@@ -4,16 +4,16 @@
  "handle": "1chr1zz",
  "url": "https://www.instagram.com/reel/DgL-cyoiWg-/",
  "caption": "We just found the 2nd mitsubishi eclipse in GTA6🔥 #gta6 #gta #grandtheftauto6 #gaming #cars",
- "views": 110750,
- "likes": 4852,
- "comments": 19,
+ "views": 553624,
+ "likes": 25617,
+ "comments": 91,
  "posted": "2026-11-26T01:57:59+0000",
- "hours": 4.1,
- "views_per_hour": 26995,
- "views_vs_usual": 2.96,
- "rocket": false,
- "again": false,
- "followers": 4827,
+ "hours": 20.1,
+ "views_per_hour": 27547,
+ "views_vs_usual": 17.61,
+ "rocket": true,
+ "again": true,
+ "followers": 5081,
  "duration_s": 32.8,
  "size": [
   720,
@@ -21,5 +21,5 @@
  ],
  "src_asset": "ig_DgL-cyoiWg-.mp4",
  "status": "new",
- "found": "2026-11-26T06:04:08+00:00"
+ "found": "2026-11-26T22:03:49+00:00"
 }
