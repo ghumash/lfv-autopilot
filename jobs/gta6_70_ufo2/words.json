@@ -1,0 +1,386 @@
+{
+ "start": 20.0,
+ "end": 47.5,
+ "words": [
+  {
+   "word": "to",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "word": "this",
+   "start": 0.24,
+   "end": 0.44
+  },
+  {
+   "word": "roof",
+   "start": 0.44,
+   "end": 0.92
+  },
+  {
+   "word": "at",
+   "start": 0.92,
+   "end": 1.68
+  },
+  {
+   "word": "midnight",
+   "start": 1.68,
+   "end": 2.1
+  },
+  {
+   "word": "as",
+   "start": 2.1,
+   "end": 2.34
+  },
+  {
+   "word": "you",
+   "start": 2.34,
+   "end": 2.48
+  },
+  {
+   "word": "see",
+   "start": 2.48,
+   "end": 2.6
+  },
+  {
+   "word": "it's",
+   "start": 2.6,
+   "end": 2.86
+  },
+  {
+   "word": "0309",
+   "start": 2.86,
+   "end": 3.78
+  },
+  {
+   "word": "and",
+   "start": 3.78,
+   "end": 4
+  },
+  {
+   "word": "just",
+   "start": 4,
+   "end": 4.18
+  },
+  {
+   "word": "go",
+   "start": 4.18,
+   "end": 4.44
+  },
+  {
+   "word": "here",
+   "start": 4.44,
+   "end": 4.76
+  },
+  {
+   "word": "and",
+   "start": 4.76,
+   "end": 5.26
+  },
+  {
+   "word": "sit",
+   "start": 5.26,
+   "end": 5.58
+  },
+  {
+   "word": "on",
+   "start": 5.58,
+   "end": 5.82
+  },
+  {
+   "word": "the",
+   "start": 5.82,
+   "end": 6
+  },
+  {
+   "word": "chair",
+   "start": 6,
+   "end": 6.32
+  },
+  {
+   "word": "right",
+   "start": 6.32,
+   "end": 6.78
+  },
+  {
+   "word": "here",
+   "start": 6.78,
+   "end": 7.06
+  },
+  {
+   "word": "and",
+   "start": 7.06,
+   "end": 7.58
+  },
+  {
+   "word": "now",
+   "start": 7.46,
+   "end": 7.88
+  },
+  {
+   "word": "we're",
+   "start": 7.88,
+   "end": 8.3
+  },
+  {
+   "word": "gonna",
+   "start": 8.3,
+   "end": 8.38
+  },
+  {
+   "word": "see",
+   "start": 8.38,
+   "end": 8.64
+  },
+  {
+   "word": "a",
+   "start": 8.64,
+   "end": 8.8
+  },
+  {
+   "word": "ufo",
+   "start": 8.8,
+   "end": 9.1
+  },
+  {
+   "word": "right",
+   "start": 9.1,
+   "end": 9.54
+  },
+  {
+   "word": "here",
+   "start": 9.54,
+   "end": 10
+  },
+  {
+   "word": "in",
+   "start": 10,
+   "end": 10.48
+  },
+  {
+   "word": "any",
+   "start": 10.48,
+   "end": 10.72
+  },
+  {
+   "word": "moment",
+   "start": 10.72,
+   "end": 11.12
+  },
+  {
+   "word": "see",
+   "start": 11.12,
+   "end": 12.5
+  },
+  {
+   "word": "the",
+   "start": 12.5,
+   "end": 12.64
+  },
+  {
+   "word": "lights",
+   "start": 12.64,
+   "end": 12.86
+  },
+  {
+   "word": "is",
+   "start": 12.86,
+   "end": 13.04
+  },
+  {
+   "word": "turning",
+   "start": 13.04,
+   "end": 13.28
+  },
+  {
+   "word": "off",
+   "start": 13.28,
+   "end": 13.54
+  },
+  {
+   "word": "one",
+   "start": 13.54,
+   "end": 14.42
+  },
+  {
+   "word": "of",
+   "start": 14.42,
+   "end": 14.56
+  },
+  {
+   "word": "them",
+   "start": 14.56,
+   "end": 14.68
+  },
+  {
+   "word": "the",
+   "start": 14.68,
+   "end": 15.06
+  },
+  {
+   "word": "second",
+   "start": 14.46,
+   "end": 15.36
+  },
+  {
+   "word": "one",
+   "start": 15.36,
+   "end": 15.62
+  },
+  {
+   "word": "and",
+   "start": 15.62,
+   "end": 16.46
+  },
+  {
+   "word": "now",
+   "start": 16.46,
+   "end": 16.56
+  },
+  {
+   "word": "look",
+   "start": 16.56,
+   "end": 16.7
+  },
+  {
+   "word": "at",
+   "start": 16.7,
+   "end": 16.82
+  },
+  {
+   "word": "the",
+   "start": 16.82,
+   "end": 16.94
+  },
+  {
+   "word": "right",
+   "start": 16.94,
+   "end": 17.12
+  },
+  {
+   "word": "side",
+   "start": 17.12,
+   "end": 17.32
+  },
+  {
+   "word": "guys",
+   "start": 17.32,
+   "end": 17.56
+  },
+  {
+   "word": "holy",
+   "start": 17.56,
+   "end": 19.26
+  },
+  {
+   "word": "they're",
+   "start": 19.26,
+   "end": 19.74
+  },
+  {
+   "word": "back",
+   "start": 19.74,
+   "end": 20
+  },
+  {
+   "word": "oh",
+   "start": 20,
+   "end": 21.32
+  },
+  {
+   "word": "my",
+   "start": 21.32,
+   "end": 21.7
+  },
+  {
+   "word": "god",
+   "start": 21.7,
+   "end": 22.16
+  },
+  {
+   "word": "they're",
+   "start": 22.16,
+   "end": 22.74
+  },
+  {
+   "word": "back",
+   "start": 22.74,
+   "end": 23.04
+  },
+  {
+   "word": "guys",
+   "start": 23.04,
+   "end": 23.38
+  },
+  {
+   "word": "it",
+   "start": 23.18,
+   "end": 23.96
+  },
+  {
+   "word": "has",
+   "start": 23.96,
+   "end": 24.2
+  },
+  {
+   "word": "to",
+   "start": 24.2,
+   "end": 24.36
+  },
+  {
+   "word": "be",
+   "start": 24.36,
+   "end": 24.5
+  },
+  {
+   "word": "more",
+   "start": 24.5,
+   "end": 24.74
+  },
+  {
+   "word": "ufo",
+   "start": 24.74,
+   "end": 25.2
+  },
+  {
+   "word": "easter",
+   "start": 25.2,
+   "end": 25.54
+  },
+  {
+   "word": "somewhere",
+   "start": 25.54,
+   "end": 25.94
+  },
+  {
+   "word": "but",
+   "start": 25.94,
+   "end": 26.32
+  },
+  {
+   "word": "this",
+   "start": 26.32,
+   "end": 26.74
+  },
+  {
+   "word": "is",
+   "start": 26.74,
+   "end": 26.92
+  },
+  {
+   "word": "the",
+   "start": 26.92,
+   "end": 27.1
+  },
+  {
+   "word": "second",
+   "start": 27.1,
+   "end": 27.38
+  },
+  {
+   "word": "one",
+   "start": 27.38,
+   "end": 27.84
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "start": 0.0,
+ "end": 30.0,
+ "words": [
+  {
+   "word": "So",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "word": "GTA",
+   "start": 0.16,
+   "end": 0.48
+  },
+  {
+   "word": "6",
+   "start": 0.48,
+   "end": 0.78
+  },
+  {
+   "word": "on",
+   "start": 0.78,
+   "end": 1.04
+  },
+  {
+   "word": "PC",
+   "start": 1.04,
+   "end": 1.36
+  },
+  {
+   "word": "already",
+   "start": 1.36,
+   "end": 1.9
+  },
+  {
+   "word": "has",
+   "start": 1.9,
+   "end": 2.28
+  },
+  {
+   "word": "mods",
+   "start": 2.28,
+   "end": 2.74
+  },
+  {
+   "word": "and",
+   "start": 2.74,
+   "end": 3.1
+  },
+  {
+   "word": "you",
+   "start": 3.1,
+   "end": 3.2
+  },
+  {
+   "word": "can",
+   "start": 3.2,
+   "end": 3.34
+  },
+  {
+   "word": "see",
+   "start": 3.34,
+   "end": 3.48
+  },
+  {
+   "word": "this",
+   "start": 3.48,
+   "end": 3.68
+  },
+  {
+   "word": "dude",
+   "start": 3.68,
+   "end": 3.78
+  },
+  {
+   "word": "has",
+   "start": 3.78,
+   "end": 3.94
+  },
+  {
+   "word": "a",
+   "start": 3.94,
+   "end": 4.06
+  },
+  {
+   "word": "mod",
+   "start": 4.06,
+   "end": 4.28
+  },
+  {
+   "word": "menu",
+   "start": 4.28,
+   "end": 4.48
+  },
+  {
+   "word": "that",
+   "start": 4.48,
+   "end": 4.66
+  },
+  {
+   "word": "lets",
+   "start": 4.66,
+   "end": 4.8
+  },
+  {
+   "word": "him",
+   "start": 4.8,
+   "end": 4.92
+  },
+  {
+   "word": "spawn",
+   "start": 4.92,
+   "end": 5.2
+  },
+  {
+   "word": "any",
+   "start": 5.2,
+   "end": 5.54
+  },
+  {
+   "word": "car",
+   "start": 5.54,
+   "end": 5.82
+  },
+  {
+   "word": "in",
+   "start": 5.82,
+   "end": 5.94
+  },
+  {
+   "word": "the",
+   "start": 5.94,
+   "end": 6.02
+  },
+  {
+   "word": "game.",
+   "start": 6.02,
+   "end": 6.38
+  },
+  {
+   "word": "He",
+   "start": 6.34,
+   "end": 6.48
+  },
+  {
+   "word": "just",
+   "start": 6.48,
+   "end": 6.66
+  },
+  {
+   "word": "spawned",
+   "start": 6.66,
+   "end": 7.02
+  },
+  {
+   "word": "this",
+   "start": 7.02,
+   "end": 7.1
+  },
+  {
+   "word": "Elegy.",
+   "start": 7.1,
+   "end": 7.54
+  },
+  {
+   "word": "This",
+   "start": 7.54,
+   "end": 8.44
+  },
+  {
+   "word": "is",
+   "start": 8.44,
+   "end": 8.58
+  },
+  {
+   "word": "crazy,",
+   "start": 8.58,
+   "end": 9.1
+  },
+  {
+   "word": "bro.",
+   "start": 9.1,
+   "end": 9.24
+  },
+  {
+   "word": "He",
+   "start": 9.24,
+   "end": 9.34
+  },
+  {
+   "word": "has",
+   "start": 9.34,
+   "end": 9.48
+  },
+  {
+   "word": "super",
+   "start": 9.48,
+   "end": 9.8
+  },
+  {
+   "word": "speed",
+   "start": 9.8,
+   "end": 10.26
+  },
+  {
+   "word": "aimbot.",
+   "start": 10.26,
+   "end": 11.32
+  },
+  {
+   "word": "Bro,",
+   "start": 11.72,
+   "end": 12.2
+  },
+  {
+   "word": "what?",
+   "start": 12.2,
+   "end": 13.14
+  },
+  {
+   "word": "Hold",
+   "start": 13.14,
+   "end": 13.4
+  },
+  {
+   "word": "on,",
+   "start": 13.4,
+   "end": 13.52
+  },
+  {
+   "word": "let's",
+   "start": 13.52,
+   "end": 13.66
+  },
+  {
+   "word": "look",
+   "start": 13.66,
+   "end": 13.8
+  },
+  {
+   "word": "at",
+   "start": 13.8,
+   "end": 13.9
+  },
+  {
+   "word": "the",
+   "start": 13.9,
+   "end": 14.04
+  },
+  {
+   "word": "mod",
+   "start": 14.04,
+   "end": 14.28
+  },
+  {
+   "word": "menu",
+   "start": 14.28,
+   "end": 14.48
+  },
+  {
+   "word": "real",
+   "start": 14.48,
+   "end": 14.62
+  },
+  {
+   "word": "quick.",
+   "start": 14.62,
+   "end": 14.9
+  },
+  {
+   "word": "So",
+   "start": 14.94,
+   "end": 15.12
+  },
+  {
+   "word": "it",
+   "start": 15.12,
+   "end": 15.16
+  },
+  {
+   "word": "has",
+   "start": 15.16,
+   "end": 15.28
+  },
+  {
+   "word": "spawn",
+   "start": 15.28,
+   "end": 15.6
+  },
+  {
+   "word": "vehicle,",
+   "start": 15.6,
+   "end": 16
+  },
+  {
+   "word": "player",
+   "start": 16,
+   "end": 16.54
+  },
+  {
+   "word": "mods",
+   "start": 16.54,
+   "end": 16.86
+  },
+  {
+   "word": "that",
+   "start": 16.86,
+   "end": 16.98
+  },
+  {
+   "word": "give",
+   "start": 16.98,
+   "end": 17.08
+  },
+  {
+   "word": "you",
+   "start": 17.08,
+   "end": 17.16
+  },
+  {
+   "word": "health,",
+   "start": 17.16,
+   "end": 17.46
+  },
+  {
+   "word": "invincibility,",
+   "start": 17.46,
+   "end": 18.18
+  },
+  {
+   "word": "ammo,",
+   "start": 18.18,
+   "end": 18.78
+  },
+  {
+   "word": "stamina,",
+   "start": 18.78,
+   "end": 19.24
+  },
+  {
+   "word": "and",
+   "start": 19.24,
+   "end": 19.3
+  },
+  {
+   "word": "super",
+   "start": 19.3,
+   "end": 19.54
+  },
+  {
+   "word": "speed.",
+   "start": 19.54,
+   "end": 20.22
+  },
+  {
+   "word": "The",
+   "start": 20.2,
+   "end": 20.36
+  },
+  {
+   "word": "vehicle",
+   "start": 20.36,
+   "end": 20.6
+  },
+  {
+   "word": "mod",
+   "start": 20.6,
+   "end": 20.9
+  },
+  {
+   "word": "does",
+   "start": 20.9,
+   "end": 21.06
+  },
+  {
+   "word": "repair,",
+   "start": 21.06,
+   "end": 21.62
+  },
+  {
+   "word": "flip,",
+   "start": 21.62,
+   "end": 22.04
+  },
+  {
+   "word": "boost,",
+   "start": 22.04,
+   "end": 22.34
+  },
+  {
+   "word": "and",
+   "start": 22.34,
+   "end": 22.44
+  },
+  {
+   "word": "invincibility.",
+   "start": 22.44,
+   "end": 23.16
+  },
+  {
+   "word": "And",
+   "start": 23.42,
+   "end": 23.56
+  },
+  {
+   "word": "now",
+   "start": 23.56,
+   "end": 23.68
+  },
+  {
+   "word": "he's",
+   "start": 23.68,
+   "end": 23.92
+  },
+  {
+   "word": "in",
+   "start": 23.92,
+   "end": 24.02
+  },
+  {
+   "word": "a",
+   "start": 24.02,
+   "end": 24.08
+  },
+  {
+   "word": "menu",
+   "start": 24.08,
+   "end": 24.26
+  },
+  {
+   "word": "that",
+   "start": 24.26,
+   "end": 24.4
+  },
+  {
+   "word": "lets",
+   "start": 24.4,
+   "end": 24.56
+  },
+  {
+   "word": "him",
+   "start": 24.56,
+   "end": 24.66
+  },
+  {
+   "word": "pick",
+   "start": 24.66,
+   "end": 24.84
+  },
+  {
+   "word": "any",
+   "start": 24.84,
+   "end": 25.14
+  },
+  {
+   "word": "weapon",
+   "start": 25.14,
+   "end": 25.46
+  },
+  {
+   "word": "in",
+   "start": 25.46,
+   "end": 25.66
+  },
+  {
+   "word": "the",
+   "start": 25.66,
+   "end": 25.74
+  },
+  {
+   "word": "game.",
+   "start": 25.74,
+   "end": 25.92
+  },
+  {
+   "word": "Bro,",
+   "start": 25.92,
+   "end": 26.2
+  },
+  {
+   "word": "how",
+   "start": 26.2,
+   "end": 26.54
+  },
+  {
+   "word": "is",
+   "start": 26.54,
+   "end": 26.72
+  },
+  {
+   "word": "this",
+   "start": 26.72,
+   "end": 26.84
+  },
+  {
+   "word": "even",
+   "start": 26.84,
+   "end": 27.06
+  },
+  {
+   "word": "like",
+   "start": 27.06,
+   "end": 27.3
+  },
+  {
+   "word": "possible,",
+   "start": 27.3,
+   "end": 27.92
+  },
+  {
+   "word": "dude?",
+   "start": 27.92,
+   "end": 28.06
+  },
+  {
+   "word": "This",
+   "start": 28.02,
+   "end": 28.2
+  },
+  {
+   "word": "is",
+   "start": 28.2,
+   "end": 28.28
+  },
+  {
+   "word": "crazy",
+   "start": 28.28,
+   "end": 28.54
+  },
+  {
+   "word": "because",
+   "start": 28.54,
+   "end": 28.84
+  },
+  {
+   "word": "the",
+   "start": 28.84,
+   "end": 29.02
+  },
+  {
+   "word": "PC",
+   "start": 29.02,
+   "end": 29.34
+  },
+  {
+   "word": "port",
+   "start": 29.34,
+   "end": 29.72
+  },
+  {
+   "word": "has",
+   "start": 29.72,
+   "end": 29.9
+  },
+  {
+   "word": "only",
+   "start": 29.9,
+   "end": 30.28
+  }
+ ]
+}
