@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgLT4aouFkq.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "0,0,720,430", "clean": [], "hide": ["100,635,520,65@3-19"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 3.0, "end": 22.2,
+ "streamer": "ohnepixel", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgLT4aouFkq/", "clip_no": 63,
+ "hook": "A *secret island* in GTA 6?", "punches": [16.5, 20.8],
+ "title": "Ohnepixel Found a SECRET ISLAND in GTA 6 😳", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "SECRET *ISLAND*", "t": 17.5}
+}
