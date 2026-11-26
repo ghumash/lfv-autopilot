@@ -1,0 +1,26 @@
+{
+ "id": "ig_DgL4CMvt04p",
+ "kind": "reel",
+ "handle": "akaformula",
+ "url": "https://www.instagram.com/reel/DgL4CMvt04p/",
+ "caption": "Do NOT Pick Up Hulk 😭\n\n#gta6 #gaming",
+ "views": 31688,
+ "likes": 1045,
+ "comments": 14,
+ "posted": "2026-11-26T01:01:25+0000",
+ "hours": 7.0,
+ "views_per_hour": 4501,
+ "views_vs_usual": 0.07,
+ "rocket": false,
+ "again": false,
+ "followers": 394454,
+ "duration_s": 13.0,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_DgL4CMvt04p.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '13.0', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_DgL4CMvt04p.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-11-26T08:03:47+00:00"
+}
