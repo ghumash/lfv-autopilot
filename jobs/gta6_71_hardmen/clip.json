@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgM21ddNem8.mp4",
+ "prep": {"game": "0,440,720,840", "cam": "0,0,720,430", "clean": [], "hide": ["40,345,640,70@0-17.3"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 16.8,
+ "streamer": "ohnepixel", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgM21ddNem8/", "clip_no": 71,
+ "hook": "This GTA 6 *quote* makes NO sense",
+ "punches": [4.6, 8.6, 14.6],
+ "title": "This GTA 6 Quote Makes ZERO Sense and Ohnepixel Lost It 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "HARD *MEN*?", "t": 5.0}
+}
