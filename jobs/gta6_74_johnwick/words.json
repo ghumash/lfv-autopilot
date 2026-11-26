@@ -1,0 +1,581 @@
+{
+ "start": 0.0,
+ "end": 36.0,
+ "words": [
+  {
+   "word": "Look",
+   "start": 0.14,
+   "end": 0.28
+  },
+  {
+   "word": "at",
+   "start": 0.28,
+   "end": 0.52
+  },
+  {
+   "word": "this",
+   "start": 0.52,
+   "end": 0.74
+  },
+  {
+   "word": "guy,",
+   "start": 0.74,
+   "end": 1.02
+  },
+  {
+   "word": "we",
+   "start": 1.02,
+   "end": 1.12
+  },
+  {
+   "word": "have",
+   "start": 1.12,
+   "end": 1.28
+  },
+  {
+   "word": "the",
+   "start": 1.28,
+   "end": 1.4
+  },
+  {
+   "word": "Baba",
+   "start": 1.4,
+   "end": 1.8
+  },
+  {
+   "word": "Yaga's",
+   "start": 1.8,
+   "end": 2.86
+  },
+  {
+   "word": "car,",
+   "start": 2.86,
+   "end": 3.32
+  },
+  {
+   "word": "we",
+   "start": 3.32,
+   "end": 3.4
+  },
+  {
+   "word": "have",
+   "start": 3.4,
+   "end": 3.74
+  },
+  {
+   "word": "John",
+   "start": 3.74,
+   "end": 4.08
+  },
+  {
+   "word": "Wick",
+   "start": 4.08,
+   "end": 4.36
+  },
+  {
+   "word": "here",
+   "start": 4.36,
+   "end": 4.62
+  },
+  {
+   "word": "ready",
+   "start": 4.62,
+   "end": 5.06
+  },
+  {
+   "word": "to",
+   "start": 5.06,
+   "end": 5.3
+  },
+  {
+   "word": "rob",
+   "start": 5.3,
+   "end": 5.64
+  },
+  {
+   "word": "some",
+   "start": 5.64,
+   "end": 5.86
+  },
+  {
+   "word": "stores,",
+   "start": 5.86,
+   "end": 6.54
+  },
+  {
+   "word": "everything,",
+   "start": 6.54,
+   "end": 7.32
+  },
+  {
+   "word": "we're",
+   "start": 7.32,
+   "end": 7.5
+  },
+  {
+   "word": "ready",
+   "start": 7.5,
+   "end": 7.74
+  },
+  {
+   "word": "in",
+   "start": 7.74,
+   "end": 7.9
+  },
+  {
+   "word": "this",
+   "start": 7.9,
+   "end": 8.04
+  },
+  {
+   "word": "house,",
+   "start": 8.04,
+   "end": 8.58
+  },
+  {
+   "word": "like,",
+   "start": 8.58,
+   "end": 8.74
+  },
+  {
+   "word": "look",
+   "start": 8.74,
+   "end": 9.1
+  },
+  {
+   "word": "at",
+   "start": 9.1,
+   "end": 9.34
+  },
+  {
+   "word": "him.",
+   "start": 9.34,
+   "end": 9.68
+  },
+  {
+   "word": "If",
+   "start": 10.26,
+   "end": 10.4
+  },
+  {
+   "word": "you",
+   "start": 10.4,
+   "end": 10.5
+  },
+  {
+   "word": "wonder",
+   "start": 10.5,
+   "end": 10.68
+  },
+  {
+   "word": "where",
+   "start": 10.68,
+   "end": 10.84
+  },
+  {
+   "word": "we",
+   "start": 10.84,
+   "end": 11.02
+  },
+  {
+   "word": "can",
+   "start": 11.02,
+   "end": 11.12
+  },
+  {
+   "word": "find",
+   "start": 11.12,
+   "end": 11.36
+  },
+  {
+   "word": "this",
+   "start": 11.36,
+   "end": 11.54
+  },
+  {
+   "word": "car,",
+   "start": 11.54,
+   "end": 11.98
+  },
+  {
+   "word": "I'm",
+   "start": 11.98,
+   "end": 12.48
+  },
+  {
+   "word": "gonna",
+   "start": 12.48,
+   "end": 12.5
+  },
+  {
+   "word": "show",
+   "start": 12.5,
+   "end": 12.68
+  },
+  {
+   "word": "you",
+   "start": 12.68,
+   "end": 12.8
+  },
+  {
+   "word": "right",
+   "start": 12.8,
+   "end": 12.98
+  },
+  {
+   "word": "now,",
+   "start": 12.98,
+   "end": 13.28
+  },
+  {
+   "word": "can",
+   "start": 13.28,
+   "end": 13.4
+  },
+  {
+   "word": "find",
+   "start": 13.4,
+   "end": 13.6
+  },
+  {
+   "word": "John",
+   "start": 13.6,
+   "end": 13.82
+  },
+  {
+   "word": "Wick's",
+   "start": 13.82,
+   "end": 14.12
+  },
+  {
+   "word": "car",
+   "start": 14.12,
+   "end": 14.32
+  },
+  {
+   "word": "right",
+   "start": 14.32,
+   "end": 14.56
+  },
+  {
+   "word": "here,",
+   "start": 14.56,
+   "end": 14.92
+  },
+  {
+   "word": "between",
+   "start": 14.92,
+   "end": 15.16
+  },
+  {
+   "word": "Kelly",
+   "start": 15.16,
+   "end": 15.48
+  },
+  {
+   "word": "Conti",
+   "start": 15.48,
+   "end": 15.86
+  },
+  {
+   "word": "and",
+   "start": 15.86,
+   "end": 16.08
+  },
+  {
+   "word": "Leonhard",
+   "start": 16.08,
+   "end": 16.52
+  },
+  {
+   "word": "Conti,",
+   "start": 16.52,
+   "end": 16.92
+  },
+  {
+   "word": "right",
+   "start": 16.92,
+   "end": 17.1
+  },
+  {
+   "word": "here,",
+   "start": 17.1,
+   "end": 17.38
+  },
+  {
+   "word": "this",
+   "start": 17.38,
+   "end": 17.56
+  },
+  {
+   "word": "place.",
+   "start": 17.56,
+   "end": 18.06
+  },
+  {
+   "word": "Oh",
+   "start": 20.16,
+   "end": 20.48
+  },
+  {
+   "word": "my",
+   "start": 20.48,
+   "end": 20.92
+  },
+  {
+   "word": "days,",
+   "start": 20.92,
+   "end": 21.64
+  },
+  {
+   "word": "this",
+   "start": 21.64,
+   "end": 21.82
+  },
+  {
+   "word": "right",
+   "start": 21.82,
+   "end": 22.14
+  },
+  {
+   "word": "here",
+   "start": 22.14,
+   "end": 22.44
+  },
+  {
+   "word": "is",
+   "start": 22.44,
+   "end": 22.68
+  },
+  {
+   "word": "John",
+   "start": 22.68,
+   "end": 23.08
+  },
+  {
+   "word": "Wick's",
+   "start": 23.08,
+   "end": 23.62
+  },
+  {
+   "word": "car,",
+   "start": 23.62,
+   "end": 24.14
+  },
+  {
+   "word": "it's",
+   "start": 24.14,
+   "end": 24.36
+  },
+  {
+   "word": "looking",
+   "start": 24.36,
+   "end": 24.46
+  },
+  {
+   "word": "really",
+   "start": 24.46,
+   "end": 24.84
+  },
+  {
+   "word": "rusty,",
+   "start": 24.84,
+   "end": 25.4
+  },
+  {
+   "word": "but",
+   "start": 25.4,
+   "end": 25.48
+  },
+  {
+   "word": "we're",
+   "start": 25.48,
+   "end": 25.8
+  },
+  {
+   "word": "gonna",
+   "start": 25.8,
+   "end": 25.86
+  },
+  {
+   "word": "fix",
+   "start": 25.86,
+   "end": 26.2
+  },
+  {
+   "word": "this",
+   "start": 26.2,
+   "end": 26.38
+  },
+  {
+   "word": "real",
+   "start": 26.38,
+   "end": 26.78
+  },
+  {
+   "word": "clear.",
+   "start": 26.78,
+   "end": 27.2
+  },
+  {
+   "word": "fully",
+   "start": 27.12,
+   "end": 27.54
+  },
+  {
+   "word": "unlocked",
+   "start": 27.54,
+   "end": 28.1
+  },
+  {
+   "word": "the",
+   "start": 28.1,
+   "end": 28.32
+  },
+  {
+   "word": "ball",
+   "start": 28.32,
+   "end": 28.46
+  },
+  {
+   "word": "and",
+   "start": 28.46,
+   "end": 28.64
+  },
+  {
+   "word": "no",
+   "start": 28.64,
+   "end": 28.8
+  },
+  {
+   "word": "tracker",
+   "start": 28.8,
+   "end": 29.26
+  },
+  {
+   "word": "on",
+   "start": 29.26,
+   "end": 29.5
+  },
+  {
+   "word": "it",
+   "start": 29.5,
+   "end": 29.56
+  },
+  {
+   "word": "as",
+   "start": 29.56,
+   "end": 29.76
+  },
+  {
+   "word": "you",
+   "start": 29.76,
+   "end": 29.86
+  },
+  {
+   "word": "see",
+   "start": 29.86,
+   "end": 30.08
+  },
+  {
+   "word": "because",
+   "start": 30.08,
+   "end": 30.34
+  },
+  {
+   "word": "really",
+   "start": 30.34,
+   "end": 30.76
+  },
+  {
+   "word": "like",
+   "start": 30.76,
+   "end": 31.12
+  },
+  {
+   "word": "a",
+   "start": 31.12,
+   "end": 31.66
+  },
+  {
+   "word": "young",
+   "start": 30.86,
+   "end": 31.94
+  },
+  {
+   "word": "car",
+   "start": 31.94,
+   "end": 32.18
+  },
+  {
+   "word": "right",
+   "start": 32.18,
+   "end": 32.38
+  },
+  {
+   "word": "now",
+   "start": 32.38,
+   "end": 32.6
+  },
+  {
+   "word": "but",
+   "start": 32.6,
+   "end": 32.82
+  },
+  {
+   "word": "he",
+   "start": 32.82,
+   "end": 33.48
+  },
+  {
+   "word": "has",
+   "start": 33.48,
+   "end": 33.66
+  },
+  {
+   "word": "potential",
+   "start": 33.66,
+   "end": 34.16
+  },
+  {
+   "word": "guy",
+   "start": 34.16,
+   "end": 34.38
+  },
+  {
+   "word": "he",
+   "start": 34.38,
+   "end": 34.5
+  },
+  {
+   "word": "has",
+   "start": 34.5,
+   "end": 34.66
+  },
+  {
+   "word": "potential",
+   "start": 34.66,
+   "end": 35.2
+  },
+  {
+   "word": "guys",
+   "start": 35.2,
+   "end": 35.52
+  },
+  {
+   "word": "we",
+   "start": 35.52,
+   "end": 35.7
+  },
+  {
+   "word": "fix",
+   "start": 35.7,
+   "end": 35.88
+  },
+  {
+   "word": "him",
+   "start": 35.88,
+   "end": 36.02
+  }
+ ]
+}

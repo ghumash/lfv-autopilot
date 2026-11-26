@@ -1,0 +1,206 @@
+{
+ "start": 0.0,
+ "end": 10.0,
+ "words": [
+  {
+   "word": "Wait,",
+   "start": 0,
+   "end": 0.2
+  },
+  {
+   "word": "is",
+   "start": 0.2,
+   "end": 0.22
+  },
+  {
+   "word": "he",
+   "start": 0.22,
+   "end": 0.3
+  },
+  {
+   "word": "blind?",
+   "start": 0.3,
+   "end": 0.82
+  },
+  {
+   "word": "I",
+   "start": 0.82,
+   "end": 0.96
+  },
+  {
+   "word": "think",
+   "start": 0.96,
+   "end": 1.08
+  },
+  {
+   "word": "he's",
+   "start": 1.08,
+   "end": 1.24
+  },
+  {
+   "word": "actually",
+   "start": 1.24,
+   "end": 1.52
+  },
+  {
+   "word": "blind.",
+   "start": 1.52,
+   "end": 2.12
+  },
+  {
+   "word": "I",
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "word": "think",
+   "start": 2.32,
+   "end": 2.46
+  },
+  {
+   "word": "I",
+   "start": 2.46,
+   "end": 2.58
+  },
+  {
+   "word": "found",
+   "start": 2.58,
+   "end": 2.82
+  },
+  {
+   "word": "a",
+   "start": 2.82,
+   "end": 2.96
+  },
+  {
+   "word": "blind",
+   "start": 2.96,
+   "end": 3.32
+  },
+  {
+   "word": "cop.",
+   "start": 3.32,
+   "end": 3.88
+  },
+  {
+   "word": "This",
+   "start": 3.8,
+   "end": 4.04
+  },
+  {
+   "word": "guy",
+   "start": 4.04,
+   "end": 4.18
+  },
+  {
+   "word": "actually",
+   "start": 4.18,
+   "end": 4.54
+  },
+  {
+   "word": "can't",
+   "start": 4.54,
+   "end": 4.82
+  },
+  {
+   "word": "detect",
+   "start": 4.82,
+   "end": 5.04
+  },
+  {
+   "word": "me.",
+   "start": 5.04,
+   "end": 5.32
+  },
+  {
+   "word": "Does",
+   "start": 5.48,
+   "end": 5.6
+  },
+  {
+   "word": "this",
+   "start": 5.6,
+   "end": 5.72
+  },
+  {
+   "word": "guy",
+   "start": 5.72,
+   "end": 5.92
+  },
+  {
+   "word": "actually",
+   "start": 5.92,
+   "end": 6.26
+  },
+  {
+   "word": "not",
+   "start": 6.26,
+   "end": 6.54
+  },
+  {
+   "word": "even",
+   "start": 6.54,
+   "end": 6.72
+  },
+  {
+   "word": "see",
+   "start": 6.72,
+   "end": 7.4
+  },
+  {
+   "word": "me",
+   "start": 7.4,
+   "end": 7.56
+  },
+  {
+   "word": "here?",
+   "start": 7.56,
+   "end": 7.88
+  },
+  {
+   "word": "I",
+   "start": 7.88,
+   "end": 8.08
+  },
+  {
+   "word": "have",
+   "start": 8.08,
+   "end": 8.22
+  },
+  {
+   "word": "three",
+   "start": 8.22,
+   "end": 8.46
+  },
+  {
+   "word": "star",
+   "start": 8.46,
+   "end": 8.68
+  },
+  {
+   "word": "wanted.",
+   "start": 8.68,
+   "end": 9.1
+  },
+  {
+   "word": "He's",
+   "start": 8.98,
+   "end": 9.2
+  },
+  {
+   "word": "not",
+   "start": 9.2,
+   "end": 9.3
+  },
+  {
+   "word": "doing",
+   "start": 9.3,
+   "end": 9.52
+  },
+  {
+   "word": "anything.",
+   "start": 9.52,
+   "end": 10.28
+  }
+ ]
+}
