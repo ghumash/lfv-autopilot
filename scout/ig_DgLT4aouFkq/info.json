@@ -4,16 +4,16 @@
  "handle": "ohnepixel",
  "url": "https://www.instagram.com/reel/DgLT4aouFkq/",
  "caption": "nobody knows what happened 😳\n\n#ohnepixel #gta6",
- "views": 312397,
- "likes": 6419,
- "comments": 25,
+ "views": 542687,
+ "likes": 11088,
+ "comments": 38,
  "posted": "2026-11-25T19:45:51+0000",
- "hours": 2.3,
- "views_per_hour": 135807,
- "views_vs_usual": 0.47,
- "rocket": false,
- "again": false,
- "followers": 1688971,
+ "hours": 6.3,
+ "views_per_hour": 86146,
+ "views_vs_usual": 1.0,
+ "rocket": true,
+ "again": true,
+ "followers": 1689243,
  "duration_s": 22.4,
  "size": [
   720,
@@ -21,5 +21,5 @@
  ],
  "src_asset": "ig_DgLT4aouFkq.mp4",
  "status": "new",
- "found": "2026-11-25T22:03:52+00:00"
+ "found": "2026-11-26T02:03:49+00:00"
 }
