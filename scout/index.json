@@ -202,9 +202,10 @@
   "again": true
  },
  "ig_DgI-4gBPds0": {
-  "status": "skip: Breaking Bad - 6.7 с, героиня в центре кадра, vs_usual 0.31",
-  "found": "2026-11-24T22:32:16+00:00",
-  "url": "https://www.instagram.com/reel/DgI-4gBPds0/"
+  "status": "new",
+  "found": "2026-11-26T00:04:11+00:00",
+  "url": "https://www.instagram.com/reel/DgI-4gBPds0/",
+  "again": true
  },
  "ig_DgILjegIMF4": {
   "status": "skip: rocket re-judged, gym dup (gta6_08_gym), mirror/body talk - never-list doubt",
@@ -404,5 +405,30 @@
   "status": "skip: clip stream, not reviewed as strong (low views)",
   "found": "2026-11-25T22:03:52+00:00",
   "url": "https://kick.com/erlizzy/clips/clip_01M85H3ESDB5RG0QW9BPY5S2T2"
+ },
+ "ig_DgLi4YAtY2i": {
+  "status": "new",
+  "found": "2026-11-26T00:04:11+00:00",
+  "url": "https://www.instagram.com/reel/DgLi4YAtY2i/"
+ },
+ "ig_DgKs7qJovz6": {
+  "status": "new",
+  "found": "2026-11-26T00:04:11+00:00",
+  "url": "https://www.instagram.com/reel/DgKs7qJovz6/"
+ },
+ "ig_DgEETb2IQcw": {
+  "status": "new",
+  "found": "2026-11-26T00:04:11+00:00",
+  "url": "https://www.instagram.com/reel/DgEETb2IQcw/"
+ },
+ "ig_DgE3xI6idlN": {
+  "status": "new",
+  "found": "2026-11-26T00:04:11+00:00",
+  "url": "https://www.instagram.com/reel/DgE3xI6idlN/"
+ },
+ "ig_DgGIL5Zx7OM": {
+  "status": "new",
+  "found": "2026-11-26T00:04:11+00:00",
+  "url": "https://www.instagram.com/reel/DgGIL5Zx7OM/"
  }
 }

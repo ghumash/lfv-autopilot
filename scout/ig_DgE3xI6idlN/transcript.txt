@@ -1,0 +1,38 @@
+[0.0] So I've been playing GTA 6 in 60 FPS, and here's how
+[2.9] you can too.
+[3.1] Here's what GTA 6 normally looks like at 30 FPS, and now
+[6.7] here's what it looks like at 60.
+[7.9] And when you put them side by side, you couldn't really tell
+[10.3] the difference.
+[11.1] And honestly, I haven't been able to go back to 30 since
+[13.1] trying this out.
+[13.8] Now, first, you do need a PC for this, so search up
+[16.0] Veyra GitHub, go down to releases, and then download the setup for
+[19.1] your GPU.
+[19.9] I have a 4090, so I use the NVIDIA setup.
+[21.9] Next, just install the program, and you'll see this menu when you
+[24.2] launch it.
+[24.6] Now, you want to bring your PS5 footage over to your PC,
+[26.5] and I use a capture card for that, and even the cheap
+[29.3] ones work.
+[29.8] But PS5 Remote Play also works, it just has more latency.
+[32.5] Now here are the input settings that I use, just make sure
+[34.5] to change the resolution to whatever you're monitoring.
+[36.5] Next, click Connect and Start, and if you did everything right, your
+[39.0] game should show up in the program now.
+[40.6] And if you don't see anything, just go up here and click
+[42.4] Pro Mode.
+[42.9] Now to get 60 frames, go to Frame Gen, and click Enable,
+[45.7] and use these settings with the Frame Gen method being NVIDIA VFG,
+[48.9] the multiplier being 2X, which will double you to 60 frames, and
+[51.8] the quality to medium.
+[52.8] Turn off strict frame generation pacing.
+[54.6] Next, make sure all your settings look like this, including remove duplicate
+[57.1] frames being set from 60 to 30.
+[58.9] You can see here that we actually are getting 60 frames, because
+[61.3] when we turn off frames in, it drops back to 30.
+[63.2] And the latency is only 2 milliseconds, which isn't even bad.
+[65.9] You can even see how fast the game responds to when I
+[68.1] shoot my gun.
+[68.5] It does look that you need a PC for this, so hopefully
+[70.7] there's a console-only solution soon.
