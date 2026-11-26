@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgMV82EhwNI.mp4",
+ "prep": {"game": "0,505,720,775", "cam": "0,0,720,490", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 5.2, "end": 30.6,
+ "streamer": "nixstahh", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgMV82EhwNI/", "clip_no": 68,
+ "hook": "GTA 6 hides a *serial killer* quest", "punches": [11.5, 26.8],
+ "title": "Nixstahh Found a SERIAL KILLER Quest in GTA 6 😨", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "SERIAL *KILLER*", "t": 22.5}
+}

@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgILjegIMF4.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,440", "clean": [], "hide": ["60,640,600,100@0-18"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 17.9,
+ "streamer": "ohnepixel", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgILjegIMF4/", "clip_no": 67,
+ "hook": "GTA 6 has *mirror selfies*", "punches": [4.7, 6.1, 13.2],
+ "title": "Ohnepixel Caught Lucia Taking a MIRROR SELFIE in GTA 6 😳", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "MIRROR *SELFIE*", "t": 6.0}
+}
