@@ -1,0 +1,26 @@
+{
+ "id": "ig_DgJAQkovIO0",
+ "kind": "reel",
+ "handle": "luckychamuu",
+ "url": "https://www.instagram.com/reel/DgJAQkovIO0/",
+ "caption": "GTA 6 had me scared for my life 😭\n\n#gta6 #grandtheftauto #gaming #luckychamu",
+ "views": 80300,
+ "likes": 1845,
+ "comments": 13,
+ "posted": "2026-11-24T22:17:05+0000",
+ "hours": 31.8,
+ "views_per_hour": 2526,
+ "views_vs_usual": 1.08,
+ "rocket": false,
+ "again": false,
+ "followers": 68682,
+ "duration_s": 89.6,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_DgJAQkovIO0.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '89.6', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_DgJAQkovIO0.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-11-26T06:04:08+00:00"
+}
