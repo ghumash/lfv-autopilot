@@ -1,0 +1,166 @@
+{
+ "start": 0.0,
+ "end": 11.6,
+ "words": [
+  {
+   "word": "What",
+   "start": 0,
+   "end": 0.12
+  },
+  {
+   "word": "is",
+   "start": 0.12,
+   "end": 0.24
+  },
+  {
+   "word": "happening",
+   "start": 0.24,
+   "end": 0.5
+  },
+  {
+   "word": "to",
+   "start": 0.5,
+   "end": 0.72
+  },
+  {
+   "word": "the",
+   "start": 0.72,
+   "end": 0.84
+  },
+  {
+   "word": "train?",
+   "start": 0.84,
+   "end": 1.56
+  },
+  {
+   "word": "Yo,",
+   "start": 2.36,
+   "end": 2.56
+  },
+  {
+   "word": "the",
+   "start": 2.56,
+   "end": 2.68
+  },
+  {
+   "word": "train's",
+   "start": 2.68,
+   "end": 3.06
+  },
+  {
+   "word": "stuck",
+   "start": 3.06,
+   "end": 3.2
+  },
+  {
+   "word": "on",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "word": "the",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "word": "bridge.",
+   "start": 3.44,
+   "end": 3.96
+  },
+  {
+   "word": "There's",
+   "start": 4.24,
+   "end": 4.46
+  },
+  {
+   "word": "passengers",
+   "start": 4.46,
+   "end": 5
+  },
+  {
+   "word": "and",
+   "start": 5,
+   "end": 5.28
+  },
+  {
+   "word": "bodies",
+   "start": 5.28,
+   "end": 5.64
+  },
+  {
+   "word": "flying",
+   "start": 5.64,
+   "end": 6
+  },
+  {
+   "word": "out.",
+   "start": 6,
+   "end": 6.48
+  },
+  {
+   "word": "Rockstar,",
+   "start": 6.56,
+   "end": 7.12
+  },
+  {
+   "word": "fix",
+   "start": 7.12,
+   "end": 7.36
+  },
+  {
+   "word": "your",
+   "start": 7.36,
+   "end": 7.52
+  },
+  {
+   "word": "game,",
+   "start": 7.52,
+   "end": 8.08
+  },
+  {
+   "word": "bro.",
+   "start": 8.08,
+   "end": 8.18
+  },
+  {
+   "word": "What",
+   "start": 8.02,
+   "end": 8.54
+  },
+  {
+   "word": "is",
+   "start": 8.54,
+   "end": 8.72
+  },
+  {
+   "word": "this?",
+   "start": 8.72,
+   "end": 9.14
+  },
+  {
+   "word": "Yo,",
+   "start": 9.9,
+   "end": 10.04
+  },
+  {
+   "word": "the",
+   "start": 10.04,
+   "end": 10.28
+  },
+  {
+   "word": "train",
+   "start": 10.28,
+   "end": 10.58
+  },
+  {
+   "word": "is",
+   "start": 10.58,
+   "end": 10.8
+  },
+  {
+   "word": "tweaking.",
+   "start": 10.8,
+   "end": 11.84
+  }
+ ]
+}

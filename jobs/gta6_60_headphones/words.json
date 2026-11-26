@@ -1,0 +1,371 @@
+{
+ "start": 0.0,
+ "end": 32.0,
+ "words": [
+  {
+   "word": "Wait,",
+   "start": 0.02,
+   "end": 0.32
+  },
+  {
+   "word": "you",
+   "start": 0.32,
+   "end": 0.42
+  },
+  {
+   "word": "could",
+   "start": 0.42,
+   "end": 0.56
+  },
+  {
+   "word": "buy",
+   "start": 0.56,
+   "end": 0.78
+  },
+  {
+   "word": "earbuds?",
+   "start": 0.78,
+   "end": 1.24
+  },
+  {
+   "word": "You",
+   "start": 1.72,
+   "end": 1.86
+  },
+  {
+   "word": "could",
+   "start": 1.86,
+   "end": 2.02
+  },
+  {
+   "word": "buy",
+   "start": 2.02,
+   "end": 2.2
+  },
+  {
+   "word": "headphones,",
+   "start": 2.2,
+   "end": 3
+  },
+  {
+   "word": "bro?",
+   "start": 3,
+   "end": 3.1
+  },
+  {
+   "word": "Wait,",
+   "start": 3.26,
+   "end": 3.42
+  },
+  {
+   "word": "I",
+   "start": 3.42,
+   "end": 3.54
+  },
+  {
+   "word": "just",
+   "start": 3.54,
+   "end": 3.66
+  },
+  {
+   "word": "have",
+   "start": 3.66,
+   "end": 3.76
+  },
+  {
+   "word": "the",
+   "start": 3.76,
+   "end": 3.9
+  },
+  {
+   "word": "radio",
+   "start": 3.9,
+   "end": 4.14
+  },
+  {
+   "word": "now.",
+   "start": 4.14,
+   "end": 4.42
+  },
+  {
+   "word": "Anywhere",
+   "start": 4.46,
+   "end": 4.78
+  },
+  {
+   "word": "we",
+   "start": 4.78,
+   "end": 4.9
+  },
+  {
+   "word": "go.",
+   "start": 4.9,
+   "end": 5.12
+  },
+  {
+   "word": "And",
+   "start": 7.48,
+   "end": 7.64
+  },
+  {
+   "word": "they're",
+   "start": 7.64,
+   "end": 7.82
+  },
+  {
+   "word": "noise",
+   "start": 7.82,
+   "end": 8.2
+  },
+  {
+   "word": "canceling.",
+   "start": 8.2,
+   "end": 8.96
+  },
+  {
+   "word": "You",
+   "start": 9.14,
+   "end": 9.24
+  },
+  {
+   "word": "know",
+   "start": 9.24,
+   "end": 9.34
+  },
+  {
+   "word": "what",
+   "start": 9.34,
+   "end": 9.42
+  },
+  {
+   "word": "we",
+   "start": 9.42,
+   "end": 9.52
+  },
+  {
+   "word": "got",
+   "start": 9.52,
+   "end": 9.64
+  },
+  {
+   "word": "to",
+   "start": 9.64,
+   "end": 9.7
+  },
+  {
+   "word": "do",
+   "start": 9.7,
+   "end": 9.82
+  },
+  {
+   "word": "now,",
+   "start": 9.82,
+   "end": 10.08
+  },
+  {
+   "word": "right?",
+   "start": 10.08,
+   "end": 10.22
+  },
+  {
+   "word": "Headphones,",
+   "start": 10.28,
+   "end": 10.98
+  },
+  {
+   "word": "put",
+   "start": 10.98,
+   "end": 11.12
+  },
+  {
+   "word": "them",
+   "start": 11.12,
+   "end": 11.28
+  },
+  {
+   "word": "on.",
+   "start": 11.28,
+   "end": 11.56
+  },
+  {
+   "word": "We'll",
+   "start": 12,
+   "end": 12.18
+  },
+  {
+   "word": "do",
+   "start": 12.18,
+   "end": 12.34
+  },
+  {
+   "word": "VCR.",
+   "start": 12.34,
+   "end": 12.76
+  },
+  {
+   "word": "Mask",
+   "start": 13.48,
+   "end": 13.76
+  },
+  {
+   "word": "on.",
+   "start": 13.76,
+   "end": 14
+  },
+  {
+   "word": "Oh,",
+   "start": 18.5,
+   "end": 21.38
+  },
+  {
+   "word": "this",
+   "start": 21.38,
+   "end": 21.64
+  },
+  {
+   "word": "is",
+   "start": 21.64,
+   "end": 21.84
+  },
+  {
+   "word": "tough.",
+   "start": 21.84,
+   "end": 22.18
+  },
+  {
+   "word": "This",
+   "start": 23.68,
+   "end": 23.88
+  },
+  {
+   "word": "is",
+   "start": 23.88,
+   "end": 24.02
+  },
+  {
+   "word": "tough.",
+   "start": 24.02,
+   "end": 24.34
+  },
+  {
+   "word": "This",
+   "start": 27.1,
+   "end": 27.9
+  },
+  {
+   "word": "is",
+   "start": 27.9,
+   "end": 28.04
+  },
+  {
+   "word": "like",
+   "start": 28.04,
+   "end": 28.18
+  },
+  {
+   "word": "the",
+   "start": 28.18,
+   "end": 28.28
+  },
+  {
+   "word": "only",
+   "start": 28.28,
+   "end": 28.42
+  },
+  {
+   "word": "way",
+   "start": 28.42,
+   "end": 28.6
+  },
+  {
+   "word": "to",
+   "start": 28.6,
+   "end": 28.72
+  },
+  {
+   "word": "do",
+   "start": 28.72,
+   "end": 28.86
+  },
+  {
+   "word": "robberies",
+   "start": 28.86,
+   "end": 29.24
+  },
+  {
+   "word": "now.",
+   "start": 29.24,
+   "end": 29.66
+  },
+  {
+   "word": "Why",
+   "start": 29.5,
+   "end": 29.76
+  },
+  {
+   "word": "would",
+   "start": 29.76,
+   "end": 30.06
+  },
+  {
+   "word": "you",
+   "start": 30.06,
+   "end": 30.2
+  },
+  {
+   "word": "not",
+   "start": 30.2,
+   "end": 30.34
+  },
+  {
+   "word": "use",
+   "start": 30.34,
+   "end": 30.58
+  },
+  {
+   "word": "this",
+   "start": 30.58,
+   "end": 30.72
+  },
+  {
+   "word": "when",
+   "start": 30.72,
+   "end": 30.9
+  },
+  {
+   "word": "you're",
+   "start": 30.9,
+   "end": 31.04
+  },
+  {
+   "word": "doing",
+   "start": 31.04,
+   "end": 31.1
+  },
+  {
+   "word": "a",
+   "start": 31.1,
+   "end": 31.18
+  },
+  {
+   "word": "robbery?",
+   "start": 31.18,
+   "end": 31.5
+  },
+  {
+   "word": "This",
+   "start": 31.42,
+   "end": 31.56
+  },
+  {
+   "word": "is",
+   "start": 31.56,
+   "end": 31.66
+  },
+  {
+   "word": "badass.",
+   "start": 31.66,
+   "end": 32.48
+  }
+ ]
+}
