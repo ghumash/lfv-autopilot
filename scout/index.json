@@ -408,9 +408,10 @@
   "url": "https://kick.com/erlizzy/clips/clip_01M85H3ESDB5RG0QW9BPY5S2T2"
  },
  "ig_DgLi4YAtY2i": {
-  "status": "skip: vs_usual 0.51, no find, crude title",
-  "found": "2026-11-26T00:04:11+00:00",
-  "url": "https://www.instagram.com/reel/DgLi4YAtY2i/"
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://www.instagram.com/reel/DgLi4YAtY2i/",
+  "again": true
  },
  "ig_DgKs7qJovz6": {
   "status": "skip: vs_usual 0.64, guide-style",
@@ -452,5 +453,55 @@
   "status": "skip: NPC robbery deal, 73s; same scenario as gta6_59_chapter2 motel robbery (dup)",
   "found": "2026-11-26T02:03:49+00:00",
   "url": "https://www.instagram.com/reel/DgHWpfKOs7s/"
+ },
+ "ig_DgLagsCvB9W": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://www.instagram.com/reel/DgLagsCvB9W/"
+ },
+ "ig_DgLgAp6vnCw": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://www.instagram.com/reel/DgLgAp6vnCw/"
+ },
+ "ig_DgJpAqACEXd": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://www.instagram.com/reel/DgJpAqACEXd/"
+ },
+ "ig_DgLC0e-CjVZ": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://www.instagram.com/reel/DgLC0e-CjVZ/"
+ },
+ "ig_DgHX5KLi9oE": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://www.instagram.com/reel/DgHX5KLi9oE/"
+ },
+ "kc_NP3NGVYKY1YT": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://kick.com/xmerghani/clips/clip_01M89JSCHXPXSGNP3NGVYKY1YT"
+ },
+ "kc_RKQT5B1MNXA5": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://kick.com/robertovstheworld/clips/clip_01M88P37Z2HZ47RKQT5B1MNXA5"
+ },
+ "kc_4Z8WG535CBKY": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://kick.com/asmongold/clips/clip_01M8AJRM2XDAMY4Z8WG535CBKY"
+ },
+ "kc_M46NQPXXGH9E": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://kick.com/sashawest/clips/clip_01M880CSY8GVW4M46NQPXXGH9E"
+ },
+ "kc_0YDCB86CPRN5": {
+  "status": "new",
+  "found": "2026-11-26T04:03:57+00:00",
+  "url": "https://kick.com/robertovstheworld/clips/clip_01M88NJFNR09HJ0YDCB86CPRN5"
  }
 }
