@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgLagsCvB9W.mp4",
+ "prep": {"game": "0,530,720,750", "cam": "0,0,720,440", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 16.2,
+ "streamer": "akaformula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgLagsCvB9W/", "clip_no": 64,
+ "hook": "He found the *Leviathan* in GTA 6", "punches": [1.9, 4.8, 12.5],
+ "title": "Formula Found a GIANT LEVIATHAN Skeleton in GTA 6 😱", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "THE *LEVIATHAN*", "t": 5.5}
+}

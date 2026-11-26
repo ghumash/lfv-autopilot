@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgLi4YAtY2i.mp4",
+ "prep": {"game": "0,410,720,870", "cam": "0,410,230,290", "clean": [], "hide": ["200,950,320,80@0-28"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 24.0,
+ "streamer": "NickEh30", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgLi4YAtY2i/", "clip_no": 65,
+ "hook": "He *robbed* a whole train in GTA 6", "punches": [4.2, 13.1, 18.0],
+ "title": "NickEh30 ROBBED a Full Train in GTA 6 😳", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "TRAIN *ROBBERY*", "t": 18.3}
+}
