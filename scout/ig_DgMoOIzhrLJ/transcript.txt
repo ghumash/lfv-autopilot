@@ -1,0 +1,19 @@
+[0.0] So GTA 6 has a huge bug where your weather will just
+[2.5] never change.
+[3.2] And I played for 81 hours and have only seen clouds and
+[5.6] sun.
+[5.9] But now there's actually a way to fix this.
+[7.3] So first, go and save your game.
+[8.7] And I'm making two saves just in case.
+[10.8] Now go over to GTA and hit Close Game.
+[12.7] Now you want to just turn off your PS5 completely.
+[15.4] Now just press and hold the power button on your PS5 until
+[17.9] it goes into safe mode.
+[18.9] Now you'll see the safe mode screen.
+[20.3] So scroll down to number 6 and click it.
+[22.2] And then select Clear System Cache and OK.
+[24.3] And if your controller's not working, make sure to plug it into
+[26.3] the PS5 and then hit the PlayStation button.
+[28.3] And now once you load up the game, this basically applies the
+[31.0] recent update that allows for serious weather to happen randomly throughout the
+[34.0] game.
