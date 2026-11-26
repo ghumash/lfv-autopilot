@@ -1,0 +1,296 @@
+{
+ "start": 0.0,
+ "end": 17.9,
+ "words": [
+  {
+   "word": "Wait,",
+   "start": 0,
+   "end": 0.36
+  },
+  {
+   "word": "a",
+   "start": 0.36,
+   "end": 0.44
+  },
+  {
+   "word": "mirror",
+   "start": 0.44,
+   "end": 0.7
+  },
+  {
+   "word": "pic?",
+   "start": 0.7,
+   "end": 1.1
+  },
+  {
+   "word": "Light",
+   "start": 0.84,
+   "end": 1.5
+  },
+  {
+   "word": "off.",
+   "start": 1.5,
+   "end": 1.82
+  },
+  {
+   "word": "What?",
+   "start": 2.44,
+   "end": 3.34
+  },
+  {
+   "word": "Hell",
+   "start": 4.7,
+   "end": 5.14
+  },
+  {
+   "word": "no.",
+   "start": 5.14,
+   "end": 5.5
+  },
+  {
+   "word": "What",
+   "start": 5.62,
+   "end": 6.22
+  },
+  {
+   "word": "the",
+   "start": 6.22,
+   "end": 6.42
+  },
+  {
+   "word": "is",
+   "start": 6.42,
+   "end": 6.92
+  },
+  {
+   "word": "this?",
+   "start": 6.92,
+   "end": 7.3
+  },
+  {
+   "word": "I",
+   "start": 6.94,
+   "end": 7.5
+  },
+  {
+   "word": "just",
+   "start": 7.5,
+   "end": 7.64
+  },
+  {
+   "word": "realized",
+   "start": 7.64,
+   "end": 7.84
+  },
+  {
+   "word": "something.",
+   "start": 7.84,
+   "end": 8.3
+  },
+  {
+   "word": "Time",
+   "start": 7.8,
+   "end": 8.46
+  },
+  {
+   "word": "on.",
+   "start": 8.46,
+   "end": 8.74
+  },
+  {
+   "word": "I",
+   "start": 8.62,
+   "end": 9.22
+  },
+  {
+   "word": "have",
+   "start": 9.22,
+   "end": 9.34
+  },
+  {
+   "word": "50",
+   "start": 9.34,
+   "end": 9.6
+  },
+  {
+   "word": "hours",
+   "start": 9.6,
+   "end": 9.84
+  },
+  {
+   "word": "in",
+   "start": 9.84,
+   "end": 10
+  },
+  {
+   "word": "this",
+   "start": 10,
+   "end": 10.14
+  },
+  {
+   "word": "game.",
+   "start": 10.14,
+   "end": 10.5
+  },
+  {
+   "word": "This",
+   "start": 9.98,
+   "end": 10.6
+  },
+  {
+   "word": "game",
+   "start": 10.6,
+   "end": 10.74
+  },
+  {
+   "word": "released",
+   "start": 10.74,
+   "end": 10.96
+  },
+  {
+   "word": "five",
+   "start": 10.96,
+   "end": 11.18
+  },
+  {
+   "word": "days",
+   "start": 11.18,
+   "end": 11.36
+  },
+  {
+   "word": "ago.",
+   "start": 11.36,
+   "end": 11.68
+  },
+  {
+   "word": "Been",
+   "start": 11.18,
+   "end": 11.78
+  },
+  {
+   "word": "outside",
+   "start": 11.78,
+   "end": 12.12
+  },
+  {
+   "word": "since",
+   "start": 12.12,
+   "end": 12.36
+  },
+  {
+   "word": "then",
+   "start": 12.36,
+   "end": 12.56
+  },
+  {
+   "word": "once.",
+   "start": 12.56,
+   "end": 13.02
+  },
+  {
+   "word": "And",
+   "start": 12.6,
+   "end": 13.2
+  },
+  {
+   "word": "I",
+   "start": 13.2,
+   "end": 13.26
+  },
+  {
+   "word": "go",
+   "start": 13.26,
+   "end": 13.46
+  },
+  {
+   "word": "in",
+   "start": 13.46,
+   "end": 13.66
+  },
+  {
+   "word": "game",
+   "start": 13.66,
+   "end": 13.86
+  },
+  {
+   "word": "to",
+   "start": 13.86,
+   "end": 14.06
+  },
+  {
+   "word": "the",
+   "start": 14.06,
+   "end": 14.2
+  },
+  {
+   "word": "gym",
+   "start": 14.2,
+   "end": 14.34
+  },
+  {
+   "word": "so",
+   "start": 14.34,
+   "end": 14.52
+  },
+  {
+   "word": "I",
+   "start": 14.52,
+   "end": 14.62
+  },
+  {
+   "word": "don't",
+   "start": 14.62,
+   "end": 14.76
+  },
+  {
+   "word": "get",
+   "start": 14.76,
+   "end": 14.9
+  },
+  {
+   "word": "fat.",
+   "start": 14.9,
+   "end": 15.26
+  },
+  {
+   "word": "So",
+   "start": 15,
+   "end": 15.62
+  },
+  {
+   "word": "Lucia",
+   "start": 15.62,
+   "end": 15.9
+  },
+  {
+   "word": "and",
+   "start": 15.9,
+   "end": 16.1
+  },
+  {
+   "word": "Jason",
+   "start": 16.1,
+   "end": 16.4
+  },
+  {
+   "word": "don't",
+   "start": 16.4,
+   "end": 16.76
+  },
+  {
+   "word": "gain",
+   "start": 16.76,
+   "end": 16.96
+  },
+  {
+   "word": "some",
+   "start": 16.96,
+   "end": 17.18
+  },
+  {
+   "word": "pound.",
+   "start": 17.18,
+   "end": 17.64
+  }
+ ]
+}
