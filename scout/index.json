@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-11-27: gym squat/BBL joke, sexual subtext (never-list)",
+  "status": "skip: rocket re-judged again 2026-11-27: gym squat/BBL joke, sexual subtext (never-list)",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -890,32 +890,32 @@
   "url": "https://www.instagram.com/reel/DgObZDUJbnt/"
  },
  "ig_DgOu_2fov_A": {
-  "status": "new",
+  "status": "skip: 1chr1zz Wall-E Rolex guide, 1.0x, not rocket (other authors need >=2x)",
   "found": "2026-11-27T10:03:45+00:00",
   "url": "https://www.instagram.com/reel/DgOu_2fov_A/"
  },
  "kc_QN1S2TYF3PFQ": {
-  "status": "new",
+  "status": "skip: 180 s, non-English, no clear find",
   "found": "2026-11-27T10:03:45+00:00",
   "url": "https://kick.com/bistecone/clips/clip_01M8BBSDRYV34RQN1S2TYF3PFQ"
  },
  "kc_490YKRVJQMRF": {
-  "status": "new",
+  "status": "skip: romance/sexual-subtext dialogue, no find (never-list doubt)",
   "found": "2026-11-27T10:03:45+00:00",
   "url": "https://kick.com/betty_fae/clips/clip_01M8B5EKNPW7R9490YKRVJQMRF"
  },
  "kc_GWT5H6M1YX5B": {
-  "status": "new",
+  "status": "skip: Japanese-speaking stream, not English",
   "found": "2026-11-27T10:03:45+00:00",
   "url": "https://kick.com/teamtemaki/clips/clip_01M8BMKKFA9J41GWT5H6M1YX5B"
  },
  "kc_DQXW4S9TT6ZA": {
-  "status": "new",
+  "status": "skip: romance dialogue (Mandy/Dom), no find",
   "found": "2026-11-27T10:03:45+00:00",
   "url": "https://kick.com/dasgasd3m/clips/clip_01M8AYATWC6T3HDQXW4S9TT6ZA"
  },
  "kc_1KXYN3C06AY5": {
-  "status": "new",
+  "status": "skip: Portuguese, no find",
   "found": "2026-11-27T10:03:45+00:00",
   "url": "https://kick.com/gabepeixe/clips/clip_01M8D6P0C3FMGX1KXYN3C06AY5"
  }
