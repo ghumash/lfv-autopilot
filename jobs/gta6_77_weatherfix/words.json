@@ -1,0 +1,776 @@
+{
+ "start": 0.0,
+ "end": 33.8,
+ "words": [
+  {
+   "word": "So",
+   "start": 0,
+   "end": 0.14
+  },
+  {
+   "word": "GTA",
+   "start": 0.14,
+   "end": 0.48
+  },
+  {
+   "word": "6",
+   "start": 0.48,
+   "end": 0.78
+  },
+  {
+   "word": "has",
+   "start": 0.78,
+   "end": 1.02
+  },
+  {
+   "word": "a",
+   "start": 1.02,
+   "end": 1.14
+  },
+  {
+   "word": "huge",
+   "start": 1.14,
+   "end": 1.38
+  },
+  {
+   "word": "bug",
+   "start": 1.38,
+   "end": 1.68
+  },
+  {
+   "word": "where",
+   "start": 1.68,
+   "end": 1.86
+  },
+  {
+   "word": "your",
+   "start": 1.86,
+   "end": 2
+  },
+  {
+   "word": "weather",
+   "start": 2,
+   "end": 2.22
+  },
+  {
+   "word": "will",
+   "start": 2.22,
+   "end": 2.4
+  },
+  {
+   "word": "just",
+   "start": 2.4,
+   "end": 2.54
+  },
+  {
+   "word": "never",
+   "start": 2.54,
+   "end": 2.78
+  },
+  {
+   "word": "change.",
+   "start": 2.78,
+   "end": 3.3
+  },
+  {
+   "word": "And",
+   "start": 3.22,
+   "end": 3.36
+  },
+  {
+   "word": "I",
+   "start": 3.36,
+   "end": 3.44
+  },
+  {
+   "word": "played",
+   "start": 3.44,
+   "end": 3.64
+  },
+  {
+   "word": "for",
+   "start": 3.64,
+   "end": 3.8
+  },
+  {
+   "word": "81",
+   "start": 3.8,
+   "end": 4.06
+  },
+  {
+   "word": "hours",
+   "start": 4.06,
+   "end": 4.38
+  },
+  {
+   "word": "and",
+   "start": 4.38,
+   "end": 4.56
+  },
+  {
+   "word": "have",
+   "start": 4.56,
+   "end": 4.66
+  },
+  {
+   "word": "only",
+   "start": 4.66,
+   "end": 4.86
+  },
+  {
+   "word": "seen",
+   "start": 4.86,
+   "end": 5.1
+  },
+  {
+   "word": "clouds",
+   "start": 5.1,
+   "end": 5.42
+  },
+  {
+   "word": "and",
+   "start": 5.42,
+   "end": 5.6
+  },
+  {
+   "word": "sun.",
+   "start": 5.6,
+   "end": 5.88
+  },
+  {
+   "word": "But",
+   "start": 5.86,
+   "end": 6
+  },
+  {
+   "word": "now",
+   "start": 6,
+   "end": 6.1
+  },
+  {
+   "word": "there's",
+   "start": 6.1,
+   "end": 6.34
+  },
+  {
+   "word": "actually",
+   "start": 6.34,
+   "end": 6.58
+  },
+  {
+   "word": "a",
+   "start": 6.58,
+   "end": 6.74
+  },
+  {
+   "word": "way",
+   "start": 6.74,
+   "end": 6.76
+  },
+  {
+   "word": "to",
+   "start": 6.76,
+   "end": 6.82
+  },
+  {
+   "word": "fix",
+   "start": 6.82,
+   "end": 7.02
+  },
+  {
+   "word": "this.",
+   "start": 7.02,
+   "end": 7.38
+  },
+  {
+   "word": "So",
+   "start": 7.32,
+   "end": 7.48
+  },
+  {
+   "word": "first,",
+   "start": 7.48,
+   "end": 7.86
+  },
+  {
+   "word": "go",
+   "start": 7.86,
+   "end": 7.92
+  },
+  {
+   "word": "and",
+   "start": 7.92,
+   "end": 8.06
+  },
+  {
+   "word": "save",
+   "start": 8.06,
+   "end": 8.26
+  },
+  {
+   "word": "your",
+   "start": 8.26,
+   "end": 8.4
+  },
+  {
+   "word": "game.",
+   "start": 8.4,
+   "end": 8.66
+  },
+  {
+   "word": "And",
+   "start": 8.74,
+   "end": 8.94
+  },
+  {
+   "word": "I'm",
+   "start": 8.94,
+   "end": 9.06
+  },
+  {
+   "word": "making",
+   "start": 9.06,
+   "end": 9.24
+  },
+  {
+   "word": "two",
+   "start": 9.24,
+   "end": 9.54
+  },
+  {
+   "word": "saves",
+   "start": 9.54,
+   "end": 9.9
+  },
+  {
+   "word": "just",
+   "start": 9.9,
+   "end": 10.1
+  },
+  {
+   "word": "in",
+   "start": 10.1,
+   "end": 10.3
+  },
+  {
+   "word": "case.",
+   "start": 10.3,
+   "end": 10.68
+  },
+  {
+   "word": "Now",
+   "start": 10.76,
+   "end": 10.92
+  },
+  {
+   "word": "go",
+   "start": 10.92,
+   "end": 11.12
+  },
+  {
+   "word": "over",
+   "start": 11.12,
+   "end": 11.28
+  },
+  {
+   "word": "to",
+   "start": 11.28,
+   "end": 11.38
+  },
+  {
+   "word": "GTA",
+   "start": 11.38,
+   "end": 11.76
+  },
+  {
+   "word": "and",
+   "start": 11.76,
+   "end": 11.96
+  },
+  {
+   "word": "hit",
+   "start": 11.96,
+   "end": 12.02
+  },
+  {
+   "word": "Close",
+   "start": 12.02,
+   "end": 12.22
+  },
+  {
+   "word": "Game.",
+   "start": 12.22,
+   "end": 12.56
+  },
+  {
+   "word": "Now",
+   "start": 12.68,
+   "end": 12.92
+  },
+  {
+   "word": "you",
+   "start": 12.92,
+   "end": 13.08
+  },
+  {
+   "word": "want",
+   "start": 13.08,
+   "end": 13.2
+  },
+  {
+   "word": "to",
+   "start": 13.2,
+   "end": 13.3
+  },
+  {
+   "word": "just",
+   "start": 13.3,
+   "end": 13.52
+  },
+  {
+   "word": "turn",
+   "start": 13.52,
+   "end": 13.84
+  },
+  {
+   "word": "off",
+   "start": 13.84,
+   "end": 14.08
+  },
+  {
+   "word": "your",
+   "start": 14.08,
+   "end": 14.3
+  },
+  {
+   "word": "PS5",
+   "start": 14.3,
+   "end": 14.7
+  },
+  {
+   "word": "completely.",
+   "start": 14.7,
+   "end": 15.08
+  },
+  {
+   "word": "Now",
+   "start": 15.36,
+   "end": 15.52
+  },
+  {
+   "word": "just",
+   "start": 15.52,
+   "end": 15.7
+  },
+  {
+   "word": "press",
+   "start": 15.7,
+   "end": 15.98
+  },
+  {
+   "word": "and",
+   "start": 15.98,
+   "end": 16.14
+  },
+  {
+   "word": "hold",
+   "start": 16.14,
+   "end": 16.26
+  },
+  {
+   "word": "the",
+   "start": 16.26,
+   "end": 16.44
+  },
+  {
+   "word": "power",
+   "start": 16.44,
+   "end": 16.68
+  },
+  {
+   "word": "button",
+   "start": 16.68,
+   "end": 16.9
+  },
+  {
+   "word": "on",
+   "start": 16.9,
+   "end": 17.1
+  },
+  {
+   "word": "your",
+   "start": 17.1,
+   "end": 17.18
+  },
+  {
+   "word": "PS5",
+   "start": 17.18,
+   "end": 17.62
+  },
+  {
+   "word": "until",
+   "start": 17.62,
+   "end": 17.86
+  },
+  {
+   "word": "it",
+   "start": 17.86,
+   "end": 18.06
+  },
+  {
+   "word": "goes",
+   "start": 18.06,
+   "end": 18.22
+  },
+  {
+   "word": "into",
+   "start": 18.22,
+   "end": 18.42
+  },
+  {
+   "word": "safe",
+   "start": 18.42,
+   "end": 18.66
+  },
+  {
+   "word": "mode.",
+   "start": 18.66,
+   "end": 18.9
+  },
+  {
+   "word": "Now",
+   "start": 18.92,
+   "end": 19.06
+  },
+  {
+   "word": "you'll",
+   "start": 19.06,
+   "end": 19.18
+  },
+  {
+   "word": "see",
+   "start": 19.18,
+   "end": 19.34
+  },
+  {
+   "word": "the",
+   "start": 19.34,
+   "end": 19.5
+  },
+  {
+   "word": "safe",
+   "start": 19.5,
+   "end": 19.74
+  },
+  {
+   "word": "mode",
+   "start": 19.74,
+   "end": 19.88
+  },
+  {
+   "word": "screen.",
+   "start": 19.88,
+   "end": 20.3
+  },
+  {
+   "word": "So",
+   "start": 20.26,
+   "end": 20.38
+  },
+  {
+   "word": "scroll",
+   "start": 20.38,
+   "end": 20.64
+  },
+  {
+   "word": "down",
+   "start": 20.64,
+   "end": 20.82
+  },
+  {
+   "word": "to",
+   "start": 20.82,
+   "end": 20.96
+  },
+  {
+   "word": "number",
+   "start": 20.96,
+   "end": 21.18
+  },
+  {
+   "word": "6",
+   "start": 21.18,
+   "end": 21.5
+  },
+  {
+   "word": "and",
+   "start": 21.5,
+   "end": 21.76
+  },
+  {
+   "word": "click",
+   "start": 21.76,
+   "end": 21.94
+  },
+  {
+   "word": "it.",
+   "start": 21.94,
+   "end": 22.28
+  },
+  {
+   "word": "And",
+   "start": 22.16,
+   "end": 22.34
+  },
+  {
+   "word": "then",
+   "start": 22.34,
+   "end": 22.42
+  },
+  {
+   "word": "select",
+   "start": 22.42,
+   "end": 22.78
+  },
+  {
+   "word": "Clear",
+   "start": 22.78,
+   "end": 22.92
+  },
+  {
+   "word": "System",
+   "start": 22.92,
+   "end": 23.24
+  },
+  {
+   "word": "Cache",
+   "start": 23.24,
+   "end": 23.66
+  },
+  {
+   "word": "and",
+   "start": 23.66,
+   "end": 23.84
+  },
+  {
+   "word": "OK.",
+   "start": 23.84,
+   "end": 24.14
+  },
+  {
+   "word": "And",
+   "start": 24.26,
+   "end": 24.42
+  },
+  {
+   "word": "if",
+   "start": 24.42,
+   "end": 24.52
+  },
+  {
+   "word": "your",
+   "start": 24.52,
+   "end": 24.6
+  },
+  {
+   "word": "controller's",
+   "start": 24.6,
+   "end": 24.98
+  },
+  {
+   "word": "not",
+   "start": 24.98,
+   "end": 25.12
+  },
+  {
+   "word": "working,",
+   "start": 25.12,
+   "end": 25.52
+  },
+  {
+   "word": "make",
+   "start": 25.52,
+   "end": 25.64
+  },
+  {
+   "word": "sure",
+   "start": 25.64,
+   "end": 25.74
+  },
+  {
+   "word": "to",
+   "start": 25.74,
+   "end": 25.86
+  },
+  {
+   "word": "plug",
+   "start": 25.86,
+   "end": 26.06
+  },
+  {
+   "word": "it",
+   "start": 26.06,
+   "end": 26.16
+  },
+  {
+   "word": "into",
+   "start": 26.16,
+   "end": 26.3
+  },
+  {
+   "word": "the",
+   "start": 26.3,
+   "end": 26.46
+  },
+  {
+   "word": "PS5",
+   "start": 26.46,
+   "end": 26.92
+  },
+  {
+   "word": "and",
+   "start": 26.92,
+   "end": 27.22
+  },
+  {
+   "word": "then",
+   "start": 27.22,
+   "end": 27.32
+  },
+  {
+   "word": "hit",
+   "start": 27.32,
+   "end": 27.48
+  },
+  {
+   "word": "the",
+   "start": 27.48,
+   "end": 27.62
+  },
+  {
+   "word": "PlayStation",
+   "start": 27.62,
+   "end": 27.88
+  },
+  {
+   "word": "button.",
+   "start": 27.88,
+   "end": 28.36
+  },
+  {
+   "word": "And",
+   "start": 28.34,
+   "end": 28.48
+  },
+  {
+   "word": "now",
+   "start": 28.48,
+   "end": 28.58
+  },
+  {
+   "word": "once",
+   "start": 28.58,
+   "end": 28.82
+  },
+  {
+   "word": "you",
+   "start": 28.82,
+   "end": 28.96
+  },
+  {
+   "word": "load",
+   "start": 28.96,
+   "end": 29.1
+  },
+  {
+   "word": "up",
+   "start": 29.1,
+   "end": 29.22
+  },
+  {
+   "word": "the",
+   "start": 29.22,
+   "end": 29.34
+  },
+  {
+   "word": "game,",
+   "start": 29.34,
+   "end": 29.76
+  },
+  {
+   "word": "this",
+   "start": 29.76,
+   "end": 29.94
+  },
+  {
+   "word": "basically",
+   "start": 29.94,
+   "end": 30.24
+  },
+  {
+   "word": "applies",
+   "start": 30.24,
+   "end": 30.78
+  },
+  {
+   "word": "the",
+   "start": 30.78,
+   "end": 30.96
+  },
+  {
+   "word": "recent",
+   "start": 30.96,
+   "end": 31.2
+  },
+  {
+   "word": "update",
+   "start": 31.2,
+   "end": 31.6
+  },
+  {
+   "word": "that",
+   "start": 31.6,
+   "end": 31.86
+  },
+  {
+   "word": "allows",
+   "start": 31.86,
+   "end": 32.04
+  },
+  {
+   "word": "for",
+   "start": 32.04,
+   "end": 32.2
+  },
+  {
+   "word": "serious",
+   "start": 31.7,
+   "end": 32.56
+  },
+  {
+   "word": "weather",
+   "start": 32.56,
+   "end": 32.82
+  },
+  {
+   "word": "to",
+   "start": 32.82,
+   "end": 32.96
+  },
+  {
+   "word": "happen",
+   "start": 32.96,
+   "end": 33.18
+  },
+  {
+   "word": "randomly",
+   "start": 33.18,
+   "end": 33.6
+  },
+  {
+   "word": "throughout.",
+   "start": 33.6,
+   "end": 34.28
+  }
+ ]
+}
