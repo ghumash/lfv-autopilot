@@ -628,9 +628,10 @@
   "again": true
  },
  "ig_DgMoOIzhrLJ": {
-  "status": "skip: how-to guide (PS5 cache fix), not a find, vs_usual 0.63",
-  "found": "2026-11-26T12:04:09+00:00",
-  "url": "https://www.instagram.com/reel/DgMoOIzhrLJ/"
+  "status": "new",
+  "found": "2026-11-27T00:04:05+00:00",
+  "url": "https://www.instagram.com/reel/DgMoOIzhrLJ/",
+  "again": true
  },
  "ig_DgMOvV1hbrh": {
   "status": "skip: how-to guide (Bugatti), 60s, vs_usual 0.27, dup of earlier Bugatti guides",
@@ -802,5 +803,10 @@
   "status": "skip: no webcam, plain plane flight",
   "found": "2026-11-26T22:03:49+00:00",
   "url": "https://kick.com/n3on/clips/clip_01M88FYRG0T5GGMSP7BFMR2X6M"
+ },
+ "ig_DgNswjBvN_h": {
+  "status": "new",
+  "found": "2026-11-27T00:04:05+00:00",
+  "url": "https://www.instagram.com/reel/DgNswjBvN_h/"
  }
 }
