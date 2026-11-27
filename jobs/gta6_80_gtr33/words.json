@@ -1,0 +1,481 @@
+{
+ "start": 0.0,
+ "end": 40.5,
+ "words": [
+  {
+   "word": "Oh",
+   "start": 0,
+   "end": 2.12
+  },
+  {
+   "word": "my",
+   "start": 2.12,
+   "end": 2.78
+  },
+  {
+   "word": "god",
+   "start": 2.78,
+   "end": 3.78
+  },
+  {
+   "word": "no",
+   "start": 3.78,
+   "end": 5.32
+  },
+  {
+   "word": "way",
+   "start": 5.32,
+   "end": 6.28
+  },
+  {
+   "word": "Oh",
+   "start": 9.5,
+   "end": 10.66
+  },
+  {
+   "word": "my",
+   "start": 10.66,
+   "end": 10.82
+  },
+  {
+   "word": "god",
+   "start": 10.82,
+   "end": 11.02
+  },
+  {
+   "word": "look",
+   "start": 11.02,
+   "end": 11.26
+  },
+  {
+   "word": "at",
+   "start": 11.26,
+   "end": 11.42
+  },
+  {
+   "word": "the",
+   "start": 11.42,
+   "end": 11.56
+  },
+  {
+   "word": "wrap",
+   "start": 11.56,
+   "end": 11.84
+  },
+  {
+   "word": "on",
+   "start": 11.84,
+   "end": 12.06
+  },
+  {
+   "word": "it",
+   "start": 12.06,
+   "end": 12.2
+  },
+  {
+   "word": "We",
+   "start": 11.5,
+   "end": 12.52
+  },
+  {
+   "word": "just",
+   "start": 12.52,
+   "end": 12.78
+  },
+  {
+   "word": "found",
+   "start": 12.78,
+   "end": 13.14
+  },
+  {
+   "word": "GTR",
+   "start": 13.14,
+   "end": 13.9
+  },
+  {
+   "word": "R33",
+   "start": 13.9,
+   "end": 14.78
+  },
+  {
+   "word": "right",
+   "start": 14.78,
+   "end": 15.66
+  },
+  {
+   "word": "here",
+   "start": 15.66,
+   "end": 16
+  },
+  {
+   "word": "in",
+   "start": 16,
+   "end": 16.12
+  },
+  {
+   "word": "the",
+   "start": 16.12,
+   "end": 16.26
+  },
+  {
+   "word": "shipping",
+   "start": 16.26,
+   "end": 16.52
+  },
+  {
+   "word": "container",
+   "start": 16.52,
+   "end": 16.94
+  },
+  {
+   "word": "The",
+   "start": 16.98,
+   "end": 17.44
+  },
+  {
+   "word": "location",
+   "start": 17.44,
+   "end": 17.86
+  },
+  {
+   "word": "for",
+   "start": 17.86,
+   "end": 18.06
+  },
+  {
+   "word": "GTR",
+   "start": 18.06,
+   "end": 18.54
+  },
+  {
+   "word": "is",
+   "start": 18.54,
+   "end": 18.74
+  },
+  {
+   "word": "inside",
+   "start": 18.74,
+   "end": 19.14
+  },
+  {
+   "word": "of",
+   "start": 19.14,
+   "end": 19.36
+  },
+  {
+   "word": "Kaipuri",
+   "start": 19.36,
+   "end": 19.7
+  },
+  {
+   "word": "right",
+   "start": 19.7,
+   "end": 19.96
+  },
+  {
+   "word": "here",
+   "start": 19.96,
+   "end": 20.24
+  },
+  {
+   "word": "in",
+   "start": 20.24,
+   "end": 20.36
+  },
+  {
+   "word": "this",
+   "start": 20.36,
+   "end": 20.5
+  },
+  {
+   "word": "spot",
+   "start": 20.5,
+   "end": 20.84
+  },
+  {
+   "word": "So",
+   "start": 22.64,
+   "end": 22.8
+  },
+  {
+   "word": "this",
+   "start": 22.8,
+   "end": 22.98
+  },
+  {
+   "word": "yellow",
+   "start": 22.98,
+   "end": 23.12
+  },
+  {
+   "word": "container",
+   "start": 23.12,
+   "end": 23.42
+  },
+  {
+   "word": "you",
+   "start": 23.42,
+   "end": 23.64
+  },
+  {
+   "word": "see",
+   "start": 23.64,
+   "end": 23.82
+  },
+  {
+   "word": "right",
+   "start": 23.82,
+   "end": 24
+  },
+  {
+   "word": "here",
+   "start": 24,
+   "end": 24.2
+  },
+  {
+   "word": "is",
+   "start": 24.2,
+   "end": 24.42
+  },
+  {
+   "word": "blocked",
+   "start": 24.42,
+   "end": 24.66
+  },
+  {
+   "word": "by",
+   "start": 24.66,
+   "end": 24.86
+  },
+  {
+   "word": "this",
+   "start": 24.86,
+   "end": 25.06
+  },
+  {
+   "word": "stuff",
+   "start": 25.06,
+   "end": 25.3
+  },
+  {
+   "word": "So",
+   "start": 24.76,
+   "end": 25.78
+  },
+  {
+   "word": "go",
+   "start": 25.78,
+   "end": 25.9
+  },
+  {
+   "word": "take",
+   "start": 25.9,
+   "end": 26.24
+  },
+  {
+   "word": "this",
+   "start": 26.24,
+   "end": 26.44
+  },
+  {
+   "word": "yellow",
+   "start": 26.44,
+   "end": 26.68
+  },
+  {
+   "word": "truck",
+   "start": 26.68,
+   "end": 27.08
+  },
+  {
+   "word": "Then",
+   "start": 27,
+   "end": 27.34
+  },
+  {
+   "word": "you",
+   "start": 27.34,
+   "end": 27.48
+  },
+  {
+   "word": "can",
+   "start": 27.48,
+   "end": 27.68
+  },
+  {
+   "word": "see",
+   "start": 27.68,
+   "end": 27.7
+  },
+  {
+   "word": "all",
+   "start": 27.7,
+   "end": 27.98
+  },
+  {
+   "word": "this",
+   "start": 27.98,
+   "end": 28.12
+  },
+  {
+   "word": "stuff",
+   "start": 28.12,
+   "end": 28.32
+  },
+  {
+   "word": "away.",
+   "start": 28.32,
+   "end": 28.8
+  },
+  {
+   "word": "Right",
+   "start": 28.5,
+   "end": 29.38
+  },
+  {
+   "word": "there.",
+   "start": 29.38,
+   "end": 29.88
+  },
+  {
+   "word": "Perfect.",
+   "start": 29.5,
+   "end": 30.72
+  },
+  {
+   "word": "Oh",
+   "start": 33.08,
+   "end": 33.58
+  },
+  {
+   "word": "my",
+   "start": 33.58,
+   "end": 34.14
+  },
+  {
+   "word": "god!",
+   "start": 34.14,
+   "end": 35.38
+  },
+  {
+   "word": "And",
+   "start": 34.7,
+   "end": 35.44
+  },
+  {
+   "word": "the",
+   "start": 35.44,
+   "end": 35.54
+  },
+  {
+   "word": "car",
+   "start": 35.54,
+   "end": 35.7
+  },
+  {
+   "word": "is",
+   "start": 35.7,
+   "end": 35.84
+  },
+  {
+   "word": "unlocked.",
+   "start": 35.84,
+   "end": 36.48
+  },
+  {
+   "word": "It",
+   "start": 35.5,
+   "end": 36.62
+  },
+  {
+   "word": "has",
+   "start": 36.62,
+   "end": 36.76
+  },
+  {
+   "word": "no",
+   "start": 36.76,
+   "end": 37
+  },
+  {
+   "word": "security",
+   "start": 37,
+   "end": 37.48
+  },
+  {
+   "word": "unlock.",
+   "start": 37.48,
+   "end": 37.5
+  },
+  {
+   "word": "And",
+   "start": 36.5,
+   "end": 38
+  },
+  {
+   "word": "doesn't",
+   "start": 38,
+   "end": 38.18
+  },
+  {
+   "word": "even",
+   "start": 38.18,
+   "end": 38.38
+  },
+  {
+   "word": "have",
+   "start": 38.38,
+   "end": 38.62
+  },
+  {
+   "word": "tracker",
+   "start": 38.62,
+   "end": 38.92
+  },
+  {
+   "word": "on",
+   "start": 38.92,
+   "end": 39.18
+  },
+  {
+   "word": "it.",
+   "start": 39.18,
+   "end": 39.48
+  },
+  {
+   "word": "You",
+   "start": 39.36,
+   "end": 39.54
+  },
+  {
+   "word": "can",
+   "start": 39.54,
+   "end": 39.68
+  },
+  {
+   "word": "really",
+   "start": 39.68,
+   "end": 39.92
+  },
+  {
+   "word": "use",
+   "start": 39.92,
+   "end": 40.12
+  },
+  {
+   "word": "their",
+   "start": 40.12,
+   "end": 40.28
+  },
+  {
+   "word": "8th",
+   "start": 40.28,
+   "end": 40.72
+  },
+  {
+   "word": "floor.",
+   "start": 40.72,
+   "end": 40.98
+  }
+ ]
+}
