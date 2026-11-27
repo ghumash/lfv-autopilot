@@ -40,6 +40,7 @@ SCOPES = [                                      # полный доступ к �
 ]
 ET = ZoneInfo("America/New_York")
 SLOTS_ET = ["11:00", "14:00", "16:00", "19:00", "22:00"]          # Настройки_канала.md, 5 в день
+LEAD = timedelta(hours=3)   # грузим минимум за 3 ч до выхода: YouTube успевает обработать HD (Тигран 2026-11-27)
 TOKEN = Path.home() / ".config" / "lfv" / "yt_token.json"
 TAGS = ["GTA 6", "GTA VI", "GTA 6 clips", "GTA 6 funny moments", "streamer clips", "Grand Theft Auto 6"]
 LINKS = {"twitch": "twitch.tv/{}", "kick": "kick.com/{}", "youtube": "{}", "instagram": "{}"}
@@ -204,7 +205,7 @@ def run_queue(yt):
         if item.get("id"):
             continue
         taken = scheduled(yt)
-        now = datetime.now(timezone.utc) + timedelta(hours=1)
+        now = datetime.now(timezone.utc) + LEAD
         at = datetime.strptime(item["at"], "%Y-%m-%d %H:%M").replace(tzinfo=ET) if item.get("at") else None
         if not at or at < now or any(abs((at - x).total_seconds()) < 600 for x in taken):
             at = free_slot(taken, now)
@@ -263,7 +264,7 @@ def main():
                 h.write_text(text, encoding="utf-8")
         return
     taken = scheduled(yt)
-    now = datetime.now(timezone.utc) + timedelta(hours=1)
+    now = datetime.now(timezone.utc) + LEAD
     if a.cmd == "slots":
         for t in sorted(taken):
             print(t.astimezone(ET).strftime("%d.%m %H:%M ET"), "-", taken[t])
