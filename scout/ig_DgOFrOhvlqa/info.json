@@ -1,0 +1,26 @@
+{
+ "id": "ig_DgOFrOhvlqa",
+ "kind": "reel",
+ "handle": "akaformula",
+ "url": "https://www.instagram.com/reel/DgOFrOhvlqa/",
+ "caption": "South Park in GTA 6 😂\n\n#gta6 #gaming",
+ "views": 103596,
+ "likes": 2908,
+ "comments": 18,
+ "posted": "2026-11-26T21:39:05+0000",
+ "hours": 6.4,
+ "views_per_hour": 16142,
+ "views_vs_usual": 0.22,
+ "rocket": false,
+ "again": false,
+ "followers": 394447,
+ "duration_s": 7.7,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_DgOFrOhvlqa.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '7.7', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_DgOFrOhvlqa.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-11-27T04:04:07+00:00"
+}
