@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgMoOIzhrLJ.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "0,0,720,440", "clean": [], "hide": ["0,500,720,90@0-34"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 33.8,
+ "streamer": "nixstahh", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgMoOIzhrLJ/", "clip_no": 77,
+ "hook": "*Fix* the GTA 6 weather bug",
+ "punches": [3.3, 29.5],
+ "title": "How to FIX the GTA 6 Weather Bug 🌧️", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FIX *WEATHER*", "t": 1.5}
+}
