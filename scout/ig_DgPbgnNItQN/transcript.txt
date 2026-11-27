@@ -1,0 +1,8 @@
+[0.0] Wait, can you fly?
+[4.1] No!
+[6.0] We're cooked!
+[6.7] Once they start shooting we're in trouble!
+[8.0] If I parachute I may have to do it!
+[9.9] We have!
+[10.5] Might as well crash it into something!
+[12.1] American football, I hate that shit anyways!
