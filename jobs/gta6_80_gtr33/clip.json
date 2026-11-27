@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgO7TcnoZVS.mp4",
+ "prep": {"game": "0,400,720,880", "cam": "0,0,720,400", "clean": [], "hide": ["0,400,720,125@0-9.5"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 40.5,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgO7TcnoZVS/", "clip_no": 80,
+ "hook": "A hidden *GT-R* in a GTA 6 container",
+ "punches": [5.5, 33.0],
+ "title": "Hidden GT-R R33 Found in a GTA 6 Container 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "SECRET *GT-R*", "t": 6.5}
+}

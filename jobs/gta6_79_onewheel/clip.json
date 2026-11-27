@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgOYGx9twr0.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,440", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 17.0,
+ "streamer": "Formula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgOYGx9twr0/", "clip_no": 79,
+ "hook": "Formula's bike has *one wheel* in GTA 6",
+ "punches": [2.8, 7.3],
+ "title": "Formula's Bike Drives on ONE WHEEL in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "ONE *WHEEL*", "t": 5.5}
+}
