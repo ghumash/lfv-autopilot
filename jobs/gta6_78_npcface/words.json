@@ -1,0 +1,116 @@
+{
+ "start": 0.0,
+ "end": 15.0,
+ "words": [
+  {
+   "word": "My,",
+   "start": 0,
+   "end": 0.9
+  },
+  {
+   "word": "my,",
+   "start": 0.9,
+   "end": 1.22
+  },
+  {
+   "word": "my!",
+   "start": 1.22,
+   "end": 1.94
+  },
+  {
+   "word": "Oh",
+   "start": 1.5,
+   "end": 2.98
+  },
+  {
+   "word": "shit!",
+   "start": 2.98,
+   "end": 3.76
+  },
+  {
+   "word": "Give",
+   "start": 3.92,
+   "end": 4.44
+  },
+  {
+   "word": "me",
+   "start": 4.44,
+   "end": 4.6
+  },
+  {
+   "word": "face!",
+   "start": 4.6,
+   "end": 5.28
+  },
+  {
+   "word": "That's",
+   "start": 5.9,
+   "end": 6.28
+  },
+  {
+   "word": "my",
+   "start": 6.28,
+   "end": 6.48
+  },
+  {
+   "word": "face!",
+   "start": 6.48,
+   "end": 7
+  },
+  {
+   "word": "My",
+   "start": 7,
+   "end": 7.38
+  },
+  {
+   "word": "face!",
+   "start": 7.38,
+   "end": 7.96
+  },
+  {
+   "word": "What?",
+   "start": 7.96,
+   "end": 8.5
+  },
+  {
+   "word": "Oh",
+   "start": 9.5,
+   "end": 10.5
+  },
+  {
+   "word": "shit!",
+   "start": 10.5,
+   "end": 12.12
+  },
+  {
+   "word": "Oh",
+   "start": 11.66,
+   "end": 12.52
+  },
+  {
+   "word": "my",
+   "start": 12.52,
+   "end": 12.66
+  },
+  {
+   "word": "god!",
+   "start": 12.66,
+   "end": 13.12
+  },
+  {
+   "word": "What",
+   "start": 13.6,
+   "end": 13.94
+  },
+  {
+   "word": "the",
+   "start": 13.94,
+   "end": 14.16
+  },
+  {
+   "word": "f-",
+   "start": 14.16,
+   "end": 14.5
+  }
+ ]
+}
