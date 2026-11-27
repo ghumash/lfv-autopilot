@@ -1,0 +1,15 @@
+{
+ "id": "tw_2942559633_0m",
+ "base": "tw_2942559633",
+ "kind": "vod",
+ "streamer": "jynxzi",
+ "platform": "twitch",
+ "title": "[688/730] 🔴 YOUR GTA 6 CLIPS -> WHOS THE BEST PLAYER IN JYNXZI ESPORTS 🔴 MINI 1v1 TOURNEY 🔴",
+ "t0": 0,
+ "t1": 5756,
+ "url": "https://www.twitch.tv/videos/2942559633",
+ "src_url": "https://www.twitch.tv/videos/2942559633",
+ "status": "error",
+ "error": "Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', '-X', 'utf8', '/home/runner/work/lfv-autopilot/lfv-autopilot/render/find_moments.py', 'https://www.twitch.tv/videos/2942559633', '--out', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/tw_2942559633_0m/moments.json', '--top',",
+ "found": "2026-11-27T22:04:10+00:00"
+}

@@ -1,0 +1,8 @@
+[0.0] They're taking the elevator.
+[2.0] Okay, they're moving.
+[3.0] Look out for Cisco's car.
+[5.0] Fuck!
+[5.7] Hello!
+[10.0] Ciekawa siłownia, zapamiętajmy to miejsce.
+[13.1] To trzeba przyjechać.
+[14.7] Zapamiętajcie, że to jest tutaj.
