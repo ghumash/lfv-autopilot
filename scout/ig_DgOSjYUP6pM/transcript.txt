@@ -1,0 +1,22 @@
+[0.0] Got your Amazon package, here you go!
+[3.2] Take a photo of the package.
+[3.8] Yoink!
+[4.8] Where are we?
+[6.6] Yo, hey, that's not your package!
+[8.8] You swing back there?
+[10.2] Hey, give them back!
+[11.9] Hey, go home now!
+[14.8] Come on!
+[15.8] Stupid or something, go here!
+[19.9] Give them!
+[20.6] They're Amazon Prime members!
+[23.4] Give them their package!
+[24.8] Whoa, whoa, whoa!
+[25.9] Take it easy, bro!
+[28.3] You go ahead, it's all yours.
+[30.3] Don't matter, bro.
+[30.8] They got the one day delivery.
+[32.4] So they gon' get the one day delivery.
+[34.8] Amazon Prime members always get the one day delivery.
+[38.6] Their packages secured.
+[40.7] Take the photo, just like that, come on.
