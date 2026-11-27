@@ -1,0 +1,33 @@
+{
+ "src_asset": "ig_DgHH1J3O6e5.mp4",
+ "prep": {
+  "game": "0,500,720,780",
+  "cam": "0,0,720,440",
+  "clean": [],
+  "hide": [
+   "0,440,720,150@0-5.6"
+  ]
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 27.5,
+ "streamer": "Lucky",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgHH1J3O6e5/",
+ "clip_no": 86,
+ "hook": "He sent *N3ON* flying in GTA 6",
+ "punches": [
+  3.0,
+  10.0
+ ],
+ "title": "He Sent N3ON FLYING in GTA 6 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "N3ON *FLYING*",
+  "t": 2.0
+ }
+}

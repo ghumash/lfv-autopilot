@@ -1,0 +1,39 @@
+{
+ "src_asset": "ig_DgOSjYUP6pM.mp4",
+ "prep": {
+  "game": "0,500,720,780",
+  "cam": "0,0,720,440",
+  "clean": [],
+  "hide": [
+   "0,440,720,150@0-5.6"
+  ]
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 41.5,
+ "cuts": [
+  [
+   11.0,
+   19.0
+  ]
+ ],
+ "streamer": "Lucky",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgOSjYUP6pM/",
+ "clip_no": 85,
+ "hook": "GTA 6 has *porch pirates*",
+ "punches": [
+  3.8,
+  26.0
+ ],
+ "title": "GTA 6 Has PORCH PIRATES 📦",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "PORCH *PIRATES*",
+  "t": 5.0
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "src_asset": "ig_DgHHJYduSaM.mp4",
+ "prep": {
+  "game": "0,500,720,780",
+  "cam": "0,0,720,440",
+  "clean": [],
+  "hide": [
+   "0,440,720,150@0-6.5"
+  ]
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 32.0,
+ "streamer": "Lucky",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgHHJYduSaM/",
+ "clip_no": 87,
+ "hook": "GTA 6 has *Karen* NPCs",
+ "punches": [
+  8.0,
+  23.0
+ ],
+ "title": "GTA 6 Has KAREN NPCs 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "KAREN *NPCS*",
+  "t": 12.0
+ }
+}

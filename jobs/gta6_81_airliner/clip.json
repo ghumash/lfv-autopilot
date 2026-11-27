@@ -1,0 +1,33 @@
+{
+ "src_asset": "ig_DgPbgnNItQN.mp4",
+ "prep": {
+  "game": "0,505,720,775",
+  "cam": "0,0,720,440",
+  "clean": [],
+  "hide": [
+   "30,625,660,110@0-21"
+  ]
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 21.0,
+ "streamer": "ohnePixel",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgPbgnNItQN/",
+ "clip_no": 81,
+ "hook": "He flew an *airliner* in GTA 6",
+ "punches": [
+  3.5,
+  15.0
+ ],
+ "title": "Flying an AIRLINER in GTA 6 Is INSANE ✈️",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "AIRLINER *CHAOS*",
+  "t": 13.0
+ }
+}
