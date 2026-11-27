@@ -1,0 +1,466 @@
+{
+ "start": 0.0,
+ "end": 32.0,
+ "words": [
+  {
+   "word": "You",
+   "start": 0,
+   "end": 0.14
+  },
+  {
+   "word": "should",
+   "start": 0.14,
+   "end": 0.3
+  },
+  {
+   "word": "chill",
+   "start": 0.3,
+   "end": 0.52
+  },
+  {
+   "word": "more.",
+   "start": 0.52,
+   "end": 0.86
+  },
+  {
+   "word": "I",
+   "start": 2.58,
+   "end": 2.7
+  },
+  {
+   "word": "cannot",
+   "start": 2.7,
+   "end": 3.04
+  },
+  {
+   "word": "believe",
+   "start": 3.04,
+   "end": 3.66
+  },
+  {
+   "word": "you",
+   "start": 3.66,
+   "end": 4.14
+  },
+  {
+   "word": "would",
+   "start": 4.14,
+   "end": 4.32
+  },
+  {
+   "word": "say",
+   "start": 4.32,
+   "end": 4.58
+  },
+  {
+   "word": "that.",
+   "start": 4.58,
+   "end": 4.92
+  },
+  {
+   "word": "Who",
+   "start": 5.38,
+   "end": 5.56
+  },
+  {
+   "word": "is",
+   "start": 5.56,
+   "end": 5.7
+  },
+  {
+   "word": "your",
+   "start": 5.7,
+   "end": 5.82
+  },
+  {
+   "word": "boss?",
+   "start": 5.82,
+   "end": 6.12
+  },
+  {
+   "word": "I'm",
+   "start": 6.56,
+   "end": 6.84
+  },
+  {
+   "word": "gonna",
+   "start": 6.84,
+   "end": 6.88
+  },
+  {
+   "word": "file",
+   "start": 6.88,
+   "end": 7.14
+  },
+  {
+   "word": "a",
+   "start": 7.14,
+   "end": 7.28
+  },
+  {
+   "word": "complaint.",
+   "start": 7.28,
+   "end": 7.6
+  },
+  {
+   "word": "I'm",
+   "start": 8.1,
+   "end": 8.5
+  },
+  {
+   "word": "gonna",
+   "start": 8.5,
+   "end": 8.64
+  },
+  {
+   "word": "get",
+   "start": 8.64,
+   "end": 8.82
+  },
+  {
+   "word": "you",
+   "start": 8.82,
+   "end": 8.98
+  },
+  {
+   "word": "fired",
+   "start": 8.98,
+   "end": 9.52
+  },
+  {
+   "word": "for",
+   "start": 9.52,
+   "end": 9.86
+  },
+  {
+   "word": "that.",
+   "start": 9.86,
+   "end": 10.1
+  },
+  {
+   "word": "I",
+   "start": 11.12,
+   "end": 11.28
+  },
+  {
+   "word": "mean,",
+   "start": 11.28,
+   "end": 11.42
+  },
+  {
+   "word": "do",
+   "start": 11.42,
+   "end": 11.56
+  },
+  {
+   "word": "you",
+   "start": 11.56,
+   "end": 11.6
+  },
+  {
+   "word": "think",
+   "start": 11.6,
+   "end": 11.88
+  },
+  {
+   "word": "that",
+   "start": 11.88,
+   "end": 12.04
+  },
+  {
+   "word": "this",
+   "start": 12.04,
+   "end": 12.18
+  },
+  {
+   "word": "is",
+   "start": 12.18,
+   "end": 12.36
+  },
+  {
+   "word": "funny?",
+   "start": 12.36,
+   "end": 12.68
+  },
+  {
+   "word": "Do",
+   "start": 13.18,
+   "end": 13.4
+  },
+  {
+   "word": "you?",
+   "start": 13.4,
+   "end": 13.66
+  },
+  {
+   "word": "I",
+   "start": 14.18,
+   "end": 14.36
+  },
+  {
+   "word": "bet",
+   "start": 14.36,
+   "end": 14.48
+  },
+  {
+   "word": "you",
+   "start": 14.48,
+   "end": 14.62
+  },
+  {
+   "word": "do.",
+   "start": 14.62,
+   "end": 15.1
+  },
+  {
+   "word": "I",
+   "start": 15.26,
+   "end": 15.38
+  },
+  {
+   "word": "bet",
+   "start": 15.38,
+   "end": 15.46
+  },
+  {
+   "word": "you're",
+   "start": 15.46,
+   "end": 15.64
+  },
+  {
+   "word": "gonna",
+   "start": 15.64,
+   "end": 15.7
+  },
+  {
+   "word": "go",
+   "start": 15.7,
+   "end": 15.92
+  },
+  {
+   "word": "home",
+   "start": 15.92,
+   "end": 16.3
+  },
+  {
+   "word": "and",
+   "start": 16.3,
+   "end": 16.62
+  },
+  {
+   "word": "tell",
+   "start": 16.62,
+   "end": 16.76
+  },
+  {
+   "word": "all",
+   "start": 16.76,
+   "end": 16.96
+  },
+  {
+   "word": "your",
+   "start": 16.96,
+   "end": 17.1
+  },
+  {
+   "word": "little",
+   "start": 17.1,
+   "end": 17.42
+  },
+  {
+   "word": "friends",
+   "start": 17.42,
+   "end": 17.8
+  },
+  {
+   "word": "about",
+   "start": 17.8,
+   "end": 18.1
+  },
+  {
+   "word": "this,",
+   "start": 18.1,
+   "end": 18.52
+  },
+  {
+   "word": "aren't",
+   "start": 18.52,
+   "end": 18.62
+  },
+  {
+   "word": "you?",
+   "start": 18.62,
+   "end": 18.9
+  },
+  {
+   "word": "I'm",
+   "start": 19.28,
+   "end": 19.7
+  },
+  {
+   "word": "talking",
+   "start": 19.7,
+   "end": 20.1
+  },
+  {
+   "word": "to",
+   "start": 20.1,
+   "end": 20.5
+  },
+  {
+   "word": "you!",
+   "start": 20.5,
+   "end": 20.84
+  },
+  {
+   "word": "What?",
+   "start": 21.52,
+   "end": 21.76
+  },
+  {
+   "word": "What?",
+   "start": 21.76,
+   "end": 22.08
+  },
+  {
+   "word": "Did",
+   "start": 22.08,
+   "end": 22.3
+  },
+  {
+   "word": "you",
+   "start": 22.3,
+   "end": 22.36
+  },
+  {
+   "word": "go",
+   "start": 22.36,
+   "end": 22.46
+  },
+  {
+   "word": "deaf?",
+   "start": 22.46,
+   "end": 22.8
+  },
+  {
+   "word": "Then",
+   "start": 23.16,
+   "end": 23.38
+  },
+  {
+   "word": "you",
+   "start": 23.38,
+   "end": 23.58
+  },
+  {
+   "word": "won't",
+   "start": 23.58,
+   "end": 23.88
+  },
+  {
+   "word": "care",
+   "start": 23.88,
+   "end": 24.12
+  },
+  {
+   "word": "if",
+   "start": 24.12,
+   "end": 24.42
+  },
+  {
+   "word": "I",
+   "start": 24.42,
+   "end": 24.58
+  },
+  {
+   "word": "scream,",
+   "start": 24.58,
+   "end": 25.56
+  },
+  {
+   "word": "will",
+   "start": 25.56,
+   "end": 25.72
+  },
+  {
+   "word": "you?",
+   "start": 25.72,
+   "end": 26
+  },
+  {
+   "word": "Because",
+   "start": 26.66,
+   "end": 26.92
+  },
+  {
+   "word": "apparently",
+   "start": 26.92,
+   "end": 27.46
+  },
+  {
+   "word": "you",
+   "start": 27.46,
+   "end": 27.76
+  },
+  {
+   "word": "can't",
+   "start": 27.76,
+   "end": 28.08
+  },
+  {
+   "word": "hear",
+   "start": 28.08,
+   "end": 28.2
+  },
+  {
+   "word": "me.",
+   "start": 28.2,
+   "end": 28.48
+  },
+  {
+   "word": "So",
+   "start": 28.8,
+   "end": 29
+  },
+  {
+   "word": "this",
+   "start": 29,
+   "end": 29.14
+  },
+  {
+   "word": "shouldn't",
+   "start": 29.14,
+   "end": 29.4
+  },
+  {
+   "word": "even",
+   "start": 29.4,
+   "end": 29.6
+  },
+  {
+   "word": "bother",
+   "start": 29.6,
+   "end": 30.04
+  },
+  {
+   "word": "you,",
+   "start": 30.04,
+   "end": 30.62
+  },
+  {
+   "word": "should",
+   "start": 30.62,
+   "end": 30.8
+  },
+  {
+   "word": "it?",
+   "start": 30.8,
+   "end": 31
+  },
+  {
+   "word": "Well?",
+   "start": 31.64,
+   "end": 32.48
+  }
+ ]
+}

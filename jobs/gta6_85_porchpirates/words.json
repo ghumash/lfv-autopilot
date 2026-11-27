@@ -1,0 +1,371 @@
+{
+ "start": 0.0,
+ "end": 41.5,
+ "words": [
+  {
+   "word": "Got",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "word": "your",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "word": "Amazon",
+   "start": 0.24,
+   "end": 0.52
+  },
+  {
+   "word": "package,",
+   "start": 0.52,
+   "end": 1.24
+  },
+  {
+   "word": "here",
+   "start": 1.24,
+   "end": 1.32
+  },
+  {
+   "word": "you",
+   "start": 1.32,
+   "end": 1.4
+  },
+  {
+   "word": "go!",
+   "start": 1.4,
+   "end": 1.72
+  },
+  {
+   "word": "Take",
+   "start": 3.22,
+   "end": 3.46
+  },
+  {
+   "word": "a",
+   "start": 3.46,
+   "end": 3.6
+  },
+  {
+   "word": "photo",
+   "start": 3.6,
+   "end": 3.84
+  },
+  {
+   "word": "of",
+   "start": 3.84,
+   "end": 4.1
+  },
+  {
+   "word": "the",
+   "start": 4.1,
+   "end": 4.24
+  },
+  {
+   "word": "package.",
+   "start": 4.24,
+   "end": 4.8
+  },
+  {
+   "word": "YO,",
+   "start": 6.44,
+   "end": 6.88
+  },
+  {
+   "word": "HEY",
+   "start": 6.88,
+   "end": 7.16
+  },
+  {
+   "word": "THAT'S",
+   "start": 7.16,
+   "end": 7.4
+  },
+  {
+   "word": "NOT",
+   "start": 7.4,
+   "end": 7.56
+  },
+  {
+   "word": "YOUR",
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "word": "PACKAGE!",
+   "start": 7.68,
+   "end": 8.38
+  },
+  {
+   "word": "You",
+   "start": 8.84,
+   "end": 9.04
+  },
+  {
+   "word": "sweating",
+   "start": 9.04,
+   "end": 9.32
+  },
+  {
+   "word": "back",
+   "start": 9.32,
+   "end": 9.66
+  },
+  {
+   "word": "there?",
+   "start": 9.66,
+   "end": 10.1
+  },
+  {
+   "word": "HEY,",
+   "start": 10.26,
+   "end": 10.8
+  },
+  {
+   "word": "GIVE",
+   "start": 10.8,
+   "end": 10.94
+  },
+  {
+   "word": "IT",
+   "start": 10.94,
+   "end": 11.04
+  },
+  {
+   "word": "BACK!",
+   "start": 11.04,
+   "end": 11.7
+  },
+  {
+   "word": "Give",
+   "start": 19.8,
+   "end": 20.08
+  },
+  {
+   "word": "them,",
+   "start": 20.08,
+   "end": 20.24
+  },
+  {
+   "word": "they're",
+   "start": 20.24,
+   "end": 20.76
+  },
+  {
+   "word": "Amazon",
+   "start": 20.76,
+   "end": 21.16
+  },
+  {
+   "word": "Prime",
+   "start": 21.16,
+   "end": 21.58
+  },
+  {
+   "word": "members!",
+   "start": 21.58,
+   "end": 22.28
+  },
+  {
+   "word": "Give",
+   "start": 23.36,
+   "end": 23.56
+  },
+  {
+   "word": "them",
+   "start": 23.56,
+   "end": 23.64
+  },
+  {
+   "word": "their",
+   "start": 23.64,
+   "end": 23.76
+  },
+  {
+   "word": "package!",
+   "start": 23.76,
+   "end": 24.36
+  },
+  {
+   "word": "Woah,",
+   "start": 24.76,
+   "end": 25.12
+  },
+  {
+   "word": "woah,",
+   "start": 25.12,
+   "end": 25.36
+  },
+  {
+   "word": "woah!",
+   "start": 25.36,
+   "end": 25.82
+  },
+  {
+   "word": "Take",
+   "start": 25.9,
+   "end": 26.42
+  },
+  {
+   "word": "it",
+   "start": 26.42,
+   "end": 26.6
+  },
+  {
+   "word": "easy,",
+   "start": 26.6,
+   "end": 27.04
+  },
+  {
+   "word": "bruh!",
+   "start": 27.04,
+   "end": 27.76
+  },
+  {
+   "word": "Hey",
+   "start": 27.86,
+   "end": 28.08
+  },
+  {
+   "word": "Don't",
+   "start": 30.34,
+   "end": 30.56
+  },
+  {
+   "word": "matter",
+   "start": 30.56,
+   "end": 30.84
+  },
+  {
+   "word": "bro,",
+   "start": 30.84,
+   "end": 31.3
+  },
+  {
+   "word": "they",
+   "start": 31.3,
+   "end": 31.38
+  },
+  {
+   "word": "got",
+   "start": 31.38,
+   "end": 31.56
+  },
+  {
+   "word": "the",
+   "start": 31.56,
+   "end": 31.68
+  },
+  {
+   "word": "one-day",
+   "start": 31.68,
+   "end": 31.92
+  },
+  {
+   "word": "delivery",
+   "start": 31.92,
+   "end": 32.3
+  },
+  {
+   "word": "so",
+   "start": 32.3,
+   "end": 32.98
+  },
+  {
+   "word": "they",
+   "start": 32.98,
+   "end": 33.12
+  },
+  {
+   "word": "gonna",
+   "start": 33.12,
+   "end": 33.28
+  },
+  {
+   "word": "get",
+   "start": 33.28,
+   "end": 33.6
+  },
+  {
+   "word": "the",
+   "start": 33.6,
+   "end": 34.08
+  },
+  {
+   "word": "one-day",
+   "start": 34.08,
+   "end": 34.44
+  },
+  {
+   "word": "delivery",
+   "start": 34.44,
+   "end": 34.88
+  },
+  {
+   "word": "Amazon",
+   "start": 35.3,
+   "end": 35.78
+  },
+  {
+   "word": "Prime",
+   "start": 35.78,
+   "end": 36.12
+  },
+  {
+   "word": "members",
+   "start": 36.12,
+   "end": 36.56
+  },
+  {
+   "word": "always",
+   "start": 36.56,
+   "end": 37.04
+  },
+  {
+   "word": "get",
+   "start": 37.04,
+   "end": 37.42
+  },
+  {
+   "word": "the",
+   "start": 37.42,
+   "end": 37.88
+  },
+  {
+   "word": "one-day",
+   "start": 37.88,
+   "end": 38.28
+  },
+  {
+   "word": "delivery",
+   "start": 38.28,
+   "end": 38.72
+  },
+  {
+   "word": "their",
+   "start": 38.72,
+   "end": 39.22
+  },
+  {
+   "word": "packages",
+   "start": 39.22,
+   "end": 39.72
+  },
+  {
+   "word": "secured",
+   "start": 39.72,
+   "end": 40.66
+  },
+  {
+   "word": "take",
+   "start": 40.66,
+   "end": 41.36
+  },
+  {
+   "word": "the",
+   "start": 41.36,
+   "end": 41.52
+  }
+ ]
+}

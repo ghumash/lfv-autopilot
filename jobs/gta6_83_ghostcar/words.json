@@ -1,0 +1,301 @@
+{
+ "start": 0.0,
+ "end": 14.5,
+ "words": [
+  {
+   "word": "Is",
+   "start": 0,
+   "end": 0.12
+  },
+  {
+   "word": "this",
+   "start": 0.12,
+   "end": 0.28
+  },
+  {
+   "word": "what",
+   "start": 0.28,
+   "end": 0.42
+  },
+  {
+   "word": "I",
+   "start": 0.42,
+   "end": 0.52
+  },
+  {
+   "word": "think",
+   "start": 0.52,
+   "end": 0.72
+  },
+  {
+   "word": "it",
+   "start": 0.72,
+   "end": 0.9
+  },
+  {
+   "word": "is?",
+   "start": 0.9,
+   "end": 1.02
+  },
+  {
+   "word": "This",
+   "start": 0.52,
+   "end": 1.2
+  },
+  {
+   "word": "is",
+   "start": 1.2,
+   "end": 1.32
+  },
+  {
+   "word": "the",
+   "start": 1.32,
+   "end": 1.44
+  },
+  {
+   "word": "car",
+   "start": 1.44,
+   "end": 1.62
+  },
+  {
+   "word": "from",
+   "start": 1.62,
+   "end": 1.82
+  },
+  {
+   "word": "Ghostbusters.",
+   "start": 1.82,
+   "end": 2.52
+  },
+  {
+   "word": "Even",
+   "start": 2.84,
+   "end": 3.02
+  },
+  {
+   "word": "the",
+   "start": 3.02,
+   "end": 3.18
+  },
+  {
+   "word": "house",
+   "start": 3.18,
+   "end": 3.44
+  },
+  {
+   "word": "is",
+   "start": 3.44,
+   "end": 3.6
+  },
+  {
+   "word": "Halloween",
+   "start": 3.6,
+   "end": 3.86
+  },
+  {
+   "word": "themed.",
+   "start": 3.86,
+   "end": 4.52
+  },
+  {
+   "word": "It",
+   "start": 4.54,
+   "end": 4.72
+  },
+  {
+   "word": "even",
+   "start": 4.72,
+   "end": 4.86
+  },
+  {
+   "word": "says",
+   "start": 4.86,
+   "end": 5.12
+  },
+  {
+   "word": "let's",
+   "start": 5.12,
+   "end": 5.54
+  },
+  {
+   "word": "haunt",
+   "start": 5.54,
+   "end": 5.86
+  },
+  {
+   "word": "on",
+   "start": 5.86,
+   "end": 6.08
+  },
+  {
+   "word": "the",
+   "start": 6.08,
+   "end": 6.18
+  },
+  {
+   "word": "back",
+   "start": 6.18,
+   "end": 6.4
+  },
+  {
+   "word": "of",
+   "start": 6.4,
+   "end": 6.58
+  },
+  {
+   "word": "the",
+   "start": 6.58,
+   "end": 6.66
+  },
+  {
+   "word": "truck.",
+   "start": 6.66,
+   "end": 7.08
+  },
+  {
+   "word": "How",
+   "start": 6.98,
+   "end": 7.14
+  },
+  {
+   "word": "cool",
+   "start": 7.14,
+   "end": 7.36
+  },
+  {
+   "word": "is",
+   "start": 7.36,
+   "end": 7.54
+  },
+  {
+   "word": "that?",
+   "start": 7.54,
+   "end": 7.76
+  },
+  {
+   "word": "Yeah,",
+   "start": 8,
+   "end": 8.32
+  },
+  {
+   "word": "this",
+   "start": 8.32,
+   "end": 8.46
+  },
+  {
+   "word": "might",
+   "start": 8.46,
+   "end": 8.84
+  },
+  {
+   "word": "be",
+   "start": 8.84,
+   "end": 9.02
+  },
+  {
+   "word": "my",
+   "start": 9.02,
+   "end": 9.2
+  },
+  {
+   "word": "new",
+   "start": 9.2,
+   "end": 9.32
+  },
+  {
+   "word": "favorite",
+   "start": 9.32,
+   "end": 9.54
+  },
+  {
+   "word": "car",
+   "start": 9.54,
+   "end": 9.8
+  },
+  {
+   "word": "in",
+   "start": 9.8,
+   "end": 9.96
+  },
+  {
+   "word": "the",
+   "start": 9.96,
+   "end": 10.04
+  },
+  {
+   "word": "game.",
+   "start": 10.04,
+   "end": 10.5
+  },
+  {
+   "word": "I",
+   "start": 10.36,
+   "end": 10.62
+  },
+  {
+   "word": "am",
+   "start": 10.62,
+   "end": 10.76
+  },
+  {
+   "word": "actually",
+   "start": 10.76,
+   "end": 11.14
+  },
+  {
+   "word": "obsessed",
+   "start": 11.14,
+   "end": 11.52
+  },
+  {
+   "word": "with",
+   "start": 11.52,
+   "end": 11.78
+  },
+  {
+   "word": "this.",
+   "start": 11.78,
+   "end": 12.62
+  },
+  {
+   "word": "It's",
+   "start": 12.2,
+   "end": 12.36
+  },
+  {
+   "word": "even",
+   "start": 12.36,
+   "end": 12.52
+  },
+  {
+   "word": "got",
+   "start": 12.52,
+   "end": 12.68
+  },
+  {
+   "word": "a",
+   "start": 12.68,
+   "end": 12.82
+  },
+  {
+   "word": "green",
+   "start": 12.82,
+   "end": 13.24
+  },
+  {
+   "word": "underglow",
+   "start": 13.24,
+   "end": 13.9
+  },
+  {
+   "word": "at",
+   "start": 13.9,
+   "end": 14.08
+  },
+  {
+   "word": "night.",
+   "start": 14.08,
+   "end": 14.98
+  }
+ ]
+}
