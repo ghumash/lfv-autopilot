@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgQwObOvzUh.mp4",
+ "prep": {"game": "0,525,720,755", "cam": "0,0,720,440", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 20.0,
+ "streamer": "akaformula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgQwObOvzUh/", "clip_no": 88,
+ "hook": "*Interstellar* cornfield chase in GTA 6", "punches": [3.1, 11.0, 17.5],
+ "title": "Formula Recreated INTERSTELLAR in GTA 6 🥹", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "GTA 6 *INTERSTELLAR*", "t": 12.0}
+}
