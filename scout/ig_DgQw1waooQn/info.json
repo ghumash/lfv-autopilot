@@ -4,16 +4,16 @@
  "handle": "ohnepixel",
  "url": "https://www.instagram.com/reel/DgQw1waooQn/",
  "caption": "bro is trying anything 😭\n\n#ohnepixel #gta6",
- "views": 155898,
- "likes": 3250,
- "comments": 25,
+ "views": 584688,
+ "likes": 10252,
+ "comments": 47,
  "posted": "2026-11-27T22:41:12+0000",
- "hours": 1.4,
- "views_per_hour": 112444,
- "views_vs_usual": 0.17,
- "rocket": false,
- "again": false,
- "followers": 1691766,
+ "hours": 9.4,
+ "views_per_hour": 62409,
+ "views_vs_usual": 0.65,
+ "rocket": true,
+ "again": true,
+ "followers": 1692058,
  "duration_s": 34.2,
  "size": [
   720,
@@ -21,5 +21,5 @@
  ],
  "src_asset": "ig_DgQw1waooQn.mp4",
  "status": "new",
- "found": "2026-11-28T00:04:23+00:00"
+ "found": "2026-11-28T08:03:18+00:00"
 }

@@ -955,9 +955,10 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: shower glitch with shirtless man and woman in underwear - sexual subtext, never-list doubt",
-  "found": "2026-11-28T00:04:23+00:00",
-  "url": "https://www.instagram.com/reel/DgQw1waooQn/"
+  "status": "new",
+  "found": "2026-11-28T08:03:18+00:00",
+  "url": "https://www.instagram.com/reel/DgQw1waooQn/",
+  "again": true
  },
  "ig_DgQnG1KxrHp": {
   "status": "skip: how-to guide BMW M2 location, not a find; stock 10",
@@ -1018,5 +1019,10 @@
   "status": "skip: stock>=10, not a GTA find / checked low priority",
   "found": "2026-11-28T04:03:59+00:00",
   "url": "https://www.twitch.tv/videos/2942559633"
+ },
+ "ig_DgRGyG-C1tH": {
+  "status": "new",
+  "found": "2026-11-28T08:03:18+00:00",
+  "url": "https://www.instagram.com/reel/DgRGyG-C1tH/"
  }
 }

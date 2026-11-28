@@ -1,15 +1,13 @@
-[0.0] You wanna go home?
+[0.0] Wanna go out?
 [0.9] Yeah, I'm down.
 [2.1] Just let me change.
-[4.8] Come on, come on, come on, come on.
-[7.8] Oh, f***.
-[9.3] Ah-bueh-bueh-bueh.
-[10.5] OH MY GOD!
-[13.4] NOIN!
-[13.7] Almost, almost!
-[16.1] That was actually the closest one so far.
-[18.3] Nononononononononono, Lucia, Lucia, Lucia, Lucia, I wanna go shower.
-[21.4] I wanna go shower.
+[8.5] Oh my god!
+[13.4] NOOOOOOON!
+[13.5] Almost, almost!
+[16.0] That was actually the closest one so far.
+[18.0] Nonononono!
+[19.5] I wanna go shower!
+[21.4] I wanna go shower!
 [24.0] Wait a second.
 [26.4] Uh, can I help you?
 [30.0] No!
