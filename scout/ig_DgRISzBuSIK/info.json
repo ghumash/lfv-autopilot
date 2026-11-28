@@ -1,0 +1,26 @@
+{
+ "id": "ig_DgRISzBuSIK",
+ "kind": "reel",
+ "handle": "luckychamuu",
+ "url": "https://www.instagram.com/reel/DgRISzBuSIK/",
+ "caption": "How to rob Fleeca Bank cleanly in GTA 6 🤑\n\n#gta6 #grandtheftauto #gaming #luckychamu",
+ "views": 56684,
+ "likes": 2199,
+ "comments": 18,
+ "posted": "2026-11-28T02:08:24+0000",
+ "hours": 7.9,
+ "views_per_hour": 7151,
+ "views_vs_usual": 0.48,
+ "rocket": false,
+ "again": false,
+ "followers": 69049,
+ "duration_s": 179.5,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_DgRISzBuSIK.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '179.5', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_DgRISzBuSIK.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-11-28T10:03:56+00:00"
+}
