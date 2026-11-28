@@ -1,0 +1,426 @@
+{
+ "start": 0.0,
+ "end": 28.5,
+ "words": [
+  {
+   "word": "Who",
+   "start": 0.04,
+   "end": 0.2
+  },
+  {
+   "word": "is",
+   "start": 0.2,
+   "end": 0.32
+  },
+  {
+   "word": "this?",
+   "start": 0.32,
+   "end": 0.7
+  },
+  {
+   "word": "Stay",
+   "start": 0.8,
+   "end": 1.08
+  },
+  {
+   "word": "calm",
+   "start": 1.08,
+   "end": 1.44
+  },
+  {
+   "word": "and",
+   "start": 1.44,
+   "end": 1.56
+  },
+  {
+   "word": "drive.",
+   "start": 1.56,
+   "end": 2.06
+  },
+  {
+   "word": "Good",
+   "start": 2.26,
+   "end": 2.46
+  },
+  {
+   "word": "girl.",
+   "start": 2.46,
+   "end": 3.26
+  },
+  {
+   "word": "What's",
+   "start": 3.02,
+   "end": 3.22
+  },
+  {
+   "word": "your",
+   "start": 3.22,
+   "end": 3.3
+  },
+  {
+   "word": "name?",
+   "start": 3.3,
+   "end": 3.62
+  },
+  {
+   "word": "Lucia.",
+   "start": 3.74,
+   "end": 4.46
+  },
+  {
+   "word": "Lucia?",
+   "start": 4.86,
+   "end": 5.48
+  },
+  {
+   "word": "I",
+   "start": 6.06,
+   "end": 6.26
+  },
+  {
+   "word": "need",
+   "start": 6.26,
+   "end": 6.36
+  },
+  {
+   "word": "to",
+   "start": 6.36,
+   "end": 6.48
+  },
+  {
+   "word": "borrow",
+   "start": 6.48,
+   "end": 6.74
+  },
+  {
+   "word": "you",
+   "start": 6.74,
+   "end": 6.94
+  },
+  {
+   "word": "for",
+   "start": 6.94,
+   "end": 7.12
+  },
+  {
+   "word": "a",
+   "start": 7.12,
+   "end": 7.16
+  },
+  {
+   "word": "break.",
+   "start": 7.16,
+   "end": 7.18
+  },
+  {
+   "word": "I'm",
+   "start": 7.16,
+   "end": 7.32
+  },
+  {
+   "word": "getting",
+   "start": 7.32,
+   "end": 7.54
+  },
+  {
+   "word": "kidnapped.",
+   "start": 7.54,
+   "end": 8.38
+  },
+  {
+   "word": "Sorry.",
+   "start": 8.04,
+   "end": 8.32
+  },
+  {
+   "word": "This",
+   "start": 8.76,
+   "end": 8.98
+  },
+  {
+   "word": "won't",
+   "start": 8.98,
+   "end": 9.16
+  },
+  {
+   "word": "take",
+   "start": 9.16,
+   "end": 9.36
+  },
+  {
+   "word": "long.",
+   "start": 9.36,
+   "end": 9.82
+  },
+  {
+   "word": "I",
+   "start": 9.74,
+   "end": 9.86
+  },
+  {
+   "word": "want",
+   "start": 9.86,
+   "end": 10.02
+  },
+  {
+   "word": "you",
+   "start": 10.02,
+   "end": 10.1
+  },
+  {
+   "word": "to",
+   "start": 10.1,
+   "end": 10.22
+  },
+  {
+   "word": "speed",
+   "start": 10.22,
+   "end": 10.42
+  },
+  {
+   "word": "through",
+   "start": 10.42,
+   "end": 10.62
+  },
+  {
+   "word": "a",
+   "start": 10.62,
+   "end": 10.74
+  },
+  {
+   "word": "red",
+   "start": 10.74,
+   "end": 10.88
+  },
+  {
+   "word": "light.",
+   "start": 10.88,
+   "end": 11.18
+  },
+  {
+   "word": "Okay.",
+   "start": 12.6,
+   "end": 12.78
+  },
+  {
+   "word": "I",
+   "start": 13.38,
+   "end": 13.46
+  },
+  {
+   "word": "did",
+   "start": 13.46,
+   "end": 13.62
+  },
+  {
+   "word": "it.",
+   "start": 13.62,
+   "end": 13.84
+  },
+  {
+   "word": "Hello.",
+   "start": 13.78,
+   "end": 14.04
+  },
+  {
+   "word": "Okay.",
+   "start": 13.44,
+   "end": 14.1
+  },
+  {
+   "word": "Good.",
+   "start": 14.82,
+   "end": 15.62
+  },
+  {
+   "word": "Now",
+   "start": 15.84,
+   "end": 16
+  },
+  {
+   "word": "I",
+   "start": 16,
+   "end": 16.08
+  },
+  {
+   "word": "want",
+   "start": 16.08,
+   "end": 16.38
+  },
+  {
+   "word": "you",
+   "start": 16.38,
+   "end": 16.58
+  },
+  {
+   "word": "to",
+   "start": 16.58,
+   "end": 16.72
+  },
+  {
+   "word": "pick",
+   "start": 16.72,
+   "end": 16.94
+  },
+  {
+   "word": "up",
+   "start": 16.94,
+   "end": 17.08
+  },
+  {
+   "word": "the",
+   "start": 17.08,
+   "end": 17.24
+  },
+  {
+   "word": "pace.",
+   "start": 17.24,
+   "end": 17.64
+  },
+  {
+   "word": "Okay.",
+   "start": 19.08,
+   "end": 19.3
+  },
+  {
+   "word": "Look",
+   "start": 20,
+   "end": 20.16
+  },
+  {
+   "word": "at",
+   "start": 20.16,
+   "end": 20.3
+  },
+  {
+   "word": "that.",
+   "start": 20.3,
+   "end": 20.6
+  },
+  {
+   "word": "You",
+   "start": 21.34,
+   "end": 21.48
+  },
+  {
+   "word": "finally",
+   "start": 21.48,
+   "end": 21.9
+  },
+  {
+   "word": "did",
+   "start": 21.9,
+   "end": 22.26
+  },
+  {
+   "word": "it.",
+   "start": 22.26,
+   "end": 22.4
+  },
+  {
+   "word": "Dude.",
+   "start": 22.5,
+   "end": 23.14
+  },
+  {
+   "word": "We're",
+   "start": 22.48,
+   "end": 22.78
+  },
+  {
+   "word": "supposed",
+   "start": 22.78,
+   "end": 22.92
+  },
+  {
+   "word": "to",
+   "start": 22.92,
+   "end": 23.12
+  },
+  {
+   "word": "just",
+   "start": 23.12,
+   "end": 23.26
+  },
+  {
+   "word": "sit",
+   "start": 23.26,
+   "end": 23.52
+  },
+  {
+   "word": "here",
+   "start": 23.52,
+   "end": 23.74
+  },
+  {
+   "word": "in",
+   "start": 23.74,
+   "end": 23.88
+  },
+  {
+   "word": "silence",
+   "start": 23.88,
+   "end": 24.2
+  },
+  {
+   "word": "until",
+   "start": 24.2,
+   "end": 24.56
+  },
+  {
+   "word": "we",
+   "start": 24.56,
+   "end": 24.74
+  },
+  {
+   "word": "get",
+   "start": 24.74,
+   "end": 24.9
+  },
+  {
+   "word": "there?",
+   "start": 24.9,
+   "end": 25.16
+  },
+  {
+   "word": "Hey,",
+   "start": 25.58,
+   "end": 25.82
+  },
+  {
+   "word": "Lucia.",
+   "start": 25.82,
+   "end": 26.16
+  },
+  {
+   "word": "Yeah?",
+   "start": 26.36,
+   "end": 26.56
+  },
+  {
+   "word": "Shut",
+   "start": 26.74,
+   "end": 26.96
+  },
+  {
+   "word": "the",
+   "start": 26.96,
+   "end": 27.14
+  },
+  {
+   "word": "f***",
+   "start": 27.14,
+   "end": 27.38
+  },
+  {
+   "word": "up.",
+   "start": 27.38,
+   "end": 27.64
+  },
+  {
+   "word": "Drive.",
+   "start": 27.16,
+   "end": 28.98
+  }
+ ]
+}

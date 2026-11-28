@@ -1,0 +1,151 @@
+{
+ "start": 0.0,
+ "end": 12.0,
+ "words": [
+  {
+   "word": "There's",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "word": "a",
+   "start": 0.16,
+   "end": 0.24
+  },
+  {
+   "word": "random",
+   "start": 0.24,
+   "end": 0.56
+  },
+  {
+   "word": "dead",
+   "start": 0.56,
+   "end": 0.78
+  },
+  {
+   "word": "body",
+   "start": 0.78,
+   "end": 1.18
+  },
+  {
+   "word": "here.",
+   "start": 1.18,
+   "end": 1.48
+  },
+  {
+   "word": "I",
+   "start": 1.48,
+   "end": 1.54
+  },
+  {
+   "word": "think",
+   "start": 1.54,
+   "end": 1.72
+  },
+  {
+   "word": "he",
+   "start": 1.72,
+   "end": 1.88
+  },
+  {
+   "word": "fell",
+   "start": 1.88,
+   "end": 2.06
+  },
+  {
+   "word": "off",
+   "start": 2.06,
+   "end": 2.24
+  },
+  {
+   "word": "the",
+   "start": 2.24,
+   "end": 2.36
+  },
+  {
+   "word": "bridge.",
+   "start": 2.36,
+   "end": 2.9
+  },
+  {
+   "word": "Oh,",
+   "start": 3.04,
+   "end": 3.44
+  },
+  {
+   "word": "no.",
+   "start": 3.44,
+   "end": 3.62
+  },
+  {
+   "word": "Don't",
+   "start": 3.62,
+   "end": 3.86
+  },
+  {
+   "word": "tell",
+   "start": 3.86,
+   "end": 4
+  },
+  {
+   "word": "me",
+   "start": 4,
+   "end": 4.08
+  },
+  {
+   "word": "he",
+   "start": 4.08,
+   "end": 4.2
+  },
+  {
+   "word": "recorded",
+   "start": 4.2,
+   "end": 4.4
+  },
+  {
+   "word": "his",
+   "start": 4.4,
+   "end": 4.62
+  },
+  {
+   "word": "own",
+   "start": 4.62,
+   "end": 4.76
+  },
+  {
+   "word": "death.",
+   "start": 4.76,
+   "end": 5.54
+  },
+  {
+   "word": "Oh,",
+   "start": 7.08,
+   "end": 7.44
+  },
+  {
+   "word": "no.",
+   "start": 7.44,
+   "end": 7.56
+  },
+  {
+   "word": "Yo!",
+   "start": 8.98,
+   "end": 9.22
+  },
+  {
+   "word": "Are",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "word": "you",
+   "start": 10.8,
+   "end": 10.92
+  },
+  {
+   "word": "serious?",
+   "start": 10.92,
+   "end": 11.38
+  }
+ ]
+}
