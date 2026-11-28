@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged again 2026-11-27: gym squat/BBL joke, sexual subtext (never-list)",
+  "status": "skip: rocket re-judged 2026-11-28: gym squat/BBL joke, sexual subtext (never-list)",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,13 +955,13 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged: Lucia in underwear + shirtless Jason + \"go shower\" = sexual subtext (never-list), doubt -> skip",
+  "status": "skip: rocket re-judged 2026-11-28: Lucia in underwear + shirtless Jason + \"go shower\", sexual subtext (never-list), doubt -> skip",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
  },
  "ig_DgQnG1KxrHp": {
-  "status": "new",
+  "status": "taken: gta6_92_bmwm2",
   "found": "2026-11-28T12:04:13+00:00",
   "url": "https://www.instagram.com/reel/DgQnG1KxrHp/",
   "again": true
@@ -1067,17 +1067,17 @@
   "url": "https://kick.com/gabepeixe/clips/clip_01M8DHYX6PHJ9VBPXQ17GYTEPE"
  },
  "ig_DgRiQ45CIGh": {
-  "status": "new",
+  "status": "taken: gta6_94_hypnosis",
   "found": "2026-11-28T12:04:13+00:00",
   "url": "https://www.instagram.com/reel/DgRiQ45CIGh/"
  },
  "ig_DgRXqjto5Iv": {
-  "status": "new",
+  "status": "taken: gta6_93_scarface",
   "found": "2026-11-28T12:04:13+00:00",
   "url": "https://www.instagram.com/reel/DgRXqjto5Iv/"
  },
  "ig_DgRWoarO3GZ": {
-  "status": "new",
+  "status": "skip: 157 s heist gameplay, no find, small channel (0.41 vs usual)",
   "found": "2026-11-28T12:04:13+00:00",
   "url": "https://www.instagram.com/reel/DgRWoarO3GZ/"
  }

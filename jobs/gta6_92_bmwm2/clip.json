@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgQnG1KxrHp.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "0,0,720,400", "clean": [], "hide": ["0,480,720,70@0-8.5"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 45.0,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgQnG1KxrHp/", "clip_no": 92,
+ "hook": "A fully *upgraded* BMW M2 is hidden in GTA 6",
+ "punches": [3.0, 29.5, 35.5],
+ "title": "A Hidden FREE BMW M2 Is in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "HIDDEN *BMW*", "t": 5.5}
+}

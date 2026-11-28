@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgRXqjto5Iv.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "0,0,720,400", "clean": [], "hide": ["0,480,720,70@0-10"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 48.3,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgRXqjto5Iv/", "clip_no": 93,
+ "hook": "Tony Montana's *car* is hidden in GTA 6",
+ "punches": [2.0, 24.0, 43.5],
+ "title": "SCARFACE'S Car Is Hidden in GTA 6 😳", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*SCARFACE* CAR", "t": 7.0}
+}
