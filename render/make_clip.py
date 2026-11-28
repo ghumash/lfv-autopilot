@@ -206,7 +206,7 @@ def build_ass(cfg: dict, words: list[dict], dur: float) -> tuple[str, list[tuple
     bx, by = WIN_X + bw / 2, WIN_Y + WIN_H + 18 + bh / 2
     ev(INTRO, dur, "Shape", f"{{\\an5\\pos({bx:.0f},{by:.0f}){BLUR_IN}\\p1}}{rrect(bw, bh, bh / 2)}", 4)
     ev(INTRO, dur, "Badge", f"{{\\an5\\pos({bx:.0f},{by + 2:.0f}){BLUR_IN}}}{label}", 5)
-    sfx.append((INTRO, "pop"))
+    # без звука на появлении бейджа стримера (Тигран 2026-11-28: «звуковой эффект нужно убрать»)
 
     # Хук: крупно по центру, потом уменьшается и уезжает вправо от окошка
     hook_lines = wrap(cfg["hook"], 88 * 1.08, SAFE_X1 - SAFE_X0 - 40)
