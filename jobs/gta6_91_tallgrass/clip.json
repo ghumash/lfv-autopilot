@@ -1,10 +1,31 @@
 {
  "src_asset": "ig_DgRGyG-C1tH.mp4",
- "prep": {"game": "0,432,720,848", "cam": "0,0,720,430", "clean": []},
- "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 34.0,
- "streamer": "1chr1zz", "platform": "instagram",
- "source_url": "https://www.instagram.com/reel/DgRGyG-C1tH/", "clip_no": 91,
+ "prep": {
+  "game": "0,520,720,760",
+  "cam": "0,0,720,400",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 34.0,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgRGyG-C1tH/",
+ "clip_no": 91,
  "hook": "A *horror* secret hides in GTA 6 sugarcane",
- "punches": [11.7, 23.7, 32.7], "title": "GTA 6 Has a Horror Easter Egg in the Tall Grass 💀", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "IN THE *TALL GRASS*", "t": 8.0}
+ "punches": [
+  11.7,
+  23.7,
+  32.7
+ ],
+ "title": "GTA 6 Has a Horror Easter Egg in the Tall Grass \ud83d\udc80",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*TALL* GRASS",
+  "t": 8.0
+ }
 }
