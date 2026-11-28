@@ -11,11 +11,10 @@
      обновляет сам, тот же клип ставит в облачную очередь Instagram/Facebook (ig_cloud.py).
 Название, описание, хэштеги - из clip.json (title, streamer, platform, source_url) по шаблону Настройки_канала.md.
 Файл - clip.mp4 в полном качестве (у API нет предела 10 МБ, как у браузерной загрузки).
-Ключ OAuth - client_secret_*.json из «Загрузок» (или LFV_CLIENT_SECRET), токен - ~/.config/lfv/yt_token.json (вне git).
+Ключ OAuth - ~/.config/lfv/client_secret.json (проект Google Cloud lfv-uploader, только LFV; или LFV_CLIENT_SECRET), токен - ~/.config/lfv/yt_token.json (вне git).
 Видео грузится как private с publishAt: в это время YouTube сам открывает доступ. Не для детей, ИИ - нет, категория Gaming.
 """
 import argparse
-import glob
 import json
 import os
 import sys
@@ -47,10 +46,9 @@ LINKS = {"twitch": "twitch.tv/{}", "kick": "kick.com/{}", "youtube": "{}", "inst
 
 
 def client_secret() -> str:
-    p = os.environ.get("LFV_CLIENT_SECRET") or next(iter(sorted(glob.glob(
-        str(Path.home() / "Downloads" / "client_secret_*.json")), key=os.path.getmtime, reverse=True)), None)
-    if not p:
-        sys.exit("нет client_secret_*.json в «Загрузках» и не задан LFV_CLIENT_SECRET")
+    p = os.environ.get("LFV_CLIENT_SECRET") or str(Path.home() / ".config" / "lfv" / "client_secret.json")
+    if not Path(p).exists():
+        sys.exit(f"нет ключа OAuth {p}")
     return p
 
 

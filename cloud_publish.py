@@ -7,6 +7,9 @@ caption.txt (подпись для Instagram/Facebook/TikTok), а в релиз�
      обложка - <папка>_yt.jpg);
   2) ставит тот же клип в очередь Instagram/Facebook (queue.json) на то же время, подпись -> captions/;
   3) дописывает videos.json (для аналитики) и jobs/<папка>/published.json.
+Ровно, без рывков (Тигран 2026-11-28: «YouTube любит стабильность»): за запуск - не больше одного клипа, между загрузками
+не меньше GAP, за сутки не больше DAY_CAP (суточный лимит канала ~10 - запас, чтобы не упираться и расписание не пустело).
+Очередь - сначала самые свежие одобренные (больший номер папки). Выход - не раньше чем через LEAD (3 ч, HD успевает).
 На суточном лимите загрузок YouTube тихо останавливается - следующий час будильник запустит снова.
 Запуск: python cloud_publish.py (из корня репозитория, окружение как в publish.yml).
 """
@@ -36,13 +39,15 @@ def download(folder: str) -> Path:
 
 
 FAST_HOURS_ET = range(9, 24)          # свежая находка выходит в ближайший час с 9:00 до 23:00 по Нью-Йорку
+DAY_CAP = 8                           # загрузок за 24 ч (канал упирается в ~10)
+GAP = timedelta(hours=2, minutes=30)  # между загрузками: 8 в сутки ровно
 
 
 def fast_slot(taken: dict) -> datetime:
     """Тигран 2026-11-25: актуальное - в тот же вечер, а не через 2 дня после очереди старых клипов.
-    Ближайший целый час (не раньше чем через 50 мин), в который не выходит другой ролик (±25 мин); ночью - с 9:00 ET.
+    Ближайший целый час (не раньше чем через LEAD = 3 ч), в который не выходит другой ролик (±25 мин); ночью - с 9:00 ET.
     Сетка 5 слотов в день (yt_upload.SLOTS_ET) - только для клипов, сделанных на компьютере."""
-    t = (datetime.now(timezone.utc) + timedelta(minutes=50)).astimezone(yt_upload.ET)
+    t = (datetime.now(timezone.utc) + yt_upload.LEAD).astimezone(yt_upload.ET)
     t = t.replace(minute=0, second=0, microsecond=0) + timedelta(hours=1)
     for _ in range(72):
         if t.hour in FAST_HOURS_ET and not any(abs((t - x).total_seconds()) < 1500 for x in taken):
@@ -86,15 +91,28 @@ def publish(yt, folder: str) -> bool:
 
 
 def main():
-    ready = sorted(p.parent.name for p in (REPO / "jobs").glob("*/approved.txt")
-                   if not (p.parent / "published.json").exists() and (p.parent / "caption.txt").exists())
+    ready = sorted((p.parent.name for p in (REPO / "jobs").glob("*/approved.txt")
+                    if not (p.parent / "published.json").exists() and (p.parent / "caption.txt").exists()),
+                   key=lambda f: int(f.split("_")[1]) if f.split("_")[1:2] and f.split("_")[1].isdigit() else 0, reverse=True)
     if not ready:
         print("нечего публиковать")
         return
+    now = datetime.now(timezone.utc)
+    done = []
+    for pj in (REPO / "jobs").glob("*/published.json"):
+        up = json.loads(pj.read_text(encoding="utf-8")).get("uploaded")
+        if up:
+            done.append(datetime.fromisoformat(up))
+    day = [d for d in done if now - d < timedelta(hours=24)]
+    if len(day) >= DAY_CAP:
+        print(f"за сутки уже {len(day)} загрузок (потолок {DAY_CAP}) - ждём; в очереди {len(ready)}")
+        return
+    if done and now - max(done) < GAP:
+        print(f"последняя загрузка {(now - max(done)).seconds // 60} мин назад (интервал {GAP}) - ждём; в очереди {len(ready)}")
+        return
     yt = yt_upload.service(interactive=False)
-    for folder in ready:
-        if not publish(yt, folder):
-            break
+    publish(yt, ready[0])
+    print(f"в очереди осталось {len(ready) - 1}")
 
 
 if __name__ == "__main__":
