@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgQqQCyvZdW.mp4",
+ "prep": {"game": "0,512,720,768", "cam": "0,0,720,440", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 12.0,
+ "streamer": "akaformula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgQqQCyvZdW/", "clip_no": 89,
+ "hook": "He *recorded* his own death in GTA 6", "punches": [3.6, 8.5],
+ "title": "Formula Found the SADDEST Death in GTA 6 💀", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "SADDEST *DEATH*", "t": 6.0}
+}

@@ -1,0 +1,10 @@
+{
+ "src_asset": "ig_DgQmE4hTCIn.mp4",
+ "prep": {"game": "0,505,720,775", "cam": "0,0,720,500", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 28.5,
+ "streamer": "nixstahh", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgQmE4hTCIn/", "clip_no": 90,
+ "hook": "GTA 6 NPCs can *kidnap* you",
+ "punches": [7.2, 22.5, 26.8], "title": "GTA 6 NPCs Can KIDNAP You 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "I GOT *KIDNAPPED*", "t": 7.5}
+}
