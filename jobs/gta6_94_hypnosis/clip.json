@@ -1,11 +1,33 @@
 {
  "src_asset": "ig_DgRiQ45CIGh.mp4",
- "prep": {"game": "0,560,720,720", "cam": "0,0,720,420", "clean": [], "hide": ["0,540,720,30@0-33"]},
- "out": "clip.mp4", "src": "src.mp4", "start": 5.0, "end": 33.5,
- "streamer": "nixstahh", "platform": "instagram",
- "source_url": "https://www.instagram.com/reel/DgRiQ45CIGh/", "clip_no": 94,
+ "prep": {
+  "game": "0,560,720,720",
+  "cam": "0,0,720,420",
+  "clean": [],
+  "hide": [
+   "0,540,720,30@0-33"
+  ]
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 5.0,
+ "end": 33.5,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgRiQ45CIGh/",
+ "clip_no": 94,
  "hook": "GTA 6 *hypnotized* him in a secret bunker",
- "punches": [9.5, 29.3],
- "title": "Nixstahh Got HYPNOTIZED by the Government in GTA 6 😨", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*HYPNOTIZED*", "t": 7.0}
+ "punches": [
+  9.5,
+  29.3
+ ],
+ "title": "Nixstahh Got HYPNOTIZED by the Government in GTA 6 😨",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*HYPNOTIZED*",
+  "t": 21.0
+ }
 }
