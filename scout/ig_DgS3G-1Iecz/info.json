@@ -4,16 +4,16 @@
  "handle": "ohnepixel",
  "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
  "caption": "this is actually insane 😳\n\n#ohnepixel #gta6",
- "views": 402786,
- "likes": 15315,
- "comments": 58,
+ "views": 1049234,
+ "likes": 36917,
+ "comments": 126,
  "posted": "2026-11-28T18:08:19+0000",
- "hours": 1.9,
- "views_per_hour": 208198,
- "views_vs_usual": 0.87,
- "rocket": false,
- "again": false,
- "followers": 1692216,
+ "hours": 3.9,
+ "views_per_hour": 267515,
+ "views_vs_usual": 2.26,
+ "rocket": true,
+ "again": true,
+ "followers": 1692392,
  "duration_s": 31.0,
  "size": [
   720,
@@ -21,5 +21,5 @@
  ],
  "src_asset": "ig_DgS3G-1Iecz.mp4",
  "status": "new",
- "found": "2026-11-28T20:04:23+00:00"
+ "found": "2026-11-28T22:03:38+00:00"
 }

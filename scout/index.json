@@ -1097,9 +1097,10 @@
   "url": "https://www.instagram.com/reel/DgStzGfoIw6/"
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: ohnepixel gym-grind talk, 0.87x usual, not rocket, no find; stock>=10",
-  "found": "2026-11-28T20:04:23+00:00",
-  "url": "https://www.instagram.com/reel/DgS3G-1Iecz/"
+  "status": "new",
+  "found": "2026-11-28T22:03:38+00:00",
+  "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
+  "again": true
  },
  "ig_DgSXftaCGb6": {
   "status": "skip: walkthrough/guide (AP watch location), no streamer reaction, 1.21x; stock>=10",
@@ -1110,5 +1111,35 @@
   "status": "skip: 88 s outfit guide, 0.35x usual, no find; stock>=10",
   "found": "2026-11-28T20:04:23+00:00",
   "url": "https://www.instagram.com/reel/DgSNlCeRxiC/"
+ },
+ "ig_DgSlboYIMHN": {
+  "status": "new",
+  "found": "2026-11-28T22:03:38+00:00",
+  "url": "https://www.instagram.com/reel/DgSlboYIMHN/"
+ },
+ "kc_14Q44FB6C42R": {
+  "status": "new",
+  "found": "2026-11-28T22:03:38+00:00",
+  "url": "https://kick.com/pepy2701/clips/clip_01M8H2RB401HV214Q44FB6C42R"
+ },
+ "kc_N44VKYX04TX0": {
+  "status": "new",
+  "found": "2026-11-28T22:03:38+00:00",
+  "url": "https://kick.com/itsnitsi/clips/clip_01M8EZW2XPMMX7N44VKYX04TX0"
+ },
+ "kc_NHZFKPC460GK": {
+  "status": "new",
+  "found": "2026-11-28T22:03:38+00:00",
+  "url": "https://kick.com/passthor/clips/clip_01M8DV9Q8H61XMNHZFKPC460GK"
+ },
+ "kc_FPCR8P87PEBQ": {
+  "status": "new",
+  "found": "2026-11-28T22:03:38+00:00",
+  "url": "https://kick.com/neexcsgo/clips/clip_01M8FDSSHQQY1YFPCR8P87PEBQ"
+ },
+ "kc_59EQH8ZE5MRJ": {
+  "status": "new",
+  "found": "2026-11-28T22:03:38+00:00",
+  "url": "https://kick.com/thenino/clips/clip_01M8DB8FA2FDKA59EQH8ZE5MRJ"
  }
 }
