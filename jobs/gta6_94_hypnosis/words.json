@@ -1,0 +1,406 @@
+{
+ "start": 5.0,
+ "end": 33.5,
+ "words": [
+  {
+   "word": "This",
+   "start": 0,
+   "end": 0.3
+  },
+  {
+   "word": "is",
+   "start": 0.3,
+   "end": 0.42
+  },
+  {
+   "word": "like",
+   "start": 0.42,
+   "end": 0.48
+  },
+  {
+   "word": "a",
+   "start": 0.48,
+   "end": 0.6
+  },
+  {
+   "word": "Cold",
+   "start": 0.6,
+   "end": 0.8
+  },
+  {
+   "word": "War",
+   "start": 0.8,
+   "end": 0.92
+  },
+  {
+   "word": "bunker",
+   "start": 0.92,
+   "end": 1.24
+  },
+  {
+   "word": "right?",
+   "start": 1.24,
+   "end": 1.96
+  },
+  {
+   "word": "Question",
+   "start": 1.56,
+   "end": 1.88
+  },
+  {
+   "word": "mark,",
+   "start": 1.88,
+   "end": 2.32
+  },
+  {
+   "word": "question",
+   "start": 2.32,
+   "end": 2.6
+  },
+  {
+   "word": "mark.",
+   "start": 2.6,
+   "end": 2.98
+  },
+  {
+   "word": "Oh",
+   "start": 2.94,
+   "end": 3.06
+  },
+  {
+   "word": "this",
+   "start": 3.06,
+   "end": 3.24
+  },
+  {
+   "word": "feels",
+   "start": 3.24,
+   "end": 3.42
+  },
+  {
+   "word": "straight",
+   "start": 3.42,
+   "end": 3.66
+  },
+  {
+   "word": "out",
+   "start": 3.66,
+   "end": 3.84
+  },
+  {
+   "word": "of",
+   "start": 3.84,
+   "end": 3.98
+  },
+  {
+   "word": "Black",
+   "start": 3.98,
+   "end": 4.16
+  },
+  {
+   "word": "Ops",
+   "start": 4.16,
+   "end": 4.46
+  },
+  {
+   "word": "1.",
+   "start": 4.46,
+   "end": 4.8
+  },
+  {
+   "word": "Oh",
+   "start": 4.78,
+   "end": 4.94
+  },
+  {
+   "word": "my",
+   "start": 4.94,
+   "end": 5.02
+  },
+  {
+   "word": "god",
+   "start": 5.02,
+   "end": 5.12
+  },
+  {
+   "word": "I'm",
+   "start": 5.12,
+   "end": 5.24
+  },
+  {
+   "word": "getting",
+   "start": 5.24,
+   "end": 5.3
+  },
+  {
+   "word": "hypnotized.",
+   "start": 5.3,
+   "end": 6
+  },
+  {
+   "word": "What?",
+   "start": 8.4,
+   "end": 9.34
+  },
+  {
+   "word": "Yo.",
+   "start": 9.64,
+   "end": 10.64
+  },
+  {
+   "word": "Wake",
+   "start": 10.18,
+   "end": 10.9
+  },
+  {
+   "word": "up,",
+   "start": 10.9,
+   "end": 11.3
+  },
+  {
+   "word": "follow",
+   "start": 11.3,
+   "end": 11.62
+  },
+  {
+   "word": "instructions.",
+   "start": 11.62,
+   "end": 12.62
+  },
+  {
+   "word": "Oh",
+   "start": 12.18,
+   "end": 12.84
+  },
+  {
+   "word": "my",
+   "start": 12.84,
+   "end": 13.02
+  },
+  {
+   "word": "god.",
+   "start": 13.02,
+   "end": 13.48
+  },
+  {
+   "word": "You",
+   "start": 12.94,
+   "end": 13.58
+  },
+  {
+   "word": "will",
+   "start": 13.58,
+   "end": 13.76
+  },
+  {
+   "word": "be",
+   "start": 13.76,
+   "end": 13.88
+  },
+  {
+   "word": "released",
+   "start": 13.88,
+   "end": 14.38
+  },
+  {
+   "word": "from",
+   "start": 14.38,
+   "end": 14.62
+  },
+  {
+   "word": "this",
+   "start": 14.62,
+   "end": 14.84
+  },
+  {
+   "word": "program",
+   "start": 14.84,
+   "end": 15.36
+  },
+  {
+   "word": "only",
+   "start": 15,
+   "end": 15.94
+  },
+  {
+   "word": "when",
+   "start": 15.94,
+   "end": 16.3
+  },
+  {
+   "word": "you",
+   "start": 16.3,
+   "end": 16.44
+  },
+  {
+   "word": "have",
+   "start": 16.44,
+   "end": 16.68
+  },
+  {
+   "word": "done",
+   "start": 16.68,
+   "end": 16.9
+  },
+  {
+   "word": "what",
+   "start": 16.9,
+   "end": 17.26
+  },
+  {
+   "word": "is",
+   "start": 17.26,
+   "end": 17.7
+  },
+  {
+   "word": "necessary.",
+   "start": 17.7,
+   "end": 18.66
+  },
+  {
+   "word": "We",
+   "start": 18.58,
+   "end": 18.8
+  },
+  {
+   "word": "literally",
+   "start": 18.8,
+   "end": 19.1
+  },
+  {
+   "word": "just",
+   "start": 19.1,
+   "end": 19.38
+  },
+  {
+   "word": "got",
+   "start": 19.38,
+   "end": 19.5
+  },
+  {
+   "word": "hypnotized",
+   "start": 19.5,
+   "end": 20.02
+  },
+  {
+   "word": "by",
+   "start": 20.02,
+   "end": 20.14
+  },
+  {
+   "word": "the",
+   "start": 20.14,
+   "end": 20.24
+  },
+  {
+   "word": "government",
+   "start": 20.24,
+   "end": 20.56
+  },
+  {
+   "word": "bro.",
+   "start": 20.56,
+   "end": 20.86
+  },
+  {
+   "word": "Just",
+   "start": 20.4,
+   "end": 21.12
+  },
+  {
+   "word": "because",
+   "start": 21.12,
+   "end": 21.48
+  },
+  {
+   "word": "I'm",
+   "start": 21.48,
+   "end": 22.02
+  },
+  {
+   "word": "the",
+   "start": 22.02,
+   "end": 22.16
+  },
+  {
+   "word": "president,",
+   "start": 22.16,
+   "end": 22.74
+  },
+  {
+   "word": "not",
+   "start": 22.74,
+   "end": 22.88
+  },
+  {
+   "word": "above",
+   "start": 22.88,
+   "end": 23.22
+  },
+  {
+   "word": "suspicion.",
+   "start": 23.22,
+   "end": 23.94
+  },
+  {
+   "word": "That's",
+   "start": 23.88,
+   "end": 24.04
+  },
+  {
+   "word": "the",
+   "start": 24.04,
+   "end": 24.18
+  },
+  {
+   "word": "president?",
+   "start": 24.18,
+   "end": 24.76
+  },
+  {
+   "word": "Open",
+   "start": 24.38,
+   "end": 25.16
+  },
+  {
+   "word": "your",
+   "start": 25.16,
+   "end": 25.34
+  },
+  {
+   "word": "eyes,",
+   "start": 25.34,
+   "end": 25.98
+  },
+  {
+   "word": "break",
+   "start": 25.98,
+   "end": 26.48
+  },
+  {
+   "word": "the",
+   "start": 26.48,
+   "end": 26.7
+  },
+  {
+   "word": "cycle,",
+   "start": 26.7,
+   "end": 27.46
+  },
+  {
+   "word": "find",
+   "start": 27.46,
+   "end": 27.68
+  },
+  {
+   "word": "the",
+   "start": 27.68,
+   "end": 27.86
+  },
+  {
+   "word": "source.",
+   "start": 27.86,
+   "end": 28.98
+  }
+ ]
+}
