@@ -1026,7 +1026,7 @@
   "url": "https://www.instagram.com/reel/DgRGyG-C1tH/"
  },
  "ig_DgRPAdpC7lF": {
-  "status": "new",
+  "status": "skip: слабый (0.29 vs usual), NPC/пакет - мелкая шутка, запас 14",
   "found": "2026-11-28T10:03:56+00:00",
   "url": "https://www.instagram.com/reel/DgRPAdpC7lF/"
  },
@@ -1036,32 +1036,32 @@
   "url": "https://www.instagram.com/reel/DgRISzBuSIK/"
  },
  "ig_DgRKGnrCEd1": {
-  "status": "new",
+  "status": "skip: гайд по деньгам, не находка, запас 14",
   "found": "2026-11-28T10:03:56+00:00",
   "url": "https://www.instagram.com/reel/DgRKGnrCEd1/"
  },
  "kc_Z9H6GCTK3HSE": {
-  "status": "new",
+  "status": "skip: нетипичный/нет находки (тур. стрим про цензуру)",
   "found": "2026-11-28T10:03:56+00:00",
   "url": "https://kick.com/mithrain/clips/clip_01M8FCJGEAJK8NZ9H6GCTK3HSE"
  },
  "kc_XWENERGK4HY3": {
-  "status": "new",
+  "status": "skip: сексуальный подтекст (never-list)",
   "found": "2026-11-28T10:03:56+00:00",
   "url": "https://kick.com/iceposeidon/clips/clip_01M8DFV4ASF35MXWENERGK4HY3"
  },
  "kc_0Y61VMSY6HVM": {
-  "status": "new",
+  "status": "skip: сексуальный контент (never-list)",
   "found": "2026-11-28T10:03:56+00:00",
   "url": "https://kick.com/rakazone/clips/clip_01M8F2YGBD7D5N0Y61VMSY6HVM"
  },
  "kc_JJXD12Y4K5HW": {
-  "status": "new",
+  "status": "skip: концовка игры (спойлер), never-list",
   "found": "2026-11-28T10:03:56+00:00",
   "url": "https://kick.com/xmerghani/clips/clip_01M8F5DNH3E2EMJJXD12Y4K5HW"
  },
  "kc_BPXQ17GYTEPE": {
-  "status": "new",
+  "status": "skip: сюжетный диалог/катсцена без находки, 62 с",
   "found": "2026-11-28T10:03:56+00:00",
   "url": "https://kick.com/gabepeixe/clips/clip_01M8DHYX6PHJ9VBPXQ17GYTEPE"
  }
