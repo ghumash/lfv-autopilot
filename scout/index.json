@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-11-29 (run 3): never-list: gym BBL joke, sexual undertone",
+  "status": "skip: rocket re-judged 2026-11-29 (run 4): never-list: gym NPC body-physics joke, sexual undertone",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged 2026-11-29 (run 3): never-list: undressing + shower scene, sexual undertone",
+  "status": "skip: rocket re-judged 2026-11-29 (run 4): never-list: undressing/shower scene, sexual undertone",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1098,7 +1098,7 @@
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged 2026-11-29 (run 3): never-list: buttocks-focused gym-NPC joke, no find",
+  "status": "skip: rocket re-judged 2026-11-29 (run 4): never-list: gym/body focus, no find",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -1316,37 +1316,37 @@
   "url": "https://www.instagram.com/reel/DgU00g2Kcb8/"
  },
  "ig_DgVtQn2PY4b": {
-  "status": "new",
+  "status": "taken: gta6_99_mandyhouse",
   "found": "2026-11-29T22:04:02+00:00",
   "url": "https://www.instagram.com/reel/DgVtQn2PY4b/"
  },
  "ig_DgVC0sOqmV6": {
-  "status": "new",
+  "status": "skip: 55s guide how to find a Rolex, not a find",
   "found": "2026-11-29T22:04:02+00:00",
   "url": "https://www.instagram.com/reel/DgVC0sOqmV6/"
  },
  "kc_F02H9XT7CX8B": {
-  "status": "new",
+  "status": "skip: long non-English/ending-spoiler/no clear find (stock>=10)",
   "found": "2026-11-29T22:04:02+00:00",
   "url": "https://kick.com/pepy2701/clips/clip_01M8MB0ZJ21R19F02H9XT7CX8B"
  },
  "kc_G4YYABYT9CQV": {
-  "status": "new",
+  "status": "skip: long non-English/ending-spoiler/no clear find (stock>=10)",
   "found": "2026-11-29T22:04:02+00:00",
   "url": "https://kick.com/uwucutedemon/clips/clip_01M8HRBJAQCNM4G4YYABYT9CQV"
  },
  "kc_DBABGKNX2ZFE": {
-  "status": "new",
+  "status": "skip: long non-English/ending-spoiler/no clear find (stock>=10)",
   "found": "2026-11-29T22:04:02+00:00",
   "url": "https://kick.com/pelicanger/clips/clip_01M8G17WJA772XDBABGKNX2ZFE"
  },
  "kc_TARH3RPNKEV5": {
-  "status": "new",
+  "status": "skip: long non-English/ending-spoiler/no clear find (stock>=10)",
   "found": "2026-11-29T22:04:02+00:00",
   "url": "https://kick.com/kaashplays/clips/clip_01M8HTWXSJN72QTARH3RPNKEV5"
  },
  "tc_2899179559": {
-  "status": "new",
+  "status": "skip: long non-English/ending-spoiler/no clear find (stock>=10)",
   "found": "2026-11-29T22:04:02+00:00",
   "url": "https://www.twitch.tv/jynxzi/clip/UnusualGiftedKeyboardLitty-oxgwRy2l7TLHCepz"
  }

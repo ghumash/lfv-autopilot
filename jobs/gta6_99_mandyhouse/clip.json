@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgVtQn2PY4b.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,420", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 23.6,
+ "streamer": "Formula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgVtQn2PY4b/", "clip_no": 99,
+ "hook": "Formula *broke into* Mandy's house in GTA 6",
+ "punches": [3.0, 20.4],
+ "title": "Formula BROKE INTO Mandy's House in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "I'M *IN*", "t": 6.5}
+}
