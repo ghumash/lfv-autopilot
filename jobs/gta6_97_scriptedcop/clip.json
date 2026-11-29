@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgStzGfoIw6.mp4",
+ "prep": {"game": "0,462,720,818", "cam": "80,0,560,430", "clean": [], "hide": ["0,450,720,110@0-1.8", "0,450,720,110@14.5-16.2"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 16.2,
+ "streamer": "ohnepixel", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgStzGfoIw6/", "clip_no": 97,
+ "hook": "A GTA 6 *cop* showed up at the *perfect* time",
+ "punches": [2.0, 14.5],
+ "title": "This GTA 6 COP Moment Looks SCRIPTED 💀", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*SCRIPTED* COP?", "t": 14.8}
+}

@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-11-29 (5): gym BBL joke, focus on figure - sexual undertone (never-list)",
+  "status": "skip: rocket re-judged 2026-11-29 (run 2): never-list: gym BBL joke, sexual undertone",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged 2026-11-29 (5): Lucia in underwear + shower glitch - sexual undertone (never-list)",
+  "status": "skip: rocket re-judged 2026-11-29 (run 2): never-list: undressing + shower scene, sexual undertone",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1092,13 +1092,13 @@
   "url": "https://www.instagram.com/reel/DgRrc04CaSb/"
  },
  "ig_DgStzGfoIw6": {
-  "status": "new",
+  "status": "taken: gta6_97_scriptedcop",
   "found": "2026-11-29T16:04:14+00:00",
   "url": "https://www.instagram.com/reel/DgStzGfoIw6/",
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged 2026-11-29 (5): map monologue + buttocks joke, no find (never-list)",
+  "status": "skip: rocket re-judged 2026-11-29 (run 2): never-list: buttocks-focused gym-NPC joke, no find",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -1280,7 +1280,7 @@
   "url": "https://www.instagram.com/reel/DgUWe1vB_sV/"
  },
  "ig_DgUXs27to5u": {
-  "status": "new",
+  "status": "skip: 89s money-glitch tutorial, 0.35x usual, not a find for the format (guide/listicle)",
   "found": "2026-11-29T16:04:14+00:00",
   "url": "https://www.instagram.com/reel/DgUXs27to5u/"
  },
