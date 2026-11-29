@@ -1,0 +1,26 @@
+{
+ "id": "ig_DgTlS65uxGN",
+ "kind": "reel",
+ "handle": "luckychamuu",
+ "url": "https://www.instagram.com/reel/DgTlS65uxGN/",
+ "caption": "How to rob Fleeca Bank at Vice City airport cleanly 🤑\n\n#gta6 #grandtheftauto #gaming #luckychamu",
+ "views": 117219,
+ "likes": 4434,
+ "comments": 32,
+ "posted": "2026-11-29T00:52:02+0000",
+ "hours": 3.2,
+ "views_per_hour": 36564,
+ "views_vs_usual": 1.0,
+ "rocket": false,
+ "again": false,
+ "followers": 69748,
+ "duration_s": 168.2,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_DgTlS65uxGN.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '168.2', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_DgTlS65uxGN.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-11-29T04:04:23+00:00"
+}
