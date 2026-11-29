@@ -1,0 +1,766 @@
+{
+ "start": 9.0,
+ "end": 49.5,
+ "words": [
+  {
+   "word": "Anyway,",
+   "start": 0,
+   "end": 0.3
+  },
+  {
+   "word": "you're",
+   "start": 0.3,
+   "end": 0.42
+  },
+  {
+   "word": "going",
+   "start": 0.42,
+   "end": 0.44
+  },
+  {
+   "word": "to",
+   "start": 0.44,
+   "end": 0.46
+  },
+  {
+   "word": "back",
+   "start": 0.46,
+   "end": 0.58
+  },
+  {
+   "word": "up",
+   "start": 0.58,
+   "end": 0.68
+  },
+  {
+   "word": "your",
+   "start": 0.68,
+   "end": 0.82
+  },
+  {
+   "word": "car",
+   "start": 0.82,
+   "end": 0.96
+  },
+  {
+   "word": "right",
+   "start": 0.96,
+   "end": 1.12
+  },
+  {
+   "word": "here.",
+   "start": 1.12,
+   "end": 1.46
+  },
+  {
+   "word": "Double",
+   "start": 1.76,
+   "end": 2
+  },
+  {
+   "word": "tap",
+   "start": 2,
+   "end": 2.28
+  },
+  {
+   "word": "triangle",
+   "start": 2.28,
+   "end": 2.62
+  },
+  {
+   "word": "to",
+   "start": 2.62,
+   "end": 2.92
+  },
+  {
+   "word": "leave",
+   "start": 2.92,
+   "end": 3.3
+  },
+  {
+   "word": "the",
+   "start": 3.3,
+   "end": 3.78
+  },
+  {
+   "word": "car",
+   "start": 3.78,
+   "end": 4.14
+  },
+  {
+   "word": "running.",
+   "start": 4.14,
+   "end": 4.86
+  },
+  {
+   "word": "Mask",
+   "start": 5.12,
+   "end": 5.42
+  },
+  {
+   "word": "is",
+   "start": 5.42,
+   "end": 5.58
+  },
+  {
+   "word": "already",
+   "start": 5.58,
+   "end": 5.76
+  },
+  {
+   "word": "equipped.",
+   "start": 5.76,
+   "end": 6.16
+  },
+  {
+   "word": "Now,",
+   "start": 6.58,
+   "end": 6.7
+  },
+  {
+   "word": "the",
+   "start": 6.7,
+   "end": 6.8
+  },
+  {
+   "word": "first",
+   "start": 6.8,
+   "end": 6.94
+  },
+  {
+   "word": "thing",
+   "start": 6.94,
+   "end": 7.02
+  },
+  {
+   "word": "you're",
+   "start": 7.02,
+   "end": 7.16
+  },
+  {
+   "word": "going",
+   "start": 7.16,
+   "end": 7.18
+  },
+  {
+   "word": "to",
+   "start": 7.18,
+   "end": 7.2
+  },
+  {
+   "word": "do",
+   "start": 7.2,
+   "end": 7.24
+  },
+  {
+   "word": "is",
+   "start": 7.24,
+   "end": 7.32
+  },
+  {
+   "word": "break",
+   "start": 7.32,
+   "end": 7.62
+  },
+  {
+   "word": "through",
+   "start": 7.62,
+   "end": 7.74
+  },
+  {
+   "word": "this",
+   "start": 7.74,
+   "end": 7.9
+  },
+  {
+   "word": "door.",
+   "start": 7.9,
+   "end": 8.16
+  },
+  {
+   "word": "It's",
+   "start": 8.68,
+   "end": 8.86
+  },
+  {
+   "word": "important,",
+   "start": 8.86,
+   "end": 9.24
+  },
+  {
+   "word": "though,",
+   "start": 9.24,
+   "end": 9.36
+  },
+  {
+   "word": "that",
+   "start": 9.36,
+   "end": 9.5
+  },
+  {
+   "word": "after",
+   "start": 9.5,
+   "end": 9.84
+  },
+  {
+   "word": "you",
+   "start": 9.84,
+   "end": 9.96
+  },
+  {
+   "word": "go",
+   "start": 9.96,
+   "end": 10.1
+  },
+  {
+   "word": "through",
+   "start": 10.1,
+   "end": 10.24
+  },
+  {
+   "word": "this",
+   "start": 10.24,
+   "end": 10.44
+  },
+  {
+   "word": "door",
+   "start": 10.44,
+   "end": 10.66
+  },
+  {
+   "word": "that",
+   "start": 10.66,
+   "end": 10.84
+  },
+  {
+   "word": "you",
+   "start": 10.84,
+   "end": 11.02
+  },
+  {
+   "word": "crouch.",
+   "start": 11.02,
+   "end": 11.46
+  },
+  {
+   "word": "Don't",
+   "start": 12.24,
+   "end": 12.46
+  },
+  {
+   "word": "look",
+   "start": 12.46,
+   "end": 12.62
+  },
+  {
+   "word": "anywhere",
+   "start": 12.62,
+   "end": 12.94
+  },
+  {
+   "word": "but",
+   "start": 12.94,
+   "end": 13.24
+  },
+  {
+   "word": "straight",
+   "start": 13.24,
+   "end": 13.64
+  },
+  {
+   "word": "and",
+   "start": 13.64,
+   "end": 14.26
+  },
+  {
+   "word": "lockpick",
+   "start": 14.26,
+   "end": 14.66
+  },
+  {
+   "word": "the",
+   "start": 14.66,
+   "end": 14.84
+  },
+  {
+   "word": "next",
+   "start": 14.84,
+   "end": 15
+  },
+  {
+   "word": "door.",
+   "start": 15,
+   "end": 15.38
+  },
+  {
+   "word": "Because",
+   "start": 15.32,
+   "end": 15.5
+  },
+  {
+   "word": "you'll",
+   "start": 15.5,
+   "end": 15.66
+  },
+  {
+   "word": "see",
+   "start": 15.66,
+   "end": 15.86
+  },
+  {
+   "word": "here",
+   "start": 15.86,
+   "end": 16.06
+  },
+  {
+   "word": "in",
+   "start": 16.06,
+   "end": 16.18
+  },
+  {
+   "word": "a",
+   "start": 16.18,
+   "end": 16.28
+  },
+  {
+   "word": "second,",
+   "start": 16.28,
+   "end": 16.64
+  },
+  {
+   "word": "we're",
+   "start": 16.64,
+   "end": 17.24
+  },
+  {
+   "word": "actually",
+   "start": 17.24,
+   "end": 17.5
+  },
+  {
+   "word": "inside",
+   "start": 17.5,
+   "end": 18.06
+  },
+  {
+   "word": "the",
+   "start": 18.06,
+   "end": 18.96
+  },
+  {
+   "word": "main",
+   "start": 18.96,
+   "end": 19.3
+  },
+  {
+   "word": "bank.",
+   "start": 19.3,
+   "end": 20.02
+  },
+  {
+   "word": "And",
+   "start": 19.92,
+   "end": 20.08
+  },
+  {
+   "word": "there's",
+   "start": 20.08,
+   "end": 20.22
+  },
+  {
+   "word": "two",
+   "start": 20.22,
+   "end": 20.38
+  },
+  {
+   "word": "police",
+   "start": 20.38,
+   "end": 20.66
+  },
+  {
+   "word": "officers",
+   "start": 20.66,
+   "end": 20.98
+  },
+  {
+   "word": "sitting",
+   "start": 20.98,
+   "end": 21.36
+  },
+  {
+   "word": "at",
+   "start": 21.36,
+   "end": 21.88
+  },
+  {
+   "word": "the",
+   "start": 21.88,
+   "end": 21.98
+  },
+  {
+   "word": "front",
+   "start": 21.98,
+   "end": 22.14
+  },
+  {
+   "word": "entrance.",
+   "start": 22.14,
+   "end": 22.46
+  },
+  {
+   "word": "I'm",
+   "start": 23.02,
+   "end": 23.2
+  },
+  {
+   "word": "going",
+   "start": 23.2,
+   "end": 23.22
+  },
+  {
+   "word": "to",
+   "start": 23.22,
+   "end": 23.24
+  },
+  {
+   "word": "take",
+   "start": 23.24,
+   "end": 23.34
+  },
+  {
+   "word": "the",
+   "start": 23.34,
+   "end": 23.42
+  },
+  {
+   "word": "pistol",
+   "start": 23.42,
+   "end": 23.62
+  },
+  {
+   "word": "out.",
+   "start": 23.62,
+   "end": 23.96
+  },
+  {
+   "word": "Should",
+   "start": 23.9,
+   "end": 24.06
+  },
+  {
+   "word": "have",
+   "start": 24.06,
+   "end": 24.22
+  },
+  {
+   "word": "one",
+   "start": 24.22,
+   "end": 24.42
+  },
+  {
+   "word": "person",
+   "start": 24.42,
+   "end": 24.7
+  },
+  {
+   "word": "in",
+   "start": 24.7,
+   "end": 24.86
+  },
+  {
+   "word": "front",
+   "start": 24.86,
+   "end": 24.92
+  },
+  {
+   "word": "of",
+   "start": 24.92,
+   "end": 25.04
+  },
+  {
+   "word": "us.",
+   "start": 25.04,
+   "end": 25.18
+  },
+  {
+   "word": "I'm",
+   "start": 25.88,
+   "end": 26.06
+  },
+  {
+   "word": "going",
+   "start": 26.06,
+   "end": 26.08
+  },
+  {
+   "word": "to",
+   "start": 26.08,
+   "end": 26.1
+  },
+  {
+   "word": "take",
+   "start": 26.1,
+   "end": 26.26
+  },
+  {
+   "word": "him",
+   "start": 26.26,
+   "end": 26.42
+  },
+  {
+   "word": "out",
+   "start": 26.42,
+   "end": 26.58
+  },
+  {
+   "word": "by",
+   "start": 26.58,
+   "end": 26.7
+  },
+  {
+   "word": "the",
+   "start": 26.7,
+   "end": 26.8
+  },
+  {
+   "word": "knee.",
+   "start": 26.8,
+   "end": 26.98
+  },
+  {
+   "word": "Also,",
+   "start": 27.58,
+   "end": 27.9
+  },
+  {
+   "word": "you",
+   "start": 27.9,
+   "end": 27.92
+  },
+  {
+   "word": "want",
+   "start": 27.92,
+   "end": 28.02
+  },
+  {
+   "word": "to",
+   "start": 28.02,
+   "end": 28.12
+  },
+  {
+   "word": "make",
+   "start": 28.12,
+   "end": 28.22
+  },
+  {
+   "word": "sure",
+   "start": 28.22,
+   "end": 28.32
+  },
+  {
+   "word": "you're",
+   "start": 28.32,
+   "end": 28.5
+  },
+  {
+   "word": "shooting",
+   "start": 28.5,
+   "end": 28.68
+  },
+  {
+   "word": "for",
+   "start": 28.68,
+   "end": 28.82
+  },
+  {
+   "word": "the",
+   "start": 28.82,
+   "end": 28.96
+  },
+  {
+   "word": "knees",
+   "start": 28.96,
+   "end": 29.14
+  },
+  {
+   "word": "or",
+   "start": 29.14,
+   "end": 29.36
+  },
+  {
+   "word": "any",
+   "start": 29.36,
+   "end": 29.6
+  },
+  {
+   "word": "yellow",
+   "start": 29.6,
+   "end": 29.92
+  },
+  {
+   "word": "parts",
+   "start": 29.92,
+   "end": 30.28
+  },
+  {
+   "word": "on",
+   "start": 30.28,
+   "end": 30.44
+  },
+  {
+   "word": "the",
+   "start": 30.44,
+   "end": 30.56
+  },
+  {
+   "word": "bodies",
+   "start": 30.56,
+   "end": 31.24
+  },
+  {
+   "word": "so",
+   "start": 32.68,
+   "end": 32.82
+  },
+  {
+   "word": "that",
+   "start": 32.82,
+   "end": 32.96
+  },
+  {
+   "word": "you",
+   "start": 32.96,
+   "end": 33.04
+  },
+  {
+   "word": "keep",
+   "start": 33.04,
+   "end": 33.24
+  },
+  {
+   "word": "that",
+   "start": 33.24,
+   "end": 33.44
+  },
+  {
+   "word": "professional",
+   "start": 33.44,
+   "end": 33.94
+  },
+  {
+   "word": "criminal",
+   "start": 33.94,
+   "end": 35
+  },
+  {
+   "word": "profile.",
+   "start": 35,
+   "end": 36
+  },
+  {
+   "word": "Code",
+   "start": 35.88,
+   "end": 36.04
+  },
+  {
+   "word": "is",
+   "start": 36.04,
+   "end": 36.18
+  },
+  {
+   "word": "9640.",
+   "start": 36.18,
+   "end": 36.88
+  },
+  {
+   "word": "You",
+   "start": 37.26,
+   "end": 37.32
+  },
+  {
+   "word": "get",
+   "start": 37.32,
+   "end": 37.46
+  },
+  {
+   "word": "out",
+   "start": 37.46,
+   "end": 37.58
+  },
+  {
+   "word": "the",
+   "start": 37.58,
+   "end": 37.68
+  },
+  {
+   "word": "security",
+   "start": 37.68,
+   "end": 37.9
+  },
+  {
+   "word": "room.",
+   "start": 37.9,
+   "end": 38.18
+  },
+  {
+   "word": "Next",
+   "start": 38.6,
+   "end": 38.8
+  },
+  {
+   "word": "up",
+   "start": 38.8,
+   "end": 38.92
+  },
+  {
+   "word": "is",
+   "start": 38.92,
+   "end": 39.04
+  },
+  {
+   "word": "the",
+   "start": 39.04,
+   "end": 39.18
+  },
+  {
+   "word": "office.",
+   "start": 39.18,
+   "end": 39.44
+  },
+  {
+   "word": "You're",
+   "start": 39.58,
+   "end": 39.76
+  },
+  {
+   "word": "going",
+   "start": 39.76,
+   "end": 39.8
+  },
+  {
+   "word": "to",
+   "start": 39.8,
+   "end": 39.82
+  },
+  {
+   "word": "knock",
+   "start": 39.82,
+   "end": 40.06
+  },
+  {
+   "word": "out",
+   "start": 40.06,
+   "end": 40.24
+  },
+  {
+   "word": "this",
+   "start": 40.24,
+   "end": 40.44
+  },
+  {
+   "word": "person.",
+   "start": 40.44,
+   "end": 40.98
+  }
+ ]
+}
