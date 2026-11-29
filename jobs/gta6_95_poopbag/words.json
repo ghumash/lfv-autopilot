@@ -1,0 +1,156 @@
+{
+ "start": 0.0,
+ "end": 8.6,
+ "words": [
+  {
+   "word": "Is",
+   "start": 0.02,
+   "end": 0.1
+  },
+  {
+   "word": "she",
+   "start": 0.1,
+   "end": 0.2
+  },
+  {
+   "word": "holding",
+   "start": 0.2,
+   "end": 0.42
+  },
+  {
+   "word": "a",
+   "start": 0.42,
+   "end": 0.6
+  },
+  {
+   "word": "bag",
+   "start": 0.6,
+   "end": 0.76
+  },
+  {
+   "word": "of",
+   "start": 0.76,
+   "end": 0.94
+  },
+  {
+   "word": "dog",
+   "start": 0.94,
+   "end": 1.18
+  },
+  {
+   "word": "poop?",
+   "start": 1.18,
+   "end": 1.74
+  },
+  {
+   "word": "Wait,",
+   "start": 1.62,
+   "end": 1.76
+  },
+  {
+   "word": "I",
+   "start": 1.76,
+   "end": 1.88
+  },
+  {
+   "word": "want",
+   "start": 1.88,
+   "end": 2.04
+  },
+  {
+   "word": "it.",
+   "start": 2.04,
+   "end": 2.3
+  },
+  {
+   "word": "Give",
+   "start": 2.5,
+   "end": 2.62
+  },
+  {
+   "word": "me",
+   "start": 2.62,
+   "end": 2.68
+  },
+  {
+   "word": "it.",
+   "start": 2.68,
+   "end": 2.92
+  },
+  {
+   "word": "Come",
+   "start": 3.26,
+   "end": 3.36
+  },
+  {
+   "word": "here.",
+   "start": 3.36,
+   "end": 3.56
+  },
+  {
+   "word": "Give",
+   "start": 3.56,
+   "end": 3.72
+  },
+  {
+   "word": "me",
+   "start": 3.72,
+   "end": 3.74
+  },
+  {
+   "word": "the",
+   "start": 3.74,
+   "end": 3.84
+  },
+  {
+   "word": "dog",
+   "start": 3.84,
+   "end": 4
+  },
+  {
+   "word": "poop.",
+   "start": 4,
+   "end": 4.24
+  },
+  {
+   "word": "I",
+   "start": 4.68,
+   "end": 4.76
+  },
+  {
+   "word": "got",
+   "start": 4.76,
+   "end": 4.9
+  },
+  {
+   "word": "the",
+   "start": 4.9,
+   "end": 5.04
+  },
+  {
+   "word": "poop",
+   "start": 5.04,
+   "end": 5.22
+  },
+  {
+   "word": "bag.",
+   "start": 5.22,
+   "end": 5.6
+  },
+  {
+   "word": "Officer,",
+   "start": 5.68,
+   "end": 6.36
+  },
+  {
+   "word": "take",
+   "start": 6.36,
+   "end": 6.52
+  },
+  {
+   "word": "this.",
+   "start": 6.52,
+   "end": 6.86
+  }
+ ]
+}
