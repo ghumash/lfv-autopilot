@@ -1,0 +1,101 @@
+{
+ "start": 0.0,
+ "end": 19.2,
+ "words": [
+  {
+   "word": "This",
+   "start": 0.02,
+   "end": 0.24
+  },
+  {
+   "word": "one",
+   "start": 0.24,
+   "end": 0.36
+  },
+  {
+   "word": "is",
+   "start": 0.36,
+   "end": 0.5
+  },
+  {
+   "word": "terrible.",
+   "start": 0.5,
+   "end": 1.1
+  },
+  {
+   "word": "I'm",
+   "start": 1.1,
+   "end": 1.28
+  },
+  {
+   "word": "Spam",
+   "start": 1.28,
+   "end": 1.54
+  },
+  {
+   "word": "X",
+   "start": 1.54,
+   "end": 1.72
+  },
+  {
+   "word": "now.",
+   "start": 1.72,
+   "end": 2.06
+  },
+  {
+   "word": "What?",
+   "start": 9.26,
+   "end": 9.72
+  },
+  {
+   "word": "No!",
+   "start": 9.72,
+   "end": 10.24
+  },
+  {
+   "word": "Don't",
+   "start": 11.8,
+   "end": 12.02
+  },
+  {
+   "word": "do",
+   "start": 12.02,
+   "end": 12.14
+  },
+  {
+   "word": "it.",
+   "start": 12.14,
+   "end": 12.32
+  },
+  {
+   "word": "Don't",
+   "start": 12.32,
+   "end": 13.02
+  },
+  {
+   "word": "do",
+   "start": 13.02,
+   "end": 13.16
+  },
+  {
+   "word": "it,",
+   "start": 13.16,
+   "end": 13.28
+  },
+  {
+   "word": "Joseph.",
+   "start": 13.28,
+   "end": 13.66
+  },
+  {
+   "word": "Gotcha.",
+   "start": 14.5,
+   "end": 15.12
+  },
+  {
+   "word": "Oh!",
+   "start": 18.02,
+   "end": 18.66
+  }
+ ]
+}
