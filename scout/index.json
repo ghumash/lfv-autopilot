@@ -1196,5 +1196,15 @@
   "status": "skip: stock>=10, tiny Kick clip (<400 views), non-find / non-English",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://kick.com/surskity/clips/clip_01M8G86T0KXVYRGBBPBRQ5ARDA"
+ },
+ "ig_DgTaZqXKGWc": {
+  "status": "new",
+  "found": "2026-11-29T06:03:48+00:00",
+  "url": "https://www.instagram.com/reel/DgTaZqXKGWc/"
+ },
+ "ig_DgTdI-GvpFC": {
+  "status": "new",
+  "found": "2026-11-29T06:03:48+00:00",
+  "url": "https://www.instagram.com/reel/DgTdI-GvpFC/"
  }
 }
