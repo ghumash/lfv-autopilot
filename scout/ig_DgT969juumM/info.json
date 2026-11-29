@@ -1,0 +1,26 @@
+{
+ "id": "ig_DgT969juumM",
+ "kind": "reel",
+ "handle": "luckychamuu",
+ "url": "https://www.instagram.com/reel/DgT969juumM/",
+ "caption": "How to ROB Lombank on Ocean Beach in GTA 6 🤯\n\n#gta6 #grandtheftauto #gaming #luckychamu",
+ "views": 84769,
+ "likes": 3640,
+ "comments": 40,
+ "posted": "2026-11-29T04:28:16+0000",
+ "hours": 7.6,
+ "views_per_hour": 11147,
+ "views_vs_usual": 0.66,
+ "rocket": false,
+ "again": false,
+ "followers": 72573,
+ "duration_s": 177.7,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_DgT969juumM.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '177.7', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_DgT969juumM.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-11-29T12:04:31+00:00"
+}

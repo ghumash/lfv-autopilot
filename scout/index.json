@@ -1252,5 +1252,20 @@
   "status": "skip: Hungarian stream, no English subtitles",
   "found": "2026-11-29T10:03:32+00:00",
   "url": "https://kick.com/forry/clips/clip_01M8J3WRTCQ50QTK5X373JFWAW"
+ },
+ "ig_DgT969juumM": {
+  "status": "error",
+  "found": "2026-11-29T12:04:31+00:00",
+  "url": "https://www.instagram.com/reel/DgT969juumM/"
+ },
+ "ig_DgUIRG0h9If": {
+  "status": "new",
+  "found": "2026-11-29T12:04:31+00:00",
+  "url": "https://www.instagram.com/reel/DgUIRG0h9If/"
+ },
+ "ig_DgUGI3BBPGD": {
+  "status": "new",
+  "found": "2026-11-29T12:04:31+00:00",
+  "url": "https://www.instagram.com/reel/DgUGI3BBPGD/"
  }
 }
