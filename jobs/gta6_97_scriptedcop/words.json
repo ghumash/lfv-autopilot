@@ -1,0 +1,46 @@
+{
+ "start": 0.0,
+ "end": 16.2,
+ "words": [
+  {
+   "word": "Hey,",
+   "start": 0.5,
+   "end": 1.06
+  },
+  {
+   "word": "be",
+   "start": 1.06,
+   "end": 1.18
+  },
+  {
+   "word": "nice.",
+   "start": 1.18,
+   "end": 1.68
+  },
+  {
+   "word": "It's",
+   "start": 1.68,
+   "end": 1.8
+  },
+  {
+   "word": "a",
+   "start": 1.8,
+   "end": 1.9
+  },
+  {
+   "word": "cop.",
+   "start": 1.9,
+   "end": 2.24
+  },
+  {
+   "word": "God",
+   "start": 12.5,
+   "end": 13.82
+  },
+  {
+   "word": "dammit.",
+   "start": 13.82,
+   "end": 14.54
+  }
+ ]
+}
