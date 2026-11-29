@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-11-29: gym BBL/butt joke, sexual subtext (never-list)",
+  "status": "skip: rocket re-judged 2026-11-29: gym BBL/butt joke, sexual subtext (never-list) (re-judged again 2026-11-29: sexual subtext, never-list)",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged 2026-11-29: Lucia in underwear, shower gag, sexual subtext (never-list)",
+  "status": "skip: rocket re-judged 2026-11-29: Lucia in underwear, shower gag, sexual subtext (never-list) (re-judged again 2026-11-29: sexual subtext, never-list)",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1097,7 +1097,7 @@
   "url": "https://www.instagram.com/reel/DgStzGfoIw6/"
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged 2026-11-29: map talk + gym joke with Lucia, no find, sexual subtext doubt",
+  "status": "skip: rocket re-judged 2026-11-29: map talk + gym joke with Lucia, no find, sexual subtext doubt (re-judged again 2026-11-29: sexual subtext, never-list)",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -1163,7 +1163,7 @@
   "url": "https://www.instagram.com/reel/DgTlS65uxGN/"
  },
  "ig_DgTfrdyOK1u": {
-  "status": "new",
+  "status": "taken: gta6_96_bankrobbery",
   "found": "2026-11-29T08:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgTfrdyOK1u/",
   "again": true
@@ -1209,12 +1209,12 @@
   "url": "https://www.instagram.com/reel/DgTdI-GvpFC/"
  },
  "ig_DgTssyBC4Ym": {
-  "status": "new",
+  "status": "skip: гайд по 3 машинам, 0.33x, дубль темы скрытых машин (BMW M2/скайлайн)",
   "found": "2026-11-29T08:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgTssyBC4Ym/"
  },
  "ig_DgTm7rSqwQU": {
-  "status": "new",
+  "status": "skip: дубль - тот же BMW M2 (gta6_92_bmwm2), 34 просмотра",
   "found": "2026-11-29T08:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgTm7rSqwQU/"
  }

@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgTfrdyOK1u.mp4",
+ "prep": {"game": "0,440,720,840", "cam": "80,0,560,430", "clean": [], "hide": ["0,450,720,120@0-8.5"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 9.0, "end": 49.5,
+ "streamer": "luckychamuu", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgTfrdyOK1u/", "clip_no": 96,
+ "hook": "How to rob a GTA 6 bank *cleanly*",
+ "punches": [10.5, 35.0, 45.0],
+ "title": "How to Rob a Bank CLEANLY in GTA 6 🤑", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BANK *ROBBERY*", "t": 27.0}
+}
