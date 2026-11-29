@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-11-28: gym squat/BBL joke, sexual subtext (never-list)",
+  "status": "skip: rocket re-judged 2026-11-29: gym BBL/butt joke, sexual subtext (never-list)",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged 2026-11-28: Lucia in underwear + shirtless Jason + \"go shower\", sexual subtext (never-list), doubt -> skip",
+  "status": "skip: rocket re-judged 2026-11-29: Lucia in underwear, shower gag, sexual subtext (never-list)",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1097,7 +1097,7 @@
   "url": "https://www.instagram.com/reel/DgStzGfoIw6/"
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged 2026-11-28: gym joke (Lucia in shorts, sexual subtext doubt, same as DgGQ0OnTewf), map filler, no find",
+  "status": "skip: rocket re-judged 2026-11-29: map talk + gym joke with Lucia, no find, sexual subtext doubt",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -1163,37 +1163,37 @@
   "url": "https://www.instagram.com/reel/DgTlS65uxGN/"
  },
  "ig_DgTfrdyOK1u": {
-  "status": "new",
+  "status": "skip: stock>=10, how-to bank robbery 1.25x, weak",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://www.instagram.com/reel/DgTfrdyOK1u/"
  },
  "ig_DgTINPoNcPO": {
-  "status": "new",
+  "status": "skip: stock>=10, 50K car find 0.63x, weak",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://www.instagram.com/reel/DgTINPoNcPO/"
  },
  "kc_Y9X4D2JS05AG": {
-  "status": "new",
+  "status": "skip: stock>=10, tiny Kick clip (<400 views), non-find / non-English",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://kick.com/bokoen/clips/clip_01M8JF7VHTZ2W6Y9X4D2JS05AG"
  },
  "kc_7N5B2RFCGP73": {
-  "status": "new",
+  "status": "skip: stock>=10, tiny Kick clip (<400 views), non-find / non-English",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://kick.com/xenathewitch/clips/clip_01M8GV9K0B7H3H7N5B2RFCGP73"
  },
  "kc_AQ5AT31B941P": {
-  "status": "new",
+  "status": "skip: stock>=10, tiny Kick clip (<400 views), non-find / non-English",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://kick.com/saturneighteen/clips/clip_01M8FSMVY7VA7TAQ5AT31B941P"
  },
  "kc_PAZ1VPQ91MMK": {
-  "status": "new",
+  "status": "skip: stock>=10, tiny Kick clip (<400 views), non-find / non-English",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://kick.com/litkillah/clips/clip_01M8FSG8724JD5PAZ1VPQ91MMK"
  },
  "kc_GBBPBRQ5ARDA": {
-  "status": "new",
+  "status": "skip: stock>=10, tiny Kick clip (<400 views), non-find / non-English",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://kick.com/surskity/clips/clip_01M8G86T0KXVYRGBBPBRQ5ARDA"
  }
