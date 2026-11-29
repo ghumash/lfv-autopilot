@@ -1,11 +1,11 @@
 {
  "src_asset": "ig_DgTMm0SzezT.mp4",
- "prep": {"game": "0,445,720,835", "cam": "80,0,560,395", "clean": []},
+ "prep": {"game": "0,480,720,800", "hide": ["0,440,720,80"], "cam": "80,0,560,395", "clean": []},
  "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 19.2,
  "streamer": "ohnepixel", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgTMm0SzezT/", "clip_no": 98,
  "hook": "His *controller* died at the *worst* moment",
  "punches": [9.5, 17.6],
  "title": "His GTA 6 Controller Died at the WORST Moment 💀", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*BATTERY* LOW", "t": 10.5}
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*BATTERY* LOW", "t": 13.0}
 }
