@@ -1,0 +1,7 @@
+[0.0] Is she holding a bag of dog poop?
+[1.6] Wait, I want it.
+[2.5] Give me it.
+[3.3] Come here.
+[3.6] Give me the dog poop.
+[4.7] I got the poop bag.
+[5.7] Officer, take this.
