@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgWbx3sCs6D.mp4",
+ "prep": {"game": "0,550,720,720", "cam": "0,0,720,480", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 35.0,
+ "streamer": "nixstahh", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgWbx3sCs6D/", "clip_no": 101,
+ "hook": "Stolen cars in GTA 6 *drive you to the police*",
+ "punches": [11.5, 28.6], "title": "Stolen Car in GTA 6 DRIVES You to the Police 😭",
+ "mute_music": "keep_sfx", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "cover": {"text": "CAR CALLS *COPS*", "t": 28.6}
+}

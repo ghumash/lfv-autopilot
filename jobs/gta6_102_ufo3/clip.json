@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgWD_Y7CIJx.mp4",
+ "prep": {"game": "0,405,720,865", "cam": "0,0,720,400", "clean": [], "hide": ["0,400,720,80@0-5"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 24.0,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgWD_Y7CIJx/", "clip_no": 102,
+ "hook": "Another *UFO* shows up in GTA 6",
+ "punches": [5.5, 17.5], "title": "Another UFO Appears Out of Nowhere in GTA 6 👽",
+ "mute_music": "keep_sfx", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "cover": {"text": "UFO *AGAIN*", "t": 5.2}
+}
