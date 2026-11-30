@@ -1,0 +1,10 @@
+[0.0] I'm sorry!
+[1.9] I'm sorry!
+[4.0] Pick up the pace!
+[5.8] Okay!
+[7.5] What the hell are you doing?
+[9.5] You can't get it!
+[11.5] You can't get it!
+[13.8] Hey!
+[15.5] We made it!
+[17.6] Oh, I know you see me standing over there.
