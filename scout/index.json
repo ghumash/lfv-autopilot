@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-11-29 (run 4): never-list: gym NPC body-physics joke, sexual undertone",
+  "status": "skip: rocket re-judged 2026-11-30: never-list: gym body-physics joke, sexual undertone",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged 2026-11-29 (run 4): never-list: undressing/shower scene, sexual undertone",
+  "status": "skip: rocket re-judged 2026-11-30: never-list: shower/undressing scene, sexual undertone",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1098,7 +1098,7 @@
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged 2026-11-29 (run 4): never-list: gym/body focus, no find",
+  "status": "skip: rocket re-judged 2026-11-30: never-list: gym/body focus, no find",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -1351,7 +1351,7 @@
   "url": "https://www.twitch.tv/jynxzi/clip/UnusualGiftedKeyboardLitty-oxgwRy2l7TLHCepz"
  },
  "ig_DgVoRA0Pigs": {
-  "status": "new",
+  "status": "skip: 170s tutorial/guide (how to rob vaults), not a find",
   "found": "2026-11-30T00:04:04+00:00",
   "url": "https://www.instagram.com/reel/DgVoRA0Pigs/"
  }
