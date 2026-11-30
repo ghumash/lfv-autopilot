@@ -127,7 +127,6 @@ def make_assets():
         run([sys.executable, "-X", "utf8", str(ROOT / "make_intro_fx.py")])
     sfx = {  # синтез ffmpeg: короткие, без лицензий
         "whoosh": "anoisesrc=d=0.45:c=pink:a=0.6,bandpass=f=1800:width_type=h:w=2400,volume=6,afade=t=in:d=0.25,afade=t=out:st=0.25:d=0.2",
-        "pop": "sine=f=880:d=0.09,volume=5,afade=t=out:st=0.02:d=0.07,asetrate=44100*1.25,aresample=44100",
         "boom": "sine=f=58:d=0.5,volume=6,afade=t=out:st=0.05:d=0.45",
     }
     for name, src in sfx.items():
@@ -518,7 +517,7 @@ def main(cfg_path: str):
     sfx_inputs, af = [], [f"{voice}volume=volume='if({cond},0,1)':eval=frame[m]",
                          f"sine=f=1000:d={dur},volume=volume='if({cond},0.12,0)':eval=frame[bp]"]
     mix = ["[m]", "[bp]"]
-    gain = {"whoosh": 0.35, "pop": 0.45, "boom": 0.6}
+    gain = {"whoosh": 0.35, "boom": 0.6}            # звука «pop» нет совсем (Тигран 2026-11-28/30)
     for i, (t, name) in enumerate(sfx):
         idx = 5 + len(extra) // 2 + i
         sfx_inputs += ["-i", a(f"{name}.wav")]

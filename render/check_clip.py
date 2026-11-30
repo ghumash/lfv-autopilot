@@ -230,6 +230,10 @@ def main(folder: str):
     late = [t for t, n in plan.get("sfx", []) if n == "whoosh" and t > 0.5]
     if late:
         errors.append(f"звук перехода не в начале: {late}")
+    # 13б. только разрешённые звуки: whoosh в начале и boom на наезде; звука на бейдже стримера нет (Тигран 2026-11-28)
+    extra_sfx = [n for _, n in plan.get("sfx", []) if n not in ("whoosh", "boom")]
+    if extra_sfx:
+        errors.append(f"лишние звуковые эффекты: {extra_sfx}")
     # кадр каждую секунду - глазами проверить, что ключевой момент виден целиком
     sec = [f for f in frames(clip, [i + 0.5 for i in range(int(dur))], 135, 240) if f is not None]
     if sec:

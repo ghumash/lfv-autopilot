@@ -134,7 +134,7 @@ def sync_code():
     (render / "assets").mkdir(parents=True, exist_ok=True)
     for f in (HERE / "fonts").glob("*"):
         shutil.copy2(f, render / "fonts" / f.name)
-    for f in ("whoosh.wav", "pop.wav", "boom.wav", "intro_src.mov", "win_bg.png", "win_border.png"):
+    for f in ("whoosh.wav", "boom.wav", "intro_src.mov", "win_bg.png", "win_border.png"):
         if (HERE / "assets" / f).exists():
             shutil.copy2(HERE / "assets" / f, render / "assets" / f)
     vj = CLONE / "videos.json"                                # дописываем, не затираем: облако само добавляет новые
