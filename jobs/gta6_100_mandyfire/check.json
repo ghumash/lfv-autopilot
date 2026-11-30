@@ -1,0 +1,19 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "первое слово только на 4.5 с - зрители уходят до начала действия, начать раньше"
+ ],
+ "info": {
+  "duration": 16.8,
+  "subtitle_words": 32,
+  "intro_purple": [
+   0.72,
+   0.02
+  ],
+  "lufs": -13.7,
+  "true_peak": -2.1,
+  "first_sub": 4.48,
+  "last_sub_end": 16.26
+ }
+}
