@@ -1,0 +1,426 @@
+{
+ "start": 5.0,
+ "end": 36.5,
+ "words": [
+  {
+   "word": "What",
+   "start": 1.04,
+   "end": 1.1
+  },
+  {
+   "word": "happened",
+   "start": 1.1,
+   "end": 1.5
+  },
+  {
+   "word": "to",
+   "start": 1.5,
+   "end": 1.74
+  },
+  {
+   "word": "this",
+   "start": 1.74,
+   "end": 1.92
+  },
+  {
+   "word": "guy?",
+   "start": 1.92,
+   "end": 2.46
+  },
+  {
+   "word": "This",
+   "start": 2.36,
+   "end": 2.5
+  },
+  {
+   "word": "must",
+   "start": 2.5,
+   "end": 2.64
+  },
+  {
+   "word": "mean",
+   "start": 2.64,
+   "end": 2.82
+  },
+  {
+   "word": "there's",
+   "start": 2.82,
+   "end": 2.98
+  },
+  {
+   "word": "another",
+   "start": 2.98,
+   "end": 3.26
+  },
+  {
+   "word": "serial",
+   "start": 3.26,
+   "end": 3.62
+  },
+  {
+   "word": "killer",
+   "start": 3.62,
+   "end": 3.94
+  },
+  {
+   "word": "in",
+   "start": 3.94,
+   "end": 4.32
+  },
+  {
+   "word": "GTA",
+   "start": 4.32,
+   "end": 4.84
+  },
+  {
+   "word": "6,",
+   "start": 4.84,
+   "end": 5.42
+  },
+  {
+   "word": "bro.",
+   "start": 5.42,
+   "end": 5.56
+  },
+  {
+   "word": "All",
+   "start": 5.1,
+   "end": 5.76
+  },
+  {
+   "word": "walls",
+   "start": 5.76,
+   "end": 6.1
+  },
+  {
+   "word": "adhere",
+   "start": 6.1,
+   "end": 6.42
+  },
+  {
+   "word": "to",
+   "start": 6.42,
+   "end": 6.64
+  },
+  {
+   "word": "the",
+   "start": 6.64,
+   "end": 6.74
+  },
+  {
+   "word": "HOA.",
+   "start": 6.74,
+   "end": 7.48
+  },
+  {
+   "word": "Let's",
+   "start": 7.36,
+   "end": 7.52
+  },
+  {
+   "word": "look",
+   "start": 7.52,
+   "end": 7.6
+  },
+  {
+   "word": "around",
+   "start": 7.6,
+   "end": 7.8
+  },
+  {
+   "word": "this",
+   "start": 7.8,
+   "end": 7.94
+  },
+  {
+   "word": "neighborhood",
+   "start": 7.94,
+   "end": 8.16
+  },
+  {
+   "word": "for",
+   "start": 8.16,
+   "end": 8.44
+  },
+  {
+   "word": "more",
+   "start": 8.44,
+   "end": 8.6
+  },
+  {
+   "word": "clues.",
+   "start": 8.6,
+   "end": 9.12
+  },
+  {
+   "word": "There's",
+   "start": 9.04,
+   "end": 9.2
+  },
+  {
+   "word": "a",
+   "start": 9.2,
+   "end": 9.34
+  },
+  {
+   "word": "note",
+   "start": 9.34,
+   "end": 9.54
+  },
+  {
+   "word": "on",
+   "start": 9.54,
+   "end": 9.74
+  },
+  {
+   "word": "this.",
+   "start": 9.74,
+   "end": 9.98
+  },
+  {
+   "word": "Final",
+   "start": 10.12,
+   "end": 10.32
+  },
+  {
+   "word": "notice",
+   "start": 10.32,
+   "end": 10.64
+  },
+  {
+   "word": "from",
+   "start": 10.64,
+   "end": 10.86
+  },
+  {
+   "word": "the",
+   "start": 10.86,
+   "end": 10.96
+  },
+  {
+   "word": "HOA.",
+   "start": 10.96,
+   "end": 11.8
+  },
+  {
+   "word": "What?",
+   "start": 12.02,
+   "end": 12.24
+  },
+  {
+   "word": "Oh,",
+   "start": 14.48,
+   "end": 14.74
+  },
+  {
+   "word": "my",
+   "start": 14.74,
+   "end": 14.88
+  },
+  {
+   "word": "God.",
+   "start": 14.88,
+   "end": 15.12
+  },
+  {
+   "word": "The",
+   "start": 16.6,
+   "end": 16.76
+  },
+  {
+   "word": "killer",
+   "start": 16.76,
+   "end": 16.94
+  },
+  {
+   "word": "put",
+   "start": 16.94,
+   "end": 17.26
+  },
+  {
+   "word": "his",
+   "start": 17.26,
+   "end": 17.44
+  },
+  {
+   "word": "head",
+   "start": 17.44,
+   "end": 17.64
+  },
+  {
+   "word": "in",
+   "start": 17.64,
+   "end": 17.78
+  },
+  {
+   "word": "a",
+   "start": 17.78,
+   "end": 17.9
+  },
+  {
+   "word": "lawnmower.",
+   "start": 17.9,
+   "end": 18.98
+  },
+  {
+   "word": "Garden",
+   "start": 18.56,
+   "end": 18.9
+  },
+  {
+   "word": "maintenance",
+   "start": 18.9,
+   "end": 19.34
+  },
+  {
+   "word": "is",
+   "start": 19.34,
+   "end": 19.7
+  },
+  {
+   "word": "required",
+   "start": 19.7,
+   "end": 20.08
+  },
+  {
+   "word": "at",
+   "start": 20.08,
+   "end": 20.42
+  },
+  {
+   "word": "all",
+   "start": 20.42,
+   "end": 20.66
+  },
+  {
+   "word": "times.",
+   "start": 20.66,
+   "end": 21.78
+  },
+  {
+   "word": "Garden",
+   "start": 21.34,
+   "end": 21.7
+  },
+  {
+   "word": "waste.",
+   "start": 21.7,
+   "end": 22.78
+  },
+  {
+   "word": "Wait,",
+   "start": 22.48,
+   "end": 22.68
+  },
+  {
+   "word": "what",
+   "start": 22.68,
+   "end": 22.92
+  },
+  {
+   "word": "happened",
+   "start": 22.92,
+   "end": 23.18
+  },
+  {
+   "word": "in",
+   "start": 23.18,
+   "end": 23.36
+  },
+  {
+   "word": "here?",
+   "start": 23.36,
+   "end": 23.56
+  },
+  {
+   "word": "Filthy",
+   "start": 25.66,
+   "end": 26.08
+  },
+  {
+   "word": "fornicator.",
+   "start": 26.08,
+   "end": 27.44
+  },
+  {
+   "word": "They",
+   "start": 27.06,
+   "end": 27.24
+  },
+  {
+   "word": "dumped",
+   "start": 27.24,
+   "end": 27.54
+  },
+  {
+   "word": "their",
+   "start": 27.54,
+   "end": 27.72
+  },
+  {
+   "word": "body",
+   "start": 27.72,
+   "end": 28.08
+  },
+  {
+   "word": "in",
+   "start": 28.08,
+   "end": 28.32
+  },
+  {
+   "word": "the",
+   "start": 28.32,
+   "end": 28.46
+  },
+  {
+   "word": "pool,",
+   "start": 28.46,
+   "end": 29
+  },
+  {
+   "word": "bro.",
+   "start": 29,
+   "end": 29.16
+  },
+  {
+   "word": "swimming",
+   "start": 29.16,
+   "end": 29.44
+  },
+  {
+   "word": "pools",
+   "start": 29.44,
+   "end": 29.78
+  },
+  {
+   "word": "are",
+   "start": 29.78,
+   "end": 30.02
+  },
+  {
+   "word": "for",
+   "start": 30.02,
+   "end": 30.1
+  },
+  {
+   "word": "swimming",
+   "start": 30.1,
+   "end": 30.42
+  },
+  {
+   "word": "only",
+   "start": 30.42,
+   "end": 30.78
+  },
+  {
+   "word": "they're",
+   "start": 30.78,
+   "end": 31.08
+  },
+  {
+   "word": "not",
+   "start": 31.08,
+   "end": 31.36
+  }
+ ]
+}
