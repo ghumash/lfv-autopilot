@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgWk5ppCAXi.mp4",
+ "prep": {"game": "0,505,720,775", "cam": "0,0,720,490", "clean": [], "hide": ["0,490,720,130@5-6.3"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 5.0, "end": 36.5,
+ "streamer": "nixstahh", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgWk5ppCAXi/", "clip_no": 103,
+ "hook": "A *killer* is hiding in this GTA 6 street",
+ "punches": [7.5, 21.3, 31.0],
+ "title": "Nixstahh Found a HIDDEN Serial Killer House in GTA 6 😨", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "HIDDEN *KILLER*", "t": 15.0}
+}
