@@ -1406,9 +1406,10 @@
   "url": "https://www.instagram.com/reel/DgV7gq0I3Es/"
  },
  "ig_DgWk5ppCAXi": {
-  "status": "skip: duplicate of gta6_68_serialkiller (same author, same hidden serial killer quest), 78s",
-  "found": "2026-11-30T08:04:40+00:00",
-  "url": "https://www.instagram.com/reel/DgWk5ppCAXi/"
+  "status": "new",
+  "found": "2026-11-30T14:05:24+00:00",
+  "url": "https://www.instagram.com/reel/DgWk5ppCAXi/",
+  "again": true
  },
  "ig_DgWXb7FAEne": {
   "status": "skip: 172s bank-robbery guide, duplicate of gta6_96_bankrobbery, vs_usual 0.95",
@@ -1469,5 +1470,10 @@
   "status": "skip: 1chr1zz 56s convoluted sniper/UFO murder chain, follow-up to earlier video, 1.0x, not rocket; stock 11",
   "found": "2026-11-30T12:05:11+00:00",
   "url": "https://www.instagram.com/reel/DgWhAyEiy1d/"
+ },
+ "ig_DgXgDvDIiSW": {
+  "status": "new",
+  "found": "2026-11-30T14:05:24+00:00",
+  "url": "https://www.instagram.com/reel/DgXgDvDIiSW/"
  }
 }
