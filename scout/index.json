@@ -1389,5 +1389,20 @@
   "status": "skip: Kick-клип без явной находки/вебки, запас >= 10",
   "found": "2026-11-30T04:04:25+00:00",
   "url": "https://kick.com/duske1/clips/clip_01M8MN0V1P0FVK037X8K9H3NBH"
+ },
+ "ig_DgWbx3sCs6D": {
+  "status": "new",
+  "found": "2026-11-30T06:04:11+00:00",
+  "url": "https://www.instagram.com/reel/DgWbx3sCs6D/"
+ },
+ "ig_DgWD_Y7CIJx": {
+  "status": "new",
+  "found": "2026-11-30T06:04:11+00:00",
+  "url": "https://www.instagram.com/reel/DgWD_Y7CIJx/"
+ },
+ "ig_DgV7gq0I3Es": {
+  "status": "new",
+  "found": "2026-11-30T06:04:11+00:00",
+  "url": "https://www.instagram.com/reel/DgV7gq0I3Es/"
  }
 }
