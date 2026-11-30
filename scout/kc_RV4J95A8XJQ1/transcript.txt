@@ -1,0 +1,9 @@
+[0.0] What is this?
+[2.9] This is such a thing, that there is a Ferrari.
+[7.2] You always have a Ferrari.
+[8.8] You are driving.
+[10.5] You don't have to go.
+[12.7] I'm not going to go.
+[14.5] I'm going to go.
+[17.0] You are going to go.
+[18.9] Ferrari is not going to go.

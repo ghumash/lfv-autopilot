@@ -1,0 +1,5 @@
+[8.8] I am going to ask you a question.
+[30.0] You have destroyed love's reputation.
+[42.2] This is a conversation that I have had.
+[48.3] You and Gullu have had this conversation.
+[50.4] That girl has affected you so much that you've lost the plot.
