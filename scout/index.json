@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged again 2026-11-30h: never-list (gym body-focus/sexual undertone)",
+  "status": "skip: rocket re-judged 2026-11-30i: never-list (gym, body-focused camera on woman)",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged again 2026-11-30h: never-list (undressing/shower)",
+  "status": "skip: rocket re-judged 2026-11-30i: never-list (undressing/shower)",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1098,7 +1098,7 @@
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged again 2026-11-30h: never-list (gym/body focus)",
+  "status": "skip: rocket re-judged 2026-11-30i: never-list (gym, body focus on woman)",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -1472,33 +1472,33 @@
   "url": "https://www.instagram.com/reel/DgWhAyEiy1d/"
  },
  "ig_DgXgDvDIiSW": {
-  "status": "new",
+  "status": "skip: rocket re-judged 2026-11-30i: duplicate of gta6_99_mandyhouse (same Mandy house glitch) + photo scene near never-list",
   "found": "2026-11-30T16:04:48+00:00",
   "url": "https://www.instagram.com/reel/DgXgDvDIiSW/",
   "again": true
  },
  "kc_JVKY8EXGVT9F": {
-  "status": "new",
+  "status": "skip: weak, 418 views, Arabic title, ordinary gameplay; stock>=10",
   "found": "2026-11-30T16:04:48+00:00",
   "url": "https://kick.com/3li_boltx/clips/clip_01M8N8BXNB0KC0JVKY8EXGVT9F"
  },
  "kc_B01S6GCKW3NC": {
-  "status": "new",
+  "status": "skip: 180s, music/stripper song; stock>=10",
   "found": "2026-11-30T16:04:48+00:00",
   "url": "https://kick.com/kaashplays/clips/clip_01M8MEQP1V46AQB01S6GCKW3NC"
  },
  "kc_FMTSMPXSH66N": {
-  "status": "new",
+  "status": "skip: 183s, no find, tips/collab talk; stock>=10",
   "found": "2026-11-30T16:04:48+00:00",
   "url": "https://kick.com/gattouz0/clips/clip_01M8MKQC75JY3EFMTSMPXSH66N"
  },
  "kc_GVX87MXKXT39": {
-  "status": "new",
+  "status": "skip: weak, 175 views, no find; stock>=10",
   "found": "2026-11-30T16:04:48+00:00",
   "url": "https://kick.com/wiseguy/clips/clip_01M8KY1N08AJFWGVX87MXKXT39"
  },
  "tc_1511337129": {
-  "status": "new",
+  "status": "skip: weak, 56 views, ordinary; stock>=10",
   "found": "2026-11-30T16:04:48+00:00",
   "url": "https://www.twitch.tv/kaicenat/clip/EnchantingSilkyReindeerPraiseIt-sSWYuTGwYUIDkKy1"
  }
