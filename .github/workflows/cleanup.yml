@@ -1,0 +1,19 @@
+# Уборка черновиков (Тигран 2026-11-30): исходники находок в релизе «jobs» - по правилам release_cleanup.py.
+# Готовые ролики (релиз «clips») не трогает. Копия - pipeline/cloud/cleanup.yml проекта в репозитории Claude.
+name: cleanup
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - name: drafts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -X utf8 release_cleanup.py jobs
