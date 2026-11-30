@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgWXb7FAEne.mp4",
+ "prep": {"game": "0,440,720,840", "cam": "80,0,560,430", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 39.0, "end": 83.5,
+ "streamer": "luckychamuu", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgWXb7FAEne/", "clip_no": 104,
+ "hook": "Robbing the *hardest* bank in GTA 6",
+ "punches": [49.7, 69.7, 81.5],
+ "title": "Robbing the HARDEST Bank in GTA 6 🤑", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "HARDEST *BANK*", "t": 26.0}
+}
