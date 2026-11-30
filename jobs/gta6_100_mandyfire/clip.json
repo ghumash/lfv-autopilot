@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgWGxs6t-vp.mp4",
+ "prep": {"game": "0,448,720,832", "cam": "0,0,720,440", "clean": [], "hide": ["0,455,720,70"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 16.8,
+ "streamer": "Formula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgWGxs6t-vp/", "clip_no": 100,
+ "hook": "Formula *blew up* Mandy's house in GTA 6",
+ "punches": [5.5, 12.5], "title": "Formula BLEW UP Mandy's House in GTA 6 😭",
+ "mute_music": "keep_sfx", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "cover": {"text": "HOUSE ON *FIRE*", "t": 12.0}
+}
