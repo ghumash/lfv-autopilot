@@ -1,0 +1,506 @@
+{
+ "start": 0.0,
+ "end": 35.0,
+ "words": [
+  {
+   "word": "Oh",
+   "start": 0.94,
+   "end": 1.06
+  },
+  {
+   "word": "Autonomous",
+   "start": 3.02,
+   "end": 3.6
+  },
+  {
+   "word": "security",
+   "start": 3.6,
+   "end": 3.98
+  },
+  {
+   "word": "system",
+   "start": 3.98,
+   "end": 4.48
+  },
+  {
+   "word": "activated",
+   "start": 4.48,
+   "end": 5.2
+  },
+  {
+   "word": "Please",
+   "start": 5.18,
+   "end": 5.84
+  },
+  {
+   "word": "sit",
+   "start": 5.84,
+   "end": 6.26
+  },
+  {
+   "word": "back",
+   "start": 6.26,
+   "end": 6.6
+  },
+  {
+   "word": "and",
+   "start": 6.6,
+   "end": 6.84
+  },
+  {
+   "word": "enjoy",
+   "start": 6.84,
+   "end": 7.1
+  },
+  {
+   "word": "the",
+   "start": 7.1,
+   "end": 7.34
+  },
+  {
+   "word": "ASS",
+   "start": 7.34,
+   "end": 7.94
+  },
+  {
+   "word": "experience",
+   "start": 7.94,
+   "end": 8.46
+  },
+  {
+   "word": "What",
+   "start": 8.56,
+   "end": 8.9
+  },
+  {
+   "word": "law",
+   "start": 8.9,
+   "end": 9.38
+  },
+  {
+   "word": "enforcement",
+   "start": 9.38,
+   "end": 9.92
+  },
+  {
+   "word": "have",
+   "start": 9.92,
+   "end": 10.24
+  },
+  {
+   "word": "been",
+   "start": 10.24,
+   "end": 10.42
+  },
+  {
+   "word": "notified",
+   "start": 10.42,
+   "end": 10.78
+  },
+  {
+   "word": "please",
+   "start": 10.78,
+   "end": 11.2
+  },
+  {
+   "word": "fasten",
+   "start": 11.2,
+   "end": 11.6
+  },
+  {
+   "word": "your",
+   "start": 11.6,
+   "end": 11.8
+  },
+  {
+   "word": "seatbelts",
+   "start": 11.8,
+   "end": 12.18
+  },
+  {
+   "word": "To",
+   "start": 11.78,
+   "end": 12.6
+  },
+  {
+   "word": "the",
+   "start": 12.6,
+   "end": 13.2
+  },
+  {
+   "word": "rendezvous",
+   "start": 13.2,
+   "end": 13.52
+  },
+  {
+   "word": "Whoa,",
+   "start": 12.78,
+   "end": 14.4
+  },
+  {
+   "word": "whoa",
+   "start": 14.4,
+   "end": 14.52
+  },
+  {
+   "word": "Oh",
+   "start": 14.98,
+   "end": 15.84
+  },
+  {
+   "word": "my",
+   "start": 15.84,
+   "end": 15.98
+  },
+  {
+   "word": "god,",
+   "start": 15.98,
+   "end": 16.14
+  },
+  {
+   "word": "I",
+   "start": 16.14,
+   "end": 16.2
+  },
+  {
+   "word": "can't",
+   "start": 16.2,
+   "end": 16.32
+  },
+  {
+   "word": "get",
+   "start": 16.32,
+   "end": 16.48
+  },
+  {
+   "word": "out",
+   "start": 16.48,
+   "end": 16.62
+  },
+  {
+   "word": "the",
+   "start": 16.62,
+   "end": 16.74
+  },
+  {
+   "word": "car.",
+   "start": 16.74,
+   "end": 17.18
+  },
+  {
+   "word": "Sorry",
+   "start": 17.18,
+   "end": 17.4
+  },
+  {
+   "word": "annual",
+   "start": 17.4,
+   "end": 17.9
+  },
+  {
+   "word": "control",
+   "start": 17.9,
+   "end": 18.36
+  },
+  {
+   "word": "has",
+   "start": 18.36,
+   "end": 18.64
+  },
+  {
+   "word": "been",
+   "start": 18.64,
+   "end": 18.8
+  },
+  {
+   "word": "deactivated",
+   "start": 18.8,
+   "end": 19.56
+  },
+  {
+   "word": "for",
+   "start": 19.56,
+   "end": 19.76
+  },
+  {
+   "word": "your",
+   "start": 19.76,
+   "end": 19.98
+  },
+  {
+   "word": "safety",
+   "start": 19.98,
+   "end": 20.42
+  },
+  {
+   "word": "and",
+   "start": 20.42,
+   "end": 20.68
+  },
+  {
+   "word": "security",
+   "start": 20.68,
+   "end": 21.08
+  },
+  {
+   "word": "Please",
+   "start": 20.78,
+   "end": 21.76
+  },
+  {
+   "word": "refrain",
+   "start": 21.76,
+   "end": 22.26
+  },
+  {
+   "word": "from",
+   "start": 22.26,
+   "end": 22.48
+  },
+  {
+   "word": "touching",
+   "start": 22.48,
+   "end": 22.78
+  },
+  {
+   "word": "the",
+   "start": 22.78,
+   "end": 23
+  },
+  {
+   "word": "wheel",
+   "start": 23,
+   "end": 23.2
+  },
+  {
+   "word": "while",
+   "start": 23.2,
+   "end": 23.46
+  },
+  {
+   "word": "anti-theft",
+   "start": 23.46,
+   "end": 24.02
+  },
+  {
+   "word": "protocol",
+   "start": 24.02,
+   "end": 24.38
+  },
+  {
+   "word": "is",
+   "start": 24.38,
+   "end": 24.8
+  },
+  {
+   "word": "activated",
+   "start": 24.8,
+   "end": 25.28
+  },
+  {
+   "word": "the",
+   "start": 25.28,
+   "end": 25.9
+  },
+  {
+   "word": "use",
+   "start": 25.9,
+   "end": 26.16
+  },
+  {
+   "word": "of",
+   "start": 26.16,
+   "end": 26.32
+  },
+  {
+   "word": "force",
+   "start": 26.32,
+   "end": 26.62
+  },
+  {
+   "word": "may",
+   "start": 26.62,
+   "end": 26.92
+  },
+  {
+   "word": "scoff",
+   "start": 26.92,
+   "end": 27.28
+  },
+  {
+   "word": "the",
+   "start": 27.28,
+   "end": 27.5
+  },
+  {
+   "word": "Go!",
+   "start": 27.48,
+   "end": 28.26
+  },
+  {
+   "word": "It's",
+   "start": 28.64,
+   "end": 28.9
+  },
+  {
+   "word": "actually",
+   "start": 28.9,
+   "end": 28.96
+  },
+  {
+   "word": "driving",
+   "start": 28.96,
+   "end": 29.3
+  },
+  {
+   "word": "me",
+   "start": 29.3,
+   "end": 29.5
+  },
+  {
+   "word": "to",
+   "start": 29.5,
+   "end": 29.6
+  },
+  {
+   "word": "the",
+   "start": 29.6,
+   "end": 29.76
+  },
+  {
+   "word": "police",
+   "start": 29.76,
+   "end": 30.02
+  },
+  {
+   "word": "station",
+   "start": 30.02,
+   "end": 30.38
+  },
+  {
+   "word": "right",
+   "start": 30.38,
+   "end": 30.6
+  },
+  {
+   "word": "now.",
+   "start": 30.6,
+   "end": 30.78
+  },
+  {
+   "word": "No",
+   "start": 30.76,
+   "end": 31.04
+  },
+  {
+   "word": "way",
+   "start": 31.04,
+   "end": 31.24
+  },
+  {
+   "word": "it's",
+   "start": 31.24,
+   "end": 31.38
+  },
+  {
+   "word": "actually",
+   "start": 31.38,
+   "end": 31.62
+  },
+  {
+   "word": "going",
+   "start": 31.62,
+   "end": 31.76
+  },
+  {
+   "word": "to",
+   "start": 31.76,
+   "end": 31.82
+  },
+  {
+   "word": "do",
+   "start": 31.82,
+   "end": 31.96
+  },
+  {
+   "word": "that,",
+   "start": 31.96,
+   "end": 32.2
+  },
+  {
+   "word": "right?",
+   "start": 32.2,
+   "end": 32.46
+  },
+  {
+   "word": "Bro,",
+   "start": 32.46,
+   "end": 32.58
+  },
+  {
+   "word": "I",
+   "start": 32.58,
+   "end": 32.7
+  },
+  {
+   "word": "thought",
+   "start": 32.7,
+   "end": 32.82
+  },
+  {
+   "word": "this",
+   "start": 32.82,
+   "end": 33.02
+  },
+  {
+   "word": "could",
+   "start": 33.02,
+   "end": 33.18
+  },
+  {
+   "word": "only",
+   "start": 33.18,
+   "end": 33.3
+  },
+  {
+   "word": "happen",
+   "start": 33.3,
+   "end": 33.56
+  },
+  {
+   "word": "in",
+   "start": 33.56,
+   "end": 33.68
+  },
+  {
+   "word": "the",
+   "start": 33.68,
+   "end": 33.78
+  },
+  {
+   "word": "Tesla,",
+   "start": 33.78,
+   "end": 34.18
+  },
+  {
+   "word": "bro.",
+   "start": 34.18,
+   "end": 34.32
+  },
+  {
+   "word": "This",
+   "start": 34.22,
+   "end": 34.46
+  },
+  {
+   "word": "is",
+   "start": 34.46,
+   "end": 34.58
+  },
+  {
+   "word": "Alexa.",
+   "start": 34.58,
+   "end": 35.48
+  }
+ ]
+}

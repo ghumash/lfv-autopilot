@@ -1,0 +1,426 @@
+{
+ "start": 0.0,
+ "end": 24.0,
+ "words": [
+  {
+   "word": "You",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "word": "understand?",
+   "start": 0.16,
+   "end": 0.52
+  },
+  {
+   "word": "Who",
+   "start": 0.96,
+   "end": 1.1
+  },
+  {
+   "word": "gonna",
+   "start": 1.1,
+   "end": 1.28
+  },
+  {
+   "word": "kill?",
+   "start": 1.28,
+   "end": 1.98
+  },
+  {
+   "word": "I'm",
+   "start": 1,
+   "end": 1.18
+  },
+  {
+   "word": "gonna",
+   "start": 1.18,
+   "end": 1.2
+  },
+  {
+   "word": "fucking",
+   "start": 1.2,
+   "end": 1.78
+  },
+  {
+   "word": "kill",
+   "start": 1.78,
+   "end": 2.4
+  },
+  {
+   "word": "you!",
+   "start": 2.4,
+   "end": 2.86
+  },
+  {
+   "word": "What?",
+   "start": 3.68,
+   "end": 3.92
+  },
+  {
+   "word": "Oh",
+   "start": 3.48,
+   "end": 4.2
+  },
+  {
+   "word": "fuck!",
+   "start": 4.2,
+   "end": 4.68
+  },
+  {
+   "word": "Oh!",
+   "start": 5.5,
+   "end": 5.84
+  },
+  {
+   "word": "Oh!",
+   "start": 5.4,
+   "end": 5.86
+  },
+  {
+   "word": "Alien!",
+   "start": 6.48,
+   "end": 7.26
+  },
+  {
+   "word": "Where's",
+   "start": 7.68,
+   "end": 8.06
+  },
+  {
+   "word": "that",
+   "start": 8.06,
+   "end": 8.12
+  },
+  {
+   "word": "UFO?",
+   "start": 8.12,
+   "end": 8.72
+  },
+  {
+   "word": "What",
+   "start": 8,
+   "end": 9.46
+  },
+  {
+   "word": "the",
+   "start": 9.46,
+   "end": 9.7
+  },
+  {
+   "word": "fuck",
+   "start": 9.7,
+   "end": 9.82
+  },
+  {
+   "word": "happened?",
+   "start": 9.82,
+   "end": 10.44
+  },
+  {
+   "word": "What",
+   "start": 10,
+   "end": 10.84
+  },
+  {
+   "word": "the",
+   "start": 10.84,
+   "end": 11.16
+  },
+  {
+   "word": "fuck",
+   "start": 11.16,
+   "end": 11.46
+  },
+  {
+   "word": "just",
+   "start": 11.46,
+   "end": 11.7
+  },
+  {
+   "word": "happened?",
+   "start": 11.7,
+   "end": 12.22
+  },
+  {
+   "word": "Guy",
+   "start": 11.5,
+   "end": 12.3
+  },
+  {
+   "word": "you",
+   "start": 12.3,
+   "end": 12.46
+  },
+  {
+   "word": "did",
+   "start": 12.46,
+   "end": 12.62
+  },
+  {
+   "word": "see",
+   "start": 12.62,
+   "end": 12.82
+  },
+  {
+   "word": "that?",
+   "start": 12.82,
+   "end": 13.12
+  },
+  {
+   "word": "I-",
+   "start": 12.5,
+   "end": 13.18
+  },
+  {
+   "word": "you",
+   "start": 13.18,
+   "end": 13.46
+  },
+  {
+   "word": "saw",
+   "start": 13.46,
+   "end": 13.78
+  },
+  {
+   "word": "that.",
+   "start": 13.78,
+   "end": 14.16
+  },
+  {
+   "word": "I",
+   "start": 13.5,
+   "end": 14.3
+  },
+  {
+   "word": "saw",
+   "start": 14.3,
+   "end": 14.48
+  },
+  {
+   "word": "that",
+   "start": 14.48,
+   "end": 14.72
+  },
+  {
+   "word": "shit.",
+   "start": 14.72,
+   "end": 14.9
+  },
+  {
+   "word": "Yo,",
+   "start": 14.5,
+   "end": 15.36
+  },
+  {
+   "word": "so",
+   "start": 15.36,
+   "end": 15.48
+  },
+  {
+   "word": "many",
+   "start": 15.48,
+   "end": 15.64
+  },
+  {
+   "word": "stuff",
+   "start": 15.64,
+   "end": 15.84
+  },
+  {
+   "word": "happened",
+   "start": 15.84,
+   "end": 16.1
+  },
+  {
+   "word": "at",
+   "start": 16.1,
+   "end": 16.28
+  },
+  {
+   "word": "the",
+   "start": 16.28,
+   "end": 16.3
+  },
+  {
+   "word": "same",
+   "start": 16.3,
+   "end": 16.42
+  },
+  {
+   "word": "time",
+   "start": 16.42,
+   "end": 16.66
+  },
+  {
+   "word": "bro.",
+   "start": 16.66,
+   "end": 16.88
+  },
+  {
+   "word": "Got",
+   "start": 16.5,
+   "end": 17.02
+  },
+  {
+   "word": "sniped.",
+   "start": 17.02,
+   "end": 17.62
+  },
+  {
+   "word": "And",
+   "start": 17.5,
+   "end": 17.72
+  },
+  {
+   "word": "there's",
+   "start": 17.72,
+   "end": 17.9
+  },
+  {
+   "word": "a",
+   "start": 17.9,
+   "end": 18
+  },
+  {
+   "word": "UFO",
+   "start": 18,
+   "end": 18.28
+  },
+  {
+   "word": "from",
+   "start": 18.28,
+   "end": 18.56
+  },
+  {
+   "word": "nowhere.",
+   "start": 18.56,
+   "end": 19.06
+  },
+  {
+   "word": "Why",
+   "start": 18.94,
+   "end": 19.3
+  },
+  {
+   "word": "were",
+   "start": 19.3,
+   "end": 19.44
+  },
+  {
+   "word": "the",
+   "start": 19.44,
+   "end": 19.58
+  },
+  {
+   "word": "UFO",
+   "start": 19.58,
+   "end": 19.84
+  },
+  {
+   "word": "doing",
+   "start": 19.84,
+   "end": 20.04
+  },
+  {
+   "word": "up",
+   "start": 20.04,
+   "end": 20.26
+  },
+  {
+   "word": "there",
+   "start": 20.26,
+   "end": 20.42
+  },
+  {
+   "word": "bro?",
+   "start": 20.42,
+   "end": 20.8
+  },
+  {
+   "word": "That's",
+   "start": 20,
+   "end": 21.1
+  },
+  {
+   "word": "the",
+   "start": 21.1,
+   "end": 21.18
+  },
+  {
+   "word": "building.",
+   "start": 21.18,
+   "end": 21.6
+  },
+  {
+   "word": "We",
+   "start": 21,
+   "end": 21.64
+  },
+  {
+   "word": "have",
+   "start": 21.64,
+   "end": 21.74
+  },
+  {
+   "word": "to",
+   "start": 21.74,
+   "end": 21.84
+  },
+  {
+   "word": "go",
+   "start": 21.84,
+   "end": 21.98
+  },
+  {
+   "word": "over",
+   "start": 21.98,
+   "end": 22.16
+  },
+  {
+   "word": "there.",
+   "start": 22.16,
+   "end": 22.56
+  },
+  {
+   "word": "What",
+   "start": 22.38,
+   "end": 22.58
+  },
+  {
+   "word": "were",
+   "start": 22.58,
+   "end": 22.62
+  },
+  {
+   "word": "the",
+   "start": 22.62,
+   "end": 22.78
+  },
+  {
+   "word": "UFO",
+   "start": 22.78,
+   "end": 23.08
+  },
+  {
+   "word": "doing",
+   "start": 23.08,
+   "end": 23.26
+  },
+  {
+   "word": "up",
+   "start": 23.26,
+   "end": 23.44
+  },
+  {
+   "word": "there",
+   "start": 23.44,
+   "end": 23.64
+  },
+  {
+   "word": "guys?",
+   "start": 23.64,
+   "end": 24.36
+  }
+ ]
+}
