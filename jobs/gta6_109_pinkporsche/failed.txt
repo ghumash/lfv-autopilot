@@ -1,0 +1,6 @@
+no assets match the file pattern
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['gh', 'release', 'download', 'jobs', '-p', 'ig_DgJpAqACEXd.mp4', '-O', 'work/gta6_109_pinkporsche/raw.mp4']' returned non-zero exit status 1.
