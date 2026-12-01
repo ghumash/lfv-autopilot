@@ -1,0 +1,4 @@
+[0.0] Hey, morning.
+[1.6] Hi?
+[26.8] Excuse me, hey!
+[28.0] No
