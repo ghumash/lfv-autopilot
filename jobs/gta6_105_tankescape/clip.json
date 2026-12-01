@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgYEU3zhCLV.mp4",
+ "prep": {"game": "0,445,720,835", "cam": "80,0,560,385", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 4.8, "end": 32.5,
+ "streamer": "itshipe_", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgYEU3zhCLV/", "clip_no": 105,
+ "hook": "Escaping *6 stars* with only a tank",
+ "punches": [12.0, 26.0, 30.3],
+ "title": "Escaping 6 STARS in GTA 6 With Only a TANK 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "TANK VS *6 STARS*", "t": 24.0}
+}
