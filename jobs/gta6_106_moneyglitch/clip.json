@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DgYSABsRDSv.mp4",
+ "prep": {
+  "game": "0,500,720,780",
+  "cam": "0,0,720,400",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 38.0,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgYSABsRDSv/",
+ "clip_no": 106,
+ "hook": "*Money* glitch still works in GTA 6",
+ "punches": [
+  15.5,
+  31.5
+ ],
+ "title": "GTA 6 MONEY Glitch Still Works After the Patch \ud83d\udcb0",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "MONEY *GLITCH*",
+  "t": 16.0
+ }
+}
