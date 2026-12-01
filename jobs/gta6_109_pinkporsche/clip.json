@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgJpAqACEXd.mp4",
+ "prep": {"game": "0,460,720,820", "cam": "0,0,720,400", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 7.0, "end": 34.8,
+ "streamer": "eyszo", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgJpAqACEXd/", "clip_no": 109,
+ "hook": "How to get a *free pink Porsche* in GTA 6",
+ "punches": [13.9, 30.9],
+ "title": "How to Get a FREE Pink Porsche in GTA 6 🏎️", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *PORSCHE*", "t": 22.5}
+}

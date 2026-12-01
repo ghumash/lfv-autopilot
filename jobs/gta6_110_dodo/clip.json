@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgZkY4ssfL-.mp4",
+ "prep": {"game": "0,490,720,740", "cam": "0,0,720,420", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 29.5,
+ "streamer": "its_egg24", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgZkY4ssfL-/", "clip_no": 110,
+ "hook": "GTA 6 dodos *can't fly* 😭",
+ "punches": [16.5, 23.0],
+ "title": "The DODO Can't Fly in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "DODO *FAIL*", "t": 22.5}
+}
