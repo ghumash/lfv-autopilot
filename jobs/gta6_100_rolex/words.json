@@ -1,0 +1,1076 @@
+{
+ "start": 0.0,
+ "end": 49.6,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0.14,
+   "end": 0.42
+  },
+  {
+   "word": "I",
+   "start": 0.42,
+   "end": 0.54
+  },
+  {
+   "word": "think",
+   "start": 0.54,
+   "end": 0.68
+  },
+  {
+   "word": "I",
+   "start": 0.68,
+   "end": 0.82
+  },
+  {
+   "word": "found",
+   "start": 0.82,
+   "end": 0.98
+  },
+  {
+   "word": "the",
+   "start": 0.98,
+   "end": 1.14
+  },
+  {
+   "word": "most",
+   "start": 1.14,
+   "end": 1.36
+  },
+  {
+   "word": "rarest",
+   "start": 1.36,
+   "end": 1.72
+  },
+  {
+   "word": "Rolex",
+   "start": 1.72,
+   "end": 1.94
+  },
+  {
+   "word": "in",
+   "start": 1.94,
+   "end": 2.2
+  },
+  {
+   "word": "GTA",
+   "start": 2.2,
+   "end": 2.52
+  },
+  {
+   "word": "6,",
+   "start": 2.52,
+   "end": 2.94
+  },
+  {
+   "word": "the",
+   "start": 2.94,
+   "end": 3.04
+  },
+  {
+   "word": "white",
+   "start": 3.04,
+   "end": 3.34
+  },
+  {
+   "word": "gold",
+   "start": 3.34,
+   "end": 3.56
+  },
+  {
+   "word": "with",
+   "start": 3.56,
+   "end": 3.74
+  },
+  {
+   "word": "a",
+   "start": 3.74,
+   "end": 3.9
+  },
+  {
+   "word": "green",
+   "start": 3.9,
+   "end": 4.1
+  },
+  {
+   "word": "diode",
+   "start": 4.1,
+   "end": 4.4
+  },
+  {
+   "word": "to",
+   "start": 4.4,
+   "end": 4.62
+  },
+  {
+   "word": "Jason",
+   "start": 4.62,
+   "end": 4.86
+  },
+  {
+   "word": "right",
+   "start": 4.86,
+   "end": 5.16
+  },
+  {
+   "word": "here.",
+   "start": 5.16,
+   "end": 5.56
+  },
+  {
+   "word": "I",
+   "start": 5.5,
+   "end": 5.64
+  },
+  {
+   "word": "don't",
+   "start": 5.64,
+   "end": 5.72
+  },
+  {
+   "word": "know",
+   "start": 5.72,
+   "end": 5.78
+  },
+  {
+   "word": "if",
+   "start": 5.78,
+   "end": 5.88
+  },
+  {
+   "word": "I'm",
+   "start": 5.88,
+   "end": 6.04
+  },
+  {
+   "word": "right",
+   "start": 6.04,
+   "end": 6.28
+  },
+  {
+   "word": "or",
+   "start": 6.28,
+   "end": 6.48
+  },
+  {
+   "word": "wrong",
+   "start": 6.48,
+   "end": 6.64
+  },
+  {
+   "word": "because",
+   "start": 6.64,
+   "end": 6.86
+  },
+  {
+   "word": "I",
+   "start": 6.86,
+   "end": 7.04
+  },
+  {
+   "word": "haven't",
+   "start": 7.04,
+   "end": 7.3
+  },
+  {
+   "word": "seen",
+   "start": 7.3,
+   "end": 7.52
+  },
+  {
+   "word": "nobody",
+   "start": 7.52,
+   "end": 8.02
+  },
+  {
+   "word": "post",
+   "start": 8.02,
+   "end": 8.36
+  },
+  {
+   "word": "about",
+   "start": 8.36,
+   "end": 8.58
+  },
+  {
+   "word": "this",
+   "start": 8.58,
+   "end": 8.82
+  },
+  {
+   "word": "white",
+   "start": 8.82,
+   "end": 9.12
+  },
+  {
+   "word": "gold",
+   "start": 9.12,
+   "end": 9.42
+  },
+  {
+   "word": "Rolex",
+   "start": 9.42,
+   "end": 9.76
+  },
+  {
+   "word": "with",
+   "start": 9.76,
+   "end": 10
+  },
+  {
+   "word": "the",
+   "start": 10,
+   "end": 10.14
+  },
+  {
+   "word": "green",
+   "start": 10.14,
+   "end": 10.32
+  },
+  {
+   "word": "diode",
+   "start": 10.32,
+   "end": 10.6
+  },
+  {
+   "word": "to",
+   "start": 10.6,
+   "end": 10.84
+  },
+  {
+   "word": "Jason",
+   "start": 10.84,
+   "end": 11.08
+  },
+  {
+   "word": "right",
+   "start": 11.08,
+   "end": 11.32
+  },
+  {
+   "word": "here.",
+   "start": 11.32,
+   "end": 11.6
+  },
+  {
+   "word": "Maybe",
+   "start": 11.6,
+   "end": 11.84
+  },
+  {
+   "word": "I'm",
+   "start": 11.84,
+   "end": 12
+  },
+  {
+   "word": "first,",
+   "start": 12,
+   "end": 12.38
+  },
+  {
+   "word": "maybe",
+   "start": 12.38,
+   "end": 12.46
+  },
+  {
+   "word": "I'm",
+   "start": 12.46,
+   "end": 12.68
+  },
+  {
+   "word": "not,",
+   "start": 12.68,
+   "end": 12.92
+  },
+  {
+   "word": "but",
+   "start": 12.92,
+   "end": 12.98
+  },
+  {
+   "word": "I",
+   "start": 12.98,
+   "end": 13.1
+  },
+  {
+   "word": "haven't",
+   "start": 13.1,
+   "end": 13.26
+  },
+  {
+   "word": "seen",
+   "start": 13.26,
+   "end": 13.4
+  },
+  {
+   "word": "nobody",
+   "start": 13.4,
+   "end": 13.64
+  },
+  {
+   "word": "post",
+   "start": 13.64,
+   "end": 13.88
+  },
+  {
+   "word": "about",
+   "start": 13.88,
+   "end": 14.08
+  },
+  {
+   "word": "this",
+   "start": 14.08,
+   "end": 14.3
+  },
+  {
+   "word": "one,",
+   "start": 14.3,
+   "end": 14.62
+  },
+  {
+   "word": "but...",
+   "start": 14.62,
+   "end": 14.98
+  },
+  {
+   "word": "Eyo,",
+   "start": 14.56,
+   "end": 15.2
+  },
+  {
+   "word": "go",
+   "start": 15.2,
+   "end": 15.42
+  },
+  {
+   "word": "grab",
+   "start": 15.42,
+   "end": 15.66
+  },
+  {
+   "word": "it.",
+   "start": 15.66,
+   "end": 15.9
+  },
+  {
+   "word": "Right",
+   "start": 16.24,
+   "end": 16.48
+  },
+  {
+   "word": "here",
+   "start": 16.48,
+   "end": 16.64
+  },
+  {
+   "word": "in",
+   "start": 16.64,
+   "end": 16.86
+  },
+  {
+   "word": "Lumux",
+   "start": 16.86,
+   "end": 17.22
+  },
+  {
+   "word": "County,",
+   "start": 17.22,
+   "end": 17.96
+  },
+  {
+   "word": "Lake",
+   "start": 17.96,
+   "end": 18.26
+  },
+  {
+   "word": "Dallalaco,",
+   "start": 18.26,
+   "end": 18.88
+  },
+  {
+   "word": "right",
+   "start": 18.88,
+   "end": 19.2
+  },
+  {
+   "word": "here",
+   "start": 19.2,
+   "end": 19.5
+  },
+  {
+   "word": "in",
+   "start": 19.5,
+   "end": 19.64
+  },
+  {
+   "word": "this",
+   "start": 19.64,
+   "end": 19.8
+  },
+  {
+   "word": "house.",
+   "start": 19.8,
+   "end": 20.2
+  },
+  {
+   "word": "And",
+   "start": 20.24,
+   "end": 20.42
+  },
+  {
+   "word": "remember,",
+   "start": 20.42,
+   "end": 20.8
+  },
+  {
+   "word": "they're",
+   "start": 20.8,
+   "end": 20.92
+  },
+  {
+   "word": "gonna",
+   "start": 20.92,
+   "end": 20.96
+  },
+  {
+   "word": "be",
+   "start": 20.96,
+   "end": 21.14
+  },
+  {
+   "word": "secured",
+   "start": 21.14,
+   "end": 21.52
+  },
+  {
+   "word": "around,",
+   "start": 21.52,
+   "end": 22.24
+  },
+  {
+   "word": "so",
+   "start": 22.24,
+   "end": 22.32
+  },
+  {
+   "word": "you",
+   "start": 22.32,
+   "end": 22.42
+  },
+  {
+   "word": "have",
+   "start": 22.42,
+   "end": 22.56
+  },
+  {
+   "word": "to",
+   "start": 22.56,
+   "end": 22.68
+  },
+  {
+   "word": "have",
+   "start": 22.68,
+   "end": 22.82
+  },
+  {
+   "word": "a",
+   "start": 22.82,
+   "end": 22.98
+  },
+  {
+   "word": "salient",
+   "start": 22.98,
+   "end": 23.26
+  },
+  {
+   "word": "server",
+   "start": 23.26,
+   "end": 23.48
+  },
+  {
+   "word": "to",
+   "start": 23.48,
+   "end": 23.64
+  },
+  {
+   "word": "shoot",
+   "start": 23.64,
+   "end": 23.78
+  },
+  {
+   "word": "everybody.",
+   "start": 23.78,
+   "end": 24.36
+  },
+  {
+   "word": "So",
+   "start": 24.3,
+   "end": 24.5
+  },
+  {
+   "word": "nobody",
+   "start": 24.5,
+   "end": 24.72
+  },
+  {
+   "word": "calls",
+   "start": 24.72,
+   "end": 25.08
+  },
+  {
+   "word": "the",
+   "start": 25.08,
+   "end": 25.24
+  },
+  {
+   "word": "cops,",
+   "start": 25.24,
+   "end": 25.58
+  },
+  {
+   "word": "but",
+   "start": 25.58,
+   "end": 25.66
+  },
+  {
+   "word": "the",
+   "start": 25.66,
+   "end": 26.02
+  },
+  {
+   "word": "watch",
+   "start": 26.02,
+   "end": 26.18
+  },
+  {
+   "word": "will",
+   "start": 26.18,
+   "end": 26.36
+  },
+  {
+   "word": "be",
+   "start": 26.36,
+   "end": 26.5
+  },
+  {
+   "word": "right",
+   "start": 26.5,
+   "end": 26.72
+  },
+  {
+   "word": "here.",
+   "start": 26.72,
+   "end": 27.02
+  },
+  {
+   "word": "When",
+   "start": 26.96,
+   "end": 27.16
+  },
+  {
+   "word": "you",
+   "start": 27.16,
+   "end": 27.18
+  },
+  {
+   "word": "come",
+   "start": 27.18,
+   "end": 27.3
+  },
+  {
+   "word": "to",
+   "start": 27.3,
+   "end": 27.4
+  },
+  {
+   "word": "the",
+   "start": 27.4,
+   "end": 27.52
+  },
+  {
+   "word": "location",
+   "start": 27.52,
+   "end": 27.82
+  },
+  {
+   "word": "of",
+   "start": 27.82,
+   "end": 27.98
+  },
+  {
+   "word": "the",
+   "start": 27.98,
+   "end": 28.12
+  },
+  {
+   "word": "house",
+   "start": 28.12,
+   "end": 28.3
+  },
+  {
+   "word": "right",
+   "start": 28.3,
+   "end": 28.48
+  },
+  {
+   "word": "here,",
+   "start": 28.48,
+   "end": 28.96
+  },
+  {
+   "word": "just",
+   "start": 28.96,
+   "end": 29
+  },
+  {
+   "word": "walk",
+   "start": 29,
+   "end": 29.26
+  },
+  {
+   "word": "in",
+   "start": 29.26,
+   "end": 29.48
+  },
+  {
+   "word": "and",
+   "start": 29.48,
+   "end": 29.68
+  },
+  {
+   "word": "go",
+   "start": 29.68,
+   "end": 29.84
+  },
+  {
+   "word": "and",
+   "start": 29.84,
+   "end": 29.94
+  },
+  {
+   "word": "make",
+   "start": 29.94,
+   "end": 30.04
+  },
+  {
+   "word": "yourself",
+   "start": 30.04,
+   "end": 30.32
+  },
+  {
+   "word": "up",
+   "start": 30.32,
+   "end": 30.58
+  },
+  {
+   "word": "to",
+   "start": 30.58,
+   "end": 30.74
+  },
+  {
+   "word": "the",
+   "start": 30.74,
+   "end": 30.84
+  },
+  {
+   "word": "stairs",
+   "start": 30.84,
+   "end": 31.12
+  },
+  {
+   "word": "right",
+   "start": 31.12,
+   "end": 31.34
+  },
+  {
+   "word": "there.",
+   "start": 31.34,
+   "end": 31.74
+  },
+  {
+   "word": "Just",
+   "start": 31.84,
+   "end": 32.02
+  },
+  {
+   "word": "walk",
+   "start": 32.02,
+   "end": 32.26
+  },
+  {
+   "word": "up",
+   "start": 32.26,
+   "end": 32.42
+  },
+  {
+   "word": "till",
+   "start": 32.42,
+   "end": 32.64
+  },
+  {
+   "word": "you",
+   "start": 32.64,
+   "end": 32.8
+  },
+  {
+   "word": "come",
+   "start": 32.8,
+   "end": 32.98
+  },
+  {
+   "word": "to",
+   "start": 32.98,
+   "end": 33.18
+  },
+  {
+   "word": "the",
+   "start": 33.18,
+   "end": 33.3
+  },
+  {
+   "word": "first",
+   "start": 33.3,
+   "end": 33.46
+  },
+  {
+   "word": "room",
+   "start": 33.46,
+   "end": 33.72
+  },
+  {
+   "word": "right",
+   "start": 33.72,
+   "end": 33.92
+  },
+  {
+   "word": "there",
+   "start": 33.92,
+   "end": 34.2
+  },
+  {
+   "word": "to",
+   "start": 34.2,
+   "end": 34.34
+  },
+  {
+   "word": "the",
+   "start": 34.34,
+   "end": 34.44
+  },
+  {
+   "word": "left.",
+   "start": 34.44,
+   "end": 34.78
+  },
+  {
+   "word": "And",
+   "start": 34.92,
+   "end": 35.08
+  },
+  {
+   "word": "when",
+   "start": 35.08,
+   "end": 35.3
+  },
+  {
+   "word": "you",
+   "start": 35.3,
+   "end": 35.44
+  },
+  {
+   "word": "walk",
+   "start": 35.44,
+   "end": 35.66
+  },
+  {
+   "word": "into",
+   "start": 35.66,
+   "end": 35.9
+  },
+  {
+   "word": "the",
+   "start": 35.9,
+   "end": 36.04
+  },
+  {
+   "word": "room,",
+   "start": 36.04,
+   "end": 36.28
+  },
+  {
+   "word": "you're",
+   "start": 36.28,
+   "end": 36.38
+  },
+  {
+   "word": "going",
+   "start": 36.38,
+   "end": 36.4
+  },
+  {
+   "word": "to",
+   "start": 36.4,
+   "end": 36.48
+  },
+  {
+   "word": "see",
+   "start": 36.48,
+   "end": 36.68
+  },
+  {
+   "word": "the",
+   "start": 36.68,
+   "end": 36.84
+  },
+  {
+   "word": "watch",
+   "start": 36.84,
+   "end": 37.08
+  },
+  {
+   "word": "laying",
+   "start": 37.08,
+   "end": 37.32
+  },
+  {
+   "word": "on",
+   "start": 37.32,
+   "end": 37.44
+  },
+  {
+   "word": "the",
+   "start": 37.44,
+   "end": 37.58
+  },
+  {
+   "word": "left",
+   "start": 37.58,
+   "end": 37.78
+  },
+  {
+   "word": "side",
+   "start": 37.78,
+   "end": 37.98
+  },
+  {
+   "word": "of",
+   "start": 37.98,
+   "end": 38.14
+  },
+  {
+   "word": "the",
+   "start": 38.14,
+   "end": 38.26
+  },
+  {
+   "word": "bed.",
+   "start": 38.26,
+   "end": 38.6
+  },
+  {
+   "word": "And",
+   "start": 39.04,
+   "end": 39.18
+  },
+  {
+   "word": "there",
+   "start": 39.18,
+   "end": 39.28
+  },
+  {
+   "word": "you",
+   "start": 39.28,
+   "end": 39.4
+  },
+  {
+   "word": "have",
+   "start": 39.4,
+   "end": 39.56
+  },
+  {
+   "word": "your",
+   "start": 39.56,
+   "end": 39.66
+  },
+  {
+   "word": "Rolex",
+   "start": 39.66,
+   "end": 40.08
+  },
+  {
+   "word": "right",
+   "start": 40.08,
+   "end": 40.64
+  },
+  {
+   "word": "there.",
+   "start": 40.64,
+   "end": 41.18
+  },
+  {
+   "word": "Now",
+   "start": 41.5,
+   "end": 41.68
+  },
+  {
+   "word": "you",
+   "start": 41.68,
+   "end": 41.82
+  },
+  {
+   "word": "will",
+   "start": 41.82,
+   "end": 41.98
+  },
+  {
+   "word": "have",
+   "start": 41.98,
+   "end": 42.16
+  },
+  {
+   "word": "the",
+   "start": 42.16,
+   "end": 42.3
+  },
+  {
+   "word": "white",
+   "start": 42.3,
+   "end": 42.66
+  },
+  {
+   "word": "gold",
+   "start": 42.66,
+   "end": 43.02
+  },
+  {
+   "word": "Rolex",
+   "start": 43.02,
+   "end": 43.54
+  },
+  {
+   "word": "with",
+   "start": 43.54,
+   "end": 43.8
+  },
+  {
+   "word": "green",
+   "start": 43.8,
+   "end": 44.1
+  },
+  {
+   "word": "dial",
+   "start": 44.1,
+   "end": 44.52
+  },
+  {
+   "word": "to",
+   "start": 44.52,
+   "end": 44.76
+  },
+  {
+   "word": "Jason",
+   "start": 44.76,
+   "end": 45.1
+  },
+  {
+   "word": "right",
+   "start": 45.1,
+   "end": 45.42
+  },
+  {
+   "word": "here.",
+   "start": 45.42,
+   "end": 45.84
+  },
+  {
+   "word": "And",
+   "start": 46.08,
+   "end": 46.2
+  },
+  {
+   "word": "look",
+   "start": 46.2,
+   "end": 46.28
+  },
+  {
+   "word": "how",
+   "start": 46.28,
+   "end": 46.4
+  },
+  {
+   "word": "beautiful",
+   "start": 46.4,
+   "end": 46.68
+  },
+  {
+   "word": "it",
+   "start": 46.68,
+   "end": 47
+  },
+  {
+   "word": "is.",
+   "start": 47,
+   "end": 47.42
+  },
+  {
+   "word": "Like",
+   "start": 47.42,
+   "end": 47.44
+  },
+  {
+   "word": "it's",
+   "start": 47.44,
+   "end": 47.64
+  },
+  {
+   "word": "so",
+   "start": 47.64,
+   "end": 47.88
+  },
+  {
+   "word": "clean",
+   "start": 47.88,
+   "end": 48.18
+  },
+  {
+   "word": "with",
+   "start": 48.18,
+   "end": 48.34
+  },
+  {
+   "word": "the",
+   "start": 48.34,
+   "end": 48.46
+  },
+  {
+   "word": "green",
+   "start": 48.46,
+   "end": 48.62
+  },
+  {
+   "word": "dial",
+   "start": 48.62,
+   "end": 49.02
+  },
+  {
+   "word": "and",
+   "start": 49.02,
+   "end": 49.22
+  },
+  {
+   "word": "the",
+   "start": 49.22,
+   "end": 49.34
+  },
+  {
+   "word": "white",
+   "start": 49.34,
+   "end": 49.54
+  },
+  {
+   "word": "gold.",
+   "start": 49.54,
+   "end": 50.08
+  }
+ ]
+}
