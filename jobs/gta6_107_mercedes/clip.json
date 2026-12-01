@@ -1,11 +1,11 @@
 {
  "src_asset": "ig_DgYoZZXi2St.mp4",
- "prep": {"game": "0,470,720,810", "cam": "0,0,720,400", "clean": [], "hide": []},
+ "prep": {"game": "0,495,720,785", "cam": "0,0,720,400", "clean": [], "hide": ["0,470,720,60@0-9"]},
  "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 44.5,
  "streamer": "1chr1zz", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgYoZZXi2St/", "clip_no": 107,
  "hook": "A secret *Mercedes AMG* is hidden in GTA 6",
  "punches": [3.0, 19.5, 28.0],
  "title": "How to Find a Hidden FREE Mercedes AMG in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "SECRET *AMG*", "t": 6.0}
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "SECRET *AMG*", "t": 11.0}
 }
