@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_DgZPOzWilnf.mp4",
+ "prep": {"game": "0,480,720,790", "cam": "0,0,720,400", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 49.6,
+ "cuts": [[5.6, 14.4]],
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgZPOzWilnf/", "clip_no": 100,
+ "hook": "How to get the *rarest Rolex* in GTA 6",
+ "punches": [2.9, 40.0],
+ "title": "How to Get the RAREST Rolex in GTA 6 ⌚", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "RAREST *ROLEX*", "t": 30.0}
+}
