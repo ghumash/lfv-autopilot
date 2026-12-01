@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-11-30i: never-list (gym, body-focused camera on woman)",
+  "status": "skip: rocket re-judged 2026-12-01: never-list: gym scene focused on woman body",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -466,7 +466,7 @@
   "url": "https://www.instagram.com/reel/DgLgAp6vnCw/"
  },
  "ig_DgJpAqACEXd": {
-  "status": "skip: re-judged 2026-11-30: 82s listicle guide (5 things), not a find",
+  "status": "skip: rocket re-judged 2026-12-01: 82s listicle guide",
   "found": "2026-11-26T04:03:57+00:00",
   "url": "https://www.instagram.com/reel/DgJpAqACEXd/"
  },
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged 2026-11-30i: never-list (undressing/shower)",
+  "status": "skip: rocket re-judged 2026-12-01: never-list: undressing/shower",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1098,7 +1098,7 @@
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged 2026-11-30i: never-list (gym, body focus on woman)",
+  "status": "skip: rocket re-judged 2026-12-01: never-list: body-focused gym scene, sexual subtext",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -1473,7 +1473,7 @@
   "url": "https://www.instagram.com/reel/DgWhAyEiy1d/"
  },
  "ig_DgXgDvDIiSW": {
-  "status": "skip: rocket re-judged 2026-11-30i: duplicate of gta6_99_mandyhouse (same Mandy house glitch) + photo scene near never-list",
+  "status": "skip: rocket re-judged 2026-12-01: duplicate of gta6_99_mandyhouse (Mandy house glitch)",
   "found": "2026-11-30T16:04:48+00:00",
   "url": "https://www.instagram.com/reel/DgXgDvDIiSW/",
   "again": true
@@ -1599,12 +1599,12 @@
   "url": "https://kick.com/ssparkon/clips/clip_01M8N08GH43VB4KPGSD0KM1P50"
  },
  "ig_DgYwiL9oRe_": {
-  "status": "new",
+  "status": "skip: 175s bank robbery tutorial, too long",
   "found": "2026-12-01T06:04:24+00:00",
   "url": "https://www.instagram.com/reel/DgYwiL9oRe_/"
  },
  "ig_DgYoZZXi2St": {
-  "status": "new",
+  "status": "taken: gta6_107_mercedes",
   "found": "2026-12-01T06:04:24+00:00",
   "url": "https://www.instagram.com/reel/DgYoZZXi2St/"
  }
