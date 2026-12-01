@@ -1,0 +1,616 @@
+{
+ "start": 0.0,
+ "end": 44.5,
+ "words": [
+  {
+   "word": "oh",
+   "start": 2.64,
+   "end": 2.74
+  },
+  {
+   "word": "my",
+   "start": 2.74,
+   "end": 3.56
+  },
+  {
+   "word": "god",
+   "start": 3.56,
+   "end": 4.58
+  },
+  {
+   "word": "Jesus",
+   "start": 4.58,
+   "end": 5.56
+  },
+  {
+   "word": "Christ",
+   "start": 5.56,
+   "end": 6.12
+  },
+  {
+   "word": "guys",
+   "start": 6.12,
+   "end": 6.56
+  },
+  {
+   "word": "look",
+   "start": 6.56,
+   "end": 6.86
+  },
+  {
+   "word": "at",
+   "start": 6.86,
+   "end": 7.02
+  },
+  {
+   "word": "it",
+   "start": 7.02,
+   "end": 7.22
+  },
+  {
+   "word": "guys",
+   "start": 7.22,
+   "end": 9.24
+  },
+  {
+   "word": "is",
+   "start": 9.24,
+   "end": 9.48
+  },
+  {
+   "word": "a",
+   "start": 9.48,
+   "end": 9.6
+  },
+  {
+   "word": "light",
+   "start": 9.6,
+   "end": 9.88
+  },
+  {
+   "word": "blue",
+   "start": 9.88,
+   "end": 10.12
+  },
+  {
+   "word": "Mercedes",
+   "start": 10.12,
+   "end": 10.62
+  },
+  {
+   "word": "AMG",
+   "start": 10.62,
+   "end": 11.36
+  },
+  {
+   "word": "with",
+   "start": 11.36,
+   "end": 11.76
+  },
+  {
+   "word": "carbon",
+   "start": 11.76,
+   "end": 12.1
+  },
+  {
+   "word": "fiber",
+   "start": 12.1,
+   "end": 12.44
+  },
+  {
+   "word": "roof",
+   "start": 12.44,
+   "end": 12.78
+  },
+  {
+   "word": "with",
+   "start": 12.28,
+   "end": 13.16
+  },
+  {
+   "word": "fully",
+   "start": 13.16,
+   "end": 13.48
+  },
+  {
+   "word": "upgraded",
+   "start": 13.48,
+   "end": 14.08
+  },
+  {
+   "word": "with",
+   "start": 14.08,
+   "end": 14.34
+  },
+  {
+   "word": "nitrous",
+   "start": 14.34,
+   "end": 14.78
+  },
+  {
+   "word": "tool",
+   "start": 14.78,
+   "end": 15.02
+  },
+  {
+   "word": "oh",
+   "start": 15.02,
+   "end": 15.96
+  },
+  {
+   "word": "my",
+   "start": 15.96,
+   "end": 16.66
+  },
+  {
+   "word": "days",
+   "start": 16.66,
+   "end": 17.44
+  },
+  {
+   "word": "oh",
+   "start": 17.44,
+   "end": 17.88
+  },
+  {
+   "word": "my",
+   "start": 17.88,
+   "end": 18.1
+  },
+  {
+   "word": "days",
+   "start": 18.1,
+   "end": 18.32
+  },
+  {
+   "word": "guys",
+   "start": 18.32,
+   "end": 18.5
+  },
+  {
+   "word": "look",
+   "start": 18.5,
+   "end": 18.72
+  },
+  {
+   "word": "how",
+   "start": 18.72,
+   "end": 18.86
+  },
+  {
+   "word": "beautiful",
+   "start": 18.86,
+   "end": 19.1
+  },
+  {
+   "word": "it",
+   "start": 19.1,
+   "end": 19.38
+  },
+  {
+   "word": "is",
+   "start": 19.38,
+   "end": 19.6
+  },
+  {
+   "word": "yeah",
+   "start": 21.12,
+   "end": 21.36
+  },
+  {
+   "word": "yeah",
+   "start": 21.36,
+   "end": 22
+  },
+  {
+   "word": "the",
+   "start": 22,
+   "end": 23
+  },
+  {
+   "word": "car",
+   "start": 23,
+   "end": 23.12
+  },
+  {
+   "word": "is",
+   "start": 23.12,
+   "end": 23.26
+  },
+  {
+   "word": "fully",
+   "start": 23.26,
+   "end": 23.58
+  },
+  {
+   "word": "unlocked",
+   "start": 23.58,
+   "end": 24.08
+  },
+  {
+   "word": "has",
+   "start": 24.08,
+   "end": 24.4
+  },
+  {
+   "word": "no",
+   "start": 24.4,
+   "end": 24.58
+  },
+  {
+   "word": "security",
+   "start": 24.58,
+   "end": 25.06
+  },
+  {
+   "word": "alarm",
+   "start": 25.06,
+   "end": 25.48
+  },
+  {
+   "word": "and",
+   "start": 25.48,
+   "end": 25.68
+  },
+  {
+   "word": "it",
+   "start": 25.68,
+   "end": 25.8
+  },
+  {
+   "word": "only",
+   "start": 25.8,
+   "end": 25.96
+  },
+  {
+   "word": "has",
+   "start": 25.96,
+   "end": 26.24
+  },
+  {
+   "word": "a",
+   "start": 26.24,
+   "end": 26.4
+  },
+  {
+   "word": "standard",
+   "start": 26.4,
+   "end": 26.72
+  },
+  {
+   "word": "tracker",
+   "start": 26.82,
+   "end": 27.02
+  },
+  {
+   "word": "on",
+   "start": 27.02,
+   "end": 27.36
+  },
+  {
+   "word": "it",
+   "start": 27.36,
+   "end": 27.54
+  },
+  {
+   "word": "and",
+   "start": 27.54,
+   "end": 27.8
+  },
+  {
+   "word": "the",
+   "start": 27.8,
+   "end": 27.9
+  },
+  {
+   "word": "cost",
+   "start": 27.9,
+   "end": 28.22
+  },
+  {
+   "word": "to",
+   "start": 28.22,
+   "end": 28.36
+  },
+  {
+   "word": "register",
+   "start": 28.36,
+   "end": 28.78
+  },
+  {
+   "word": "it",
+   "start": 28.78,
+   "end": 29.06
+  },
+  {
+   "word": "is",
+   "start": 29.06,
+   "end": 29.32
+  },
+  {
+   "word": "only",
+   "start": 29.32,
+   "end": 29.54
+  },
+  {
+   "word": "12k",
+   "start": 29.54,
+   "end": 30.16
+  },
+  {
+   "word": "like",
+   "start": 30.16,
+   "end": 30.46
+  },
+  {
+   "word": "it's",
+   "start": 30.46,
+   "end": 30.78
+  },
+  {
+   "word": "so",
+   "start": 30.78,
+   "end": 30.96
+  },
+  {
+   "word": "cheap",
+   "start": 30.96,
+   "end": 31.36
+  },
+  {
+   "word": "and",
+   "start": 31.36,
+   "end": 31.68
+  },
+  {
+   "word": "i",
+   "start": 31.68,
+   "end": 31.76
+  },
+  {
+   "word": "get",
+   "start": 31.76,
+   "end": 31.84
+  },
+  {
+   "word": "a",
+   "start": 31.84,
+   "end": 32
+  },
+  {
+   "word": "fully",
+   "start": 32,
+   "end": 32.22
+  },
+  {
+   "word": "upgraded",
+   "start": 31.68,
+   "end": 32.64
+  },
+  {
+   "word": "mercedes",
+   "start": 32.64,
+   "end": 33.18
+  },
+  {
+   "word": "with",
+   "start": 33.18,
+   "end": 33.5
+  },
+  {
+   "word": "nitrous",
+   "start": 33.5,
+   "end": 34
+  },
+  {
+   "word": "and",
+   "start": 34,
+   "end": 34.2
+  },
+  {
+   "word": "everything",
+   "start": 34.2,
+   "end": 34.5
+  },
+  {
+   "word": "the",
+   "start": 34.5,
+   "end": 35
+  },
+  {
+   "word": "location",
+   "start": 35,
+   "end": 35.3
+  },
+  {
+   "word": "for",
+   "start": 35.3,
+   "end": 35.52
+  },
+  {
+   "word": "the",
+   "start": 35.52,
+   "end": 35.66
+  },
+  {
+   "word": "light",
+   "start": 35.66,
+   "end": 35.9
+  },
+  {
+   "word": "blue",
+   "start": 35.9,
+   "end": 36.06
+  },
+  {
+   "word": "mercedes",
+   "start": 36.06,
+   "end": 36.44
+  },
+  {
+   "word": "is",
+   "start": 36.44,
+   "end": 36.74
+  },
+  {
+   "word": "right",
+   "start": 36.74,
+   "end": 37.04
+  },
+  {
+   "word": "here",
+   "start": 37.04,
+   "end": 37.22
+  },
+  {
+   "word": "in",
+   "start": 36.72,
+   "end": 37.42
+  },
+  {
+   "word": "vice",
+   "start": 37.42,
+   "end": 37.66
+  },
+  {
+   "word": "beach",
+   "start": 37.66,
+   "end": 37.98
+  },
+  {
+   "word": "in",
+   "start": 37.98,
+   "end": 38.34
+  },
+  {
+   "word": "this",
+   "start": 38.34,
+   "end": 38.5
+  },
+  {
+   "word": "location",
+   "start": 38.5,
+   "end": 38.9
+  },
+  {
+   "word": "right",
+   "start": 38.9,
+   "end": 39.38
+  },
+  {
+   "word": "here",
+   "start": 39.38,
+   "end": 39.94
+  },
+  {
+   "word": "you",
+   "start": 39.94,
+   "end": 40.46
+  },
+  {
+   "word": "can",
+   "start": 40.46,
+   "end": 40.58
+  },
+  {
+   "word": "only",
+   "start": 40.58,
+   "end": 40.84
+  },
+  {
+   "word": "do",
+   "start": 40.84,
+   "end": 41
+  },
+  {
+   "word": "it",
+   "start": 41,
+   "end": 41.12
+  },
+  {
+   "word": "when",
+   "start": 41.12,
+   "end": 41.28
+  },
+  {
+   "word": "you",
+   "start": 41.28,
+   "end": 41.34
+  },
+  {
+   "word": "have",
+   "start": 41.34,
+   "end": 41.46
+  },
+  {
+   "word": "started",
+   "start": 41.46,
+   "end": 41.78
+  },
+  {
+   "word": "chapter",
+   "start": 41.78,
+   "end": 41.98
+  },
+  {
+   "word": "3",
+   "start": 41.98,
+   "end": 42.32
+  },
+  {
+   "word": "because",
+   "start": 41.84,
+   "end": 42.58
+  },
+  {
+   "word": "you",
+   "start": 42.58,
+   "end": 42.76
+  },
+  {
+   "word": "ain't",
+   "start": 42.76,
+   "end": 42.88
+  },
+  {
+   "word": "gonna",
+   "start": 42.88,
+   "end": 43.04
+  },
+  {
+   "word": "have",
+   "start": 43.04,
+   "end": 43.26
+  },
+  {
+   "word": "the",
+   "start": 43.26,
+   "end": 43.4
+  },
+  {
+   "word": "chainsaw",
+   "start": 43.4,
+   "end": 43.76
+  },
+  {
+   "word": "to",
+   "start": 43.76,
+   "end": 43.92
+  },
+  {
+   "word": "break",
+   "start": 43.92,
+   "end": 44.16
+  },
+  {
+   "word": "the",
+   "start": 44.16,
+   "end": 44.3
+  },
+  {
+   "word": "content",
+   "start": 44.3,
+   "end": 44.82
+  }
+ ]
+}
