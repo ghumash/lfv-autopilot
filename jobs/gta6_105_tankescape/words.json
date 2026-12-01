@@ -1,0 +1,611 @@
+{
+ "start": 4.8,
+ "end": 32.5,
+ "words": [
+  {
+   "word": "our",
+   "start": 0,
+   "end": 0.14
+  },
+  {
+   "word": "goal",
+   "start": 0.14,
+   "end": 0.4
+  },
+  {
+   "word": "and",
+   "start": 0.4,
+   "end": 0.58
+  },
+  {
+   "word": "I'm",
+   "start": 0.58,
+   "end": 0.72
+  },
+  {
+   "word": "gonna",
+   "start": 0.72,
+   "end": 0.84
+  },
+  {
+   "word": "reach",
+   "start": 0.84,
+   "end": 1.12
+  },
+  {
+   "word": "it.",
+   "start": 1.12,
+   "end": 1.48
+  },
+  {
+   "word": "We",
+   "start": 1.48,
+   "end": 1.8
+  },
+  {
+   "word": "got",
+   "start": 1.8,
+   "end": 1.92
+  },
+  {
+   "word": "a",
+   "start": 1.92,
+   "end": 2
+  },
+  {
+   "word": "helicopter",
+   "start": 2,
+   "end": 2.22
+  },
+  {
+   "word": "right",
+   "start": 2.22,
+   "end": 2.5
+  },
+  {
+   "word": "here",
+   "start": 2.5,
+   "end": 2.76
+  },
+  {
+   "word": "taking",
+   "start": 2.76,
+   "end": 3.22
+  },
+  {
+   "word": "you",
+   "start": 3.22,
+   "end": 3.38
+  },
+  {
+   "word": "out",
+   "start": 3.38,
+   "end": 3.48
+  },
+  {
+   "word": "right",
+   "start": 3.48,
+   "end": 3.64
+  },
+  {
+   "word": "now.",
+   "start": 3.64,
+   "end": 4.04
+  },
+  {
+   "word": "I'm",
+   "start": 4.38,
+   "end": 4.5
+  },
+  {
+   "word": "not",
+   "start": 4.5,
+   "end": 4.62
+  },
+  {
+   "word": "playing",
+   "start": 4.62,
+   "end": 4.82
+  },
+  {
+   "word": "any",
+   "start": 4.82,
+   "end": 5.04
+  },
+  {
+   "word": "games.",
+   "start": 5.04,
+   "end": 5.56
+  },
+  {
+   "word": "Wait",
+   "start": 5.56,
+   "end": 5.98
+  },
+  {
+   "word": "no",
+   "start": 5.98,
+   "end": 6.08
+  },
+  {
+   "word": "no",
+   "start": 6.08,
+   "end": 6.2
+  },
+  {
+   "word": "no",
+   "start": 6.2,
+   "end": 6.28
+  },
+  {
+   "word": "why",
+   "start": 6.28,
+   "end": 6.52
+  },
+  {
+   "word": "did",
+   "start": 6.52,
+   "end": 6.66
+  },
+  {
+   "word": "I",
+   "start": 6.66,
+   "end": 6.72
+  },
+  {
+   "word": "get",
+   "start": 6.72,
+   "end": 6.86
+  },
+  {
+   "word": "out",
+   "start": 6.86,
+   "end": 6.96
+  },
+  {
+   "word": "why",
+   "start": 6.96,
+   "end": 7.1
+  },
+  {
+   "word": "did",
+   "start": 7.1,
+   "end": 7.26
+  },
+  {
+   "word": "I",
+   "start": 7.26,
+   "end": 7.34
+  },
+  {
+   "word": "get",
+   "start": 7.34,
+   "end": 7.46
+  },
+  {
+   "word": "out",
+   "start": 7.46,
+   "end": 7.56
+  },
+  {
+   "word": "why",
+   "start": 7.56,
+   "end": 7.68
+  },
+  {
+   "word": "did",
+   "start": 7.68,
+   "end": 7.8
+  },
+  {
+   "word": "I",
+   "start": 7.8,
+   "end": 7.86
+  },
+  {
+   "word": "get",
+   "start": 7.86,
+   "end": 8.02
+  },
+  {
+   "word": "out",
+   "start": 8.02,
+   "end": 8.12
+  },
+  {
+   "word": "get",
+   "start": 8.12,
+   "end": 8.3
+  },
+  {
+   "word": "back",
+   "start": 7.8,
+   "end": 8.48
+  },
+  {
+   "word": "in",
+   "start": 8.48,
+   "end": 8.62
+  },
+  {
+   "word": "get",
+   "start": 8.62,
+   "end": 8.72
+  },
+  {
+   "word": "back",
+   "start": 8.72,
+   "end": 8.84
+  },
+  {
+   "word": "in.",
+   "start": 8.84,
+   "end": 9.14
+  },
+  {
+   "word": "I",
+   "start": 9.14,
+   "end": 9.62
+  },
+  {
+   "word": "did",
+   "start": 9.62,
+   "end": 9.72
+  },
+  {
+   "word": "not",
+   "start": 9.72,
+   "end": 9.84
+  },
+  {
+   "word": "mean",
+   "start": 9.84,
+   "end": 10
+  },
+  {
+   "word": "to",
+   "start": 10,
+   "end": 10.12
+  },
+  {
+   "word": "click",
+   "start": 10.12,
+   "end": 10.36
+  },
+  {
+   "word": "that.",
+   "start": 10.36,
+   "end": 10.74
+  },
+  {
+   "word": "How",
+   "start": 10.74,
+   "end": 11.02
+  },
+  {
+   "word": "far",
+   "start": 11.02,
+   "end": 11.28
+  },
+  {
+   "word": "are",
+   "start": 11.28,
+   "end": 11.48
+  },
+  {
+   "word": "we?",
+   "start": 11.48,
+   "end": 11.8
+  },
+  {
+   "word": "Okay",
+   "start": 11.8,
+   "end": 11.88
+  },
+  {
+   "word": "we",
+   "start": 11.88,
+   "end": 12.06
+  },
+  {
+   "word": "are",
+   "start": 12.06,
+   "end": 12.18
+  },
+  {
+   "word": "almost",
+   "start": 12.18,
+   "end": 12.48
+  },
+  {
+   "word": "there",
+   "start": 12.48,
+   "end": 12.8
+  },
+  {
+   "word": "we",
+   "start": 12.8,
+   "end": 12.96
+  },
+  {
+   "word": "have",
+   "start": 12.96,
+   "end": 13.1
+  },
+  {
+   "word": "like",
+   "start": 12.64,
+   "end": 13.26
+  },
+  {
+   "word": "25%",
+   "start": 13.26,
+   "end": 14.04
+  },
+  {
+   "word": "left.",
+   "start": 14.04,
+   "end": 14.86
+  },
+  {
+   "word": "Dude",
+   "start": 14.86,
+   "end": 14.88
+  },
+  {
+   "word": "there's",
+   "start": 14.88,
+   "end": 15.12
+  },
+  {
+   "word": "just",
+   "start": 15.12,
+   "end": 15.26
+  },
+  {
+   "word": "a",
+   "start": 15.26,
+   "end": 15.38
+  },
+  {
+   "word": "convoy",
+   "start": 15.38,
+   "end": 15.88
+  },
+  {
+   "word": "of",
+   "start": 15.88,
+   "end": 16.06
+  },
+  {
+   "word": "them",
+   "start": 16.06,
+   "end": 16.14
+  },
+  {
+   "word": "behind",
+   "start": 16.14,
+   "end": 16.4
+  },
+  {
+   "word": "us.",
+   "start": 16.4,
+   "end": 16.78
+  },
+  {
+   "word": "Wait",
+   "start": 16.78,
+   "end": 16.82
+  },
+  {
+   "word": "why",
+   "start": 16.82,
+   "end": 16.96
+  },
+  {
+   "word": "are",
+   "start": 16.96,
+   "end": 17.08
+  },
+  {
+   "word": "they",
+   "start": 17.08,
+   "end": 17.12
+  },
+  {
+   "word": "not",
+   "start": 17.12,
+   "end": 17.22
+  },
+  {
+   "word": "shooting",
+   "start": 17.22,
+   "end": 17.4
+  },
+  {
+   "word": "at",
+   "start": 17.4,
+   "end": 17.62
+  },
+  {
+   "word": "us?",
+   "start": 17.62,
+   "end": 17.86
+  },
+  {
+   "word": "Oh",
+   "start": 18.24,
+   "end": 18.34
+  },
+  {
+   "word": "you",
+   "start": 18.34,
+   "end": 18.4
+  },
+  {
+   "word": "guys",
+   "start": 18.4,
+   "end": 18.54
+  },
+  {
+   "word": "oh",
+   "start": 18.54,
+   "end": 18.78
+  },
+  {
+   "word": "you",
+   "start": 18.78,
+   "end": 18.96
+  },
+  {
+   "word": "guys",
+   "start": 18.96,
+   "end": 19.1
+  },
+  {
+   "word": "think",
+   "start": 19.1,
+   "end": 19.28
+  },
+  {
+   "word": "I'm",
+   "start": 19.28,
+   "end": 19.44
+  },
+  {
+   "word": "with",
+   "start": 19.44,
+   "end": 19.58
+  },
+  {
+   "word": "yours?",
+   "start": 19.58,
+   "end": 19.9
+  },
+  {
+   "word": "Yes",
+   "start": 19.9,
+   "end": 20.48
+  },
+  {
+   "word": "we",
+   "start": 20.48,
+   "end": 21.38
+  },
+  {
+   "word": "made",
+   "start": 21.38,
+   "end": 21.72
+  },
+  {
+   "word": "it!",
+   "start": 21.72,
+   "end": 22.2
+  },
+  {
+   "word": "We",
+   "start": 22.2,
+   "end": 22.54
+  },
+  {
+   "word": "made",
+   "start": 22.54,
+   "end": 22.76
+  },
+  {
+   "word": "it",
+   "start": 22.76,
+   "end": 22.9
+  },
+  {
+   "word": "we",
+   "start": 22.9,
+   "end": 23.08
+  },
+  {
+   "word": "are",
+   "start": 23.08,
+   "end": 23.22
+  },
+  {
+   "word": "here",
+   "start": 23.22,
+   "end": 23.46
+  },
+  {
+   "word": "here",
+   "start": 23.46,
+   "end": 23.68
+  },
+  {
+   "word": "we're",
+   "start": 23.26,
+   "end": 24.24
+  },
+  {
+   "word": "gonna",
+   "start": 24.24,
+   "end": 24.3
+  },
+  {
+   "word": "just",
+   "start": 24.3,
+   "end": 24.5
+  },
+  {
+   "word": "hit",
+   "start": 24.5,
+   "end": 24.62
+  },
+  {
+   "word": "the",
+   "start": 24.62,
+   "end": 24.76
+  },
+  {
+   "word": "ball",
+   "start": 24.76,
+   "end": 24.96
+  },
+  {
+   "word": "sack.",
+   "start": 24.96,
+   "end": 25.74
+  },
+  {
+   "word": "We",
+   "start": 25.74,
+   "end": 25.82
+  },
+  {
+   "word": "are",
+   "start": 25.82,
+   "end": 25.96
+  },
+  {
+   "word": "literally",
+   "start": 25.96,
+   "end": 26.28
+  },
+  {
+   "word": "under",
+   "start": 26.28,
+   "end": 26.78
+  },
+  {
+   "word": "the",
+   "start": 26.78,
+   "end": 26.98
+  },
+  {
+   "word": "balls.",
+   "start": 26.98,
+   "end": 28.1
+  },
+  {
+   "word": "Oh",
+   "start": 28.1,
+   "end": 28.12
+  }
+ ]
+}
