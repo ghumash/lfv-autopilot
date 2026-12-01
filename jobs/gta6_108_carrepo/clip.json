@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_DgZHcluiO3x.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "0,0,720,400", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 24.0,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgZHcluiO3x/",
+ "clip_no": 108,
+ "hook": "NPCs get their *car repo'd* in GTA 6",
+ "punches": [3.5, 15.5],
+ "title": "NPCs Get Their Car REPO'D in GTA 6 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "CAR *REPO'D*", "t": 5.0}
+}
