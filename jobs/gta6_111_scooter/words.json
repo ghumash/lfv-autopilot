@@ -1,0 +1,111 @@
+{
+ "start": 0.0,
+ "end": 13.0,
+ "words": [
+  {
+   "word": "Lucia",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "word": "where",
+   "start": 0.24,
+   "end": 0.36
+  },
+  {
+   "word": "you",
+   "start": 0.36,
+   "end": 0.48
+  },
+  {
+   "word": "going?",
+   "start": 0.48,
+   "end": 1.02
+  },
+  {
+   "word": "Lucia!",
+   "start": 0.98,
+   "end": 2.48
+  },
+  {
+   "word": "Lucia",
+   "start": 1.5,
+   "end": 4.04
+  },
+  {
+   "word": "get",
+   "start": 4.04,
+   "end": 4.18
+  },
+  {
+   "word": "in",
+   "start": 4.18,
+   "end": 4.28
+  },
+  {
+   "word": "the",
+   "start": 4.28,
+   "end": 4.38
+  },
+  {
+   "word": "car!",
+   "start": 4.38,
+   "end": 4.48
+  },
+  {
+   "word": "Why",
+   "start": 3.5,
+   "end": 5.36
+  },
+  {
+   "word": "is",
+   "start": 5.36,
+   "end": 5.48
+  },
+  {
+   "word": "she",
+   "start": 5.48,
+   "end": 5.5
+  },
+  {
+   "word": "on",
+   "start": 5.5,
+   "end": 5.52
+  },
+  {
+   "word": "a",
+   "start": 5.52,
+   "end": 5.54
+  },
+  {
+   "word": "scooter?",
+   "start": 5.54,
+   "end": 5.56
+  },
+  {
+   "word": "Yo!",
+   "start": 5.02,
+   "end": 6.48
+  },
+  {
+   "word": "Lucia!",
+   "start": 5.5,
+   "end": 7.48
+  },
+  {
+   "word": "Lucia!",
+   "start": 6.82,
+   "end": 8.38
+  },
+  {
+   "word": "Lucia!",
+   "start": 7.64,
+   "end": 9.48
+  },
+  {
+   "word": "Lucia!",
+   "start": 8.68,
+   "end": 10.74
+  }
+ ]
+}
