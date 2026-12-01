@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgZS-4ViSBo.mp4",
+ "prep": {"game": "0,560,720,720", "cam": "0,0,720,500", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 13.0,
+ "streamer": "nixstahh", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgZS-4ViSBo/", "clip_no": 111,
+ "hook": "Lucia is the *worst* heist partner",
+ "punches": [3.5, 9.5],
+ "title": "Lucia Is the WORST Heist Partner in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "WHY A *SCOOTER*", "t": 4.0}
+}
