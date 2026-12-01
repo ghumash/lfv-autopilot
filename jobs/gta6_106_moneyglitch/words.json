@@ -1,0 +1,641 @@
+{
+ "start": 0.0,
+ "end": 38.0,
+ "words": [
+  {
+   "word": "Heyo",
+   "start": 0,
+   "end": 0.2
+  },
+  {
+   "word": "guys,",
+   "start": 0.2,
+   "end": 0.54
+  },
+  {
+   "word": "the",
+   "start": 0.54,
+   "end": 0.62
+  },
+  {
+   "word": "money",
+   "start": 0.62,
+   "end": 0.86
+  },
+  {
+   "word": "bag",
+   "start": 0.86,
+   "end": 1.2
+  },
+  {
+   "word": "glitch",
+   "start": 1.2,
+   "end": 1.5
+  },
+  {
+   "word": "still",
+   "start": 1.5,
+   "end": 1.82
+  },
+  {
+   "word": "works",
+   "start": 1.82,
+   "end": 2.28
+  },
+  {
+   "word": "after",
+   "start": 2.28,
+   "end": 2.68
+  },
+  {
+   "word": "the",
+   "start": 2.68,
+   "end": 2.9
+  },
+  {
+   "word": "patch",
+   "start": 2.9,
+   "end": 3.2
+  },
+  {
+   "word": "from",
+   "start": 3.2,
+   "end": 3.44
+  },
+  {
+   "word": "today",
+   "start": 3.44,
+   "end": 3.76
+  },
+  {
+   "word": "in",
+   "start": 3.76,
+   "end": 3.94
+  },
+  {
+   "word": "GTA",
+   "start": 3.94,
+   "end": 4.26
+  },
+  {
+   "word": "6.",
+   "start": 4.26,
+   "end": 4.82
+  },
+  {
+   "word": "As",
+   "start": 4.96,
+   "end": 5.12
+  },
+  {
+   "word": "you",
+   "start": 5.12,
+   "end": 5.26
+  },
+  {
+   "word": "see",
+   "start": 5.26,
+   "end": 5.42
+  },
+  {
+   "word": "me",
+   "start": 5.42,
+   "end": 5.54
+  },
+  {
+   "word": "right",
+   "start": 5.54,
+   "end": 5.82
+  },
+  {
+   "word": "now,",
+   "start": 5.82,
+   "end": 6.14
+  },
+  {
+   "word": "I'm",
+   "start": 6.14,
+   "end": 6.24
+  },
+  {
+   "word": "gonna",
+   "start": 6.24,
+   "end": 6.32
+  },
+  {
+   "word": "crouch,",
+   "start": 6.32,
+   "end": 7.28
+  },
+  {
+   "word": "use",
+   "start": 7.28,
+   "end": 7.42
+  },
+  {
+   "word": "the",
+   "start": 7.42,
+   "end": 7.6
+  },
+  {
+   "word": "weapon",
+   "start": 7.6,
+   "end": 7.82
+  },
+  {
+   "word": "wheel,",
+   "start": 7.82,
+   "end": 8.3
+  },
+  {
+   "word": "item,",
+   "start": 8.3,
+   "end": 9.06
+  },
+  {
+   "word": "drop",
+   "start": 9.06,
+   "end": 9.52
+  },
+  {
+   "word": "the",
+   "start": 9.52,
+   "end": 9.72
+  },
+  {
+   "word": "bag,",
+   "start": 9.72,
+   "end": 10.3
+  },
+  {
+   "word": "don't",
+   "start": 10.28,
+   "end": 10.44
+  },
+  {
+   "word": "use",
+   "start": 10.44,
+   "end": 10.64
+  },
+  {
+   "word": "the",
+   "start": 10.64,
+   "end": 10.8
+  },
+  {
+   "word": "left",
+   "start": 10.8,
+   "end": 10.96
+  },
+  {
+   "word": "analog,",
+   "start": 10.96,
+   "end": 11.5
+  },
+  {
+   "word": "only",
+   "start": 11.5,
+   "end": 11.76
+  },
+  {
+   "word": "the",
+   "start": 11.76,
+   "end": 11.92
+  },
+  {
+   "word": "right",
+   "start": 11.92,
+   "end": 12.06
+  },
+  {
+   "word": "one,",
+   "start": 12.06,
+   "end": 12.62
+  },
+  {
+   "word": "pick",
+   "start": 12.62,
+   "end": 12.98
+  },
+  {
+   "word": "up",
+   "start": 12.98,
+   "end": 13.14
+  },
+  {
+   "word": "the",
+   "start": 13.14,
+   "end": 13.32
+  },
+  {
+   "word": "bag,",
+   "start": 13.32,
+   "end": 13.7
+  },
+  {
+   "word": "and",
+   "start": 15.06,
+   "end": 15.24
+  },
+  {
+   "word": "there",
+   "start": 15.24,
+   "end": 15.34
+  },
+  {
+   "word": "we",
+   "start": 15.34,
+   "end": 15.48
+  },
+  {
+   "word": "go,",
+   "start": 15.48,
+   "end": 15.64
+  },
+  {
+   "word": "we",
+   "start": 15.64,
+   "end": 15.76
+  },
+  {
+   "word": "have",
+   "start": 15.76,
+   "end": 15.88
+  },
+  {
+   "word": "60k",
+   "start": 15.88,
+   "end": 16.48
+  },
+  {
+   "word": "now,",
+   "start": 16.48,
+   "end": 17.04
+  },
+  {
+   "word": "we're",
+   "start": 17.04,
+   "end": 17.16
+  },
+  {
+   "word": "dedicated",
+   "start": 17.16,
+   "end": 17.4
+  },
+  {
+   "word": "for",
+   "start": 17.4,
+   "end": 17.6
+  },
+  {
+   "word": "the",
+   "start": 17.6,
+   "end": 17.72
+  },
+  {
+   "word": "30",
+   "start": 17.72,
+   "end": 18.04
+  },
+  {
+   "word": "to",
+   "start": 18.04,
+   "end": 18.2
+  },
+  {
+   "word": "the",
+   "start": 18.2,
+   "end": 18.28
+  },
+  {
+   "word": "60.",
+   "start": 18.28,
+   "end": 18.72
+  },
+  {
+   "word": "I'll",
+   "start": 18.74,
+   "end": 18.9
+  },
+  {
+   "word": "show",
+   "start": 18.9,
+   "end": 18.98
+  },
+  {
+   "word": "you",
+   "start": 18.98,
+   "end": 19.1
+  },
+  {
+   "word": "again",
+   "start": 19.1,
+   "end": 19.32
+  },
+  {
+   "word": "how",
+   "start": 19.32,
+   "end": 19.54
+  },
+  {
+   "word": "to",
+   "start": 19.54,
+   "end": 19.72
+  },
+  {
+   "word": "do",
+   "start": 19.72,
+   "end": 19.86
+  },
+  {
+   "word": "it.",
+   "start": 19.86,
+   "end": 20.12
+  },
+  {
+   "word": "Go",
+   "start": 20.24,
+   "end": 20.4
+  },
+  {
+   "word": "to",
+   "start": 20.4,
+   "end": 20.56
+  },
+  {
+   "word": "the",
+   "start": 20.56,
+   "end": 20.74
+  },
+  {
+   "word": "weapon",
+   "start": 20.74,
+   "end": 20.98
+  },
+  {
+   "word": "wheel,",
+   "start": 20.98,
+   "end": 21.62
+  },
+  {
+   "word": "press",
+   "start": 21.62,
+   "end": 21.8
+  },
+  {
+   "word": "R1",
+   "start": 21.8,
+   "end": 22.24
+  },
+  {
+   "word": "for",
+   "start": 22.24,
+   "end": 22.42
+  },
+  {
+   "word": "item,",
+   "start": 22.42,
+   "end": 23.16
+  },
+  {
+   "word": "use",
+   "start": 23.16,
+   "end": 23.52
+  },
+  {
+   "word": "your",
+   "start": 23.52,
+   "end": 23.8
+  },
+  {
+   "word": "right",
+   "start": 23.8,
+   "end": 24.06
+  },
+  {
+   "word": "analog",
+   "start": 24.06,
+   "end": 24.38
+  },
+  {
+   "word": "only,",
+   "start": 24.38,
+   "end": 25.04
+  },
+  {
+   "word": "go",
+   "start": 25.32,
+   "end": 25.44
+  },
+  {
+   "word": "down,",
+   "start": 25.44,
+   "end": 26
+  },
+  {
+   "word": "drop",
+   "start": 26,
+   "end": 26.26
+  },
+  {
+   "word": "the",
+   "start": 26.26,
+   "end": 26.5
+  },
+  {
+   "word": "bag",
+   "start": 26.5,
+   "end": 26.78
+  },
+  {
+   "word": "don't",
+   "start": 27.66,
+   "end": 27.92
+  },
+  {
+   "word": "use",
+   "start": 27.92,
+   "end": 28.14
+  },
+  {
+   "word": "your",
+   "start": 28.14,
+   "end": 28.32
+  },
+  {
+   "word": "left",
+   "start": 28.32,
+   "end": 28.5
+  },
+  {
+   "word": "analog",
+   "start": 28.5,
+   "end": 28.78
+  },
+  {
+   "word": "use",
+   "start": 29.12,
+   "end": 29.48
+  },
+  {
+   "word": "the",
+   "start": 29.48,
+   "end": 29.66
+  },
+  {
+   "word": "right",
+   "start": 29.66,
+   "end": 29.84
+  },
+  {
+   "word": "one",
+   "start": 29.84,
+   "end": 30.06
+  },
+  {
+   "word": "just",
+   "start": 30.06,
+   "end": 30.28
+  },
+  {
+   "word": "to",
+   "start": 30.28,
+   "end": 30.36
+  },
+  {
+   "word": "look",
+   "start": 30.36,
+   "end": 30.58
+  },
+  {
+   "word": "at",
+   "start": 30.58,
+   "end": 30.7
+  },
+  {
+   "word": "the",
+   "start": 30.7,
+   "end": 30.82
+  },
+  {
+   "word": "bag",
+   "start": 30.82,
+   "end": 31.04
+  },
+  {
+   "word": "press",
+   "start": 31.08,
+   "end": 31.54
+  },
+  {
+   "word": "triangle",
+   "start": 31.54,
+   "end": 31.92
+  },
+  {
+   "word": "and",
+   "start": 31.52,
+   "end": 33.36
+  },
+  {
+   "word": "then",
+   "start": 33.36,
+   "end": 33.46
+  },
+  {
+   "word": "we",
+   "start": 33.46,
+   "end": 33.58
+  },
+  {
+   "word": "have",
+   "start": 33.58,
+   "end": 33.72
+  },
+  {
+   "word": "90k",
+   "start": 33.72,
+   "end": 34.28
+  },
+  {
+   "word": "you",
+   "start": 33.86,
+   "end": 34.82
+  },
+  {
+   "word": "can",
+   "start": 34.82,
+   "end": 34.94
+  },
+  {
+   "word": "do",
+   "start": 34.94,
+   "end": 35.08
+  },
+  {
+   "word": "this",
+   "start": 35.08,
+   "end": 35.24
+  },
+  {
+   "word": "how",
+   "start": 35.24,
+   "end": 35.42
+  },
+  {
+   "word": "many",
+   "start": 35.42,
+   "end": 35.66
+  },
+  {
+   "word": "times",
+   "start": 35.66,
+   "end": 35.86
+  },
+  {
+   "word": "you",
+   "start": 35.86,
+   "end": 36.06
+  },
+  {
+   "word": "want",
+   "start": 36.06,
+   "end": 36.28
+  },
+  {
+   "word": "but",
+   "start": 36.68,
+   "end": 36.84
+  },
+  {
+   "word": "the",
+   "start": 36.84,
+   "end": 36.96
+  },
+  {
+   "word": "maximum",
+   "start": 36.96,
+   "end": 37.26
+  },
+  {
+   "word": "you",
+   "start": 37.26,
+   "end": 37.52
+  },
+  {
+   "word": "can",
+   "start": 37.52,
+   "end": 37.64
+  },
+  {
+   "word": "do",
+   "start": 37.64,
+   "end": 37.78
+  },
+  {
+   "word": "is",
+   "start": 37.78,
+   "end": 38.02
+  }
+ ]
+}
