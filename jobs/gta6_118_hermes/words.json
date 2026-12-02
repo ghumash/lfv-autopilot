@@ -1,0 +1,656 @@
+{
+ "start": 49.0,
+ "end": 82.0,
+ "words": [
+  {
+   "word": "guys",
+   "start": 0,
+   "end": 0.34
+  },
+  {
+   "word": "and",
+   "start": 0.34,
+   "end": 0.74
+  },
+  {
+   "word": "now",
+   "start": 0.74,
+   "end": 0.86
+  },
+  {
+   "word": "let's",
+   "start": 0.86,
+   "end": 1.02
+  },
+  {
+   "word": "go",
+   "start": 1.02,
+   "end": 1.14
+  },
+  {
+   "word": "to",
+   "start": 1.14,
+   "end": 1.26
+  },
+  {
+   "word": "the",
+   "start": 1.26,
+   "end": 1.36
+  },
+  {
+   "word": "final",
+   "start": 1.36,
+   "end": 1.54
+  },
+  {
+   "word": "location",
+   "start": 1.54,
+   "end": 1.96
+  },
+  {
+   "word": "and",
+   "start": 1.96,
+   "end": 2.28
+  },
+  {
+   "word": "the",
+   "start": 2.28,
+   "end": 2.34
+  },
+  {
+   "word": "last",
+   "start": 2.34,
+   "end": 2.52
+  },
+  {
+   "word": "one",
+   "start": 2.52,
+   "end": 2.66
+  },
+  {
+   "word": "the",
+   "start": 2.66,
+   "end": 2.8
+  },
+  {
+   "word": "Albani",
+   "start": 2.8,
+   "end": 3.14
+  },
+  {
+   "word": "Cuban",
+   "start": 3.14,
+   "end": 3.54
+  },
+  {
+   "word": "Hermes",
+   "start": 3.04,
+   "end": 3.96
+  },
+  {
+   "word": "is",
+   "start": 3.96,
+   "end": 4.14
+  },
+  {
+   "word": "gonna",
+   "start": 4.14,
+   "end": 4.18
+  },
+  {
+   "word": "be",
+   "start": 4.18,
+   "end": 4.34
+  },
+  {
+   "word": "right",
+   "start": 4.34,
+   "end": 4.64
+  },
+  {
+   "word": "here",
+   "start": 4.64,
+   "end": 4.86
+  },
+  {
+   "word": "in",
+   "start": 4.86,
+   "end": 5.06
+  },
+  {
+   "word": "this",
+   "start": 5.06,
+   "end": 5.22
+  },
+  {
+   "word": "location",
+   "start": 5.22,
+   "end": 5.56
+  },
+  {
+   "word": "inside",
+   "start": 5.56,
+   "end": 5.98
+  },
+  {
+   "word": "Phil",
+   "start": 5.98,
+   "end": 6.16
+  },
+  {
+   "word": "Draper",
+   "start": 6.16,
+   "end": 6.44
+  },
+  {
+   "word": "Island",
+   "start": 6.44,
+   "end": 6.76
+  },
+  {
+   "word": "and",
+   "start": 6.76,
+   "end": 7.18
+  },
+  {
+   "word": "when",
+   "start": 6.64,
+   "end": 7.3
+  },
+  {
+   "word": "you",
+   "start": 7.3,
+   "end": 7.42
+  },
+  {
+   "word": "come",
+   "start": 7.42,
+   "end": 7.54
+  },
+  {
+   "word": "to",
+   "start": 7.54,
+   "end": 7.7
+  },
+  {
+   "word": "the",
+   "start": 7.7,
+   "end": 7.8
+  },
+  {
+   "word": "last",
+   "start": 7.8,
+   "end": 8
+  },
+  {
+   "word": "location",
+   "start": 8,
+   "end": 8.34
+  },
+  {
+   "word": "you're",
+   "start": 8.34,
+   "end": 8.56
+  },
+  {
+   "word": "gonna",
+   "start": 8.56,
+   "end": 8.66
+  },
+  {
+   "word": "see",
+   "start": 8.66,
+   "end": 8.84
+  },
+  {
+   "word": "the",
+   "start": 8.84,
+   "end": 9
+  },
+  {
+   "word": "yellow",
+   "start": 9,
+   "end": 9.36
+  },
+  {
+   "word": "scoop",
+   "start": 9.36,
+   "end": 9.6
+  },
+  {
+   "word": "container",
+   "start": 9.44,
+   "end": 10
+  },
+  {
+   "word": "right",
+   "start": 10,
+   "end": 10.3
+  },
+  {
+   "word": "here",
+   "start": 10.3,
+   "end": 10.56
+  },
+  {
+   "word": "but",
+   "start": 10.56,
+   "end": 10.74
+  },
+  {
+   "word": "it's",
+   "start": 10.74,
+   "end": 10.94
+  },
+  {
+   "word": "gonna",
+   "start": 10.94,
+   "end": 11.02
+  },
+  {
+   "word": "be",
+   "start": 11.02,
+   "end": 11.2
+  },
+  {
+   "word": "blocked",
+   "start": 11.2,
+   "end": 11.6
+  },
+  {
+   "word": "by",
+   "start": 11.6,
+   "end": 11.88
+  },
+  {
+   "word": "this",
+   "start": 11.88,
+   "end": 12.12
+  },
+  {
+   "word": "red",
+   "start": 12.12,
+   "end": 12.44
+  },
+  {
+   "word": "one",
+   "start": 12.44,
+   "end": 12.72
+  },
+  {
+   "word": "so",
+   "start": 12.72,
+   "end": 13.1
+  },
+  {
+   "word": "go",
+   "start": 13.1,
+   "end": 13.32
+  },
+  {
+   "word": "grab",
+   "start": 13.32,
+   "end": 13.56
+  },
+  {
+   "word": "yourself",
+   "start": 13.22,
+   "end": 13.86
+  },
+  {
+   "word": "one",
+   "start": 13.86,
+   "end": 14.08
+  },
+  {
+   "word": "of",
+   "start": 14.08,
+   "end": 14.22
+  },
+  {
+   "word": "these,",
+   "start": 14.22,
+   "end": 14.64
+  },
+  {
+   "word": "move",
+   "start": 14.64,
+   "end": 15.12
+  },
+  {
+   "word": "this",
+   "start": 15.12,
+   "end": 15.26
+  },
+  {
+   "word": "your",
+   "start": 15.26,
+   "end": 15.4
+  },
+  {
+   "word": "way",
+   "start": 15.4,
+   "end": 15.64
+  },
+  {
+   "word": "like",
+   "start": 15.64,
+   "end": 15.96
+  },
+  {
+   "word": "that,",
+   "start": 15.96,
+   "end": 16.68
+  },
+  {
+   "word": "break",
+   "start": 16.68,
+   "end": 16.78
+  },
+  {
+   "word": "the",
+   "start": 16.78,
+   "end": 16.96
+  },
+  {
+   "word": "door,",
+   "start": 16.96,
+   "end": 17.78
+  },
+  {
+   "word": "now",
+   "start": 17.78,
+   "end": 17.92
+  },
+  {
+   "word": "you",
+   "start": 17.92,
+   "end": 18.16
+  },
+  {
+   "word": "got",
+   "start": 18.16,
+   "end": 18.32
+  },
+  {
+   "word": "yourself",
+   "start": 17.8,
+   "end": 18.8
+  },
+  {
+   "word": "one",
+   "start": 18.8,
+   "end": 19.12
+  },
+  {
+   "word": "of",
+   "start": 19.12,
+   "end": 19.3
+  },
+  {
+   "word": "these",
+   "start": 19.3,
+   "end": 19.66
+  },
+  {
+   "word": "guys,",
+   "start": 19.66,
+   "end": 20.16
+  },
+  {
+   "word": "one",
+   "start": 20.16,
+   "end": 20.24
+  },
+  {
+   "word": "of",
+   "start": 20.24,
+   "end": 20.42
+  },
+  {
+   "word": "this",
+   "start": 20.42,
+   "end": 20.66
+  },
+  {
+   "word": "classic,",
+   "start": 20.66,
+   "end": 21.46
+  },
+  {
+   "word": "let's",
+   "start": 21.46,
+   "end": 21.58
+  },
+  {
+   "word": "drive",
+   "start": 21.58,
+   "end": 21.78
+  },
+  {
+   "word": "away,",
+   "start": 21.78,
+   "end": 22.4
+  },
+  {
+   "word": "now",
+   "start": 22.4,
+   "end": 22.52
+  },
+  {
+   "word": "it's",
+   "start": 22.52,
+   "end": 22.78
+  },
+  {
+   "word": "yours",
+   "start": 22.78,
+   "end": 22.92
+  },
+  {
+   "word": "guys",
+   "start": 22.92,
+   "end": 23.18
+  },
+  {
+   "word": "and",
+   "start": 22.66,
+   "end": 23.54
+  },
+  {
+   "word": "now",
+   "start": 23.54,
+   "end": 23.62
+  },
+  {
+   "word": "you",
+   "start": 23.62,
+   "end": 23.72
+  },
+  {
+   "word": "got",
+   "start": 23.72,
+   "end": 23.88
+  },
+  {
+   "word": "yourself",
+   "start": 23.88,
+   "end": 24.24
+  },
+  {
+   "word": "Albani",
+   "start": 24.24,
+   "end": 24.94
+  },
+  {
+   "word": "Cuban",
+   "start": 24.94,
+   "end": 25.48
+  },
+  {
+   "word": "Hermes",
+   "start": 25.48,
+   "end": 26.02
+  },
+  {
+   "word": "right",
+   "start": 26.02,
+   "end": 26.3
+  },
+  {
+   "word": "here",
+   "start": 26.3,
+   "end": 26.7
+  },
+  {
+   "word": "and",
+   "start": 26.7,
+   "end": 26.94
+  },
+  {
+   "word": "when",
+   "start": 26.94,
+   "end": 27.06
+  },
+  {
+   "word": "we",
+   "start": 27.06,
+   "end": 27.2
+  },
+  {
+   "word": "open",
+   "start": 27.2,
+   "end": 27.48
+  },
+  {
+   "word": "a",
+   "start": 27.48,
+   "end": 27.62
+  },
+  {
+   "word": "a",
+   "start": 27.54,
+   "end": 27.64
+  },
+  {
+   "word": "wing",
+   "start": 27.64,
+   "end": 27.76
+  },
+  {
+   "word": "gap.",
+   "start": 27.76,
+   "end": 28.1
+  },
+  {
+   "word": "You're",
+   "start": 28.1,
+   "end": 28.28
+  },
+  {
+   "word": "going",
+   "start": 28.28,
+   "end": 28.3
+  },
+  {
+   "word": "to",
+   "start": 28.3,
+   "end": 28.36
+  },
+  {
+   "word": "see",
+   "start": 28.36,
+   "end": 28.5
+  },
+  {
+   "word": "it's",
+   "start": 28.5,
+   "end": 28.64
+  },
+  {
+   "word": "unlocked.",
+   "start": 28.64,
+   "end": 29.4
+  },
+  {
+   "word": "No",
+   "start": 29.4,
+   "end": 29.48
+  },
+  {
+   "word": "security",
+   "start": 29.48,
+   "end": 29.8
+  },
+  {
+   "word": "alarm.",
+   "start": 29.8,
+   "end": 30.48
+  },
+  {
+   "word": "It's",
+   "start": 30.48,
+   "end": 30.64
+  },
+  {
+   "word": "going",
+   "start": 30.64,
+   "end": 30.7
+  },
+  {
+   "word": "to",
+   "start": 30.7,
+   "end": 30.74
+  },
+  {
+   "word": "have",
+   "start": 30.74,
+   "end": 30.96
+  },
+  {
+   "word": "a",
+   "start": 30.96,
+   "end": 31.14
+  },
+  {
+   "word": "standard",
+   "start": 31.14,
+   "end": 31.44
+  },
+  {
+   "word": "tracker.",
+   "start": 30.96,
+   "end": 32.1
+  },
+  {
+   "word": "And",
+   "start": 32.1,
+   "end": 32.24
+  },
+  {
+   "word": "the",
+   "start": 32.24,
+   "end": 32.32
+  },
+  {
+   "word": "cost",
+   "start": 32.32,
+   "end": 32.5
+  },
+  {
+   "word": "for",
+   "start": 32.5,
+   "end": 32.64
+  },
+  {
+   "word": "the",
+   "start": 32.64,
+   "end": 32.76
+  },
+  {
+   "word": "radio.",
+   "start": 32.76,
+   "end": 33.48
+  }
+ ]
+}
