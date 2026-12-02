@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dga_TnbCW8J.mp4",
+ "prep": {"game": "0,450,720,820", "cam": "0,0,720,380", "clean": [], "hide": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 47.8,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dga_TnbCW8J/", "clip_no": 114,
+ "hook": "*3 secret* containers in GTA 6",
+ "punches": [7.7, 24.1, 36.9],
+ "title": "How to Find 3 SECRET Containers in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*SECRET* LOOT", "t": 28.0}
+}

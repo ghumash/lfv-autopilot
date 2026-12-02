@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dga--4HPpt2.mp4",
+ "prep": {"game": "0,450,720,830", "cam": "80,0,560,430", "clean": [], "hide": ["0,455,720,70@0-16.8"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 16.5,
+ "streamer": "akaformula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dga--4HPpt2/", "clip_no": 113,
+ "hook": "You can go *tire riding* in GTA 6",
+ "punches": [6.1, 15.3],
+ "title": "TIRE RIDING Is Real in GTA 6 😂", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "TIRE *RIDING*", "t": 15.2}
+}
