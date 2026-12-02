@@ -1,11 +1,11 @@
 {
  "src_asset": "ig_DgdZL0DvxB6.mp4",
- "prep": {"game": "0,530,720,750", "cam": "0,0,720,440", "clean": [], "hide": []},
+ "prep": {"game": "0,530,720,750", "cam": "0,0,720,430", "clean": [], "hide": []},
  "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 19.5,
  "streamer": "akaformula", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgdZL0DvxB6/", "clip_no": 119,
  "hook": "*Extreme Kayaking* down a GTA 6 mountain",
  "punches": [7.5, 16.5],
  "title": "Extreme KAYAKING Down a Mountain in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 360, "word_fixes": {}, "cover": {"text": "KAYAK *DOWN* A MOUNTAIN", "t": 8.0}
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*EXTREME* KAYAKING", "t": 5.0}
 }
