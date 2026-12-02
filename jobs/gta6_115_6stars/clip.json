@@ -1,0 +1,10 @@
+{
+ "src_asset": "kc_M5E379YYNBS0.mp4", "cam": [0, 135, 425, 425],
+ "out": "clip.mp4", "src": "src.mp4", "start": 30.0, "end": 63.5,
+ "streamer": "WiseGuy", "platform": "kick",
+ "source_url": "https://kick.com/wiseguy/clips/clip_01M8SWXE55K3T3M5E379YYNBS0", "clip_no": 115,
+ "hook": "He got *6 stars* in GTA 6",
+ "punches": [33.5, 61.0],
+ "title": "He Got a 6 STAR Wanted Level in GTA 6 💀", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*6 STARS*", "t": 5.0}
+}

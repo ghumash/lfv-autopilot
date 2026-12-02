@@ -1,0 +1,10 @@
+{
+ "src_asset": "kc_MQM7GVF8AZBZ.mp4", "cam": [1430, 810, 480, 270],
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 31.5,
+ "streamer": "Diecastleaue", "platform": "kick",
+ "source_url": "https://kick.com/diecastleaue/clips/clip_01M8TTB7P693MJMQM7GVF8AZBZ", "clip_no": 116,
+ "hook": "A *hidden supercar* inside a GTA 6 house",
+ "punches": [5.5, 14.0],
+ "title": "He Found a Hidden Supercar in a GTA 6 House 😳", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "HIDDEN *SUPERCAR*", "t": 13.0}
+}
