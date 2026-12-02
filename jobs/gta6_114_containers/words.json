@@ -1,0 +1,851 @@
+{
+ "start": 0.0,
+ "end": 47.8,
+ "words": [
+  {
+   "word": "Guys",
+   "start": 0.02,
+   "end": 0.22
+  },
+  {
+   "word": "in",
+   "start": 0.22,
+   "end": 0.42
+  },
+  {
+   "word": "this",
+   "start": 0.42,
+   "end": 0.56
+  },
+  {
+   "word": "location",
+   "start": 0.56,
+   "end": 0.9
+  },
+  {
+   "word": "right",
+   "start": 0.9,
+   "end": 1.14
+  },
+  {
+   "word": "here",
+   "start": 1.14,
+   "end": 1.44
+  },
+  {
+   "word": "in",
+   "start": 1.44,
+   "end": 1.66
+  },
+  {
+   "word": "East",
+   "start": 1.66,
+   "end": 1.94
+  },
+  {
+   "word": "Lumos",
+   "start": 1.94,
+   "end": 2.22
+  },
+  {
+   "word": "County",
+   "start": 2.22,
+   "end": 2.6
+  },
+  {
+   "word": "you",
+   "start": 2.6,
+   "end": 3
+  },
+  {
+   "word": "can",
+   "start": 3,
+   "end": 3.14
+  },
+  {
+   "word": "find",
+   "start": 3.14,
+   "end": 3.42
+  },
+  {
+   "word": "three",
+   "start": 3.42,
+   "end": 3.78
+  },
+  {
+   "word": "different",
+   "start": 3.78,
+   "end": 4.3
+  },
+  {
+   "word": "yellow",
+   "start": 4.3,
+   "end": 4.86
+  },
+  {
+   "word": "scoop",
+   "start": 4.86,
+   "end": 5.36
+  },
+  {
+   "word": "container",
+   "start": 5.08,
+   "end": 6.08
+  },
+  {
+   "word": "right",
+   "start": 6.08,
+   "end": 6.48
+  },
+  {
+   "word": "here",
+   "start": 6.48,
+   "end": 6.84
+  },
+  {
+   "word": "and",
+   "start": 6.84,
+   "end": 7.08
+  },
+  {
+   "word": "inside",
+   "start": 7.08,
+   "end": 7.42
+  },
+  {
+   "word": "of",
+   "start": 7.42,
+   "end": 7.62
+  },
+  {
+   "word": "them",
+   "start": 7.62,
+   "end": 7.74
+  },
+  {
+   "word": "you're",
+   "start": 7.74,
+   "end": 7.94
+  },
+  {
+   "word": "gonna",
+   "start": 7.94,
+   "end": 8
+  },
+  {
+   "word": "find",
+   "start": 8,
+   "end": 8.34
+  },
+  {
+   "word": "first",
+   "start": 8.34,
+   "end": 8.68
+  },
+  {
+   "word": "generation",
+   "start": 8.68,
+   "end": 9.3
+  },
+  {
+   "word": "Dodge",
+   "start": 9.3,
+   "end": 9.7
+  },
+  {
+   "word": "Challenger",
+   "start": 9.7,
+   "end": 10.16
+  },
+  {
+   "word": "legendary",
+   "start": 9.98,
+   "end": 10.74
+  },
+  {
+   "word": "rifle",
+   "start": 10.74,
+   "end": 11.46
+  },
+  {
+   "word": "20",
+   "start": 11.46,
+   "end": 11.8
+  },
+  {
+   "word": "000",
+   "start": 11.8,
+   "end": 12.06
+  },
+  {
+   "word": "cash",
+   "start": 12.06,
+   "end": 12.38
+  },
+  {
+   "word": "and",
+   "start": 12.38,
+   "end": 12.62
+  },
+  {
+   "word": "a",
+   "start": 12.62,
+   "end": 12.76
+  },
+  {
+   "word": "watch",
+   "start": 12.76,
+   "end": 13.02
+  },
+  {
+   "word": "for",
+   "start": 13.02,
+   "end": 13.22
+  },
+  {
+   "word": "Jason",
+   "start": 13.22,
+   "end": 13.46
+  },
+  {
+   "word": "so",
+   "start": 13.46,
+   "end": 13.84
+  },
+  {
+   "word": "let's",
+   "start": 13.84,
+   "end": 14.08
+  },
+  {
+   "word": "go",
+   "start": 14.08,
+   "end": 14.22
+  },
+  {
+   "word": "i'm",
+   "start": 14.22,
+   "end": 14.38
+  },
+  {
+   "word": "gonna",
+   "start": 14.38,
+   "end": 14.46
+  },
+  {
+   "word": "show",
+   "start": 14.46,
+   "end": 14.62
+  },
+  {
+   "word": "you",
+   "start": 14.62,
+   "end": 14.72
+  },
+  {
+   "word": "how",
+   "start": 14.72,
+   "end": 14.84
+  },
+  {
+   "word": "to",
+   "start": 14.84,
+   "end": 15.06
+  },
+  {
+   "word": "get",
+   "start": 15.06,
+   "end": 15.24
+  },
+  {
+   "word": "them",
+   "start": 15.24,
+   "end": 15.36
+  },
+  {
+   "word": "when",
+   "start": 14.86,
+   "end": 15.64
+  },
+  {
+   "word": "you",
+   "start": 15.64,
+   "end": 15.74
+  },
+  {
+   "word": "come",
+   "start": 15.74,
+   "end": 15.84
+  },
+  {
+   "word": "to",
+   "start": 15.84,
+   "end": 16
+  },
+  {
+   "word": "this",
+   "start": 16,
+   "end": 16.16
+  },
+  {
+   "word": "location",
+   "start": 16.16,
+   "end": 16.46
+  },
+  {
+   "word": "you're",
+   "start": 16.46,
+   "end": 16.68
+  },
+  {
+   "word": "gonna",
+   "start": 16.68,
+   "end": 16.7
+  },
+  {
+   "word": "see",
+   "start": 16.7,
+   "end": 16.9
+  },
+  {
+   "word": "the",
+   "start": 16.9,
+   "end": 17.04
+  },
+  {
+   "word": "yellow",
+   "start": 17.04,
+   "end": 17.24
+  },
+  {
+   "word": "scoop",
+   "start": 17.24,
+   "end": 17.54
+  },
+  {
+   "word": "right",
+   "start": 17.54,
+   "end": 17.76
+  },
+  {
+   "word": "here",
+   "start": 17.76,
+   "end": 17.98
+  },
+  {
+   "word": "when",
+   "start": 17.98,
+   "end": 18.24
+  },
+  {
+   "word": "you",
+   "start": 18.24,
+   "end": 18.32
+  },
+  {
+   "word": "find",
+   "start": 18.32,
+   "end": 18.54
+  },
+  {
+   "word": "this",
+   "start": 18.54,
+   "end": 18.72
+  },
+  {
+   "word": "yellow",
+   "start": 18.14,
+   "end": 18.92
+  },
+  {
+   "word": "scoop",
+   "start": 18.92,
+   "end": 19.2
+  },
+  {
+   "word": "right",
+   "start": 19.2,
+   "end": 19.44
+  },
+  {
+   "word": "here",
+   "start": 19.44,
+   "end": 19.66
+  },
+  {
+   "word": "go",
+   "start": 19.66,
+   "end": 19.9
+  },
+  {
+   "word": "over",
+   "start": 19.9,
+   "end": 20.06
+  },
+  {
+   "word": "here",
+   "start": 20.06,
+   "end": 20.26
+  },
+  {
+   "word": "move",
+   "start": 20.26,
+   "end": 20.86
+  },
+  {
+   "word": "this",
+   "start": 20.86,
+   "end": 21.04
+  },
+  {
+   "word": "away",
+   "start": 21.04,
+   "end": 21.34
+  },
+  {
+   "word": "like",
+   "start": 21.34,
+   "end": 22.3
+  },
+  {
+   "word": "that",
+   "start": 22.3,
+   "end": 22.58
+  },
+  {
+   "word": "break",
+   "start": 22.58,
+   "end": 23.34
+  },
+  {
+   "word": "it",
+   "start": 23.34,
+   "end": 23.54
+  },
+  {
+   "word": "up",
+   "start": 23.54,
+   "end": 23.66
+  },
+  {
+   "word": "and",
+   "start": 23.66,
+   "end": 24.2
+  },
+  {
+   "word": "inside",
+   "start": 24.2,
+   "end": 24.46
+  },
+  {
+   "word": "you're",
+   "start": 24.46,
+   "end": 24.68
+  },
+  {
+   "word": "gonna",
+   "start": 24.68,
+   "end": 24.7
+  },
+  {
+   "word": "gonna",
+   "start": 24.64,
+   "end": 24.74
+  },
+  {
+   "word": "find",
+   "start": 24.74,
+   "end": 24.92
+  },
+  {
+   "word": "the",
+   "start": 24.92,
+   "end": 25.08
+  },
+  {
+   "word": "first",
+   "start": 25.08,
+   "end": 25.26
+  },
+  {
+   "word": "generation",
+   "start": 25.26,
+   "end": 25.84
+  },
+  {
+   "word": "Dutch",
+   "start": 25.84,
+   "end": 26.18
+  },
+  {
+   "word": "Challenger.",
+   "start": 26.18,
+   "end": 27.02
+  },
+  {
+   "word": "It",
+   "start": 27.02,
+   "end": 27.04
+  },
+  {
+   "word": "even",
+   "start": 27.04,
+   "end": 27.08
+  },
+  {
+   "word": "has",
+   "start": 27.08,
+   "end": 27.24
+  },
+  {
+   "word": "some",
+   "start": 27.24,
+   "end": 27.38
+  },
+  {
+   "word": "hydrass",
+   "start": 27.38,
+   "end": 27.58
+  },
+  {
+   "word": "on",
+   "start": 27.58,
+   "end": 27.76
+  },
+  {
+   "word": "it.",
+   "start": 27.76,
+   "end": 28.06
+  },
+  {
+   "word": "Look",
+   "start": 29.7,
+   "end": 29.84
+  },
+  {
+   "word": "how",
+   "start": 29.84,
+   "end": 30.02
+  },
+  {
+   "word": "clean",
+   "start": 30.02,
+   "end": 30.26
+  },
+  {
+   "word": "it",
+   "start": 30.26,
+   "end": 30.44
+  },
+  {
+   "word": "is.",
+   "start": 30.44,
+   "end": 30.74
+  },
+  {
+   "word": "And",
+   "start": 30.74,
+   "end": 30.84
+  },
+  {
+   "word": "over",
+   "start": 30.84,
+   "end": 31
+  },
+  {
+   "word": "here",
+   "start": 31,
+   "end": 31.14
+  },
+  {
+   "word": "you",
+   "start": 31.14,
+   "end": 31.28
+  },
+  {
+   "word": "can",
+   "start": 31.28,
+   "end": 31.38
+  },
+  {
+   "word": "find",
+   "start": 31.38,
+   "end": 31.6
+  },
+  {
+   "word": "the",
+   "start": 31.6,
+   "end": 31.74
+  },
+  {
+   "word": "second",
+   "start": 31.74,
+   "end": 32.02
+  },
+  {
+   "word": "yellow",
+   "start": 32.02,
+   "end": 32.32
+  },
+  {
+   "word": "container",
+   "start": 32.32,
+   "end": 32.66
+  },
+  {
+   "word": "right",
+   "start": 32.66,
+   "end": 33.02
+  },
+  {
+   "word": "here.",
+   "start": 33.02,
+   "end": 33.4
+  },
+  {
+   "word": "Take",
+   "start": 33.4,
+   "end": 33.5
+  },
+  {
+   "word": "a",
+   "start": 33.5,
+   "end": 33.64
+  },
+  {
+   "word": "big",
+   "start": 33.64,
+   "end": 33.78
+  },
+  {
+   "word": "truck",
+   "start": 33.26,
+   "end": 34.04
+  },
+  {
+   "word": "with",
+   "start": 34.04,
+   "end": 34.26
+  },
+  {
+   "word": "you",
+   "start": 34.26,
+   "end": 34.46
+  },
+  {
+   "word": "so",
+   "start": 34.46,
+   "end": 34.66
+  },
+  {
+   "word": "you",
+   "start": 34.66,
+   "end": 34.72
+  },
+  {
+   "word": "can",
+   "start": 34.72,
+   "end": 34.82
+  },
+  {
+   "word": "jump",
+   "start": 34.82,
+   "end": 35.04
+  },
+  {
+   "word": "up.",
+   "start": 35.04,
+   "end": 35.4
+  },
+  {
+   "word": "Break",
+   "start": 35.4,
+   "end": 35.8
+  },
+  {
+   "word": "this",
+   "start": 35.8,
+   "end": 36.06
+  },
+  {
+   "word": "yellow",
+   "start": 36.06,
+   "end": 36.28
+  },
+  {
+   "word": "scoop",
+   "start": 36.28,
+   "end": 36.52
+  },
+  {
+   "word": "container",
+   "start": 36.52,
+   "end": 36.96
+  },
+  {
+   "word": "and",
+   "start": 36.96,
+   "end": 37.44
+  },
+  {
+   "word": "here",
+   "start": 37.44,
+   "end": 37.82
+  },
+  {
+   "word": "you're",
+   "start": 37.82,
+   "end": 38.2
+  },
+  {
+   "word": "gonna",
+   "start": 38.2,
+   "end": 38.26
+  },
+  {
+   "word": "find",
+   "start": 38.26,
+   "end": 38.62
+  },
+  {
+   "word": "legendary",
+   "start": 38.12,
+   "end": 39.52
+  },
+  {
+   "word": "Copperheads",
+   "start": 39.52,
+   "end": 40.56
+  },
+  {
+   "word": "W14",
+   "start": 40.56,
+   "end": 41.64
+  },
+  {
+   "word": "rifle",
+   "start": 41.64,
+   "end": 42.12
+  },
+  {
+   "word": "with",
+   "start": 42.12,
+   "end": 42.4
+  },
+  {
+   "word": "a",
+   "start": 42.4,
+   "end": 42.54
+  },
+  {
+   "word": "suppressor.",
+   "start": 42.54,
+   "end": 43.24
+  },
+  {
+   "word": "One",
+   "start": 43.24,
+   "end": 43.3
+  },
+  {
+   "word": "of",
+   "start": 43.3,
+   "end": 43.44
+  },
+  {
+   "word": "the",
+   "start": 43.44,
+   "end": 43.56
+  },
+  {
+   "word": "best",
+   "start": 43.56,
+   "end": 43.72
+  },
+  {
+   "word": "guns",
+   "start": 43.72,
+   "end": 44.02
+  },
+  {
+   "word": "in",
+   "start": 44.02,
+   "end": 44.2
+  },
+  {
+   "word": "the",
+   "start": 44.2,
+   "end": 44.32
+  },
+  {
+   "word": "game.",
+   "start": 43.94,
+   "end": 44.82
+  },
+  {
+   "word": "This",
+   "start": 44.82,
+   "end": 44.92
+  },
+  {
+   "word": "container",
+   "start": 44.92,
+   "end": 45.3
+  },
+  {
+   "word": "you're",
+   "start": 45.3,
+   "end": 45.5
+  },
+  {
+   "word": "gonna",
+   "start": 45.5,
+   "end": 45.58
+  },
+  {
+   "word": "need",
+   "start": 45.58,
+   "end": 45.78
+  },
+  {
+   "word": "a",
+   "start": 45.78,
+   "end": 45.9
+  },
+  {
+   "word": "helicopter",
+   "start": 45.9,
+   "end": 46.24
+  },
+  {
+   "word": "to",
+   "start": 46.24,
+   "end": 46.66
+  },
+  {
+   "word": "reach",
+   "start": 46.66,
+   "end": 47
+  },
+  {
+   "word": "to",
+   "start": 47,
+   "end": 47.16
+  },
+  {
+   "word": "this",
+   "start": 47.16,
+   "end": 47.34
+  },
+  {
+   "word": "scoop",
+   "start": 47.34,
+   "end": 47.48
+  },
+  {
+   "word": "container.",
+   "start": 47.48,
+   "end": 48.28
+  }
+ ]
+}

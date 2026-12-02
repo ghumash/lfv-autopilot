@@ -1,0 +1,246 @@
+{
+ "start": 0.0,
+ "end": 16.5,
+ "words": [
+  {
+   "word": "I",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "hope",
+   "start": 0.1,
+   "end": 0.12
+  },
+  {
+   "word": "you're",
+   "start": 0.12,
+   "end": 0.28
+  },
+  {
+   "word": "ready",
+   "start": 0.28,
+   "end": 0.42
+  },
+  {
+   "word": "to",
+   "start": 0.42,
+   "end": 0.54
+  },
+  {
+   "word": "go",
+   "start": 0.54,
+   "end": 0.64
+  },
+  {
+   "word": "tire",
+   "start": 0.64,
+   "end": 0.92
+  },
+  {
+   "word": "riding,",
+   "start": 0.92,
+   "end": 1.28
+  },
+  {
+   "word": "Lucia.",
+   "start": 1.28,
+   "end": 1.66
+  },
+  {
+   "word": "This",
+   "start": 1.2,
+   "end": 1.82
+  },
+  {
+   "word": "is",
+   "start": 1.82,
+   "end": 1.98
+  },
+  {
+   "word": "not",
+   "start": 1.98,
+   "end": 2.14
+  },
+  {
+   "word": "going",
+   "start": 2.14,
+   "end": 2.28
+  },
+  {
+   "word": "to",
+   "start": 2.28,
+   "end": 2.34
+  },
+  {
+   "word": "be",
+   "start": 2.34,
+   "end": 2.46
+  },
+  {
+   "word": "fun",
+   "start": 2.46,
+   "end": 2.66
+  },
+  {
+   "word": "for",
+   "start": 2.66,
+   "end": 2.84
+  },
+  {
+   "word": "you.",
+   "start": 2.84,
+   "end": 3.06
+  },
+  {
+   "word": "Yo.",
+   "start": 4.54,
+   "end": 4.74
+  },
+  {
+   "word": "I",
+   "start": 5.86,
+   "end": 6.28
+  },
+  {
+   "word": "didn't",
+   "start": 6.28,
+   "end": 6.42
+  },
+  {
+   "word": "even",
+   "start": 6.42,
+   "end": 6.56
+  },
+  {
+   "word": "know",
+   "start": 6.56,
+   "end": 6.68
+  },
+  {
+   "word": "you",
+   "start": 6.68,
+   "end": 6.78
+  },
+  {
+   "word": "could",
+   "start": 6.78,
+   "end": 6.88
+  },
+  {
+   "word": "do",
+   "start": 6.88,
+   "end": 7.08
+  },
+  {
+   "word": "this.",
+   "start": 7.08,
+   "end": 7.42
+  },
+  {
+   "word": "Yo.",
+   "start": 8.44,
+   "end": 8.68
+  },
+  {
+   "word": "Wait,",
+   "start": 9.4,
+   "end": 9.6
+  },
+  {
+   "word": "I'm",
+   "start": 9.6,
+   "end": 9.76
+  },
+  {
+   "word": "actually",
+   "start": 9.76,
+   "end": 10.02
+  },
+  {
+   "word": "getting",
+   "start": 10.02,
+   "end": 10.34
+  },
+  {
+   "word": "pulled",
+   "start": 10.34,
+   "end": 10.66
+  },
+  {
+   "word": "by",
+   "start": 10.66,
+   "end": 10.9
+  },
+  {
+   "word": "Jason",
+   "start": 10.9,
+   "end": 11.2
+  },
+  {
+   "word": "in",
+   "start": 11.2,
+   "end": 11.42
+  },
+  {
+   "word": "the",
+   "start": 11.42,
+   "end": 11.5
+  },
+  {
+   "word": "truck.",
+   "start": 11.5,
+   "end": 11.76
+  },
+  {
+   "word": "Oh,",
+   "start": 12.58,
+   "end": 12.72
+  },
+  {
+   "word": "no.",
+   "start": 12.72,
+   "end": 12.86
+  },
+  {
+   "word": "We",
+   "start": 12.52,
+   "end": 12.96
+  },
+  {
+   "word": "got",
+   "start": 12.96,
+   "end": 13.06
+  },
+  {
+   "word": "a",
+   "start": 13.06,
+   "end": 13.16
+  },
+  {
+   "word": "turn",
+   "start": 13.16,
+   "end": 13.28
+  },
+  {
+   "word": "coming",
+   "start": 13.28,
+   "end": 13.54
+  },
+  {
+   "word": "up.",
+   "start": 13.54,
+   "end": 13.72
+  },
+  {
+   "word": "Yo.",
+   "start": 15.38,
+   "end": 15.58
+  },
+  {
+   "word": "Oh.",
+   "start": 15.86,
+   "end": 16.98
+  }
+ ]
+}
