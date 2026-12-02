@@ -1730,9 +1730,10 @@
   "url": "https://www.twitch.tv/jynxzi/clip/JoyousTubularWolverineLitty-p-i72u4nXuwfzkK8"
  },
  "ig_DgbAJw1y8Xv": {
-  "status": "skip: спонсорская реклама конкурса Turtle Beach, не находка",
-  "found": "2026-12-02T00:03:53+00:00",
-  "url": "https://www.instagram.com/reel/DgbAJw1y8Xv/"
+  "status": "new",
+  "found": "2026-12-02T20:04:30+00:00",
+  "url": "https://www.instagram.com/reel/DgbAJw1y8Xv/",
+  "again": true
  },
  "ig_DgajgxxKuVh": {
   "status": "taken: gta6_112_skyline",
