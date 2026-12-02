@@ -1,0 +1,86 @@
+{
+ "start": 30.0,
+ "end": 63.5,
+ "words": [
+  {
+   "word": "Oh",
+   "start": 0,
+   "end": 1.16
+  },
+  {
+   "word": "Just",
+   "start": 17.98,
+   "end": 18.96
+  },
+  {
+   "word": "gotta",
+   "start": 18.96,
+   "end": 19.2
+  },
+  {
+   "word": "run",
+   "start": 19.2,
+   "end": 19.48
+  },
+  {
+   "word": "Not",
+   "start": 27.6,
+   "end": 27.68
+  },
+  {
+   "word": "in",
+   "start": 27.68,
+   "end": 27.84
+  },
+  {
+   "word": "the",
+   "start": 27.84,
+   "end": 27.94
+  },
+  {
+   "word": "direction",
+   "start": 27.94,
+   "end": 28.3
+  },
+  {
+   "word": "of",
+   "start": 28.3,
+   "end": 28.52
+  },
+  {
+   "word": "the",
+   "start": 28.52,
+   "end": 28.66
+  },
+  {
+   "word": "tank.",
+   "start": 28.66,
+   "end": 28.9
+  },
+  {
+   "word": "Oh,",
+   "start": 28.32,
+   "end": 29.84
+  },
+  {
+   "word": "fucking",
+   "start": 29.84,
+   "end": 30.24
+  },
+  {
+   "word": "hell.",
+   "start": 30.24,
+   "end": 30.84
+  },
+  {
+   "word": "Oh,",
+   "start": 31.38,
+   "end": 31.92
+  },
+  {
+   "word": "fuck.",
+   "start": 31.92,
+   "end": 33.98
+  }
+ ]
+}
