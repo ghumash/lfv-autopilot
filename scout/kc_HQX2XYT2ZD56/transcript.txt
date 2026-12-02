@@ -1,0 +1,11 @@
+[4.3] What happened 95?
+[4.5] What happened to you?
+[9.1] What happened to you?
+[8.9] What happened to you?
+[12.4] You're lying down the street.
+[15.5] You're going to get us.
+[18.0] You're going to put it in the car.
+[21.5] You're going to put it in the bag.
+[21.5] There's a guy in the bag.
+[25.5] No, I'm not a guy.
+[30.0] Yes I think I can see the other ones.
