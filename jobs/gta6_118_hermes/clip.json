@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgcdMBII48U.mp4",
+ "prep": {"game": "0,430,720,850", "cam": "0,0,720,400", "clean": [], "hide": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 49.0, "end": 82.0,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgcdMBII48U/", "clip_no": 118,
+ "hook": "Hidden *FREE* classic car in GTA 6",
+ "punches": [66.5, 72.5],
+ "title": "How to Get a Hidden FREE Classic Car in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *CLASSIC*", "t": 22.0}
+}
