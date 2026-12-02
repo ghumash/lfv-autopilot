@@ -1,0 +1,26 @@
+{
+ "id": "ig_DgbiSqmoqVn",
+ "kind": "reel",
+ "handle": "1chr1zz",
+ "url": "https://www.instagram.com/reel/DgbiSqmoqVn/",
+ "caption": "You can find old version of Jason and Lucia in GTA6 🤯 #gta6 #gta #grandtheftauto6 #gaming #mystery",
+ "views": 54341,
+ "likes": 1609,
+ "comments": 24,
+ "posted": "2026-12-02T02:59:54+0000",
+ "hours": 7.1,
+ "views_per_hour": 7683,
+ "views_vs_usual": 1.0,
+ "rocket": false,
+ "again": false,
+ "followers": 8891,
+ "duration_s": 50.0,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_DgbiSqmoqVn.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '49.966667', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_DgbiSqmoqVn.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-12-02T10:04:16+00:00"
+}
