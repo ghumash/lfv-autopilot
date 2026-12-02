@@ -1,0 +1,1 @@
+2026-12-02: publish gta6_112_skyline - после загрузки на YouTube git push проиграл гонку, published.json/queue.json/videos.json не сохранились; следующий запуск может загрузить ролик повторно - проверь YouTube-студию, при дубле удали лишний и запиши видео id в jobs/gta6_112_skyline/published.json.
