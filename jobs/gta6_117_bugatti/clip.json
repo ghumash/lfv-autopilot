@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgcwqmzoQSs.mp4",
+ "prep": {"game": "0,285,720,640", "hide": ["120,360,490,70", "0,780,270,145"], "cam": "0,780,270,215", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 17.7,
+ "streamer": "ohnepixel", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgcwqmzoQSs/", "clip_no": 117,
+ "hook": "GTA 6 *car damage* is brutal",
+ "punches": [1.0, 11.0],
+ "title": "GTA 6 Car Damage Turned a BUGATTI Into Scrap 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*WRECKED* BUGATTI", "t": 5.0}
+}
