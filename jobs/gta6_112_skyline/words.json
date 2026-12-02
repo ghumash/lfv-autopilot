@@ -1,0 +1,906 @@
+{
+ "start": 0.0,
+ "end": 47.6,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0.02,
+   "end": 0.42
+  },
+  {
+   "word": "we",
+   "start": 0.42,
+   "end": 0.5
+  },
+  {
+   "word": "found",
+   "start": 0.5,
+   "end": 0.68
+  },
+  {
+   "word": "the",
+   "start": 0.68,
+   "end": 0.86
+  },
+  {
+   "word": "most",
+   "start": 0.86,
+   "end": 1.04
+  },
+  {
+   "word": "rarest",
+   "start": 1.04,
+   "end": 1.52
+  },
+  {
+   "word": "Nissan",
+   "start": 1.52,
+   "end": 1.76
+  },
+  {
+   "word": "Skyline",
+   "start": 1.76,
+   "end": 2.26
+  },
+  {
+   "word": "in",
+   "start": 2.26,
+   "end": 2.54
+  },
+  {
+   "word": "GT6",
+   "start": 2.54,
+   "end": 3.18
+  },
+  {
+   "word": "right",
+   "start": 3.18,
+   "end": 3.56
+  },
+  {
+   "word": "here.",
+   "start": 3.56,
+   "end": 3.98
+  },
+  {
+   "word": "And",
+   "start": 3.42,
+   "end": 4.16
+  },
+  {
+   "word": "the",
+   "start": 4.16,
+   "end": 4.28
+  },
+  {
+   "word": "good",
+   "start": 4.28,
+   "end": 4.44
+  },
+  {
+   "word": "part",
+   "start": 4.44,
+   "end": 4.76
+  },
+  {
+   "word": "is",
+   "start": 4.76,
+   "end": 4.96
+  },
+  {
+   "word": "gonna",
+   "start": 4.96,
+   "end": 5.06
+  },
+  {
+   "word": "be",
+   "start": 5.06,
+   "end": 5.2
+  },
+  {
+   "word": "fully",
+   "start": 5.2,
+   "end": 5.58
+  },
+  {
+   "word": "upgraded",
+   "start": 5.58,
+   "end": 6.08
+  },
+  {
+   "word": "and",
+   "start": 6.08,
+   "end": 6.4
+  },
+  {
+   "word": "it's",
+   "start": 6.4,
+   "end": 6.64
+  },
+  {
+   "word": "gonna",
+   "start": 6.64,
+   "end": 6.74
+  },
+  {
+   "word": "have",
+   "start": 6.74,
+   "end": 6.98
+  },
+  {
+   "word": "nitrous",
+   "start": 6.98,
+   "end": 7.44
+  },
+  {
+   "word": "and",
+   "start": 7.44,
+   "end": 7.64
+  },
+  {
+   "word": "everything",
+   "start": 7.64,
+   "end": 7.84
+  },
+  {
+   "word": "on",
+   "start": 7.84,
+   "end": 8.12
+  },
+  {
+   "word": "it.",
+   "start": 8.12,
+   "end": 8.32
+  },
+  {
+   "word": "And",
+   "start": 7.78,
+   "end": 8.46
+  },
+  {
+   "word": "look",
+   "start": 8.46,
+   "end": 8.6
+  },
+  {
+   "word": "how",
+   "start": 8.6,
+   "end": 8.78
+  },
+  {
+   "word": "beautiful",
+   "start": 8.78,
+   "end": 9.02
+  },
+  {
+   "word": "it",
+   "start": 9.02,
+   "end": 9.24
+  },
+  {
+   "word": "is",
+   "start": 9.24,
+   "end": 9.42
+  },
+  {
+   "word": "too,",
+   "start": 9.42,
+   "end": 9.7
+  },
+  {
+   "word": "like",
+   "start": 9.7,
+   "end": 9.84
+  },
+  {
+   "word": "with",
+   "start": 9.84,
+   "end": 9.98
+  },
+  {
+   "word": "the",
+   "start": 9.98,
+   "end": 10.08
+  },
+  {
+   "word": "purple",
+   "start": 10.08,
+   "end": 10.38
+  },
+  {
+   "word": "lights",
+   "start": 10.38,
+   "end": 10.68
+  },
+  {
+   "word": "and",
+   "start": 10.68,
+   "end": 10.82
+  },
+  {
+   "word": "everything.",
+   "start": 10.82,
+   "end": 11.18
+  },
+  {
+   "word": "And",
+   "start": 10.62,
+   "end": 11.36
+  },
+  {
+   "word": "the",
+   "start": 11.36,
+   "end": 11.44
+  },
+  {
+   "word": "coolest",
+   "start": 11.44,
+   "end": 11.76
+  },
+  {
+   "word": "thing",
+   "start": 11.76,
+   "end": 12.02
+  },
+  {
+   "word": "with",
+   "start": 12.02,
+   "end": 12.2
+  },
+  {
+   "word": "this",
+   "start": 12.2,
+   "end": 12.36
+  },
+  {
+   "word": "Nissan",
+   "start": 12.36,
+   "end": 12.56
+  },
+  {
+   "word": "Skyline,",
+   "start": 12.56,
+   "end": 13
+  },
+  {
+   "word": "you're",
+   "start": 13,
+   "end": 13.22
+  },
+  {
+   "word": "gonna",
+   "start": 13.22,
+   "end": 13.24
+  },
+  {
+   "word": "see",
+   "start": 13.24,
+   "end": 13.4
+  },
+  {
+   "word": "it's",
+   "start": 13.4,
+   "end": 13.54
+  },
+  {
+   "word": "green.",
+   "start": 13.54,
+   "end": 14.08
+  },
+  {
+   "word": "It's",
+   "start": 13.5,
+   "end": 14.32
+  },
+  {
+   "word": "gonna",
+   "start": 14.32,
+   "end": 14.4
+  },
+  {
+   "word": "change",
+   "start": 14.4,
+   "end": 14.92
+  },
+  {
+   "word": "with",
+   "start": 14.92,
+   "end": 15.14
+  },
+  {
+   "word": "the",
+   "start": 15.14,
+   "end": 15.24
+  },
+  {
+   "word": "lights",
+   "start": 15.24,
+   "end": 15.6
+  },
+  {
+   "word": "to",
+   "start": 15.6,
+   "end": 15.78
+  },
+  {
+   "word": "pink.",
+   "start": 15.78,
+   "end": 16.44
+  },
+  {
+   "word": "And",
+   "start": 15.98,
+   "end": 16.84
+  },
+  {
+   "word": "if",
+   "start": 16.84,
+   "end": 16.96
+  },
+  {
+   "word": "you",
+   "start": 16.96,
+   "end": 17.02
+  },
+  {
+   "word": "go",
+   "start": 17.02,
+   "end": 17.16
+  },
+  {
+   "word": "over",
+   "start": 17.16,
+   "end": 17.32
+  },
+  {
+   "word": "here,",
+   "start": 17.32,
+   "end": 17.56
+  },
+  {
+   "word": "it's",
+   "start": 17.56,
+   "end": 17.68
+  },
+  {
+   "word": "gonna",
+   "start": 17.68,
+   "end": 17.74
+  },
+  {
+   "word": "be",
+   "start": 17.74,
+   "end": 17.92
+  },
+  {
+   "word": "purple.",
+   "start": 17.92,
+   "end": 18.76
+  },
+  {
+   "word": "Like,",
+   "start": 18.66,
+   "end": 18.98
+  },
+  {
+   "word": "look",
+   "start": 18.98,
+   "end": 19.42
+  },
+  {
+   "word": "at",
+   "start": 19.42,
+   "end": 19.64
+  },
+  {
+   "word": "it",
+   "start": 19.64,
+   "end": 19.74
+  },
+  {
+   "word": "guys.",
+   "start": 19.74,
+   "end": 20.28
+  },
+  {
+   "word": "And",
+   "start": 19.74,
+   "end": 20.54
+  },
+  {
+   "word": "where",
+   "start": 20.54,
+   "end": 20.66
+  },
+  {
+   "word": "to",
+   "start": 20.66,
+   "end": 20.8
+  },
+  {
+   "word": "find",
+   "start": 20.8,
+   "end": 20.94
+  },
+  {
+   "word": "the",
+   "start": 20.94,
+   "end": 21.08
+  },
+  {
+   "word": "most",
+   "start": 21.08,
+   "end": 21.24
+  },
+  {
+   "word": "rarest",
+   "start": 21.24,
+   "end": 21.56
+  },
+  {
+   "word": "Nissan",
+   "start": 21.56,
+   "end": 21.74
+  },
+  {
+   "word": "Skyline?",
+   "start": 21.74,
+   "end": 22.28
+  },
+  {
+   "word": "It's",
+   "start": 21.66,
+   "end": 22.36
+  },
+  {
+   "word": "gonna",
+   "start": 22.36,
+   "end": 22.4
+  },
+  {
+   "word": "be",
+   "start": 22.4,
+   "end": 22.58
+  },
+  {
+   "word": "right",
+   "start": 22.58,
+   "end": 22.82
+  },
+  {
+   "word": "here",
+   "start": 22.82,
+   "end": 22.98
+  },
+  {
+   "word": "in",
+   "start": 22.98,
+   "end": 23.08
+  },
+  {
+   "word": "Vice",
+   "start": 23.08,
+   "end": 23.26
+  },
+  {
+   "word": "Beach,",
+   "start": 23.26,
+   "end": 23.7
+  },
+  {
+   "word": "in",
+   "start": 23.7,
+   "end": 23.88
+  },
+  {
+   "word": "this",
+   "start": 23.88,
+   "end": 24.06
+  },
+  {
+   "word": "location",
+   "start": 24.06,
+   "end": 24.4
+  },
+  {
+   "word": "right",
+   "start": 24.4,
+   "end": 24.76
+  },
+  {
+   "word": "here.",
+   "start": 24.76,
+   "end": 25.22
+  },
+  {
+   "word": "But",
+   "start": 25.58,
+   "end": 25.74
+  },
+  {
+   "word": "the",
+   "start": 25.74,
+   "end": 25.92
+  },
+  {
+   "word": "thing",
+   "start": 25.92,
+   "end": 26.22
+  },
+  {
+   "word": "is",
+   "start": 26.22,
+   "end": 26.56
+  },
+  {
+   "word": "that",
+   "start": 26.56,
+   "end": 26.82
+  },
+  {
+   "word": "the",
+   "start": 26.82,
+   "end": 26.98
+  },
+  {
+   "word": "car",
+   "start": 26.98,
+   "end": 27.36
+  },
+  {
+   "word": "only",
+   "start": 27.36,
+   "end": 27.92
+  },
+  {
+   "word": "spawns",
+   "start": 27.92,
+   "end": 28.58
+  },
+  {
+   "word": "between",
+   "start": 28.58,
+   "end": 28.84
+  },
+  {
+   "word": "12am",
+   "start": 28.84,
+   "end": 29.76
+  },
+  {
+   "word": "and",
+   "start": 29.76,
+   "end": 30.1
+  },
+  {
+   "word": "2am.",
+   "start": 30.1,
+   "end": 30.84
+  },
+  {
+   "word": "So",
+   "start": 30.82,
+   "end": 30.96
+  },
+  {
+   "word": "first",
+   "start": 30.96,
+   "end": 31.26
+  },
+  {
+   "word": "you",
+   "start": 31.26,
+   "end": 31.4
+  },
+  {
+   "word": "have",
+   "start": 31.4,
+   "end": 31.5
+  },
+  {
+   "word": "to",
+   "start": 31.5,
+   "end": 31.66
+  },
+  {
+   "word": "do",
+   "start": 31.66,
+   "end": 31.8
+  },
+  {
+   "word": "this.",
+   "start": 31.8,
+   "end": 32.22
+  },
+  {
+   "word": "Go",
+   "start": 31.66,
+   "end": 32.36
+  },
+  {
+   "word": "to",
+   "start": 32.36,
+   "end": 32.52
+  },
+  {
+   "word": "sleep",
+   "start": 32.52,
+   "end": 32.66
+  },
+  {
+   "word": "with",
+   "start": 32.66,
+   "end": 32.9
+  },
+  {
+   "word": "Jason",
+   "start": 32.9,
+   "end": 33.12
+  },
+  {
+   "word": "or",
+   "start": 33.12,
+   "end": 33.38
+  },
+  {
+   "word": "Lucia,",
+   "start": 33.38,
+   "end": 33.76
+  },
+  {
+   "word": "depends",
+   "start": 33.76,
+   "end": 33.94
+  },
+  {
+   "word": "who",
+   "start": 33.94,
+   "end": 34.14
+  },
+  {
+   "word": "you",
+   "start": 34.14,
+   "end": 34.18
+  },
+  {
+   "word": "are",
+   "start": 34.18,
+   "end": 34.26
+  },
+  {
+   "word": "playing.",
+   "start": 34.26,
+   "end": 34.66
+  },
+  {
+   "word": "Go",
+   "start": 34.14,
+   "end": 34.8
+  },
+  {
+   "word": "to",
+   "start": 34.8,
+   "end": 35
+  },
+  {
+   "word": "sleep,",
+   "start": 35,
+   "end": 35.32
+  },
+  {
+   "word": "sleep",
+   "start": 35.32,
+   "end": 35.58
+  },
+  {
+   "word": "until",
+   "start": 35.58,
+   "end": 35.96
+  },
+  {
+   "word": "night.",
+   "start": 35.96,
+   "end": 36.46
+  },
+  {
+   "word": "Then",
+   "start": 35.98,
+   "end": 36.7
+  },
+  {
+   "word": "when",
+   "start": 36.7,
+   "end": 36.84
+  },
+  {
+   "word": "you",
+   "start": 36.84,
+   "end": 36.96
+  },
+  {
+   "word": "wake",
+   "start": 36.96,
+   "end": 37.14
+  },
+  {
+   "word": "up",
+   "start": 37.14,
+   "end": 37.28
+  },
+  {
+   "word": "with",
+   "start": 37.28,
+   "end": 37.42
+  },
+  {
+   "word": "Jason",
+   "start": 37.42,
+   "end": 37.66
+  },
+  {
+   "word": "or",
+   "start": 37.66,
+   "end": 37.94
+  },
+  {
+   "word": "Lucia,",
+   "start": 37.94,
+   "end": 38.5
+  },
+  {
+   "word": "go",
+   "start": 38.5,
+   "end": 38.68
+  },
+  {
+   "word": "call",
+   "start": 38.68,
+   "end": 38.98
+  },
+  {
+   "word": "a",
+   "start": 38.98,
+   "end": 39.12
+  },
+  {
+   "word": "car",
+   "start": 39.12,
+   "end": 39.3
+  },
+  {
+   "word": "service",
+   "start": 39.3,
+   "end": 39.66
+  },
+  {
+   "word": "and",
+   "start": 39.66,
+   "end": 39.94
+  },
+  {
+   "word": "drive",
+   "start": 39.94,
+   "end": 40.1
+  },
+  {
+   "word": "over",
+   "start": 40.1,
+   "end": 40.36
+  },
+  {
+   "word": "there.",
+   "start": 40.36,
+   "end": 40.56
+  },
+  {
+   "word": "Go",
+   "start": 40.54,
+   "end": 40.78
+  },
+  {
+   "word": "from",
+   "start": 40.78,
+   "end": 40.96
+  },
+  {
+   "word": "the",
+   "start": 40.96,
+   "end": 41.12
+  },
+  {
+   "word": "destination,",
+   "start": 41.12,
+   "end": 41.96
+  },
+  {
+   "word": "skip",
+   "start": 41.96,
+   "end": 42.1
+  },
+  {
+   "word": "journey.",
+   "start": 42.1,
+   "end": 42.74
+  },
+  {
+   "word": "And",
+   "start": 42.4,
+   "end": 43
+  },
+  {
+   "word": "when",
+   "start": 43,
+   "end": 43.14
+  },
+  {
+   "word": "you",
+   "start": 43.14,
+   "end": 43.28
+  },
+  {
+   "word": "get",
+   "start": 43.28,
+   "end": 43.42
+  },
+  {
+   "word": "off",
+   "start": 43.42,
+   "end": 43.58
+  },
+  {
+   "word": "the",
+   "start": 43.58,
+   "end": 43.74
+  },
+  {
+   "word": "car,",
+   "start": 43.74,
+   "end": 44.1
+  },
+  {
+   "word": "you're",
+   "start": 44.1,
+   "end": 44.28
+  },
+  {
+   "word": "gonna",
+   "start": 44.28,
+   "end": 44.34
+  },
+  {
+   "word": "see",
+   "start": 44.34,
+   "end": 44.68
+  },
+  {
+   "word": "the",
+   "start": 44.68,
+   "end": 44.84
+  },
+  {
+   "word": "Nissan",
+   "start": 44.84,
+   "end": 45.32
+  },
+  {
+   "word": "Skyline",
+   "start": 45.32,
+   "end": 46.08
+  },
+  {
+   "word": "right",
+   "start": 46.08,
+   "end": 46.36
+  },
+  {
+   "word": "here",
+   "start": 46.36,
+   "end": 46.7
+  },
+  {
+   "word": "parked.",
+   "start": 46.7,
+   "end": 48.08
+  }
+ ]
+}
