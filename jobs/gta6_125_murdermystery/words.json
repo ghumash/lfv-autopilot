@@ -1,0 +1,781 @@
+{
+ "start": 0.2,
+ "end": 34.3,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0,
+   "end": 0.4
+  },
+  {
+   "word": "we",
+   "start": 0.4,
+   "end": 0.52
+  },
+  {
+   "word": "found",
+   "start": 0.52,
+   "end": 0.76
+  },
+  {
+   "word": "the",
+   "start": 0.76,
+   "end": 0.94
+  },
+  {
+   "word": "other",
+   "start": 0.94,
+   "end": 1.22
+  },
+  {
+   "word": "sniper",
+   "start": 1.22,
+   "end": 1.68
+  },
+  {
+   "word": "that",
+   "start": 1.68,
+   "end": 1.98
+  },
+  {
+   "word": "was",
+   "start": 1.98,
+   "end": 2.26
+  },
+  {
+   "word": "in",
+   "start": 2.26,
+   "end": 2.52
+  },
+  {
+   "word": "the",
+   "start": 2.52,
+   "end": 2.72
+  },
+  {
+   "word": "recent",
+   "start": 2.72,
+   "end": 3.12
+  },
+  {
+   "word": "video",
+   "start": 3.12,
+   "end": 3.48
+  },
+  {
+   "word": "that",
+   "start": 3.48,
+   "end": 3.64
+  },
+  {
+   "word": "I",
+   "start": 3.64,
+   "end": 3.86
+  },
+  {
+   "word": "posted",
+   "start": 3.86,
+   "end": 4
+  },
+  {
+   "word": "about",
+   "start": 4,
+   "end": 4.2
+  },
+  {
+   "word": "the",
+   "start": 4.2,
+   "end": 4.42
+  },
+  {
+   "word": "guy",
+   "start": 4.42,
+   "end": 4.58
+  },
+  {
+   "word": "who",
+   "start": 4.58,
+   "end": 4.7
+  },
+  {
+   "word": "got",
+   "start": 4.7,
+   "end": 4.88
+  },
+  {
+   "word": "shot",
+   "start": 4.88,
+   "end": 5.16
+  },
+  {
+   "word": "in",
+   "start": 5.16,
+   "end": 5.34
+  },
+  {
+   "word": "the",
+   "start": 5.34,
+   "end": 5.42
+  },
+  {
+   "word": "parking",
+   "start": 5.42,
+   "end": 5.68
+  },
+  {
+   "word": "spot.",
+   "start": 5.68,
+   "end": 6.16
+  },
+  {
+   "word": "And",
+   "start": 6.08,
+   "end": 6.28
+  },
+  {
+   "word": "we",
+   "start": 6.28,
+   "end": 6.42
+  },
+  {
+   "word": "saw",
+   "start": 6.42,
+   "end": 6.56
+  },
+  {
+   "word": "that",
+   "start": 6.56,
+   "end": 6.74
+  },
+  {
+   "word": "UFO",
+   "start": 6.74,
+   "end": 7.06
+  },
+  {
+   "word": "on",
+   "start": 7.06,
+   "end": 7.6
+  },
+  {
+   "word": "the",
+   "start": 7.6,
+   "end": 7.74
+  },
+  {
+   "word": "top",
+   "start": 7.74,
+   "end": 7.84
+  },
+  {
+   "word": "of",
+   "start": 7.84,
+   "end": 7.98
+  },
+  {
+   "word": "the",
+   "start": 7.98,
+   "end": 8.08
+  },
+  {
+   "word": "building.",
+   "start": 8.08,
+   "end": 8.32
+  },
+  {
+   "word": "And",
+   "start": 8.56,
+   "end": 8.72
+  },
+  {
+   "word": "here",
+   "start": 8.72,
+   "end": 8.84
+  },
+  {
+   "word": "we",
+   "start": 8.84,
+   "end": 8.98
+  },
+  {
+   "word": "have",
+   "start": 8.98,
+   "end": 9.1
+  },
+  {
+   "word": "the",
+   "start": 9.1,
+   "end": 9.26
+  },
+  {
+   "word": "picture",
+   "start": 9.26,
+   "end": 9.46
+  },
+  {
+   "word": "of",
+   "start": 9.46,
+   "end": 9.62
+  },
+  {
+   "word": "the",
+   "start": 9.62,
+   "end": 9.76
+  },
+  {
+   "word": "guy",
+   "start": 9.76,
+   "end": 10
+  },
+  {
+   "word": "in",
+   "start": 10,
+   "end": 10.16
+  },
+  {
+   "word": "the",
+   "start": 10.16,
+   "end": 10.26
+  },
+  {
+   "word": "parking",
+   "start": 10.26,
+   "end": 10.56
+  },
+  {
+   "word": "spot",
+   "start": 10.56,
+   "end": 10.86
+  },
+  {
+   "word": "that",
+   "start": 10.86,
+   "end": 11.18
+  },
+  {
+   "word": "got",
+   "start": 11.18,
+   "end": 11.38
+  },
+  {
+   "word": "shot",
+   "start": 11.38,
+   "end": 11.62
+  },
+  {
+   "word": "by",
+   "start": 11.62,
+   "end": 11.82
+  },
+  {
+   "word": "this",
+   "start": 11.82,
+   "end": 12.04
+  },
+  {
+   "word": "guy",
+   "start": 12.04,
+   "end": 12.26
+  },
+  {
+   "word": "right",
+   "start": 12.26,
+   "end": 12.52
+  },
+  {
+   "word": "here.",
+   "start": 12.52,
+   "end": 12.92
+  },
+  {
+   "word": "But",
+   "start": 12.88,
+   "end": 13.08
+  },
+  {
+   "word": "who",
+   "start": 13.08,
+   "end": 13.22
+  },
+  {
+   "word": "shot",
+   "start": 13.22,
+   "end": 13.5
+  },
+  {
+   "word": "this",
+   "start": 13.5,
+   "end": 13.74
+  },
+  {
+   "word": "guy?",
+   "start": 13.74,
+   "end": 14.06
+  },
+  {
+   "word": "It",
+   "start": 14.18,
+   "end": 14.4
+  },
+  {
+   "word": "looks",
+   "start": 14.4,
+   "end": 14.54
+  },
+  {
+   "word": "like",
+   "start": 14.54,
+   "end": 14.78
+  },
+  {
+   "word": "the",
+   "start": 14.78,
+   "end": 14.98
+  },
+  {
+   "word": "guy",
+   "start": 14.98,
+   "end": 15.18
+  },
+  {
+   "word": "got",
+   "start": 15.18,
+   "end": 15.38
+  },
+  {
+   "word": "shot",
+   "start": 15.38,
+   "end": 15.62
+  },
+  {
+   "word": "from",
+   "start": 15.62,
+   "end": 15.76
+  },
+  {
+   "word": "the",
+   "start": 15.76,
+   "end": 15.84
+  },
+  {
+   "word": "front.",
+   "start": 15.84,
+   "end": 16.06
+  },
+  {
+   "word": "And",
+   "start": 16.26,
+   "end": 16.46
+  },
+  {
+   "word": "I",
+   "start": 16.46,
+   "end": 16.54
+  },
+  {
+   "word": "really",
+   "start": 16.54,
+   "end": 16.76
+  },
+  {
+   "word": "believe",
+   "start": 16.76,
+   "end": 17.08
+  },
+  {
+   "word": "it's",
+   "start": 17.08,
+   "end": 17.42
+  },
+  {
+   "word": "this",
+   "start": 17.42,
+   "end": 17.62
+  },
+  {
+   "word": "building",
+   "start": 17.62,
+   "end": 17.92
+  },
+  {
+   "word": "right",
+   "start": 17.92,
+   "end": 18.18
+  },
+  {
+   "word": "here.",
+   "start": 18.18,
+   "end": 18.56
+  },
+  {
+   "word": "You're",
+   "start": 18.54,
+   "end": 18.72
+  },
+  {
+   "word": "gonna",
+   "start": 18.72,
+   "end": 18.78
+  },
+  {
+   "word": "see",
+   "start": 18.78,
+   "end": 18.96
+  },
+  {
+   "word": "it",
+   "start": 18.96,
+   "end": 19.1
+  },
+  {
+   "word": "right",
+   "start": 19.1,
+   "end": 19.26
+  },
+  {
+   "word": "now.",
+   "start": 19.26,
+   "end": 19.54
+  },
+  {
+   "word": "Location",
+   "start": 19.5,
+   "end": 19.88
+  },
+  {
+   "word": "from",
+   "start": 19.88,
+   "end": 20.08
+  },
+  {
+   "word": "the",
+   "start": 20.08,
+   "end": 20.22
+  },
+  {
+   "word": "guy",
+   "start": 20.22,
+   "end": 20.4
+  },
+  {
+   "word": "who",
+   "start": 20.4,
+   "end": 20.54
+  },
+  {
+   "word": "killed",
+   "start": 20.54,
+   "end": 20.8
+  },
+  {
+   "word": "the",
+   "start": 20.8,
+   "end": 20.98
+  },
+  {
+   "word": "guy",
+   "start": 20.98,
+   "end": 21.1
+  },
+  {
+   "word": "in",
+   "start": 21.1,
+   "end": 21.26
+  },
+  {
+   "word": "the",
+   "start": 21.26,
+   "end": 21.3
+  },
+  {
+   "word": "parking",
+   "start": 21.3,
+   "end": 21.56
+  },
+  {
+   "word": "spot",
+   "start": 21.56,
+   "end": 21.78
+  },
+  {
+   "word": "is",
+   "start": 21.78,
+   "end": 22.06
+  },
+  {
+   "word": "right",
+   "start": 22.06,
+   "end": 22.48
+  },
+  {
+   "word": "here",
+   "start": 22.48,
+   "end": 22.68
+  },
+  {
+   "word": "in",
+   "start": 22.68,
+   "end": 22.8
+  },
+  {
+   "word": "this",
+   "start": 22.8,
+   "end": 22.92
+  },
+  {
+   "word": "hotel",
+   "start": 22.92,
+   "end": 23.22
+  },
+  {
+   "word": "on",
+   "start": 23.22,
+   "end": 23.46
+  },
+  {
+   "word": "the",
+   "start": 23.46,
+   "end": 23.58
+  },
+  {
+   "word": "roof.",
+   "start": 23.58,
+   "end": 23.92
+  },
+  {
+   "word": "And",
+   "start": 23.8,
+   "end": 24
+  },
+  {
+   "word": "right",
+   "start": 24,
+   "end": 24.22
+  },
+  {
+   "word": "here",
+   "start": 24.22,
+   "end": 24.42
+  },
+  {
+   "word": "we",
+   "start": 24.42,
+   "end": 24.6
+  },
+  {
+   "word": "can",
+   "start": 24.6,
+   "end": 24.72
+  },
+  {
+   "word": "find",
+   "start": 24.72,
+   "end": 24.98
+  },
+  {
+   "word": "the",
+   "start": 24.98,
+   "end": 25.16
+  },
+  {
+   "word": "third",
+   "start": 25.16,
+   "end": 25.42
+  },
+  {
+   "word": "guy",
+   "start": 25.42,
+   "end": 25.82
+  },
+  {
+   "word": "who",
+   "start": 25.82,
+   "end": 26.22
+  },
+  {
+   "word": "shot",
+   "start": 26.22,
+   "end": 26.5
+  },
+  {
+   "word": "the",
+   "start": 26.5,
+   "end": 26.66
+  },
+  {
+   "word": "guy",
+   "start": 26.66,
+   "end": 26.78
+  },
+  {
+   "word": "over",
+   "start": 26.78,
+   "end": 27.1
+  },
+  {
+   "word": "there.",
+   "start": 27.1,
+   "end": 27.62
+  },
+  {
+   "word": "And",
+   "start": 27.5,
+   "end": 27.66
+  },
+  {
+   "word": "the",
+   "start": 27.66,
+   "end": 27.8
+  },
+  {
+   "word": "guy",
+   "start": 27.8,
+   "end": 27.96
+  },
+  {
+   "word": "over",
+   "start": 27.96,
+   "end": 28.14
+  },
+  {
+   "word": "there",
+   "start": 28.14,
+   "end": 28.38
+  },
+  {
+   "word": "shot",
+   "start": 28.38,
+   "end": 28.64
+  },
+  {
+   "word": "the",
+   "start": 28.64,
+   "end": 28.82
+  },
+  {
+   "word": "guy",
+   "start": 28.82,
+   "end": 29
+  },
+  {
+   "word": "in",
+   "start": 29,
+   "end": 29.16
+  },
+  {
+   "word": "the",
+   "start": 29.16,
+   "end": 29.26
+  },
+  {
+   "word": "parking",
+   "start": 29.26,
+   "end": 29.54
+  },
+  {
+   "word": "spot.",
+   "start": 29.54,
+   "end": 29.98
+  },
+  {
+   "word": "And",
+   "start": 30,
+   "end": 30.2
+  },
+  {
+   "word": "this",
+   "start": 30.2,
+   "end": 30.4
+  },
+  {
+   "word": "guy",
+   "start": 30.4,
+   "end": 30.54
+  },
+  {
+   "word": "got",
+   "start": 30.54,
+   "end": 30.72
+  },
+  {
+   "word": "shot",
+   "start": 30.72,
+   "end": 30.92
+  },
+  {
+   "word": "by",
+   "start": 30.92,
+   "end": 31.1
+  },
+  {
+   "word": "a",
+   "start": 31.1,
+   "end": 31.26
+  },
+  {
+   "word": "girl",
+   "start": 31.26,
+   "end": 31.42
+  },
+  {
+   "word": "on",
+   "start": 31.42,
+   "end": 31.82
+  },
+  {
+   "word": "the",
+   "start": 31.82,
+   "end": 31.88
+  },
+  {
+   "word": "top",
+   "start": 31.88,
+   "end": 32
+  },
+  {
+   "word": "of",
+   "start": 32,
+   "end": 32.14
+  },
+  {
+   "word": "this",
+   "start": 32.14,
+   "end": 32.36
+  },
+  {
+   "word": "building",
+   "start": 32.36,
+   "end": 32.68
+  },
+  {
+   "word": "who",
+   "start": 32.68,
+   "end": 32.88
+  },
+  {
+   "word": "got",
+   "start": 32.88,
+   "end": 33.02
+  },
+  {
+   "word": "kidnapped",
+   "start": 33.02,
+   "end": 33.32
+  },
+  {
+   "word": "by",
+   "start": 33.32,
+   "end": 33.72
+  },
+  {
+   "word": "a",
+   "start": 33.72,
+   "end": 33.82
+  },
+  {
+   "word": "UFO.",
+   "start": 33.82,
+   "end": 34.58
+  }
+ ]
+}
