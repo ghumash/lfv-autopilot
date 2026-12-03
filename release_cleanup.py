@@ -42,6 +42,8 @@ def refs() -> dict[str, str]:
 
 
 def main(tag: str, dry: bool):
+    if tag != "jobs":                                   # готовые ролики (релиз «clips») не трогаем никогда
+        sys.exit(f"уборка только релиза jobs, не {tag}")
     repo = json.loads(gh("repo", "view", "--json", "nameWithOwner"))["nameWithOwner"]
     assets = json.loads(gh("api", f"repos/{repo}/releases/tags/{tag}", "-q", ".assets"))
     used, now = refs(), datetime.now(timezone.utc)
