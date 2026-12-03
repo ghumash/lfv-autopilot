@@ -1,0 +1,31 @@
+[0.0] Who is this?
+[1.0] You know how long I've been waiting here?
+[2.4] He's in the ignition.
+[3.5] Park.
+[3.6] Don't mind if I do.
+[5.0] Register for 36K?
+[8.0] What?
+[9.0] A few moments later.
+[10.3] You lost my car?
+[12.8] This hotel!
+[13.1] Hey!
+[14.0] He's not my car!
+[14.9] Fuck!
+[15.5] Fuckin'!
+[15.9] It's my car!
+[17.8] No!
+[18.4] No!
+[19.2] No!
+[20.0] No!
+[20.7] No!
+[21.2] No!
+[21.8] No!
+[22.8] No!
+[23.0] No!
+[23.1] No!
+[23.3] No!
+[22.8] Give me my car back!
+[23.6] No!
+[24.6] Get out!
+[26.3] I have mind control.
+[27.0] I sold this car like a week ago.
