@@ -42,7 +42,7 @@ SLOTS_ET = ["11:00", "14:00", "16:00", "19:00", "22:00"]          # Настро
 LEAD = timedelta(hours=3)   # грузим минимум за 3 ч до выхода: YouTube успевает обработать HD (Тигран 2026-11-27)
 TOKEN = Path.home() / ".config" / "lfv" / "yt_token.json"
 TAGS = ["GTA 6", "GTA VI", "GTA 6 clips", "GTA 6 funny moments", "streamer clips", "Grand Theft Auto 6"]
-LINKS = {"twitch": "twitch.tv/{}", "kick": "kick.com/{}", "youtube": "{}", "instagram": "{}"}
+LINKS = {"twitch": "twitch.tv/{}", "kick": "kick.com/{}", "tiktok": "tiktok.com/@{}", "youtube": "{}", "instagram": "{}"}
 
 
 def client_secret() -> str:
@@ -105,10 +105,10 @@ def free_slot(taken: dict, after: datetime) -> datetime:
 def meta(folder: Path) -> dict:
     c = json.loads((folder / "clip.json").read_text(encoding="utf-8"))
     name, plat = c["streamer"], c.get("platform", "twitch")
-    link = c.get("source_url") if plat in ("youtube", "instagram") else LINKS.get(plat, "{}").format(name.lower().replace(" ", ""))
+    link = c.get("source_url") or LINKS.get(plat, "{}").format(name.lower().replace(" ", ""))
     who = "Streamer" if plat in ("twitch", "kick") else "Creator"
     tag = "".join(ch for ch in name.title() if ch.isalnum())
-    title = c["title"] if "#GTA6" in c["title"] else f"{c['title']} #GTA6"
+    title = c["title"] if "#GTA6" in c["title"] else f"{c['title'][:94].rstrip()} #GTA6"
     desc = (f"{who}: {name} - {link.replace('https://', '').replace('www.', '')}\n"
             f"Clip from their GTA 6 {'stream' if who == 'Streamer' else 'gameplay'}. Full credit to the {who.lower()}.\n\n"
             "Live From Vice - the best GTA 6 streamer moments. New Shorts every day, subscribe!\n\n"

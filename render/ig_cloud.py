@@ -86,7 +86,7 @@ SYNC_STATE = HERE / "cloud" / "sync_state.json"   # отпечатки файл�
 def sync_pairs() -> list[tuple[Path, Path]]:
     """(файл на компьютере, файл в облаке). Облачный Claude (разбор, доктор) правит облачную копию - она приезжает сюда."""
     render = CLONE / "render"
-    pairs = [(HERE / f, CLONE / f) for f in ("ig_publish.py", "yt_upload.py", "analytics.py", "cloud_publish.py")]
+    pairs = [(HERE / f, CLONE / f) for f in ("ig_publish.py", "yt_upload.py", "analytics.py", "cloud_publish.py", "release_cleanup.py")]
     pairs += [(f, CLONE / ".github" / "workflows" / f.name) for f in sorted((HERE / "cloud").glob("*.yml"))]
     pairs += [(HERE / f, render / f) for f in ("make_clip.py", "check_clip.py", "cutout_cam.py", "mute_music.py",
                                                "make_cover.py", "make_intro_fx.py", "ig_cloud.py", "ig_publish.py",
