@@ -1,0 +1,551 @@
+{
+ "start": 0.0,
+ "end": 27.3,
+ "words": [
+  {
+   "word": "Remember",
+   "start": 0.14,
+   "end": 0.4
+  },
+  {
+   "word": "Jason's",
+   "start": 0.4,
+   "end": 0.92
+  },
+  {
+   "word": "truck",
+   "start": 0.92,
+   "end": 1.12
+  },
+  {
+   "word": "that",
+   "start": 1.12,
+   "end": 1.32
+  },
+  {
+   "word": "you",
+   "start": 1.32,
+   "end": 1.4
+  },
+  {
+   "word": "lost",
+   "start": 1.4,
+   "end": 1.66
+  },
+  {
+   "word": "in",
+   "start": 1.66,
+   "end": 1.88
+  },
+  {
+   "word": "chapter",
+   "start": 1.88,
+   "end": 2.04
+  },
+  {
+   "word": "1",
+   "start": 2.04,
+   "end": 2.3
+  },
+  {
+   "word": "of",
+   "start": 2.3,
+   "end": 2.42
+  },
+  {
+   "word": "GTA",
+   "start": 2.42,
+   "end": 2.7
+  },
+  {
+   "word": "6?",
+   "start": 2.7,
+   "end": 3.16
+  },
+  {
+   "word": "You",
+   "start": 3.1,
+   "end": 3.38
+  },
+  {
+   "word": "guys",
+   "start": 3.38,
+   "end": 3.48
+  },
+  {
+   "word": "can",
+   "start": 3.48,
+   "end": 3.66
+  },
+  {
+   "word": "actually",
+   "start": 3.66,
+   "end": 3.88
+  },
+  {
+   "word": "get",
+   "start": 3.88,
+   "end": 4.16
+  },
+  {
+   "word": "it",
+   "start": 4.16,
+   "end": 4.3
+  },
+  {
+   "word": "back",
+   "start": 4.3,
+   "end": 4.48
+  },
+  {
+   "word": "with",
+   "start": 4.48,
+   "end": 4.72
+  },
+  {
+   "word": "every",
+   "start": 4.72,
+   "end": 4.98
+  },
+  {
+   "word": "single",
+   "start": 4.98,
+   "end": 5.18
+  },
+  {
+   "word": "mod",
+   "start": 5.18,
+   "end": 5.48
+  },
+  {
+   "word": "that",
+   "start": 5.48,
+   "end": 5.66
+  },
+  {
+   "word": "you",
+   "start": 5.66,
+   "end": 5.76
+  },
+  {
+   "word": "put",
+   "start": 5.76,
+   "end": 5.9
+  },
+  {
+   "word": "into",
+   "start": 5.9,
+   "end": 6.08
+  },
+  {
+   "word": "it.",
+   "start": 6.08,
+   "end": 6.32
+  },
+  {
+   "word": "Once",
+   "start": 6.3,
+   "end": 6.54
+  },
+  {
+   "word": "you",
+   "start": 6.54,
+   "end": 6.64
+  },
+  {
+   "word": "beat",
+   "start": 6.64,
+   "end": 6.74
+  },
+  {
+   "word": "the",
+   "start": 6.74,
+   "end": 6.88
+  },
+  {
+   "word": "story,",
+   "start": 6.88,
+   "end": 7.26
+  },
+  {
+   "word": "head",
+   "start": 7.26,
+   "end": 7.48
+  },
+  {
+   "word": "to",
+   "start": 7.48,
+   "end": 7.62
+  },
+  {
+   "word": "the",
+   "start": 7.62,
+   "end": 7.76
+  },
+  {
+   "word": "Big",
+   "start": 7.76,
+   "end": 7.92
+  },
+  {
+   "word": "Shot's",
+   "start": 7.92,
+   "end": 8.26
+  },
+  {
+   "word": "gun",
+   "start": 8.26,
+   "end": 8.44
+  },
+  {
+   "word": "shop",
+   "start": 8.44,
+   "end": 8.7
+  },
+  {
+   "word": "on",
+   "start": 8.7,
+   "end": 8.94
+  },
+  {
+   "word": "Palomito",
+   "start": 8.94,
+   "end": 9.34
+  },
+  {
+   "word": "Avenue",
+   "start": 9.34,
+   "end": 9.68
+  },
+  {
+   "word": "in",
+   "start": 9.68,
+   "end": 10.1
+  },
+  {
+   "word": "East",
+   "start": 10.1,
+   "end": 10.24
+  },
+  {
+   "word": "Hamlet,",
+   "start": 10.24,
+   "end": 10.76
+  },
+  {
+   "word": "face",
+   "start": 10.4,
+   "end": 11.04
+  },
+  {
+   "word": "the",
+   "start": 11.04,
+   "end": 11.22
+  },
+  {
+   "word": "front",
+   "start": 11.22,
+   "end": 11.36
+  },
+  {
+   "word": "entrance,",
+   "start": 11.36,
+   "end": 12.02
+  },
+  {
+   "word": "then",
+   "start": 12.02,
+   "end": 12.12
+  },
+  {
+   "word": "take",
+   "start": 12.12,
+   "end": 12.28
+  },
+  {
+   "word": "the",
+   "start": 12.28,
+   "end": 12.42
+  },
+  {
+   "word": "alley",
+   "start": 12.42,
+   "end": 12.7
+  },
+  {
+   "word": "on",
+   "start": 12.7,
+   "end": 12.96
+  },
+  {
+   "word": "your",
+   "start": 12.96,
+   "end": 13.08
+  },
+  {
+   "word": "left.",
+   "start": 13.08,
+   "end": 13.4
+  },
+  {
+   "word": "Open",
+   "start": 13.2,
+   "end": 13.76
+  },
+  {
+   "word": "the",
+   "start": 13.76,
+   "end": 13.86
+  },
+  {
+   "word": "garage",
+   "start": 13.86,
+   "end": 14.08
+  },
+  {
+   "word": "door",
+   "start": 14.08,
+   "end": 14.4
+  },
+  {
+   "word": "and",
+   "start": 14.4,
+   "end": 14.68
+  },
+  {
+   "word": "there's",
+   "start": 14.68,
+   "end": 14.94
+  },
+  {
+   "word": "your",
+   "start": 14.94,
+   "end": 15.08
+  },
+  {
+   "word": "70",
+   "start": 15.08,
+   "end": 15.42
+  },
+  {
+   "word": "Vapid",
+   "start": 15.42,
+   "end": 15.88
+  },
+  {
+   "word": "Grotto,",
+   "start": 15.88,
+   "end": 16.48
+  },
+  {
+   "word": "exactly",
+   "start": 16.48,
+   "end": 17.02
+  },
+  {
+   "word": "how",
+   "start": 17.02,
+   "end": 17.3
+  },
+  {
+   "word": "you",
+   "start": 17.3,
+   "end": 17.5
+  },
+  {
+   "word": "left",
+   "start": 17.5,
+   "end": 17.78
+  },
+  {
+   "word": "it.",
+   "start": 17.78,
+   "end": 18.02
+  },
+  {
+   "word": "Before",
+   "start": 18.04,
+   "end": 18.4
+  },
+  {
+   "word": "you",
+   "start": 18.4,
+   "end": 18.54
+  },
+  {
+   "word": "drive",
+   "start": 18.54,
+   "end": 18.7
+  },
+  {
+   "word": "off,",
+   "start": 18.7,
+   "end": 19.08
+  },
+  {
+   "word": "go",
+   "start": 19.08,
+   "end": 19.2
+  },
+  {
+   "word": "through",
+   "start": 19.2,
+   "end": 19.38
+  },
+  {
+   "word": "the",
+   "start": 19.38,
+   "end": 19.52
+  },
+  {
+   "word": "doors",
+   "start": 19.52,
+   "end": 19.74
+  },
+  {
+   "word": "behind",
+   "start": 19.74,
+   "end": 20.04
+  },
+  {
+   "word": "the",
+   "start": 20.04,
+   "end": 20.2
+  },
+  {
+   "word": "truck.",
+   "start": 20.2,
+   "end": 20.58
+  },
+  {
+   "word": "Brian's",
+   "start": 20.74,
+   "end": 21.18
+  },
+  {
+   "word": "1922",
+   "start": 21.18,
+   "end": 21.94
+  },
+  {
+   "word": "pistol",
+   "start": 21.94,
+   "end": 22.36
+  },
+  {
+   "word": "is",
+   "start": 22.36,
+   "end": 22.62
+  },
+  {
+   "word": "sitting",
+   "start": 22.62,
+   "end": 22.78
+  },
+  {
+   "word": "on",
+   "start": 22.78,
+   "end": 22.96
+  },
+  {
+   "word": "the",
+   "start": 22.96,
+   "end": 23.08
+  },
+  {
+   "word": "table.",
+   "start": 23.08,
+   "end": 23.44
+  },
+  {
+   "word": "Grab",
+   "start": 23.14,
+   "end": 23.68
+  },
+  {
+   "word": "it,",
+   "start": 23.68,
+   "end": 23.96
+  },
+  {
+   "word": "hop",
+   "start": 23.96,
+   "end": 24.18
+  },
+  {
+   "word": "in",
+   "start": 24.18,
+   "end": 24.32
+  },
+  {
+   "word": "the",
+   "start": 24.32,
+   "end": 24.48
+  },
+  {
+   "word": "ganado,",
+   "start": 24.48,
+   "end": 24.98
+  },
+  {
+   "word": "and",
+   "start": 24.98,
+   "end": 25.24
+  },
+  {
+   "word": "you",
+   "start": 25.24,
+   "end": 25.32
+  },
+  {
+   "word": "get",
+   "start": 25.32,
+   "end": 25.4
+  },
+  {
+   "word": "to",
+   "start": 25.4,
+   "end": 25.54
+  },
+  {
+   "word": "keep",
+   "start": 25.54,
+   "end": 25.68
+  },
+  {
+   "word": "the",
+   "start": 25.68,
+   "end": 25.82
+  },
+  {
+   "word": "whole",
+   "start": 25.82,
+   "end": 25.92
+  },
+  {
+   "word": "garage",
+   "start": 25.92,
+   "end": 26.24
+  },
+  {
+   "word": "for",
+   "start": 26.24,
+   "end": 26.42
+  },
+  {
+   "word": "free",
+   "start": 26.42,
+   "end": 26.66
+  },
+  {
+   "word": "as",
+   "start": 26.66,
+   "end": 26.86
+  },
+  {
+   "word": "well.",
+   "start": 26.86,
+   "end": 27.14
+  }
+ ]
+}
