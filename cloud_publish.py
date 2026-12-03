@@ -56,18 +56,37 @@ def fast_slot(taken: dict) -> datetime:
     return yt_upload.free_slot(taken, datetime.now(timezone.utc) + timedelta(hours=1))
 
 
+def already_uploaded(yt, title: str):
+    """Ролик с этим названием уже среди 50 последних загрузок канала -> (id, время выхода), иначе None.
+    Защита от дубля (2026-12-02, gta6_112_skyline): прошлый запуск загрузил ролик, но git push проиграл гонку и
+    published.json не сохранился - следующий запуск загрузил тот же ролик второй раз."""
+    ch = yt.channels().list(part="contentDetails", mine=True).execute()["items"][0]
+    up = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+    items = yt.playlistItems().list(part="contentDetails", playlistId=up, maxResults=50).execute().get("items", [])
+    ids = [i["contentDetails"]["videoId"] for i in items]
+    for v in yt.videos().list(part="snippet,status", id=",".join(ids)).execute().get("items", []) if ids else []:
+        if v["snippet"]["title"] == title:
+            t = v["status"].get("publishAt") or v["snippet"]["publishedAt"]
+            return v["id"], datetime.fromisoformat(t.replace("Z", "+00:00"))
+    return None
+
+
 def publish(yt, folder: str) -> bool:
     job = REPO / "jobs" / folder
     d = download(folder)
-    taken = yt_upload.scheduled(yt)
-    at = fast_slot(taken)
-    try:
-        vid = yt_upload.upload(yt, d, at, False)
-    except Exception as e:  # noqa: BLE001
-        if "uploadLimitExceeded" in str(e):
-            print("лимит загрузок YouTube - следующий запуск")
-            return False
-        raise
+    found = already_uploaded(yt, yt_upload.meta(d)["title"])
+    if found:
+        vid, at = found
+        print(f"{folder}: уже на YouTube ({vid}) - не гружу второй раз, только записываю итог")
+    else:
+        at = fast_slot(yt_upload.scheduled(yt))
+        try:
+            vid = yt_upload.upload(yt, d, at, False)
+        except Exception as e:  # noqa: BLE001
+            if "uploadLimitExceeded" in str(e):
+                print("лимит загрузок YouTube - следующий запуск")
+                return False
+            raise
     at_et = at.astimezone(yt_upload.ET).strftime("%Y-%m-%d %H:%M")
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
                                 str(d / "clip.mp4")], capture_output=True, text=True).stdout)
