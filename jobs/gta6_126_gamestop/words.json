@@ -1,0 +1,626 @@
+{
+ "start": 0.0,
+ "end": 32.6,
+ "words": [
+  {
+   "word": "Our",
+   "start": 0.18,
+   "end": 0.32
+  },
+  {
+   "word": "next",
+   "start": 0.32,
+   "end": 0.72
+  },
+  {
+   "word": "door,",
+   "start": 0.72,
+   "end": 1.54
+  },
+  {
+   "word": "GameStop.",
+   "start": 1.54,
+   "end": 2.4
+  },
+  {
+   "word": "Now,",
+   "start": 2.56,
+   "end": 2.76
+  },
+  {
+   "word": "I've",
+   "start": 2.76,
+   "end": 2.88
+  },
+  {
+   "word": "heard",
+   "start": 2.88,
+   "end": 3.02
+  },
+  {
+   "word": "that",
+   "start": 3.02,
+   "end": 3.2
+  },
+  {
+   "word": "the",
+   "start": 3.2,
+   "end": 3.32
+  },
+  {
+   "word": "people",
+   "start": 3.32,
+   "end": 3.52
+  },
+  {
+   "word": "in",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "word": "this",
+   "start": 3.68,
+   "end": 3.8
+  },
+  {
+   "word": "area",
+   "start": 3.8,
+   "end": 4.06
+  },
+  {
+   "word": "are",
+   "start": 4.06,
+   "end": 4.32
+  },
+  {
+   "word": "not",
+   "start": 4.32,
+   "end": 4.58
+  },
+  {
+   "word": "friendly",
+   "start": 4.58,
+   "end": 4.94
+  },
+  {
+   "word": "and",
+   "start": 4.94,
+   "end": 5.24
+  },
+  {
+   "word": "can",
+   "start": 5.24,
+   "end": 5.38
+  },
+  {
+   "word": "actually",
+   "start": 5.38,
+   "end": 5.66
+  },
+  {
+   "word": "fight",
+   "start": 5.66,
+   "end": 5.88
+  },
+  {
+   "word": "back,",
+   "start": 5.88,
+   "end": 6.38
+  },
+  {
+   "word": "so",
+   "start": 6.32,
+   "end": 6.48
+  },
+  {
+   "word": "we",
+   "start": 6.48,
+   "end": 6.58
+  },
+  {
+   "word": "gotta",
+   "start": 6.58,
+   "end": 6.7
+  },
+  {
+   "word": "be",
+   "start": 6.7,
+   "end": 6.88
+  },
+  {
+   "word": "careful",
+   "start": 6.88,
+   "end": 7.18
+  },
+  {
+   "word": "here.",
+   "start": 7.18,
+   "end": 7.48
+  },
+  {
+   "word": "We're",
+   "start": 7.8,
+   "end": 8.02
+  },
+  {
+   "word": "just",
+   "start": 8.02,
+   "end": 8.12
+  },
+  {
+   "word": "gonna",
+   "start": 8.12,
+   "end": 8.26
+  },
+  {
+   "word": "have",
+   "start": 8.26,
+   "end": 8.38
+  },
+  {
+   "word": "to",
+   "start": 8.38,
+   "end": 8.48
+  },
+  {
+   "word": "take",
+   "start": 8.48,
+   "end": 8.64
+  },
+  {
+   "word": "the",
+   "start": 8.64,
+   "end": 8.78
+  },
+  {
+   "word": "risk",
+   "start": 8.78,
+   "end": 8.98
+  },
+  {
+   "word": "and",
+   "start": 8.98,
+   "end": 9.12
+  },
+  {
+   "word": "go",
+   "start": 9.12,
+   "end": 9.28
+  },
+  {
+   "word": "in",
+   "start": 9.28,
+   "end": 9.34
+  },
+  {
+   "word": "from",
+   "start": 9.34,
+   "end": 9.44
+  },
+  {
+   "word": "the",
+   "start": 9.44,
+   "end": 9.56
+  },
+  {
+   "word": "front.",
+   "start": 9.56,
+   "end": 9.82
+  },
+  {
+   "word": "Hello,",
+   "start": 10.22,
+   "end": 10.5
+  },
+  {
+   "word": "sir.",
+   "start": 10.5,
+   "end": 10.94
+  },
+  {
+   "word": "I",
+   "start": 11.38,
+   "end": 11.5
+  },
+  {
+   "word": "would",
+   "start": 11.5,
+   "end": 11.66
+  },
+  {
+   "word": "like",
+   "start": 11.66,
+   "end": 11.84
+  },
+  {
+   "word": "your",
+   "start": 11.84,
+   "end": 12.04
+  },
+  {
+   "word": "finest",
+   "start": 12.04,
+   "end": 12.44
+  },
+  {
+   "word": "cash.",
+   "start": 12.44,
+   "end": 12.86
+  },
+  {
+   "word": "I",
+   "start": 13.36,
+   "end": 13.48
+  },
+  {
+   "word": "know",
+   "start": 13.48,
+   "end": 13.58
+  },
+  {
+   "word": "you",
+   "start": 13.58,
+   "end": 13.72
+  },
+  {
+   "word": "got",
+   "start": 13.72,
+   "end": 13.82
+  },
+  {
+   "word": "more",
+   "start": 13.82,
+   "end": 14
+  },
+  {
+   "word": "than",
+   "start": 14,
+   "end": 14.16
+  },
+  {
+   "word": "that,",
+   "start": 14.16,
+   "end": 14.46
+  },
+  {
+   "word": "dude.",
+   "start": 14.46,
+   "end": 14.62
+  },
+  {
+   "word": "Is",
+   "start": 15.18,
+   "end": 15.34
+  },
+  {
+   "word": "that",
+   "start": 15.34,
+   "end": 15.44
+  },
+  {
+   "word": "actually",
+   "start": 15.44,
+   "end": 15.72
+  },
+  {
+   "word": "it?",
+   "start": 15.72,
+   "end": 16.02
+  },
+  {
+   "word": "That's",
+   "start": 16.64,
+   "end": 16.88
+  },
+  {
+   "word": "all",
+   "start": 16.88,
+   "end": 17.02
+  },
+  {
+   "word": "you",
+   "start": 17.02,
+   "end": 17.16
+  },
+  {
+   "word": "got?",
+   "start": 17.16,
+   "end": 17.44
+  },
+  {
+   "word": "Alright,",
+   "start": 18.02,
+   "end": 18.28
+  },
+  {
+   "word": "is",
+   "start": 18.28,
+   "end": 18.48
+  },
+  {
+   "word": "that",
+   "start": 18.48,
+   "end": 18.6
+  },
+  {
+   "word": "all",
+   "start": 18.6,
+   "end": 18.76
+  },
+  {
+   "word": "the",
+   "start": 18.76,
+   "end": 18.88
+  },
+  {
+   "word": "money",
+   "start": 18.88,
+   "end": 19.04
+  },
+  {
+   "word": "you",
+   "start": 19.04,
+   "end": 19.16
+  },
+  {
+   "word": "actually",
+   "start": 19.16,
+   "end": 19.34
+  },
+  {
+   "word": "have?",
+   "start": 19.34,
+   "end": 19.68
+  },
+  {
+   "word": "Alright,",
+   "start": 20.38,
+   "end": 20.56
+  },
+  {
+   "word": "you",
+   "start": 20.56,
+   "end": 20.66
+  },
+  {
+   "word": "know",
+   "start": 20.66,
+   "end": 20.72
+  },
+  {
+   "word": "what?",
+   "start": 20.72,
+   "end": 20.84
+  },
+  {
+   "word": "I",
+   "start": 20.38,
+   "end": 20.96
+  },
+  {
+   "word": "believe",
+   "start": 20.96,
+   "end": 21.18
+  },
+  {
+   "word": "you.",
+   "start": 21.18,
+   "end": 21.42
+  },
+  {
+   "word": "I",
+   "start": 21.36,
+   "end": 21.48
+  },
+  {
+   "word": "believe",
+   "start": 21.48,
+   "end": 21.62
+  },
+  {
+   "word": "you.",
+   "start": 21.62,
+   "end": 21.84
+  },
+  {
+   "word": "Yo,",
+   "start": 22.24,
+   "end": 22.42
+  },
+  {
+   "word": "what",
+   "start": 22.42,
+   "end": 22.6
+  },
+  {
+   "word": "the?",
+   "start": 22.6,
+   "end": 22.98
+  },
+  {
+   "word": "Oh",
+   "start": 23.3,
+   "end": 23.58
+  },
+  {
+   "word": "my",
+   "start": 23.58,
+   "end": 23.74
+  },
+  {
+   "word": "gosh!",
+   "start": 23.74,
+   "end": 24
+  },
+  {
+   "word": "Yo!",
+   "start": 24.58,
+   "end": 24.8
+  },
+  {
+   "word": "Who",
+   "start": 25.28,
+   "end": 25.54
+  },
+  {
+   "word": "is",
+   "start": 25.54,
+   "end": 25.8
+  },
+  {
+   "word": "this?",
+   "start": 25.8,
+   "end": 26.1
+  },
+  {
+   "word": "Yeah,",
+   "start": 26.2,
+   "end": 26.38
+  },
+  {
+   "word": "we",
+   "start": 26.38,
+   "end": 26.56
+  },
+  {
+   "word": "just",
+   "start": 26.56,
+   "end": 26.68
+  },
+  {
+   "word": "got",
+   "start": 26.68,
+   "end": 26.84
+  },
+  {
+   "word": "attacked",
+   "start": 26.84,
+   "end": 27.14
+  },
+  {
+   "word": "by",
+   "start": 27.14,
+   "end": 27.34
+  },
+  {
+   "word": "Peter",
+   "start": 27.34,
+   "end": 27.62
+  },
+  {
+   "word": "Griffin,",
+   "start": 27.62,
+   "end": 28.08
+  },
+  {
+   "word": "and",
+   "start": 27.54,
+   "end": 28.48
+  },
+  {
+   "word": "now",
+   "start": 28.48,
+   "end": 28.6
+  },
+  {
+   "word": "you're",
+   "start": 28.6,
+   "end": 28.76
+  },
+  {
+   "word": "bleeding",
+   "start": 28.76,
+   "end": 28.98
+  },
+  {
+   "word": "out",
+   "start": 28.98,
+   "end": 29.2
+  },
+  {
+   "word": "on",
+   "start": 29.2,
+   "end": 29.32
+  },
+  {
+   "word": "the",
+   "start": 29.32,
+   "end": 29.4
+  },
+  {
+   "word": "ground.",
+   "start": 29.4,
+   "end": 29.98
+  },
+  {
+   "word": "Alright,",
+   "start": 30.2,
+   "end": 30.44
+  },
+  {
+   "word": "I'm",
+   "start": 30.44,
+   "end": 30.52
+  },
+  {
+   "word": "gonna",
+   "start": 30.52,
+   "end": 30.62
+  },
+  {
+   "word": "leave",
+   "start": 30.62,
+   "end": 30.72
+  },
+  {
+   "word": "you",
+   "start": 30.72,
+   "end": 30.88
+  },
+  {
+   "word": "alone,",
+   "start": 30.88,
+   "end": 31.3
+  },
+  {
+   "word": "but",
+   "start": 31.3,
+   "end": 31.34
+  },
+  {
+   "word": "that's",
+   "start": 31.34,
+   "end": 31.56
+  },
+  {
+   "word": "what",
+   "start": 31.56,
+   "end": 31.66
+  },
+  {
+   "word": "you",
+   "start": 31.66,
+   "end": 31.8
+  },
+  {
+   "word": "get",
+   "start": 31.8,
+   "end": 31.94
+  },
+  {
+   "word": "for",
+   "start": 31.94,
+   "end": 32.12
+  },
+  {
+   "word": "giving",
+   "start": 32.12,
+   "end": 32.44
+  },
+  {
+   "word": "me",
+   "start": 32.44,
+   "end": 32.58
+  }
+ ]
+}
