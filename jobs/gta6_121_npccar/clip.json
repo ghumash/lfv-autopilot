@@ -1,12 +1,12 @@
 {
  "src_asset": "ig_DgeAwcriDQ0.mp4",
  "prep": {"game": "0,500,720,780", "cam": "0,0,720,500", "clean": []},
- "out": "clip.mp4", "src": "src.mp4", "start": 4.0, "end": 28.2,
+ "out": "clip.mp4", "src": "src.mp4", "start": 5.0, "end": 28.2,
  "cuts": [[8.2, 11.0]],
  "streamer": "nixstahh", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgeAwcriDQ0/", "clip_no": 121,
  "hook": "GTA 6 NPCs *never forget* their car",
  "punches": [12.8, 19.2, 26.3],
  "title": "GTA 6 NPCs NEVER Forget Their Stolen Car 😭", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "MY *CAR*?!", "t": 14.5}
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "MY *CAR*?!", "t": 11.5}
 }
