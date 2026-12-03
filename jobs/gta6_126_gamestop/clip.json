@@ -1,0 +1,13 @@
+{
+ "src_asset": "ig_DgYEQ53h15a.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,380", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 32.6,
+ "streamer": "itshipe_", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgYEQ53h15a/",
+ "clip_no": 126,
+ "hook": "Robbing *GameStop* in GTA 6 goes wrong",
+ "punches": [22.6, 26.3],
+ "title": "Robbing GameStop in GTA 6 Went VERY Wrong 😭",
+ "mute_music": "keep_sfx", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "cover": {"text": "GAMESTOP *ROBBERY*", "t": 23.0}
+}
