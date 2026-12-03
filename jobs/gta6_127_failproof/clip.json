@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dgf67YeoM2V.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "0,0,720,400", "clean": [], "hide": ["0,615,720,120@7-33.5"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 7.0, "end": 33.3,
+ "streamer": "ohnepixel", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgf67YeoM2V/", "clip_no": 127,
+ "hook": "In GTA 6 you *can't fail* this mission",
+ "punches": [14.2, 22.5],
+ "title": "GTA 6 Mission Is IMPOSSIBLE to Fail?! 💀", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "CAN'T *FAIL*", "t": 14.0}
+}
