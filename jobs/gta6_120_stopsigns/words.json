@@ -1,0 +1,436 @@
+{
+ "start": 9.0,
+ "end": 45.5,
+ "words": [
+  {
+   "word": "stop",
+   "start": 0,
+   "end": 0.34
+  },
+  {
+   "word": "sign",
+   "start": 0.34,
+   "end": 1.04
+  },
+  {
+   "word": "who",
+   "start": 1.04,
+   "end": 1.44
+  },
+  {
+   "word": "is",
+   "start": 1.44,
+   "end": 1.7
+  },
+  {
+   "word": "this",
+   "start": 1.7,
+   "end": 1.9
+  },
+  {
+   "word": "guy",
+   "start": 1.9,
+   "end": 2.14
+  },
+  {
+   "word": "bro",
+   "start": 2.14,
+   "end": 2.38
+  },
+  {
+   "word": "why",
+   "start": 2.38,
+   "end": 2.74
+  },
+  {
+   "word": "so",
+   "start": 2.74,
+   "end": 2.96
+  },
+  {
+   "word": "many",
+   "start": 2.96,
+   "end": 3.16
+  },
+  {
+   "word": "stop",
+   "start": 3.16,
+   "end": 3.52
+  },
+  {
+   "word": "signs",
+   "start": 3.52,
+   "end": 3.9
+  },
+  {
+   "word": "for",
+   "start": 3.9,
+   "end": 4.18
+  },
+  {
+   "word": "why",
+   "start": 4.18,
+   "end": 4.48
+  },
+  {
+   "word": "so",
+   "start": 4.48,
+   "end": 4.72
+  },
+  {
+   "word": "many",
+   "start": 4.72,
+   "end": 4.9
+  },
+  {
+   "word": "stop",
+   "start": 4.9,
+   "end": 5.32
+  },
+  {
+   "word": "why",
+   "start": 5.32,
+   "end": 5.9
+  },
+  {
+   "word": "so",
+   "start": 5.9,
+   "end": 6.2
+  },
+  {
+   "word": "many",
+   "start": 6.2,
+   "end": 6.42
+  },
+  {
+   "word": "stop",
+   "start": 6.42,
+   "end": 6.9
+  },
+  {
+   "word": "signs",
+   "start": 6.9,
+   "end": 7.44
+  },
+  {
+   "word": "well",
+   "start": 9.74,
+   "end": 10.54
+  },
+  {
+   "word": "why",
+   "start": 10.54,
+   "end": 10.98
+  },
+  {
+   "word": "he",
+   "start": 10.98,
+   "end": 11.2
+  },
+  {
+   "word": "has",
+   "start": 11.2,
+   "end": 11.46
+  },
+  {
+   "word": "some",
+   "start": 11.46,
+   "end": 11.72
+  },
+  {
+   "word": "why",
+   "start": 11.72,
+   "end": 12.06
+  },
+  {
+   "word": "does",
+   "start": 12.06,
+   "end": 12.3
+  },
+  {
+   "word": "he",
+   "start": 12.3,
+   "end": 12.4
+  },
+  {
+   "word": "have",
+   "start": 12.4,
+   "end": 12.64
+  },
+  {
+   "word": "so",
+   "start": 12.64,
+   "end": 12.82
+  },
+  {
+   "word": "many",
+   "start": 12.82,
+   "end": 13.08
+  },
+  {
+   "word": "stop",
+   "start": 13.08,
+   "end": 13.6
+  },
+  {
+   "word": "signs",
+   "start": 13.6,
+   "end": 14.24
+  },
+  {
+   "word": "who",
+   "start": 14.24,
+   "end": 14.66
+  },
+  {
+   "word": "is",
+   "start": 14.66,
+   "end": 14.78
+  },
+  {
+   "word": "the",
+   "start": 14.78,
+   "end": 14.88
+  },
+  {
+   "word": "person",
+   "start": 14.88,
+   "end": 15.36
+  },
+  {
+   "word": "speed",
+   "start": 16.7,
+   "end": 17
+  },
+  {
+   "word": "bro",
+   "start": 17,
+   "end": 17.4
+  },
+  {
+   "word": "what's",
+   "start": 17.4,
+   "end": 17.84
+  },
+  {
+   "word": "this",
+   "start": 17.84,
+   "end": 18.72
+  },
+  {
+   "word": "is",
+   "start": 18.72,
+   "end": 18.94
+  },
+  {
+   "word": "the",
+   "start": 18.94,
+   "end": 19.12
+  },
+  {
+   "word": "weirdest",
+   "start": 19.12,
+   "end": 19.7
+  },
+  {
+   "word": "i",
+   "start": 19.7,
+   "end": 20.26
+  },
+  {
+   "word": "haven't",
+   "start": 20.26,
+   "end": 20.54
+  },
+  {
+   "word": "seen",
+   "start": 20.54,
+   "end": 20.92
+  },
+  {
+   "word": "bro",
+   "start": 20.92,
+   "end": 21.24
+  },
+  {
+   "word": "but",
+   "start": 23.54,
+   "end": 23.68
+  },
+  {
+   "word": "basically",
+   "start": 23.68,
+   "end": 24
+  },
+  {
+   "word": "this",
+   "start": 24,
+   "end": 24.32
+  },
+  {
+   "word": "guy",
+   "start": 24.32,
+   "end": 24.52
+  },
+  {
+   "word": "is",
+   "start": 24.52,
+   "end": 24.78
+  },
+  {
+   "word": "obsessed",
+   "start": 24.78,
+   "end": 25.36
+  },
+  {
+   "word": "with",
+   "start": 25.36,
+   "end": 26.02
+  },
+  {
+   "word": "do",
+   "start": 26.02,
+   "end": 26.3
+  },
+  {
+   "word": "not",
+   "start": 26.3,
+   "end": 26.56
+  },
+  {
+   "word": "enter",
+   "start": 26.56,
+   "end": 27.04
+  },
+  {
+   "word": "here",
+   "start": 27.04,
+   "end": 27.28
+  },
+  {
+   "word": "stop",
+   "start": 27.28,
+   "end": 27.7
+  },
+  {
+   "word": "sign",
+   "start": 27.7,
+   "end": 28.14
+  },
+  {
+   "word": "stop",
+   "start": 28.14,
+   "end": 28.48
+  },
+  {
+   "word": "sign",
+   "start": 28.48,
+   "end": 28.86
+  },
+  {
+   "word": "wrong",
+   "start": 28.86,
+   "end": 29.18
+  },
+  {
+   "word": "way",
+   "start": 29.18,
+   "end": 29.54
+  },
+  {
+   "word": "What's",
+   "start": 30.86,
+   "end": 31.38
+  },
+  {
+   "word": "wrong",
+   "start": 31.38,
+   "end": 31.62
+  },
+  {
+   "word": "with",
+   "start": 31.62,
+   "end": 31.82
+  },
+  {
+   "word": "this",
+   "start": 31.82,
+   "end": 32.12
+  },
+  {
+   "word": "place",
+   "start": 32.12,
+   "end": 32.34
+  },
+  {
+   "word": "bro?",
+   "start": 32.34,
+   "end": 32.68
+  },
+  {
+   "word": "You",
+   "start": 32.68,
+   "end": 32.82
+  },
+  {
+   "word": "have",
+   "start": 32.82,
+   "end": 32.96
+  },
+  {
+   "word": "nothing,",
+   "start": 32.96,
+   "end": 33.6
+  },
+  {
+   "word": "just",
+   "start": 33.6,
+   "end": 33.7
+  },
+  {
+   "word": "a",
+   "start": 33.7,
+   "end": 34.2
+  },
+  {
+   "word": "bunch",
+   "start": 34.2,
+   "end": 34.36
+  },
+  {
+   "word": "of",
+   "start": 34.36,
+   "end": 34.58
+  },
+  {
+   "word": "stop",
+   "start": 34.58,
+   "end": 34.98
+  },
+  {
+   "word": "signs.",
+   "start": 34.98,
+   "end": 35.48
+  },
+  {
+   "word": "Like",
+   "start": 35.78,
+   "end": 35.96
+  },
+  {
+   "word": "over",
+   "start": 35.96,
+   "end": 36.18
+  },
+  {
+   "word": "here",
+   "start": 36.18,
+   "end": 36.4
+  },
+  {
+   "word": "too.",
+   "start": 36.4,
+   "end": 36.98
+  }
+ ]
+}
