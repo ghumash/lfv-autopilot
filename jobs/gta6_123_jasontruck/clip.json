@@ -2,7 +2,7 @@
  "src_asset": "ig_DgeRpLJicXF.mp4",
  "prep": {
   "game": "0,460,720,820",
-  "cam": "0,0,720,385",
+  "cam": "0,0,720,350",
   "clean": []
  },
  "out": "clip.mp4",
@@ -32,6 +32,6 @@
  "word_fixes": {},
  "cover": {
   "text": "JASON'S *TRUCK*",
-  "t": 2.5
+  "t": 8.0
  }
 }
