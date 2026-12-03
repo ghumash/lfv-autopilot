@@ -1,10 +1,10 @@
 # Ловец сбоев (исходник - pipeline/cloud/health.yml в репозитории Claude).
-# Любой запуск выкладки, публикации, монтажа, автопоиска или аналитики упал -> health/open/<дата>_<сценарий>_<id>.md
-# с концом лога ошибки. Чинит облачный Claude-доктор (pipeline/cloud/doctor_routine.md), закрытое - в health/closed/.
+# Любой запуск выкладки, публикации, монтажа, автопоиска, аналитики или уборки упал -> health/open/<дата>_<сценарий>_<id>.md
+# с концом лога ошибки. Чинит общий Доктор (04_Система/Доктор/Задание.md в репозитории Claude), закрытое - в health/closed/.
 name: health
 on:
   workflow_run:
-    workflows: [instagram, publish, render, scout, analytics]
+    workflows: [instagram, publish, render, scout, analytics, cleanup]
     types: [completed]
 permissions:
   contents: write
