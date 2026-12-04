@@ -1,0 +1,10 @@
+{
+ "src_asset": "tc_865345064.mp4", "cam": [0, 330, 240, 240],
+ "out": "clip.mp4", "src": "src.mp4", "start": 2.0, "end": 32.0,
+ "streamer": "KaiCenat", "platform": "twitch",
+ "source_url": "https://www.twitch.tv/kaicenat/clip/KathishStupidSkunkBuddhaBar-LthnbV3ZeegM09t9", "clip_no": 133,
+ "hook": "Kai *sneaks away* in a GTA 6 seaplane",
+ "punches": [8.0, 28.5], "cuts": [],
+ "title": "Kai Cenat Escapes in a SEAPLANE in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "PLANE *ESCAPE*", "t": 10.0}
+}
