@@ -2218,27 +2218,27 @@
   "url": "https://www.twitch.tv/kaicenat/clip/KathishStupidSkunkBuddhaBar-LthnbV3ZeegM09t9"
  },
  "kc_3BE6PNVMJFG8": {
-  "status": "new",
+  "status": "skip: not a find, dim screen then connection-lost screen",
   "found": "2026-12-04T22:03:33+00:00",
   "url": "https://kick.com/oumb/clips/clip_01M90VKVWB5KTJ3BE6PNVMJFG8"
  },
  "kc_61ZQB5APA8YX": {
-  "status": "new",
+  "status": "skip: 183s, no speech, nothing happens",
   "found": "2026-12-04T22:03:33+00:00",
   "url": "https://kick.com/gaming-360-01/clips/clip_01M90VTDVC9XFZ61ZQB5APA8YX"
  },
  "kc_MFJYSQN1DQDF": {
-  "status": "new",
+  "status": "skip: never-list (explicit/body content)",
   "found": "2026-12-04T22:03:33+00:00",
   "url": "https://kick.com/theprgoddess/clips/clip_01M8ZW236G3S85MFJYSQN1DQDF"
  },
  "kc_0BE0P46HB7WN": {
-  "status": "new",
+  "status": "skip: never-list (sexual innuendo)",
   "found": "2026-12-04T22:03:33+00:00",
   "url": "https://kick.com/sashawest/clips/clip_01M8Y2HCHSD2XF0BE0P46HB7WN"
  },
  "kc_D3NED340M3Z3": {
-  "status": "new",
+  "status": "skip: ordinary night drive, no find",
   "found": "2026-12-04T22:03:33+00:00",
   "url": "https://kick.com/scottgaming420/clips/clip_01M90051X2E4X7D3NED340M3Z3"
  }
