@@ -1,0 +1,28 @@
+{
+ "src_asset": "ig_DgbAJw1y8Xv.mp4",
+ "prep": {
+  "game": "0,560,720,720",
+  "cam": "0,0,720,420",
+  "clean": [],
+  "hide": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 29.0,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgbAJw1y8Xv/",
+ "clip_no": 131,
+ "hook": "Find this *palm tree* in GTA 6, win $25,000",
+ "punches": [3.0, 21.5],
+ "title": "Find This PALM TREE in GTA 6 and Win $25,000 🌴",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "WIN *$25,000*",
+  "t": 17.0
+ }
+}
