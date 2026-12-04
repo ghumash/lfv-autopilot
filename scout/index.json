@@ -1921,9 +1921,10 @@
   "url": "https://www.instagram.com/reel/DgeAwcriDQ0/"
  },
  "ig_Dgdi4FJB4ks": {
-  "status": "skip: duplicate of published gta6_96_bankrobbery (same Fleeca bank how-to); 178 s tutorial",
-  "found": "2026-12-03T04:04:11+00:00",
-  "url": "https://www.instagram.com/reel/Dgdi4FJB4ks/"
+  "status": "new",
+  "found": "2026-12-04T02:03:40+00:00",
+  "url": "https://www.instagram.com/reel/Dgdi4FJB4ks/",
+  "again": true
  },
  "ig_DgdaxDko5QY": {
   "status": "skip: weak (0.06x, small views), plain stunt",
@@ -2094,5 +2095,10 @@
   "status": "skip: 88 s irredeemable test video, too long, no single find",
   "found": "2026-12-04T00:29:35+00:00",
   "url": "https://www.instagram.com/reel/Dgfrq0dBGK2/"
+ },
+ "ig_Dgf7iErRHQ2": {
+  "status": "new",
+  "found": "2026-12-04T02:03:40+00:00",
+  "url": "https://www.instagram.com/reel/Dgf7iErRHQ2/"
  }
 }
