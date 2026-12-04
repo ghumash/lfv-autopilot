@@ -1,0 +1,241 @@
+{
+ "start": 0.0,
+ "end": 20.0,
+ "words": [
+  {
+   "word": "I",
+   "start": 0.2,
+   "end": 0.3
+  },
+  {
+   "word": "don't",
+   "start": 0.3,
+   "end": 0.7
+  },
+  {
+   "word": "know",
+   "start": 0.7,
+   "end": 0.84
+  },
+  {
+   "word": "why",
+   "start": 0.84,
+   "end": 1.12
+  },
+  {
+   "word": "you",
+   "start": 1.12,
+   "end": 1.42
+  },
+  {
+   "word": "guys",
+   "start": 1.42,
+   "end": 1.66
+  },
+  {
+   "word": "are",
+   "start": 1.66,
+   "end": 1.94
+  },
+  {
+   "word": "rushing",
+   "start": 1.94,
+   "end": 2.32
+  },
+  {
+   "word": "GTA",
+   "start": 2.32,
+   "end": 2.82
+  },
+  {
+   "word": "6.",
+   "start": 2.82,
+   "end": 3.72
+  },
+  {
+   "word": "I",
+   "start": 3.5,
+   "end": 4.48
+  },
+  {
+   "word": "have",
+   "start": 4.48,
+   "end": 4.86
+  },
+  {
+   "word": "been",
+   "start": 4.86,
+   "end": 5.06
+  },
+  {
+   "word": "playing",
+   "start": 5.06,
+   "end": 5.44
+  },
+  {
+   "word": "for",
+   "start": 5.44,
+   "end": 5.64
+  },
+  {
+   "word": "168",
+   "start": 5.64,
+   "end": 6.74
+  },
+  {
+   "word": "hours",
+   "start": 6.74,
+   "end": 7.3
+  },
+  {
+   "word": "and",
+   "start": 7.3,
+   "end": 7.88
+  },
+  {
+   "word": "I've",
+   "start": 7.88,
+   "end": 8.04
+  },
+  {
+   "word": "just",
+   "start": 8.04,
+   "end": 8.16
+  },
+  {
+   "word": "finished",
+   "start": 8.16,
+   "end": 8.52
+  },
+  {
+   "word": "watching",
+   "start": 8.52,
+   "end": 8.9
+  },
+  {
+   "word": "this",
+   "start": 8.9,
+   "end": 9.22
+  },
+  {
+   "word": "foot",
+   "start": 9.22,
+   "end": 9.56
+  },
+  {
+   "word": "move.",
+   "start": 9.56,
+   "end": 10.92
+  },
+  {
+   "word": "Look",
+   "start": 10.5,
+   "end": 11.36
+  },
+  {
+   "word": "at",
+   "start": 11.36,
+   "end": 11.64
+  },
+  {
+   "word": "this.",
+   "start": 11.64,
+   "end": 12.32
+  },
+  {
+   "word": "Wow.",
+   "start": 12.32,
+   "end": 12.6
+  },
+  {
+   "word": "You",
+   "start": 12.6,
+   "end": 13
+  },
+  {
+   "word": "are",
+   "start": 13,
+   "end": 13.2
+  },
+  {
+   "word": "not",
+   "start": 13.2,
+   "end": 13.42
+  },
+  {
+   "word": "a",
+   "start": 13.42,
+   "end": 13.58
+  },
+  {
+   "word": "true",
+   "start": 13.58,
+   "end": 13.82
+  },
+  {
+   "word": "gamer.",
+   "start": 13.82,
+   "end": 14.74
+  },
+  {
+   "word": "This",
+   "start": 14.5,
+   "end": 15.44
+  },
+  {
+   "word": "game",
+   "start": 15.44,
+   "end": 15.72
+  },
+  {
+   "word": "took",
+   "start": 15.72,
+   "end": 15.94
+  },
+  {
+   "word": "13",
+   "start": 15.94,
+   "end": 16.54
+  },
+  {
+   "word": "years",
+   "start": 16.54,
+   "end": 17.06
+  },
+  {
+   "word": "to",
+   "start": 17.06,
+   "end": 17.34
+  },
+  {
+   "word": "make.",
+   "start": 17.34,
+   "end": 18.12
+  },
+  {
+   "word": "Why",
+   "start": 18.12,
+   "end": 18.58
+  },
+  {
+   "word": "would",
+   "start": 18.58,
+   "end": 18.88
+  },
+  {
+   "word": "you",
+   "start": 18.88,
+   "end": 19.08
+  },
+  {
+   "word": "rush",
+   "start": 19.08,
+   "end": 19.48
+  },
+  {
+   "word": "it?",
+   "start": 19.48,
+   "end": 20
+  }
+ ]
+}
