@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dgf9r28NSFF.mp4",
+ "prep": {"game": "0,480,720,800", "hide": ["0,440,720,80"], "cam": "80,0,560,395", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 20.0,
+ "streamer": "tyrone1mc", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgf9r28NSFF/", "clip_no": 134,
+ "hook": "168 hours in GTA 6 and he says *stop rushing*",
+ "punches": [11.2, 17.8],
+ "title": "168 Hours in GTA 6 Story Mode and He Says STOP RUSHING 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "STOP *RUSHING*", "t": 12.0}
+}
