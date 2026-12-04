@@ -1,0 +1,586 @@
+{
+ "start": 0.0,
+ "end": 29.0,
+ "words": [
+  {
+   "word": "You",
+   "start": 0,
+   "end": 0.14
+  },
+  {
+   "word": "could",
+   "start": 0.14,
+   "end": 0.32
+  },
+  {
+   "word": "win $25,000",
+   "start": 0.32,
+   "end": 1.56
+  },
+  {
+   "word": "in",
+   "start": 1.56,
+   "end": 1.98
+  },
+  {
+   "word": "real",
+   "start": 1.98,
+   "end": 2.14
+  },
+  {
+   "word": "life",
+   "start": 2.14,
+   "end": 2.36
+  },
+  {
+   "word": "just",
+   "start": 1.98,
+   "end": 2.66
+  },
+  {
+   "word": "by",
+   "start": 2.66,
+   "end": 2.82
+  },
+  {
+   "word": "finding",
+   "start": 2.82,
+   "end": 3.06
+  },
+  {
+   "word": "a",
+   "start": 3.06,
+   "end": 3.2
+  },
+  {
+   "word": "palm",
+   "start": 3.2,
+   "end": 3.38
+  },
+  {
+   "word": "tree",
+   "start": 3.38,
+   "end": 3.66
+  },
+  {
+   "word": "in",
+   "start": 3.66,
+   "end": 3.8
+  },
+  {
+   "word": "GTA",
+   "start": 3.8,
+   "end": 4.08
+  },
+  {
+   "word": "6.",
+   "start": 4.08,
+   "end": 4.64
+  },
+  {
+   "word": "Turtle",
+   "start": 4.18,
+   "end": 4.92
+  },
+  {
+   "word": "Beach",
+   "start": 4.92,
+   "end": 5.14
+  },
+  {
+   "word": "is",
+   "start": 5.14,
+   "end": 5.3
+  },
+  {
+   "word": "hosting",
+   "start": 5.3,
+   "end": 5.54
+  },
+  {
+   "word": "an",
+   "start": 5.54,
+   "end": 5.74
+  },
+  {
+   "word": "actual",
+   "start": 5.74,
+   "end": 6.06
+  },
+  {
+   "word": "competition",
+   "start": 6.06,
+   "end": 6.56
+  },
+  {
+   "word": "with",
+   "start": 6.24,
+   "end": 6.86
+  },
+  {
+   "word": "a",
+   "start": 6.86,
+   "end": 7
+  },
+  {
+   "word": "real",
+   "start": 7,
+   "end": 7.22
+  },
+  {
+   "word": "cash",
+   "start": 7.22,
+   "end": 7.5
+  },
+  {
+   "word": "prize.",
+   "start": 7.5,
+   "end": 8
+  },
+  {
+   "word": "And",
+   "start": 7.54,
+   "end": 8.14
+  },
+  {
+   "word": "all",
+   "start": 8.14,
+   "end": 8.24
+  },
+  {
+   "word": "you",
+   "start": 8.24,
+   "end": 8.36
+  },
+  {
+   "word": "have",
+   "start": 8.36,
+   "end": 8.48
+  },
+  {
+   "word": "to",
+   "start": 8.48,
+   "end": 8.6
+  },
+  {
+   "word": "do",
+   "start": 8.6,
+   "end": 8.74
+  },
+  {
+   "word": "is",
+   "start": 8.74,
+   "end": 8.86
+  },
+  {
+   "word": "find",
+   "start": 8.86,
+   "end": 9.12
+  },
+  {
+   "word": "the",
+   "start": 9.12,
+   "end": 9.26
+  },
+  {
+   "word": "palm",
+   "start": 9.26,
+   "end": 9.5
+  },
+  {
+   "word": "tree",
+   "start": 9.5,
+   "end": 9.68
+  },
+  {
+   "word": "that",
+   "start": 9.24,
+   "end": 9.86
+  },
+  {
+   "word": "looks",
+   "start": 9.86,
+   "end": 10.04
+  },
+  {
+   "word": "most",
+   "start": 10.04,
+   "end": 10.32
+  },
+  {
+   "word": "like",
+   "start": 10.32,
+   "end": 10.46
+  },
+  {
+   "word": "their",
+   "start": 10.46,
+   "end": 10.6
+  },
+  {
+   "word": "logo",
+   "start": 10.6,
+   "end": 10.9
+  },
+  {
+   "word": "in",
+   "start": 10.9,
+   "end": 11.08
+  },
+  {
+   "word": "GTA",
+   "start": 11.08,
+   "end": 11.38
+  },
+  {
+   "word": "6.",
+   "start": 11.38,
+   "end": 12.12
+  },
+  {
+   "word": "So",
+   "start": 11.9,
+   "end": 12.14
+  },
+  {
+   "word": "you",
+   "start": 12.14,
+   "end": 12.24
+  },
+  {
+   "word": "find",
+   "start": 12.24,
+   "end": 12.48
+  },
+  {
+   "word": "your",
+   "start": 12.48,
+   "end": 12.58
+  },
+  {
+   "word": "tree,",
+   "start": 12.58,
+   "end": 13.02
+  },
+  {
+   "word": "open",
+   "start": 13.02,
+   "end": 13.26
+  },
+  {
+   "word": "the",
+   "start": 13.26,
+   "end": 13.38
+  },
+  {
+   "word": "palm",
+   "start": 13.38,
+   "end": 13.64
+  },
+  {
+   "word": "hunt",
+   "start": 13.64,
+   "end": 13.8
+  },
+  {
+   "word": "link",
+   "start": 13.8,
+   "end": 13.98
+  },
+  {
+   "word": "on",
+   "start": 13.98,
+   "end": 14.14
+  },
+  {
+   "word": "your",
+   "start": 14.14,
+   "end": 14.26
+  },
+  {
+   "word": "phone",
+   "start": 14.26,
+   "end": 14.52
+  },
+  {
+   "word": "and",
+   "start": 14.1,
+   "end": 14.7
+  },
+  {
+   "word": "take",
+   "start": 14.7,
+   "end": 14.86
+  },
+  {
+   "word": "a",
+   "start": 14.86,
+   "end": 14.96
+  },
+  {
+   "word": "picture",
+   "start": 14.96,
+   "end": 15.22
+  },
+  {
+   "word": "of",
+   "start": 15.22,
+   "end": 15.42
+  },
+  {
+   "word": "it",
+   "start": 15.42,
+   "end": 15.44
+  },
+  {
+   "word": "on",
+   "start": 15.44,
+   "end": 15.6
+  },
+  {
+   "word": "your",
+   "start": 15.6,
+   "end": 15.7
+  },
+  {
+   "word": "screen",
+   "start": 15.7,
+   "end": 15.96
+  },
+  {
+   "word": "like",
+   "start": 15.96,
+   "end": 16.16
+  },
+  {
+   "word": "this.",
+   "start": 16.16,
+   "end": 16.56
+  },
+  {
+   "word": "It",
+   "start": 16.14,
+   "end": 16.74
+  },
+  {
+   "word": "automatically",
+   "start": 16.74,
+   "end": 17.2
+  },
+  {
+   "word": "scores",
+   "start": 17.2,
+   "end": 17.64
+  },
+  {
+   "word": "how",
+   "start": 17.64,
+   "end": 17.84
+  },
+  {
+   "word": "close",
+   "start": 17.84,
+   "end": 18.12
+  },
+  {
+   "word": "your",
+   "start": 18.12,
+   "end": 18.28
+  },
+  {
+   "word": "tree",
+   "start": 18.28,
+   "end": 18.42
+  },
+  {
+   "word": "matches",
+   "start": 18.42,
+   "end": 18.76
+  },
+  {
+   "word": "their",
+   "start": 18.38,
+   "end": 18.98
+  },
+  {
+   "word": "logo",
+   "start": 18.98,
+   "end": 19.34
+  },
+  {
+   "word": "and",
+   "start": 19.34,
+   "end": 19.64
+  },
+  {
+   "word": "the",
+   "start": 19.64,
+   "end": 19.74
+  },
+  {
+   "word": "best",
+   "start": 19.74,
+   "end": 19.94
+  },
+  {
+   "word": "part",
+   "start": 19.94,
+   "end": 20.14
+  },
+  {
+   "word": "is",
+   "start": 20.14,
+   "end": 20.32
+  },
+  {
+   "word": "an",
+   "start": 20.32,
+   "end": 20.46
+  },
+  {
+   "word": "actual",
+   "start": 20.46,
+   "end": 20.78
+  },
+  {
+   "word": "arborist",
+   "start": 20.78,
+   "end": 21.24
+  },
+  {
+   "word": "judges",
+   "start": 21.24,
+   "end": 21.54
+  },
+  {
+   "word": "the",
+   "start": 21.28,
+   "end": 21.74
+  },
+  {
+   "word": "top",
+   "start": 21.74,
+   "end": 21.94
+  },
+  {
+   "word": "entries",
+   "start": 21.94,
+   "end": 22.34
+  },
+  {
+   "word": "to",
+   "start": 22.34,
+   "end": 22.52
+  },
+  {
+   "word": "pick",
+   "start": 22.52,
+   "end": 22.7
+  },
+  {
+   "word": "who's",
+   "start": 22.7,
+   "end": 22.98
+  },
+  {
+   "word": "going",
+   "start": 22.98,
+   "end": 23.1
+  },
+  {
+   "word": "to",
+   "start": 23.1,
+   "end": 23.2
+  },
+  {
+   "word": "win $25,000.",
+   "start": 23.2,
+   "end": 24.94
+  },
+  {
+   "word": "Links",
+   "start": 24.88,
+   "end": 25.14
+  },
+  {
+   "word": "in",
+   "start": 25.14,
+   "end": 25.26
+  },
+  {
+   "word": "my",
+   "start": 25.26,
+   "end": 25.44
+  },
+  {
+   "word": "bio",
+   "start": 25.44,
+   "end": 25.68
+  },
+  {
+   "word": "and",
+   "start": 25.68,
+   "end": 25.84
+  },
+  {
+   "word": "entries",
+   "start": 25.84,
+   "end": 26.18
+  },
+  {
+   "word": "close",
+   "start": 26.18,
+   "end": 26.42
+  },
+  {
+   "word": "December",
+   "start": 26.42,
+   "end": 26.8
+  },
+  {
+   "word": "11th.",
+   "start": 26.8,
+   "end": 27.3
+  },
+  {
+   "word": "I'm",
+   "start": 26.78,
+   "end": 27.42
+  },
+  {
+   "word": "about",
+   "start": 27.42,
+   "end": 27.52
+  },
+  {
+   "word": "to",
+   "start": 27.52,
+   "end": 27.64
+  },
+  {
+   "word": "start",
+   "start": 27.64,
+   "end": 27.78
+  },
+  {
+   "word": "checking",
+   "start": 27.78,
+   "end": 28.1
+  },
+  {
+   "word": "every",
+   "start": 28.1,
+   "end": 28.44
+  },
+  {
+   "word": "single",
+   "start": 28.44,
+   "end": 28.7
+  },
+  {
+   "word": "palm",
+   "start": 28.7,
+   "end": 29.02
+  }
+ ]
+}
