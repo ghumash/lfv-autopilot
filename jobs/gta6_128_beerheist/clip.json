@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dgfrj7cBExA.mp4",
+ "prep": {"game": "0,440,720,840", "cam": "80,0,560,430", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 3.7, "end": 49.2,
+ "streamer": "itshipe_", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgfrj7cBExA/", "clip_no": 128,
+ "hook": "He robbed a GTA 6 bank with *beer bottles*",
+ "punches": [5.0, 36.6, 47.0],
+ "title": "Robbing a GTA 6 Bank With BEER BOTTLES 🍺", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BEER *HEIST*", "t": 36.6}
+}
