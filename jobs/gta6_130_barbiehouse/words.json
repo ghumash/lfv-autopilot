@@ -1,0 +1,156 @@
+{
+ "start": 0.0,
+ "end": 10.0,
+ "words": [
+  {
+   "word": "No",
+   "start": 0.02,
+   "end": 0.2
+  },
+  {
+   "word": "way",
+   "start": 0.2,
+   "end": 0.5
+  },
+  {
+   "word": "we",
+   "start": 0.5,
+   "end": 0.66
+  },
+  {
+   "word": "got",
+   "start": 0.66,
+   "end": 0.82
+  },
+  {
+   "word": "the",
+   "start": 0.82,
+   "end": 1
+  },
+  {
+   "word": "all",
+   "start": 1,
+   "end": 1.3
+  },
+  {
+   "word": "pink",
+   "start": 1.3,
+   "end": 1.64
+  },
+  {
+   "word": "Barbie",
+   "start": 1.64,
+   "end": 1.98
+  },
+  {
+   "word": "house",
+   "start": 1.98,
+   "end": 2.28
+  },
+  {
+   "word": "in",
+   "start": 2.28,
+   "end": 2.5
+  },
+  {
+   "word": "GTA",
+   "start": 2.5,
+   "end": 2.96
+  },
+  {
+   "word": "6.",
+   "start": 2.96,
+   "end": 3.66
+  },
+  {
+   "word": "They",
+   "start": 3.62,
+   "end": 3.8
+  },
+  {
+   "word": "even",
+   "start": 3.8,
+   "end": 3.92
+  },
+  {
+   "word": "got",
+   "start": 3.92,
+   "end": 4.16
+  },
+  {
+   "word": "Barbie's",
+   "start": 4.16,
+   "end": 4.66
+  },
+  {
+   "word": "car",
+   "start": 4.66,
+   "end": 4.86
+  },
+  {
+   "word": "in",
+   "start": 4.86,
+   "end": 4.98
+  },
+  {
+   "word": "the",
+   "start": 4.98,
+   "end": 5.06
+  },
+  {
+   "word": "garage.",
+   "start": 5.06,
+   "end": 5.88
+  },
+  {
+   "word": "This",
+   "start": 5.78,
+   "end": 6
+  },
+  {
+   "word": "is",
+   "start": 6,
+   "end": 6.12
+  },
+  {
+   "word": "so",
+   "start": 6.12,
+   "end": 6.38
+  },
+  {
+   "word": "perfect.",
+   "start": 6.38,
+   "end": 6.84
+  },
+  {
+   "word": "Yeah,",
+   "start": 8.16,
+   "end": 8.32
+  },
+  {
+   "word": "respectfully,",
+   "start": 8.32,
+   "end": 9.12
+  },
+  {
+   "word": "this",
+   "start": 9.12,
+   "end": 9.26
+  },
+  {
+   "word": "is",
+   "start": 9.26,
+   "end": 9.4
+  },
+  {
+   "word": "mine",
+   "start": 9.4,
+   "end": 9.64
+  },
+  {
+   "word": "now.",
+   "start": 9.64,
+   "end": 10.48
+  }
+ ]
+}
