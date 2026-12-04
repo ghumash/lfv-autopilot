@@ -1,11 +1,40 @@
 {
  "src_asset": "ig_Dggz6ulKB6s.mp4",
- "prep": {"game": "0,470,720,810", "cam": "110,0,500,375", "clean": []},
- "out": "clip.mp4", "src": "src.mp4", "start": 11.5, "end": 53.0, "cuts": [[17.5, 22.5]],
- "streamer": "1chr1zz", "platform": "instagram",
- "source_url": "https://www.instagram.com/reel/Dggz6ulKB6s/", "clip_no": 132,
+ "prep": {
+  "game": "0,470,720,810",
+  "cam": "110,0,500,375",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 13.8,
+ "end": 53.0,
+ "cuts": [
+  [
+   17.5,
+   22.5
+  ],
+  [
+   41.6,
+   44.2
+  ]
+ ],
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dggz6ulKB6s/",
+ "clip_no": 132,
  "hook": "GTA 6 *cyclist* wants an apology",
- "punches": [26.0, 49.0],
- "title": "GTA 6 CYCLIST Got Mad at Me for Driving Too Fast 😭", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "ANGRY *CYCLIST*", "t": 14.0}
+ "punches": [
+  26.0,
+  49.0
+ ],
+ "title": "GTA 6 CYCLIST Got Mad at Me for Driving Too Fast \ud83d\ude2d",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "ANGRY *CYCLIST*",
+  "t": 14.0
+ }
 }
