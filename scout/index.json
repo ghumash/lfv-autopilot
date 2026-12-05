@@ -373,7 +373,7 @@
   "url": "https://www.instagram.com/reel/DgD3GuXPvtk/"
  },
  "ig_DgHIi77RJkL": {
-  "status": "error",
+  "status": "skip: no source asset (purged), old error",
   "found": "2026-11-25T22:03:52+00:00",
   "url": "https://www.instagram.com/reel/DgHIi77RJkL/"
  },
@@ -527,7 +527,7 @@
   "url": "https://www.instagram.com/reel/DgHe9beCDVY/"
  },
  "ig_DgJAQkovIO0": {
-  "status": "error",
+  "status": "skip: no source asset (purged), 90s",
   "found": "2026-11-26T06:04:08+00:00",
   "url": "https://www.instagram.com/reel/DgJAQkovIO0/"
  },
@@ -537,7 +537,7 @@
   "url": "https://www.instagram.com/reel/DgHHJYduSaM/"
  },
  "ig_DgL4CMvt04p": {
-  "status": "error",
+  "status": "skip: no source asset (purged)",
   "found": "2026-11-26T08:03:47+00:00",
   "url": "https://www.instagram.com/reel/DgL4CMvt04p/"
  },
@@ -815,7 +815,7 @@
   "url": "https://www.instagram.com/reel/DgOLjhlyQ7G/"
  },
  "ig_DgOFrOhvlqa": {
-  "status": "error",
+  "status": "skip: no source asset (purged)",
   "found": "2026-11-27T04:04:07+00:00",
   "url": "https://www.instagram.com/reel/DgOFrOhvlqa/"
  },
@@ -950,7 +950,7 @@
   "url": "https://kick.com/xmerghani/clips/clip_01M8CXDMV3T5JGS7MC0RYD5CX2"
  },
  "tw_2942559633_0m": {
-  "status": "error",
+  "status": "skip: jynxzi vod, no assets",
   "found": "2026-11-27T22:04:10+00:00",
   "url": "https://www.twitch.tv/videos/2942559633"
  },
@@ -1032,7 +1032,7 @@
   "url": "https://www.instagram.com/reel/DgRPAdpC7lF/"
  },
  "ig_DgRISzBuSIK": {
-  "status": "error",
+  "status": "skip: no source asset; 180s bank heist, duplicate of gta6_96",
   "found": "2026-11-28T10:03:56+00:00",
   "url": "https://www.instagram.com/reel/DgRISzBuSIK/"
  },
@@ -1160,7 +1160,7 @@
   "url": "https://www.instagram.com/reel/DgTA-ueN0CK/"
  },
  "ig_DgTlS65uxGN": {
-  "status": "error",
+  "status": "skip: no source asset; 168s bank heist, duplicate of gta6_96",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://www.instagram.com/reel/DgTlS65uxGN/"
  },
@@ -1256,7 +1256,7 @@
   "url": "https://kick.com/forry/clips/clip_01M8J3WRTCQ50QTK5X373JFWAW"
  },
  "ig_DgT969juumM": {
-  "status": "error",
+  "status": "skip: no source asset; 178s bank heist, duplicate",
   "found": "2026-11-29T12:04:31+00:00",
   "url": "https://www.instagram.com/reel/DgT969juumM/"
  },
@@ -1554,7 +1554,7 @@
   "url": "https://www.instagram.com/reel/DgYETO6h0ln/"
  },
  "ig_DgYP_whv1cf": {
-  "status": "error",
+  "status": "skip: no source asset (purged)",
   "found": "2026-12-01T04:03:59+00:00",
   "url": "https://www.instagram.com/reel/DgYP_whv1cf/"
  },
@@ -1569,7 +1569,7 @@
   "url": "https://www.instagram.com/reel/DgYSABsRDSv/"
  },
  "ig_DgYPgWiTR02": {
-  "status": "error",
+  "status": "skip: no source asset (purged)",
   "found": "2026-12-01T04:03:59+00:00",
   "url": "https://www.instagram.com/reel/DgYPgWiTR02/"
  },
@@ -1802,7 +1802,7 @@
   "url": "https://www.instagram.com/reel/DgbLxUNoSLb/"
  },
  "ig_DgbiSqmoqVn": {
-  "status": "error",
+  "status": "skip: no source asset (purged)",
   "found": "2026-12-02T10:04:16+00:00",
   "url": "https://www.instagram.com/reel/DgbiSqmoqVn/"
  },
@@ -2389,7 +2389,7 @@
   "url": "https://www.twitch.tv/kaicenat/clip/AdventurousMuddyPoxMcaT-VmOktWb-8uBgzInL"
  },
  "ig_DgkVkhutsZO": {
-  "status": "new",
+  "status": "skip: 100 s talk about GTA 6 online jobs, not a find, Reels must stay whole (>48 s)",
   "found": "2026-12-05T20:03:30+00:00",
   "url": "https://www.instagram.com/reel/DgkVkhutsZO/"
  }
