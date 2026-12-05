@@ -31,6 +31,8 @@ jobs:
           echo "$COMMITS" | grep -q 'scout/sources.json' && go=1 && full=1
           echo "go=$go" >> $GITHUB_OUTPUT; echo "full=$full" >> $GITHUB_OUTPUT
       - uses: actions/checkout@v5
+        with:
+          ref: main                 # свежий main, не коммит-сигнал: запуск из очереди concurrency брал старое состояние -> конфликт при сохранении (2026-12-05)
         if: steps.gate.outputs.go != '0'
       - uses: actions/setup-python@v6
         if: steps.gate.outputs.go != '0'

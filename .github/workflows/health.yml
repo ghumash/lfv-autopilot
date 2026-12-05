@@ -18,6 +18,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main                 # свежий main, не коммит-сигнал: запуск из очереди concurrency брал старое состояние -> конфликт при сохранении (2026-12-05)
       - name: record failure
         env:
           GH_TOKEN: ${{ github.token }}
