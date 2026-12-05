@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket never-list re-judged 2026-12-03: never-list doubt, body focus (re-judged 2026-12-04)",
+  "status": "skip: rocket re-judged 2026-12-05 from frames: never-list doubt (body-focus gym, BBL line)",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket never-list re-judged 2026-12-03: undressing/shower never-list (re-judged 2026-12-04)",
+  "status": "skip: rocket re-judged 2026-12-05 from frames: never-list (undressing/shower, sexual subtext)",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1098,7 +1098,7 @@
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket never-list re-judged 2026-12-03: never-list doubt, gym/body focus (re-judged 2026-12-04)",
+  "status": "skip: rocket re-judged 2026-12-05 from frames: never-list doubt (body-focus gym)",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -1473,7 +1473,7 @@
   "url": "https://www.instagram.com/reel/DgWhAyEiy1d/"
  },
  "ig_DgXgDvDIiSW": {
-  "status": "skip: rocket duplicate of gta6_99_mandyhouse (re-judged 2026-12-04)",
+  "status": "skip: rocket re-judged 2026-12-05 from frames: duplicate of gta6_99_mandyhouse",
   "found": "2026-11-30T16:04:48+00:00",
   "url": "https://www.instagram.com/reel/DgXgDvDIiSW/",
   "again": true
@@ -1599,7 +1599,7 @@
   "url": "https://kick.com/ssparkon/clips/clip_01M8N08GH43VB4KPGSD0KM1P50"
  },
  "ig_DgYwiL9oRe_": {
-  "status": "skip: rocket duplicate of gta6_96_bankrobbery, 175s tutorial (re-judged 2026-12-04)",
+  "status": "skip: rocket re-judged 2026-12-05 from frames: duplicate of gta6_96_bankrobbery, 175s tutorial",
   "found": "2026-12-01T18:04:32+00:00",
   "url": "https://www.instagram.com/reel/DgYwiL9oRe_/",
   "again": true
@@ -1922,7 +1922,7 @@
   "url": "https://www.instagram.com/reel/DgeAwcriDQ0/"
  },
  "ig_Dgdi4FJB4ks": {
-  "status": "skip: rocket, 178s tutorial; 4th bank heist from luckychamuu (Downtown Fleeca) - duplicate of published bank finds (96 shorefront, 104 hardest, 128 beer), same call as Ocean Beach DgYwiL9oRe_ (re-judged 2026-12-04)",
+  "status": "skip: rocket re-judged 2026-12-05 from frames: bank-heist duplicate, 178s tutorial",
   "found": "2026-12-04T02:03:40+00:00",
   "url": "https://www.instagram.com/reel/Dgdi4FJB4ks/",
   "again": true
@@ -2243,17 +2243,17 @@
   "url": "https://kick.com/scottgaming420/clips/clip_01M90051X2E4X7D3NED340M3Z3"
  },
  "ig_DgiIguQxicy": {
-  "status": "new",
+  "status": "taken: gta6_135_irredeemable",
   "found": "2026-12-05T00:03:51+00:00",
   "url": "https://www.instagram.com/reel/DgiIguQxicy/"
  },
  "ig_DgiIcy5xwSq": {
-  "status": "new",
+  "status": "skip: 0.2x usual, 767 views, same run as DgiIguQxicy (duplicate theme, airport segment)",
   "found": "2026-12-05T00:03:51+00:00",
   "url": "https://www.instagram.com/reel/DgiIcy5xwSq/"
  },
  "ig_DgiIjHsx9sb": {
-  "status": "new",
+  "status": "skip: 0.11x usual, duplicate of taken irredeemable run (longer intro version)",
   "found": "2026-12-05T00:03:51+00:00",
   "url": "https://www.instagram.com/reel/DgiIjHsx9sb/"
  }

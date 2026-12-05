@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgiIguQxicy.mp4",
+ "prep": {"game": "0,460,720,800", "cam": "110,0,500,375", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 4.2, "end": 44.4,
+ "streamer": "itshipe_", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgiIguQxicy/", "clip_no": 135,
+ "hook": "How fast can he go *irredeemable* in GTA 6?",
+ "punches": [14.0, 36.5, 42.0],
+ "title": "How FAST Can You Become IRREDEEMABLE in GTA 6? 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*IRREDEEMABLE*", "t": 37.0}
+}
