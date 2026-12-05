@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgipReaP1KD.mp4",
+ "prep": {"game": "0,448,720,832", "cam": "80,0,560,430", "clean": [], "hide": ["0,450,720,70"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 12.4,
+ "streamer": "akaformula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgipReaP1KD/", "clip_no": 136,
+ "hook": "Never ride a *scooter* in GTA 6",
+ "punches": [3.2, 10.6],
+ "title": "Do NOT Ride a SCOOTER in GTA 6 💀", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "SCOOTER *LAUNCH*", "t": 4.5}
+}
