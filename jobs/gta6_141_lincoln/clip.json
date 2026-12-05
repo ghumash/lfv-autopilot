@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgTINPoNcPO.mp4",
+ "prep": {"game": "0,420,720,860", "cam": "0,0,720,400", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 41.0,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgTINPoNcPO/", "clip_no": 141,
+ "hook": "Hidden *FREE* 1965 Lincoln in GTA 6",
+ "punches": [5.5, 29.5],
+ "title": "Hidden FREE 1965 Lincoln Continental in GTA 6 🚗", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *LINCOLN*", "t": 3.0}
+}
