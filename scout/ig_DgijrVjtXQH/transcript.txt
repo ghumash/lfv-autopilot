@@ -1,0 +1,16 @@
+[0.0] Welcome to Florida!
+[5.5] Welcome to Florida!
+[10.2] Oh, you're enjoying your hamburger?
+[11.9] Oh, how about alligator?
+[15.1] Oh, what's up guys?
+[16.0] Y'all on break?
+[17.2] Y'all on break?
+[18.4] Oh, alligator!
+[21.2] Oh, yeah?
+[24.7] We're here.
+[25.4] Welcome to Florida.
+[30.0] Oh, swoosh, you got some oranges.
+[31.7] How about I have an alligator?
+[33.3] Oh, alligator!
+[34.6] Welcome to Florida!
+[36.5] Welcome to Florida!
