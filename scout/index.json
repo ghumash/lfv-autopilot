@@ -1171,7 +1171,7 @@
   "again": true
  },
  "ig_DgTINPoNcPO": {
-  "status": "taken: gta6_141_lincoln (stock<10 top-up, practical hidden-car find)",
+  "status": "skip: gta6_141_lincoln render failed, source mp4 purged from release (cannot re-download)",
   "found": "2026-11-29T04:04:23+00:00",
   "url": "https://www.instagram.com/reel/DgTINPoNcPO/"
  },
