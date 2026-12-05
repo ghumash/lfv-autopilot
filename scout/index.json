@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged run d: BBL/body-focus gym, never-list doubt",
+  "status": "skip: rocket re-judged 2026-12-05 run e: BBL/body-focus gym, never-list doubt",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket kept: undressing/shower never-list",
+  "status": "skip: rocket kept run e: undressing/shower, never-list",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1098,7 +1098,7 @@
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged run d: body-focus gym scenes, never-list doubt",
+  "status": "skip: rocket re-judged 2026-12-05 run e: gym body-focus, never-list doubt",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -2309,42 +2309,42 @@
   "url": "https://www.instagram.com/reel/DgjD2TwiH9U/"
  },
  "ig_DgjV0pxB0o6": {
-  "status": "new",
+  "status": "skip: 161 s bank vault tutorial, duplicate of gta6_96_bankrobbery",
   "found": "2026-12-05T10:03:55+00:00",
   "url": "https://www.instagram.com/reel/DgjV0pxB0o6/"
  },
  "ig_DgjXQchCPTa": {
-  "status": "new",
+  "status": "skip: duplicate of gta6_130 Barbie house / gta6_109 pink porsche; Scarface bath insert",
   "found": "2026-12-05T10:03:55+00:00",
   "url": "https://www.instagram.com/reel/DgjXQchCPTa/"
  },
  "ig_DgjUp42CaK1": {
-  "status": "new",
+  "status": "taken: gta6_138_freesupercar (no cam, stock<10)",
   "found": "2026-12-05T10:03:55+00:00",
   "url": "https://www.instagram.com/reel/DgjUp42CaK1/"
  },
  "kc_2W57JWX4X56J": {
-  "status": "new",
+  "status": "skip: body talk, 180 s, no find",
   "found": "2026-12-05T10:03:55+00:00",
   "url": "https://kick.com/theprgoddess/clips/clip_01M8ZHQNCZZTD92W57JWX4X56J"
  },
  "kc_GGQWJ35R0NAB": {
-  "status": "new",
+  "status": "skip: nothing, no find",
   "found": "2026-12-05T10:03:55+00:00",
   "url": "https://kick.com/bananirou/clips/clip_01M8Z8JR6A49W6GGQWJ35R0NAB"
  },
  "kc_YE59FQ131GXQ": {
-  "status": "new",
+  "status": "skip: sexual talk, no find",
   "found": "2026-12-05T10:03:55+00:00",
   "url": "https://kick.com/theprgoddess/clips/clip_01M8ZZBSR7GN6TYE59FQ131GXQ"
  },
  "kc_WXQMCGJF0YBE": {
-  "status": "new",
+  "status": "skip: Minecraft, not GTA",
   "found": "2026-12-05T10:03:55+00:00",
   "url": "https://kick.com/gaming-360-01/clips/clip_01M9223VP8CEXHWXQMCGJF0YBE"
  },
  "kc_WMRR8FFH0RMT": {
-  "status": "new",
+  "status": "skip: Japanese, 180 s, no find",
   "found": "2026-12-05T10:03:55+00:00",
   "url": "https://kick.com/zuieki_kicktv/clips/clip_01M91A11SCR1QZWMRR8FFH0RMT"
  }
