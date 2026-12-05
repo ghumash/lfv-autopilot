@@ -2148,9 +2148,10 @@
   "url": "https://www.instagram.com/reel/DggkDBVujlu/"
  },
  "ig_Dgg4yVLhwMS": {
-  "status": "skip: 173s bank heist tutorial, 4th from luckychamuu, duplicate of gta6_96/104",
-  "found": "2026-12-04T10:03:51+00:00",
-  "url": "https://www.instagram.com/reel/Dgg4yVLhwMS/"
+  "status": "new",
+  "found": "2026-12-05T02:03:35+00:00",
+  "url": "https://www.instagram.com/reel/Dgg4yVLhwMS/",
+  "again": true
  },
  "ig_Dggte_Fityf": {
   "status": "skip: leak talking head, same-sex couple image (never-list), no find",
@@ -2256,5 +2257,10 @@
   "status": "skip: 0.11x usual, duplicate of taken irredeemable run (longer intro version)",
   "found": "2026-12-05T00:03:51+00:00",
   "url": "https://www.instagram.com/reel/DgiIjHsx9sb/"
+ },
+ "ig_Dgibss2xvnQ": {
+  "status": "new",
+  "found": "2026-12-05T02:03:35+00:00",
+  "url": "https://www.instagram.com/reel/Dgibss2xvnQ/"
  }
 }
