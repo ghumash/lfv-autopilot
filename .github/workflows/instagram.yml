@@ -18,6 +18,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main                 # свежий main, не коммит-сигнал: запуск, ждавший в очереди за соседом, брал старый queue.json -> конфликт при сохранении (2026-12-02..05)
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
