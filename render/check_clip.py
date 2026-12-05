@@ -10,7 +10,8 @@
      на месте (whoosh в начале).
   5. Нет чёрных кадров дольше 0,3 с.
   6. Начало и конец: стыки монтажа не режут слово посередине; речь начинается не позже 1,5 с;
-     клип кончается не позже 1,2 с после последнего слова и не обрывает его.
+     клип кончается не позже 1,2 с после последнего слова и не обрывает его; конец - после целого слова
+     и законченной фразы, рилс Instagram - целиком (cut_ending, Тигран 2026-12-05).
   7. Длина 12-60 с (больше 60 - ошибка в п. 12), 1080x1920.
   8. Кадры клипа - check.jpg: Claude обязательно смотрит их глазами (хук, окошко, субтитры).
   10. Обложка cover.jpg есть, 1080x1920 и стоит последним кадром клипа; текст обложки Claude смотрит глазами
@@ -33,9 +34,27 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from make_clip import SAFE_X0, SAFE_X1, SUB_FS, TITLE_W, TITLE_X, WIN_W, WIN_X, text_w  # noqa: E402
+from make_clip import (SAFE_X0, SAFE_X1, SUB_FS, TITLE_W, TITLE_X, WIN_W, WIN_X, finish_phrase,  # noqa: E402
+                       src_duration, text_w)
 
 HOOK_HOLD = 2.6
+
+
+def cut_ending(words, parts, src_dur=0.0, reel=False):
+    """Конец со смыслом (Тигран 2026-12-05, «Барби» gta6_130 - последнее слово срезано, видео «незаконченное»).
+    words - (начало, конец, текст) в секундах исходника, parts - куски монтажа (сек исходника) по порядку.
+    Ошибка, если клип кончается посреди слова или фразы, или рилс Instagram взят не целиком."""
+    errs = []
+    a0, b = parts[0][0], parts[-1][1]
+    if finish_phrase(words, b, src_dur or b + 5) > b + 0.1:
+        rest = " ".join(t.strip() for s, e, t in sorted(words) if e > b + 0.03 and s < b + 1.5)
+        errs.append(f"конец обрывает фразу на {b:.2f} с исходника - дальше «{rest}»")
+    if reel and src_dur:
+        if b < src_dur - 0.3:
+            errs.append(f"рилс обрезан в конце: {b:.1f} из {src_dur:.1f} с (рилс - целиком или trim_reason)")
+        if a0 > 0.3:
+            errs.append(f"рилс обрезан в начале: с {a0:.1f} с (рилс - целиком или trim_reason)")
+    return errs
 
 
 def sh(cmd) -> str:
@@ -153,6 +172,13 @@ def main(folder: str):
                 ws, we = start + w["start"], start + w["end"]
                 if ws + 0.08 < x < we - 0.08:
                     errors.append(f"стык монтажа режет слово «{w['word'].strip()}» ({x:.2f} с исходника)")
+    wjs = json.loads((d / "words.json").read_text(encoding="utf-8"))
+    w0 = wjs.get("start", start)
+    timed = [(w0 + w["start"], w0 + w["end"], w["word"]) for w in words if w["end"] - w["start"] <= 1.2]
+    src = d / cfg.get("src", "src.mp4")
+    sdur = src_duration(str(src)) if src.exists() else 0.0
+    errors += cut_ending(timed, sorted(parts) or [(cfg["start"], cfg["end"])], sdur,
+                         cfg.get("platform") == "instagram" and not cfg.get("trim_reason"))
     if subs:
         first = min(s for s, e, t in subs)
         info["first_sub"], info["last_sub_end"] = round(first, 2), round(max(e for s, e, t in subs), 2)

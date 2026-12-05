@@ -21,6 +21,7 @@ clip.json (пути - относительно папки clip.json):
   "tighten": false,                                   # джамп-каты пауз (по умолчанию выкл.: сцены не резать, Тигран 2026-11-19)
   "keep": [[10, 14]],                                 # не резать паузы здесь (сек от начала клипа)
   "cover": {"t": 1.0, "text": "*$527* GONE"},         # обложка: кадр (сек монтажа) и до 3 слов (*слово* - розовым)
+  "trim_reason": "...",                               # рилс Instagram идёт целиком; start/end у рилса - только с причиной
   "out": "clip.mp4"
 }
 Субтитры по словам - Groq Whisper (GROQ_API_KEY), кэш words.json. Мат: звёздочки + пик.
@@ -281,6 +282,29 @@ def cam_cutout(cfg: dict, start: float, end: float) -> str:
 
 # ---------- монтаж: тизер, джамп-каты, громкие слова ----------
 GAP, PAD = 0.45, 0.10            # пауза без речи длиннее GAP вырезается (с запасом PAD у слов)
+END_PAD = 0.05                   # после последнего слова клипа
+SENT_END = (".", "!", "?", "…")
+
+
+def src_duration(path: str) -> float:
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                                capture_output=True, text=True).stdout.strip() or 0)
+
+
+def finish_phrase(words: list[tuple[float, float, str]], b: float, limit: float) -> float:
+    """Конец клипа - только после целого слова и законченной фразы (Тигран 2026-12-05, «Барби» gta6_130: конец
+    встал внутри «now.», слово выкинуто, звук оборвался). words - (начало, конец, текст) в секундах исходника.
+    Тянем конец, пока слово перекрывает его или сразу за ним (≤ 0,15 с) идёт следующее; фраза без точки - пока
+    следующее слово ближе 0,6 с. Дальше конца исходника (limit) не тянем."""
+    ws = sorted(words)
+    while b < limit:
+        done = [w for w in ws if w[1] <= b + 0.03]
+        open_ = bool(done) and not done[-1][2].strip().rstrip("\"')»").endswith(SENT_END)
+        nxt = next((w for w in ws if w[1] > b + 0.03), None)
+        if not nxt or nxt[0] > b + (0.6 if open_ else 0.15):
+            break
+        b = min(nxt[1] + END_PAD, limit)
+    return b
 LOUD_EVENT_DB = 6.0              # ...если в ней нет громкого игрового события (пик > медианы на 6 дБ)
 
 
@@ -357,11 +381,15 @@ def plan_edit(cfg: dict, words: list[dict]):
         teaser = (ta, tb)
         cuts.append(teaser)                    # кадры не повторяются: тизер не дублируется в истории
     segs = []
+    limit = cfg.get("_src_dur") or end
+    timed = [(start + w["start"], start + w["end"], w["word"]) for w in words if w["end"] - w["start"] <= 1.2]
     for a, b in subtract([(start, end)], cuts):
         while (w := inside(a)):
             a = w[1] + 0.02                    # обрезок слова в начале куска - выкинуть (и перекрытые копии)
-        while b > a and (w := inside(b)):
-            b = w[0] - 0.02                    # обрезок слова в конце куска - выкинуть
+        if b >= end - 0.01:
+            b = finish_phrase(timed, b, max(limit, end))   # конец клипа - фраза до конца, не полслова
+        while b > a and b < max(limit, end) - 0.01 and (w := inside(b)):
+            b = w[0] - 0.02                    # обрезок слова в конце куска - выкинуть (на конце исходника слово кончилось)
         if b - a > 0.15:
             segs.append((a, b))
     return teaser, segs
@@ -437,6 +465,11 @@ def main(cfg_path: str):
     cfg_file = Path(cfg_path).resolve()
     os.chdir(cfg_file.parent)
     cfg = json.loads(cfg_file.read_text(encoding="utf-8"))
+    cfg["_src_dur"] = src_duration(cfg["src"])
+    if cfg.get("platform") == "instagram" and not cfg.get("trim_reason") and             (cfg["start"], cfg["end"]) != (0.0, round(cfg["_src_dur"], 3)):
+        cfg["start"], cfg["end"] = 0.0, round(cfg["_src_dur"], 3)   # рилс - целиком (Тигран 2026-12-05), иначе trim_reason
+        cfg_file.write_text(json.dumps({k: v for k, v in cfg.items() if k != "_src_dur"}, ensure_ascii=False, indent=1),
+                            encoding="utf-8")
     start, end = cfg["start"], cfg["end"]
     dur = end - start
     make_assets()
