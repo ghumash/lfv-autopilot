@@ -1,0 +1,276 @@
+{
+ "start": 0.0,
+ "end": 38.76,
+ "words": [
+  {
+   "word": "Welcome",
+   "start": 0,
+   "end": 2.58
+  },
+  {
+   "word": "to",
+   "start": 2.58,
+   "end": 2.88
+  },
+  {
+   "word": "Florida!",
+   "start": 2.88,
+   "end": 3.56
+  },
+  {
+   "word": "Welcome",
+   "start": 5.48,
+   "end": 5.76
+  },
+  {
+   "word": "to",
+   "start": 5.76,
+   "end": 5.92
+  },
+  {
+   "word": "Florida!",
+   "start": 5.92,
+   "end": 6.28
+  },
+  {
+   "word": "Oh,",
+   "start": 10.16,
+   "end": 10.6
+  },
+  {
+   "word": "you're",
+   "start": 10.6,
+   "end": 10.7
+  },
+  {
+   "word": "enjoying",
+   "start": 10.7,
+   "end": 11
+  },
+  {
+   "word": "your",
+   "start": 11,
+   "end": 11.2
+  },
+  {
+   "word": "hamburger?",
+   "start": 11.2,
+   "end": 12.06
+  },
+  {
+   "word": "Oh,",
+   "start": 11.94,
+   "end": 12.24
+  },
+  {
+   "word": "how",
+   "start": 12.24,
+   "end": 13.28
+  },
+  {
+   "word": "about",
+   "start": 13.28,
+   "end": 13.32
+  },
+  {
+   "word": "alligator?",
+   "start": 13.32,
+   "end": 13.88
+  },
+  {
+   "word": "Oh,",
+   "start": 15.14,
+   "end": 15.4
+  },
+  {
+   "word": "what's",
+   "start": 15.4,
+   "end": 15.54
+  },
+  {
+   "word": "up",
+   "start": 15.54,
+   "end": 15.64
+  },
+  {
+   "word": "guys?",
+   "start": 15.64,
+   "end": 15.86
+  },
+  {
+   "word": "Y'all",
+   "start": 15.98,
+   "end": 16.12
+  },
+  {
+   "word": "on",
+   "start": 16.12,
+   "end": 16.46
+  },
+  {
+   "word": "break?",
+   "start": 16.46,
+   "end": 16.62
+  },
+  {
+   "word": "Y'all",
+   "start": 17.24,
+   "end": 17.48
+  },
+  {
+   "word": "on",
+   "start": 17.48,
+   "end": 17.64
+  },
+  {
+   "word": "break?",
+   "start": 17.64,
+   "end": 17.98
+  },
+  {
+   "word": "Oh,",
+   "start": 18.44,
+   "end": 18.6
+  },
+  {
+   "word": "alligator!",
+   "start": 18.6,
+   "end": 19.08
+  },
+  {
+   "word": "Oh,",
+   "start": 21.16,
+   "end": 23.88
+  },
+  {
+   "word": "yeah?",
+   "start": 23.88,
+   "end": 24.02
+  },
+  {
+   "word": "We're",
+   "start": 24.68,
+   "end": 24.86
+  },
+  {
+   "word": "here.",
+   "start": 24.86,
+   "end": 25.14
+  },
+  {
+   "word": "Welcome",
+   "start": 25.38,
+   "end": 25.56
+  },
+  {
+   "word": "to",
+   "start": 25.56,
+   "end": 25.72
+  },
+  {
+   "word": "Florida.",
+   "start": 25.72,
+   "end": 26.2
+  },
+  {
+   "word": "Oh,",
+   "start": 30,
+   "end": 30.3
+  },
+  {
+   "word": "swoosh,",
+   "start": 30.3,
+   "end": 30.82
+  },
+  {
+   "word": "you",
+   "start": 30.82,
+   "end": 30.9
+  },
+  {
+   "word": "got",
+   "start": 30.9,
+   "end": 30.98
+  },
+  {
+   "word": "some",
+   "start": 30.98,
+   "end": 31.16
+  },
+  {
+   "word": "oranges.",
+   "start": 31.16,
+   "end": 31.76
+  },
+  {
+   "word": "How",
+   "start": 31.68,
+   "end": 31.84
+  },
+  {
+   "word": "about",
+   "start": 31.84,
+   "end": 31.94
+  },
+  {
+   "word": "I",
+   "start": 31.94,
+   "end": 32.02
+  },
+  {
+   "word": "have",
+   "start": 32.02,
+   "end": 32.16
+  },
+  {
+   "word": "an",
+   "start": 32.16,
+   "end": 32.24
+  },
+  {
+   "word": "alligator?",
+   "start": 32.24,
+   "end": 32.54
+  },
+  {
+   "word": "Oh,",
+   "start": 33.34,
+   "end": 33.52
+  },
+  {
+   "word": "alligator!",
+   "start": 33.52,
+   "end": 34.2
+  },
+  {
+   "word": "Welcome",
+   "start": 34.62,
+   "end": 34.88
+  },
+  {
+   "word": "to",
+   "start": 34.88,
+   "end": 35.04
+  },
+  {
+   "word": "Florida!",
+   "start": 35.04,
+   "end": 35.38
+  },
+  {
+   "word": "Welcome",
+   "start": 36.5,
+   "end": 37.18
+  },
+  {
+   "word": "to",
+   "start": 37.18,
+   "end": 37.36
+  },
+  {
+   "word": "Florida!",
+   "start": 37.36,
+   "end": 37.64
+  }
+ ]
+}
