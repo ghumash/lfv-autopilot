@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgijrVjtXQH.mp4",
+ "prep": {"game": "0,320,576,704", "cam": "0,0,576,320", "clean": [], "hide": ["100,440,380,130@0.8-3.2"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 38.8,
+ "streamer": "its_egg24", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgijrVjtXQH/", "clip_no": 137,
+ "hook": "The *real* Florida experience in GTA 6",
+ "punches": [4.0, 15.0, 27.5],
+ "title": "The REAL Florida Experience in GTA 6 🐊", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "GATOR *SPREE*", "t": 4.5}
+}

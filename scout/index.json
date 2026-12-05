@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-12-05 from frames: never-list doubt (body-focus gym, BBL line)",
+  "status": "skip: rocket re-judged run d: BBL/body-focus gym, never-list doubt",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged 2026-12-05 from frames: never-list (undressing/shower, sexual subtext)",
+  "status": "skip: rocket kept: undressing/shower never-list",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1098,7 +1098,7 @@
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged 2026-12-05 from frames: never-list doubt (body-focus gym)",
+  "status": "skip: rocket re-judged run d: body-focus gym scenes, never-list doubt",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -2269,7 +2269,7 @@
   "url": "https://www.instagram.com/reel/DgipReaP1KD/"
  },
  "ig_DgijrVjtXQH": {
-  "status": "skip: small author (1.1K followers), 0.38x, repetitive NPC joke, not a find",
+  "status": "taken: gta6_137_gatorcarry",
   "found": "2026-12-05T04:03:57+00:00",
   "url": "https://www.instagram.com/reel/DgijrVjtXQH/"
  },
@@ -2299,7 +2299,7 @@
   "url": "https://kick.com/crystalst/clips/clip_01M905628FT9X5H8PR961E3BXX"
  },
  "ig_DgixH7LxAPm": {
-  "status": "new",
+  "status": "skip: 62 s drift-car guide, duplicate of gta6_92_bmwm2 / gta6_112_skyline, 0.25x",
   "found": "2026-12-05T06:03:44+00:00",
   "url": "https://www.instagram.com/reel/DgixH7LxAPm/"
  }
