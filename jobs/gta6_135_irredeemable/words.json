@@ -1,0 +1,676 @@
+{
+ "start": 4.2,
+ "end": 44.4,
+ "words": [
+  {
+   "word": "And",
+   "start": 0.02,
+   "end": 0.18
+  },
+  {
+   "word": "I'm",
+   "start": 0.18,
+   "end": 0.4
+  },
+  {
+   "word": "starting",
+   "start": 0.4,
+   "end": 0.6
+  },
+  {
+   "word": "this",
+   "start": 0.6,
+   "end": 0.84
+  },
+  {
+   "word": "day",
+   "start": 0.84,
+   "end": 1.02
+  },
+  {
+   "word": "with",
+   "start": 1.02,
+   "end": 1.22
+  },
+  {
+   "word": "a",
+   "start": 1.22,
+   "end": 1.34
+  },
+  {
+   "word": "completely",
+   "start": 1.34,
+   "end": 1.7
+  },
+  {
+   "word": "clean",
+   "start": 1.7,
+   "end": 2.16
+  },
+  {
+   "word": "record.",
+   "start": 2.16,
+   "end": 2.58
+  },
+  {
+   "word": "I'm",
+   "start": 3.04,
+   "end": 3.2
+  },
+  {
+   "word": "so",
+   "start": 3.2,
+   "end": 3.36
+  },
+  {
+   "word": "sorry,",
+   "start": 3.36,
+   "end": 3.88
+  },
+  {
+   "word": "ma'am,",
+   "start": 3.88,
+   "end": 4.14
+  },
+  {
+   "word": "but",
+   "start": 4.14,
+   "end": 4.24
+  },
+  {
+   "word": "I",
+   "start": 4.24,
+   "end": 4.34
+  },
+  {
+   "word": "have",
+   "start": 4.34,
+   "end": 4.42
+  },
+  {
+   "word": "a",
+   "start": 4.42,
+   "end": 4.52
+  },
+  {
+   "word": "criminal",
+   "start": 4.52,
+   "end": 4.7
+  },
+  {
+   "word": "record",
+   "start": 4.7,
+   "end": 5
+  },
+  {
+   "word": "to",
+   "start": 5,
+   "end": 5.14
+  },
+  {
+   "word": "build.",
+   "start": 5.14,
+   "end": 5.52
+  },
+  {
+   "word": "I'll",
+   "start": 5.7,
+   "end": 5.84
+  },
+  {
+   "word": "give",
+   "start": 5.84,
+   "end": 5.92
+  },
+  {
+   "word": "you",
+   "start": 5.92,
+   "end": 5.94
+  },
+  {
+   "word": "this",
+   "start": 5.94,
+   "end": 6.08
+  },
+  {
+   "word": "little",
+   "start": 6.08,
+   "end": 6.24
+  },
+  {
+   "word": "donut.",
+   "start": 6.24,
+   "end": 6.52
+  },
+  {
+   "word": "Here,",
+   "start": 7.08,
+   "end": 7.2
+  },
+  {
+   "word": "just",
+   "start": 7.2,
+   "end": 7.3
+  },
+  {
+   "word": "hold",
+   "start": 7.3,
+   "end": 7.42
+  },
+  {
+   "word": "that",
+   "start": 7.42,
+   "end": 7.54
+  },
+  {
+   "word": "for",
+   "start": 7.54,
+   "end": 7.68
+  },
+  {
+   "word": "me.",
+   "start": 7.68,
+   "end": 7.84
+  },
+  {
+   "word": "Okay,",
+   "start": 8.22,
+   "end": 8.44
+  },
+  {
+   "word": "we",
+   "start": 8.44,
+   "end": 8.56
+  },
+  {
+   "word": "got",
+   "start": 8.56,
+   "end": 8.7
+  },
+  {
+   "word": "it.",
+   "start": 8.7,
+   "end": 8.82
+  },
+  {
+   "word": "Oh,",
+   "start": 8.36,
+   "end": 9.08
+  },
+  {
+   "word": "we're",
+   "start": 9.08,
+   "end": 9.22
+  },
+  {
+   "word": "already",
+   "start": 9.22,
+   "end": 9.44
+  },
+  {
+   "word": "hardened.",
+   "start": 9.44,
+   "end": 9.82
+  },
+  {
+   "word": "Today's",
+   "start": 9.96,
+   "end": 10.42
+  },
+  {
+   "word": "flights",
+   "start": 10.42,
+   "end": 10.74
+  },
+  {
+   "word": "have",
+   "start": 10.74,
+   "end": 10.96
+  },
+  {
+   "word": "been",
+   "start": 10.96,
+   "end": 11.06
+  },
+  {
+   "word": "slightly",
+   "start": 11.06,
+   "end": 11.32
+  },
+  {
+   "word": "delayed,",
+   "start": 11.32,
+   "end": 11.9
+  },
+  {
+   "word": "sir.",
+   "start": 11.9,
+   "end": 12.14
+  },
+  {
+   "word": "You",
+   "start": 12.84,
+   "end": 12.98
+  },
+  {
+   "word": "might",
+   "start": 12.98,
+   "end": 13.06
+  },
+  {
+   "word": "want",
+   "start": 13.06,
+   "end": 13.16
+  },
+  {
+   "word": "to",
+   "start": 13.16,
+   "end": 13.28
+  },
+  {
+   "word": "head",
+   "start": 13.28,
+   "end": 13.38
+  },
+  {
+   "word": "back",
+   "start": 13.38,
+   "end": 13.54
+  },
+  {
+   "word": "home.",
+   "start": 13.54,
+   "end": 13.98
+  },
+  {
+   "word": "And",
+   "start": 14.72,
+   "end": 14.86
+  },
+  {
+   "word": "that's",
+   "start": 14.86,
+   "end": 15.08
+  },
+  {
+   "word": "why",
+   "start": 15.08,
+   "end": 15.16
+  },
+  {
+   "word": "you",
+   "start": 15.16,
+   "end": 15.3
+  },
+  {
+   "word": "always",
+   "start": 15.3,
+   "end": 15.52
+  },
+  {
+   "word": "arrive",
+   "start": 15.52,
+   "end": 15.82
+  },
+  {
+   "word": "three",
+   "start": 15.82,
+   "end": 16.08
+  },
+  {
+   "word": "hours",
+   "start": 16.08,
+   "end": 16.34
+  },
+  {
+   "word": "early",
+   "start": 16.34,
+   "end": 16.58
+  },
+  {
+   "word": "to",
+   "start": 16.58,
+   "end": 16.78
+  },
+  {
+   "word": "the",
+   "start": 16.78,
+   "end": 16.88
+  },
+  {
+   "word": "airport.",
+   "start": 16.88,
+   "end": 17.18
+  },
+  {
+   "word": "Are",
+   "start": 17.58,
+   "end": 17.72
+  },
+  {
+   "word": "we",
+   "start": 17.72,
+   "end": 17.74
+  },
+  {
+   "word": "at",
+   "start": 17.74,
+   "end": 17.88
+  },
+  {
+   "word": "Psycho",
+   "start": 17.88,
+   "end": 18.2
+  },
+  {
+   "word": "yet?",
+   "start": 18.2,
+   "end": 18.4
+  },
+  {
+   "word": "Oh,",
+   "start": 18.82,
+   "end": 19.04
+  },
+  {
+   "word": "we",
+   "start": 19.04,
+   "end": 19.16
+  },
+  {
+   "word": "hit",
+   "start": 19.16,
+   "end": 19.36
+  },
+  {
+   "word": "Psycho!",
+   "start": 19.36,
+   "end": 19.82
+  },
+  {
+   "word": "But",
+   "start": 20.22,
+   "end": 20.36
+  },
+  {
+   "word": "I",
+   "start": 20.36,
+   "end": 20.5
+  },
+  {
+   "word": "had",
+   "start": 20.5,
+   "end": 20.76
+  },
+  {
+   "word": "to",
+   "start": 20.76,
+   "end": 20.96
+  },
+  {
+   "word": "do",
+   "start": 20.96,
+   "end": 21.18
+  },
+  {
+   "word": "it.",
+   "start": 21.18,
+   "end": 21.4
+  },
+  {
+   "word": "I",
+   "start": 20.92,
+   "end": 21.86
+  },
+  {
+   "word": "had",
+   "start": 21.86,
+   "end": 22.14
+  },
+  {
+   "word": "to",
+   "start": 22.14,
+   "end": 22.32
+  },
+  {
+   "word": "go",
+   "start": 22.32,
+   "end": 22.44
+  },
+  {
+   "word": "get",
+   "start": 22.44,
+   "end": 22.66
+  },
+  {
+   "word": "a",
+   "start": 22.66,
+   "end": 22.8
+  },
+  {
+   "word": "whole",
+   "start": 22.8,
+   "end": 22.96
+  },
+  {
+   "word": "tank",
+   "start": 22.96,
+   "end": 23.32
+  },
+  {
+   "word": "because",
+   "start": 23.32,
+   "end": 23.8
+  },
+  {
+   "word": "we",
+   "start": 23.8,
+   "end": 24.08
+  },
+  {
+   "word": "need",
+   "start": 24.08,
+   "end": 24.2
+  },
+  {
+   "word": "to",
+   "start": 24.2,
+   "end": 24.32
+  },
+  {
+   "word": "hit",
+   "start": 24.32,
+   "end": 24.48
+  },
+  {
+   "word": "Irredeemable.",
+   "start": 24.48,
+   "end": 25.26
+  },
+  {
+   "word": "Wait,",
+   "start": 25.76,
+   "end": 26.04
+  },
+  {
+   "word": "what",
+   "start": 26.04,
+   "end": 26.18
+  },
+  {
+   "word": "just",
+   "start": 26.18,
+   "end": 26.34
+  },
+  {
+   "word": "happened?",
+   "start": 26.34,
+   "end": 26.66
+  },
+  {
+   "word": "Oh,",
+   "start": 27.12,
+   "end": 27.36
+  },
+  {
+   "word": "it",
+   "start": 27.36,
+   "end": 27.46
+  },
+  {
+   "word": "cracked!",
+   "start": 27.46,
+   "end": 27.74
+  },
+  {
+   "word": "Lucia",
+   "start": 28.44,
+   "end": 28.8
+  },
+  {
+   "word": "is",
+   "start": 28.8,
+   "end": 29.02
+  },
+  {
+   "word": "nearing",
+   "start": 29.02,
+   "end": 29.3
+  },
+  {
+   "word": "irredeemable",
+   "start": 29.3,
+   "end": 30.08
+  },
+  {
+   "word": "avoid",
+   "start": 30.12,
+   "end": 30.46
+  },
+  {
+   "word": "extreme",
+   "start": 30.46,
+   "end": 30.82
+  },
+  {
+   "word": "violence",
+   "start": 30.82,
+   "end": 31.22
+  },
+  {
+   "word": "hell",
+   "start": 31.52,
+   "end": 31.82
+  },
+  {
+   "word": "nah",
+   "start": 31.82,
+   "end": 32.18
+  },
+  {
+   "word": "we're",
+   "start": 32.68,
+   "end": 32.88
+  },
+  {
+   "word": "hitting",
+   "start": 32.88,
+   "end": 33.12
+  },
+  {
+   "word": "irredeemable",
+   "start": 33.12,
+   "end": 33.84
+  },
+  {
+   "word": "wait",
+   "start": 34.46,
+   "end": 34.62
+  },
+  {
+   "word": "did",
+   "start": 34.62,
+   "end": 34.76
+  },
+  {
+   "word": "we",
+   "start": 34.76,
+   "end": 34.84
+  },
+  {
+   "word": "do",
+   "start": 34.84,
+   "end": 35.02
+  },
+  {
+   "word": "it?",
+   "start": 35.02,
+   "end": 35.28
+  },
+  {
+   "word": "did",
+   "start": 35.94,
+   "end": 36.06
+  },
+  {
+   "word": "we",
+   "start": 36.06,
+   "end": 36.18
+  },
+  {
+   "word": "do",
+   "start": 36.18,
+   "end": 36.36
+  },
+  {
+   "word": "it?",
+   "start": 36.36,
+   "end": 36.68
+  },
+  {
+   "word": "is",
+   "start": 36.66,
+   "end": 36.82
+  },
+  {
+   "word": "this",
+   "start": 36.82,
+   "end": 36.92
+  },
+  {
+   "word": "we",
+   "start": 36.66,
+   "end": 37.54
+  },
+  {
+   "word": "did",
+   "start": 37.54,
+   "end": 38.22
+  },
+  {
+   "word": "it!",
+   "start": 38.22,
+   "end": 38.54
+  },
+  {
+   "word": "Lucia",
+   "start": 38.68,
+   "end": 39
+  },
+  {
+   "word": "is",
+   "start": 39,
+   "end": 39.26
+  },
+  {
+   "word": "now",
+   "start": 39.26,
+   "end": 39.44
+  },
+  {
+   "word": "irredeemables",
+   "start": 39.44,
+   "end": 40.12
+  }
+ ]
+}
