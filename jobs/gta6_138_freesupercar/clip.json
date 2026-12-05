@@ -1,11 +1,11 @@
 {
  "src_asset": "ig_DgjUp42CaK1.mp4",
- "prep": {"game": "0,0,720,1280", "cam": "0,0,720,400", "clean": [], "hide": ["60,760,600,130", "180,430,360,340@8.8-12.5"]},
+ "prep": {"game": "0,0,720,1280", "cam": "0,0,720,400", "clean": [], "hide": ["110,785,500,95", "180,430,360,340@8.8-12.5"]},
  "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 45.8, "trim_reason": "cut the creator's follow/like outro (not part of the find)",
  "streamer": "eyszo", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgjUp42CaK1/", "clip_no": 138,
  "hook": "A *free supercar* is hidden in GTA 6",
  "punches": [5.0, 21.0, 29.5],
  "title": "How to Get a FREE Hidden Supercar in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *SUPERCAR*", "t": 6.0}
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *SUPERCAR*", "t": 31.0}
 }
