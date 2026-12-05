@@ -24,6 +24,8 @@
   13б. Только разрешённые звуки: whoosh в начале и boom на наезде (звука на бейдже стримера нет).
   9. Кадры не повторяются: один и тот же кусок исходника не показан дважды (тизер не дублируется в истории),
      нет стоп-кадров и зависаний картинки дольше 0,7 с.
+  14. Водяной знак (Тигран 2026-12-05, как в семейном канале): @LIVEFROMVICE весь ролик, по центру под бейджем,
+      70 %, вне кнопок телефона (ниже 13 % и выше 55 % высоты, в SAFE_X0..SAFE_X1) - watermark_problems.
 """
 import json
 import re
@@ -34,8 +36,8 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from make_clip import (SAFE_X0, SAFE_X1, SUB_FS, TITLE_W, TITLE_X, WIN_W, WIN_X, finish_phrase,  # noqa: E402
-                       src_duration, text_w)
+from make_clip import (H, SAFE_X0, SAFE_X1, SUB_FS, TITLE_W, TITLE_X, WIN_W, WIN_X, WM_TEXT, WM_Y,  # noqa: E402
+                       finish_phrase, src_duration, text_w, wm_box)
 
 HOOK_HOLD = 2.6
 
@@ -55,6 +57,26 @@ def cut_ending(words, parts, src_dur=0.0, reel=False):
         if a0 > 0.3:
             errs.append(f"рилс обрезан в начале: с {a0:.1f} с (рилс - целиком или trim_reason)")
     return errs
+
+
+def watermark_problems(ass: str, dur: float) -> list[str]:
+    """Тест 14: водяной знак ровно один, свой текст, с начала до конца, на месте и вне кнопок телефона."""
+    ev = [ln.split(",", 9) for ln in ass.splitlines() if ln.startswith("Dialogue:") and ln.split(",", 9)[3] == "WM"]
+    if len(ev) != 1:
+        return [f"14. водяной знак: событий {len(ev)}, нужно 1"]
+    t = lambda x: sum(float(v) * m for v, m in zip(x.split(":"), (3600, 60, 1)))
+    s, e, body = t(ev[0][1]), t(ev[0][2]), ev[0][9]
+    bad = []
+    if re.sub(r"\{.*?\}", "", body) != WM_TEXT:
+        bad.append(f"14. водяной знак «{re.sub(r'{.*?}', '', body)}», нужно {WM_TEXT}")
+    if s > 0.05 or e < dur - 0.15:
+        bad.append(f"14. водяной знак не весь ролик: {s:.2f}-{e:.2f} из {dur:.2f} с")
+    if rf"\pos(540,{WM_Y})" not in body:
+        bad.append(f"14. водяной знак не на месте (нужно по центру, y {WM_Y})")
+    x0, y0, x1, y1 = wm_box()
+    if x0 < SAFE_X0 or x1 > SAFE_X1 or y0 < 0.13 * H or y1 > 0.55 * H:
+        bad.append(f"14. водяной знак под кнопками телефона: {[x0, y0, x1, y1]}")
+    return bad
 
 
 def sh(cmd) -> str:
@@ -269,6 +291,10 @@ def main(folder: str):
         sheet = np.concatenate(rows, axis=0)
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
                         f"{sheet.shape[1]}x{sheet.shape[0]}", "-i", "-", str(d / "story.jpg")], input=sheet.tobytes())
+
+    # 14. водяной знак
+    errors += watermark_problems((d / "subs.ass").read_text(encoding="utf-8"), dur)
+    info["watermark"] = {"text": WM_TEXT, "box": wm_box()}
 
     # 8. кадры для глаз
     times = [0.25, 1.5, 3.0] + [dur * k for k in (0.25, 0.45, 0.65, 0.85)] + [max(dur - 0.3, 0)]

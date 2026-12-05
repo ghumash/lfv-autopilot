@@ -53,6 +53,11 @@ WIN_X, WIN_Y, WIN_W, WIN_H, WIN_R = 130, 230, 420, 315, 32      # окошко �
 TITLE_X, TITLE_Y, TITLE_W = 760, 390, 380                       # хук после ухода из центра - справа от окна
 HOOK_BIG_Y = 900
 SUB_Y, SUB_FS, SUB_SX = 1345, 130, 122         # субтитры как в референсе: заглавная ~73 px (замер), растяжка 122%
+# Водяной знак (Тигран 2026-12-05: «как в семейном канале», только новые ролики - вышедшие не трогаем): ник канала,
+# белый 70 %, мягкая тень, заглавные 26 px (ASS 35), по центру сразу под бейджем стримера (зазор 1,2 % высоты) -
+# ниже кнопок верха телефона (13 %), выше колонки справа (55 %), не задевает окно, бейдж, хук и субтитры.
+WM_TEXT, WM_FS, WM_OPACITY = "@LIVEFROMVICE", 35, 0.70
+WM_Y = WIN_Y + WIN_H + 18 + 52 + round(H * 0.012)    # низ бейджа (WIN_Y + WIN_H + 18 + 52) + зазор
 INTRO = 0.9                                    # когда пламя вступления уже почти ушло (эффект 1,05 с)
 
 # Палитра (ASS: &HAABBGGRR)
@@ -148,6 +153,19 @@ def text_w(text: str, fs: float, sx: float = 100) -> float:
     return ImageFont.truetype(str(FONT_FILE), max(1, round(fs * _SCALE["k"]))).getlength(text) * sx / 100
 
 
+def wm_box() -> list[int]:
+    """Рамка водяного знака [x0, y0, x1, y1] в пикселях кадра."""
+    w = text_w(WM_TEXT, WM_FS)
+    return [round(W / 2 - w / 2), WM_Y, round(W / 2 + w / 2), WM_Y + WM_FS]
+
+
+def wm_tags() -> str:
+    """ASS: по центру сверху на WM_Y; прозрачная обводка нужна, чтобы blur размыл только тень, не буквы."""
+    a = lambda o: f"&H{round(255 * (1 - o)):02X}&"
+    return (rf"\an8\pos({W // 2},{WM_Y})\1a{a(WM_OPACITY)}\bord2\3a&HFF&"
+            rf"\xshad2\yshad3\4a{a(WM_OPACITY * 170 / 255)}\blur3")
+
+
 def wrap(text: str, fs: float, max_w: float) -> list[str]:
     lines, cur = [], ""
     for word in text.split():
@@ -191,7 +209,7 @@ def build_ass(cfg: dict, words: list[dict], dur: float) -> tuple[str, list[tuple
            "Alignment, MarginL, MarginR, MarginV, Encoding"]
     styles = {  # имя: (размер, цвет, обводка, тень, растяжка X)
         "Sub": (SUB_FS, WHITE, 7, 4, SUB_SX), "Hook": (88, WHITE, 7, 4, 108),
-        "Badge": (30, NIGHT, 0, 0, 100), "Shape": (20, WHITE, 0, 0, 100)}
+        "Badge": (30, NIGHT, 0, 0, 100), "Shape": (20, WHITE, 0, 0, 100), "WM": (WM_FS, WHITE, 0, 0, 100)}
     for name, (size, col, bord, shad, sx) in styles.items():
         out.append(f"Style: {name},{FONT},{size},{ass_c(col)},{ass_c(col)},{ass_c(BLACK)},{ass_c(BLACK, 0x70)},"
                    f"0,0,0,0,{sx},100,0,0,1,{bord},{shad},5,0,0,0,1")
@@ -206,6 +224,7 @@ def build_ass(cfg: dict, words: list[dict], dur: float) -> tuple[str, list[tuple
     bx, by = WIN_X + bw / 2, WIN_Y + WIN_H + 18 + bh / 2
     ev(INTRO, dur, "Shape", f"{{\\an5\\pos({bx:.0f},{by:.0f}){BLUR_IN}\\p1}}{rrect(bw, bh, bh / 2)}", 4)
     ev(INTRO, dur, "Badge", f"{{\\an5\\pos({bx:.0f},{by + 2:.0f}){BLUR_IN}}}{label}", 5)
+    ev(0, dur, "WM", "{" + wm_tags() + "}" + WM_TEXT, 1)            # водяной знак - весь ролик (обложка в конце закрывает)
     # без звука на появлении бейджа стримера (Тигран 2026-11-28: «звуковой эффект нужно убрать»)
 
     # Хук: крупно по центру, потом уменьшается и уезжает вправо от окошка
