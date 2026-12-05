@@ -1,0 +1,8 @@
+[0.0] The I'm going to go.
+[44.3] I'm going to go.
+[61.4] I'm going to try to get it.
+[76.8] This is the first step of the car.
+[85.0] Go, go, go.
+[115.0] So, let's go.
+[145.0] .
+[175.0] .
