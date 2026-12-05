@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DgjrGnCClcB.mp4",
+ "prep": {
+  "game": "0,590,720,690",
+  "cam": "0,0,720,420",
+  "clean": [],
+  "hide": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 28.7,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgjrGnCClcB/",
+ "clip_no": 140,
+ "hook": "The *secret jet* with no wanted level",
+ "punches": [
+  19.8,
+  24.5
+ ],
+ "title": "How to Unlock the SECRET Jet in GTA 6 ✈️",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "SECRET *JET*",
+  "t": 22.5
+ }
+}

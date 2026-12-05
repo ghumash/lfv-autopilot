@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DgjyYBfic_7.mp4",
+ "prep": {
+  "game": "0,590,720,690",
+  "cam": "0,0,720,420",
+  "clean": [],
+  "hide": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 27.1,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgjyYBfic_7/",
+ "clip_no": 139,
+ "hook": "Change outfits *anywhere* in GTA 6",
+ "punches": [
+  10.5,
+  22.5
+ ],
+ "title": "Change Outfits ANYWHERE and Lose the Cops in GTA 6 🔥",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "CLEAR *HEAT*",
+  "t": 22.0
+ }
+}
