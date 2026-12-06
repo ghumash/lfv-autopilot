@@ -1,0 +1,10 @@
+{
+ "src_asset": "kc_D3NED340M3Z3.mp4", "cam": [1340, 0, 580, 330],
+ "out": "clip.mp4", "src": "src.mp4", "start": 12.0, "end": 29.0,
+ "streamer": "scottgaming420", "platform": "kick",
+ "source_url": "https://kick.com/scottgaming420/clips/clip_01M90051X2E4X7D3NED340M3Z3", "clip_no": 141,
+ "hook": "This GTA 6 race got *wild*",
+ "punches": [18.8], "cuts": [],
+ "title": "Neon Street Race Gets WILD in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "RACE *CHAOS*", "t": 4.0}
+}
