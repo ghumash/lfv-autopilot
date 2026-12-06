@@ -1,11 +1,33 @@
 {
  "src_asset": "ig_Dgk9a-3hqML.mp4",
- "prep": {"game": "0,440,720,840", "cam": "0,0,720,420", "clean": [], "hide": []},
- "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 40.3,
- "streamer": "itshipe_", "platform": "instagram",
- "source_url": "https://www.instagram.com/reel/Dgk9a-3hqML/", "clip_no": 148,
+ "prep": {
+  "game": "0,440,720,840",
+  "cam": "0,0,720,420",
+  "clean": [],
+  "hide": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 4.8,
+ "end": 37.3,
+ "streamer": "itshipe_",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgk9a-3hqML/",
+ "clip_no": 148,
  "hook": "Rob a bank with only *beer bottles* in GTA 6",
- "punches": [8.0, 26.0, 35.5],
- "title": "Robbing a Bank With ONLY Beer Bottles in GTA 6 🍺", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BEER *HEIST*", "t": 26.0}
+ "punches": [
+  8.0,
+  26.0,
+  35.0
+ ],
+ "title": "Robbing a Bank With ONLY Beer Bottles in GTA 6 \ud83c\udf7a",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "BEER *HEIST*",
+  "t": 21.0
+ },
+ "trim_reason": "author's intro is unrelated footage and the final word is cut off by the author"
 }
