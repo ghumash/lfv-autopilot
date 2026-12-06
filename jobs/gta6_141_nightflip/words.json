@@ -1,0 +1,66 @@
+{
+ "start": 12.0,
+ "end": 29.0,
+ "words": [
+  {
+   "word": "What?",
+   "start": 0,
+   "end": 2.98
+  },
+  {
+   "word": "What?",
+   "start": 3.48,
+   "end": 3.94
+  },
+  {
+   "word": "Don't",
+   "start": 5.46,
+   "end": 5.74
+  },
+  {
+   "word": "worry",
+   "start": 5.74,
+   "end": 5.98
+  },
+  {
+   "word": "about",
+   "start": 5.98,
+   "end": 6.18
+  },
+  {
+   "word": "it.",
+   "start": 6.18,
+   "end": 6.6
+  },
+  {
+   "word": "Fuck",
+   "start": 6.5,
+   "end": 8.24
+  },
+  {
+   "word": "yeah,",
+   "start": 8.24,
+   "end": 8.9
+  },
+  {
+   "word": "gang!",
+   "start": 8.9,
+   "end": 9.48
+  },
+  {
+   "word": "Shit!",
+   "start": 8.5,
+   "end": 10.32
+  },
+  {
+   "word": "Shit!",
+   "start": 10.7,
+   "end": 13.48
+  },
+  {
+   "word": "Shit!",
+   "start": 12.94,
+   "end": 16.82
+  }
+ ]
+}
