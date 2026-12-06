@@ -1,0 +1,641 @@
+{
+ "start": 4.8,
+ "end": 37.3,
+ "words": [
+  {
+   "word": "Oh,",
+   "start": 0.32,
+   "end": 0.44
+  },
+  {
+   "word": "there's",
+   "start": 0.44,
+   "end": 0.56
+  },
+  {
+   "word": "two",
+   "start": 0.56,
+   "end": 0.74
+  },
+  {
+   "word": "cops.",
+   "start": 0.74,
+   "end": 1.22
+  },
+  {
+   "word": "All",
+   "start": 1.38,
+   "end": 1.48
+  },
+  {
+   "word": "right,",
+   "start": 1.48,
+   "end": 1.54
+  },
+  {
+   "word": "we",
+   "start": 1.54,
+   "end": 1.7
+  },
+  {
+   "word": "gotta",
+   "start": 1.7,
+   "end": 1.82
+  },
+  {
+   "word": "take",
+   "start": 1.82,
+   "end": 2
+  },
+  {
+   "word": "this",
+   "start": 2,
+   "end": 2.14
+  },
+  {
+   "word": "guy",
+   "start": 2.14,
+   "end": 2.32
+  },
+  {
+   "word": "out.",
+   "start": 2.32,
+   "end": 2.68
+  },
+  {
+   "word": "Have",
+   "start": 3.78,
+   "end": 3.94
+  },
+  {
+   "word": "you",
+   "start": 3.94,
+   "end": 4.02
+  },
+  {
+   "word": "ever",
+   "start": 4.02,
+   "end": 4.14
+  },
+  {
+   "word": "made",
+   "start": 4.14,
+   "end": 4.28
+  },
+  {
+   "word": "contact",
+   "start": 4.28,
+   "end": 4.62
+  },
+  {
+   "word": "with",
+   "start": 4.62,
+   "end": 4.8
+  },
+  {
+   "word": "a",
+   "start": 4.8,
+   "end": 4.92
+  },
+  {
+   "word": "pendejo?",
+   "start": 4.92,
+   "end": 5.34
+  },
+  {
+   "word": "What",
+   "start": 7.12,
+   "end": 7.32
+  },
+  {
+   "word": "Gideon's",
+   "start": 7.32,
+   "end": 7.76
+  },
+  {
+   "word": "doing",
+   "start": 7.76,
+   "end": 7.92
+  },
+  {
+   "word": "over",
+   "start": 7.92,
+   "end": 8.16
+  },
+  {
+   "word": "here,",
+   "start": 8.16,
+   "end": 8.32
+  },
+  {
+   "word": "but",
+   "start": 8.32,
+   "end": 8.44
+  },
+  {
+   "word": "we're",
+   "start": 8.44,
+   "end": 8.52
+  },
+  {
+   "word": "gonna",
+   "start": 8.52,
+   "end": 8.64
+  },
+  {
+   "word": "take",
+   "start": 8.64,
+   "end": 8.84
+  },
+  {
+   "word": "him",
+   "start": 8.84,
+   "end": 8.98
+  },
+  {
+   "word": "out",
+   "start": 8.98,
+   "end": 9.14
+  },
+  {
+   "word": "too.",
+   "start": 9.14,
+   "end": 9.44
+  },
+  {
+   "word": "Okay,",
+   "start": 9.62,
+   "end": 9.76
+  },
+  {
+   "word": "we're",
+   "start": 9.76,
+   "end": 9.94
+  },
+  {
+   "word": "on",
+   "start": 9.94,
+   "end": 10.06
+  },
+  {
+   "word": "our",
+   "start": 10.06,
+   "end": 10.16
+  },
+  {
+   "word": "last",
+   "start": 10.16,
+   "end": 10.54
+  },
+  {
+   "word": "beer",
+   "start": 10.54,
+   "end": 10.78
+  },
+  {
+   "word": "now.",
+   "start": 10.78,
+   "end": 11.16
+  },
+  {
+   "word": "All",
+   "start": 11.22,
+   "end": 11.38
+  },
+  {
+   "word": "right,",
+   "start": 11.38,
+   "end": 11.5
+  },
+  {
+   "word": "so",
+   "start": 11.5,
+   "end": 11.6
+  },
+  {
+   "word": "we",
+   "start": 11.6,
+   "end": 11.7
+  },
+  {
+   "word": "gotta",
+   "start": 11.7,
+   "end": 11.8
+  },
+  {
+   "word": "start",
+   "start": 11.8,
+   "end": 11.96
+  },
+  {
+   "word": "grabbing",
+   "start": 11.96,
+   "end": 12.24
+  },
+  {
+   "word": "all",
+   "start": 12.24,
+   "end": 12.44
+  },
+  {
+   "word": "these",
+   "start": 12.44,
+   "end": 12.58
+  },
+  {
+   "word": "marked",
+   "start": 12.58,
+   "end": 12.9
+  },
+  {
+   "word": "bills",
+   "start": 12.9,
+   "end": 13.12
+  },
+  {
+   "word": "now.",
+   "start": 13.12,
+   "end": 13.4
+  },
+  {
+   "word": "All",
+   "start": 14.26,
+   "end": 14.4
+  },
+  {
+   "word": "right,",
+   "start": 14.4,
+   "end": 14.48
+  },
+  {
+   "word": "so",
+   "start": 14.48,
+   "end": 14.62
+  },
+  {
+   "word": "our",
+   "start": 14.62,
+   "end": 14.74
+  },
+  {
+   "word": "bags",
+   "start": 14.74,
+   "end": 15.04
+  },
+  {
+   "word": "are",
+   "start": 15.04,
+   "end": 15.18
+  },
+  {
+   "word": "full.",
+   "start": 15.18,
+   "end": 15.54
+  },
+  {
+   "word": "We're",
+   "start": 15.56,
+   "end": 15.78
+  },
+  {
+   "word": "gonna",
+   "start": 15.78,
+   "end": 15.86
+  },
+  {
+   "word": "give",
+   "start": 15.86,
+   "end": 16.06
+  },
+  {
+   "word": "some",
+   "start": 16.06,
+   "end": 16.24
+  },
+  {
+   "word": "to",
+   "start": 16.24,
+   "end": 16.42
+  },
+  {
+   "word": "Lucia.",
+   "start": 16.42,
+   "end": 16.7
+  },
+  {
+   "word": "Oh,",
+   "start": 17.08,
+   "end": 17.2
+  },
+  {
+   "word": "let",
+   "start": 17.2,
+   "end": 17.34
+  },
+  {
+   "word": "me",
+   "start": 17.34,
+   "end": 17.36
+  },
+  {
+   "word": "grab",
+   "start": 17.36,
+   "end": 17.5
+  },
+  {
+   "word": "my",
+   "start": 17.5,
+   "end": 17.64
+  },
+  {
+   "word": "six-pack,",
+   "start": 17.64,
+   "end": 18
+  },
+  {
+   "word": "my",
+   "start": 18,
+   "end": 18.14
+  },
+  {
+   "word": "six-pack.",
+   "start": 18.14,
+   "end": 18.46
+  },
+  {
+   "word": "I",
+   "start": 18.54,
+   "end": 18.66
+  },
+  {
+   "word": "can't",
+   "start": 18.66,
+   "end": 18.82
+  },
+  {
+   "word": "forget",
+   "start": 18.82,
+   "end": 19.04
+  },
+  {
+   "word": "you.",
+   "start": 19.04,
+   "end": 19.28
+  },
+  {
+   "word": "Just",
+   "start": 19.66,
+   "end": 19.86
+  },
+  {
+   "word": "throw",
+   "start": 19.86,
+   "end": 20.1
+  },
+  {
+   "word": "a",
+   "start": 20.1,
+   "end": 20.22
+  },
+  {
+   "word": "sticky",
+   "start": 20.22,
+   "end": 20.42
+  },
+  {
+   "word": "bomb.",
+   "start": 20.42,
+   "end": 20.68
+  },
+  {
+   "word": "Boom.",
+   "start": 20.78,
+   "end": 21
+  },
+  {
+   "word": "All",
+   "start": 21.68,
+   "end": 21.8
+  },
+  {
+   "word": "right,",
+   "start": 21.8,
+   "end": 21.88
+  },
+  {
+   "word": "everything's",
+   "start": 21.88,
+   "end": 22.3
+  },
+  {
+   "word": "open.",
+   "start": 22.3,
+   "end": 22.52
+  },
+  {
+   "word": "All",
+   "start": 23.3,
+   "end": 23.44
+  },
+  {
+   "word": "right,",
+   "start": 23.44,
+   "end": 23.58
+  },
+  {
+   "word": "we",
+   "start": 23.58,
+   "end": 24.18
+  },
+  {
+   "word": "gotta",
+   "start": 24.18,
+   "end": 24.3
+  },
+  {
+   "word": "be",
+   "start": 24.3,
+   "end": 24.46
+  },
+  {
+   "word": "quick.",
+   "start": 24.46,
+   "end": 24.66
+  },
+  {
+   "word": "We",
+   "start": 24.24,
+   "end": 24.84
+  },
+  {
+   "word": "gotta",
+   "start": 24.84,
+   "end": 24.92
+  },
+  {
+   "word": "be",
+   "start": 24.92,
+   "end": 25.06
+  },
+  {
+   "word": "quick.",
+   "start": 25.06,
+   "end": 25.28
+  },
+  {
+   "word": "We've",
+   "start": 25.34,
+   "end": 25.54
+  },
+  {
+   "word": "already",
+   "start": 25.54,
+   "end": 25.64
+  },
+  {
+   "word": "got",
+   "start": 25.64,
+   "end": 25.78
+  },
+  {
+   "word": "a",
+   "start": 25.78,
+   "end": 25.9
+  },
+  {
+   "word": "four-star.",
+   "start": 25.9,
+   "end": 26.22
+  },
+  {
+   "word": "All",
+   "start": 26.9,
+   "end": 27.06
+  },
+  {
+   "word": "right,",
+   "start": 27.06,
+   "end": 27.1
+  },
+  {
+   "word": "we're",
+   "start": 27.1,
+   "end": 27.28
+  },
+  {
+   "word": "out,",
+   "start": 27.28,
+   "end": 27.46
+  },
+  {
+   "word": "we're",
+   "start": 27.46,
+   "end": 27.62
+  },
+  {
+   "word": "out,",
+   "start": 27.62,
+   "end": 27.66
+  },
+  {
+   "word": "we're",
+   "start": 27.66,
+   "end": 27.78
+  },
+  {
+   "word": "out.",
+   "start": 27.78,
+   "end": 27.94
+  },
+  {
+   "word": "Let's",
+   "start": 27.46,
+   "end": 28.12
+  },
+  {
+   "word": "go.",
+   "start": 28.12,
+   "end": 28.24
+  },
+  {
+   "word": "Let's",
+   "start": 27.78,
+   "end": 28.4
+  },
+  {
+   "word": "bounce,",
+   "start": 28.4,
+   "end": 28.68
+  },
+  {
+   "word": "let's",
+   "start": 28.68,
+   "end": 28.76
+  },
+  {
+   "word": "bounce,",
+   "start": 28.76,
+   "end": 29
+  },
+  {
+   "word": "let's",
+   "start": 29,
+   "end": 29.08
+  },
+  {
+   "word": "bounce.",
+   "start": 29.08,
+   "end": 29.28
+  },
+  {
+   "word": "Oh",
+   "start": 30.26,
+   "end": 30.36
+  },
+  {
+   "word": "god,",
+   "start": 30.36,
+   "end": 30.76
+  },
+  {
+   "word": "oh",
+   "start": 30.76,
+   "end": 30.88
+  },
+  {
+   "word": "god,",
+   "start": 30.88,
+   "end": 31.12
+  },
+  {
+   "word": "they",
+   "start": 31.12,
+   "end": 31.22
+  },
+  {
+   "word": "see",
+   "start": 31.22,
+   "end": 31.34
+  },
+  {
+   "word": "us,",
+   "start": 31.34,
+   "end": 31.62
+  },
+  {
+   "word": "they",
+   "start": 31.62,
+   "end": 31.74
+  },
+  {
+   "word": "see",
+   "start": 31.74,
+   "end": 31.86
+  },
+  {
+   "word": "us.",
+   "start": 31.86,
+   "end": 32.18
+  }
+ ]
+}
