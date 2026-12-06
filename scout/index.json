@@ -2314,9 +2314,10 @@
   "url": "https://www.instagram.com/reel/DgjV0pxB0o6/"
  },
  "ig_DgjXQchCPTa": {
-  "status": "skip: duplicate of gta6_130 Barbie house / gta6_109 pink porsche; Scarface bath insert",
-  "found": "2026-12-05T10:03:55+00:00",
-  "url": "https://www.instagram.com/reel/DgjXQchCPTa/"
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://www.instagram.com/reel/DgjXQchCPTa/",
+  "again": true
  },
  "ig_DgjUp42CaK1": {
   "status": "taken: gta6_138_freesupercar (no cam, stock<10)",
@@ -2437,5 +2438,50 @@
   "status": "skip: 63 s cash glitch guide, too long; stock covered",
   "found": "2026-12-06T02:03:27+00:00",
   "url": "https://www.instagram.com/reel/Dgk-B0_TGdV/"
+ },
+ "ig_DglPMW6qHrv": {
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://www.instagram.com/reel/DglPMW6qHrv/"
+ },
+ "ig_Dgk9a-3hqML": {
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://www.instagram.com/reel/Dgk9a-3hqML/"
+ },
+ "ig_Dgk9ZDwh2cm": {
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://www.instagram.com/reel/Dgk9ZDwh2cm/"
+ },
+ "ig_Dgk9dd7BP1s": {
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://www.instagram.com/reel/Dgk9dd7BP1s/"
+ },
+ "kc_Y4MYWPAYH9PG": {
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://kick.com/odedsvr/clips/clip_01M92HV3W8MAFJY4MYWPAYH9PG"
+ },
+ "kc_3CMBWGN3SADP": {
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://kick.com/thedonmiguel/clips/clip_01M92V76W4FMJQ3CMBWGN3SADP"
+ },
+ "kc_NE90PWVXS2HW": {
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://kick.com/teamtemaki/clips/clip_01M9349GGYFNCCNE90PWVXS2HW"
+ },
+ "kc_X48ZANP1BFSW": {
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://kick.com/gattouz0/clips/clip_01M92E14F6JZN7X48ZANP1BFSW"
+ },
+ "kc_24989WCRYEN0": {
+  "status": "new",
+  "found": "2026-12-06T04:03:27+00:00",
+  "url": "https://kick.com/oguzsasi/clips/clip_01M9328C02YFTP24989WCRYEN0"
  }
 }
