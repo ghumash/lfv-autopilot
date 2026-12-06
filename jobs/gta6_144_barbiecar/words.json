@@ -1,0 +1,926 @@
+{
+ "start": 0.0,
+ "end": 54.0,
+ "words": [
+  {
+   "word": "You",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "word": "know",
+   "start": 0.32,
+   "end": 0.5
+  },
+  {
+   "word": "guys,",
+   "start": 0.5,
+   "end": 1.12
+  },
+  {
+   "word": "you",
+   "start": 1.12,
+   "end": 1.24
+  },
+  {
+   "word": "come",
+   "start": 1.24,
+   "end": 1.32
+  },
+  {
+   "word": "to",
+   "start": 1.32,
+   "end": 1.42
+  },
+  {
+   "word": "this",
+   "start": 1.42,
+   "end": 1.6
+  },
+  {
+   "word": "location",
+   "start": 1.6,
+   "end": 2
+  },
+  {
+   "word": "right",
+   "start": 2,
+   "end": 2.26
+  },
+  {
+   "word": "here,",
+   "start": 2.26,
+   "end": 2.86
+  },
+  {
+   "word": "jump",
+   "start": 2.86,
+   "end": 3.1
+  },
+  {
+   "word": "over",
+   "start": 3.1,
+   "end": 3.36
+  },
+  {
+   "word": "here,",
+   "start": 3.36,
+   "end": 3.8
+  },
+  {
+   "word": "come",
+   "start": 3.8,
+   "end": 3.92
+  },
+  {
+   "word": "across",
+   "start": 3.92,
+   "end": 4.18
+  },
+  {
+   "word": "this",
+   "start": 4.18,
+   "end": 4.42
+  },
+  {
+   "word": "fully",
+   "start": 4.42,
+   "end": 4.88
+  },
+  {
+   "word": "pink",
+   "start": 4.88,
+   "end": 5.3
+  },
+  {
+   "word": "out",
+   "start": 5.3,
+   "end": 5.64
+  },
+  {
+   "word": "mansion",
+   "start": 5.64,
+   "end": 6.02
+  },
+  {
+   "word": "right",
+   "start": 6.02,
+   "end": 6.42
+  },
+  {
+   "word": "here.",
+   "start": 6.42,
+   "end": 6.94
+  },
+  {
+   "word": "Like",
+   "start": 6.84,
+   "end": 7.04
+  },
+  {
+   "word": "look",
+   "start": 7.04,
+   "end": 7.28
+  },
+  {
+   "word": "at",
+   "start": 7.28,
+   "end": 7.48
+  },
+  {
+   "word": "it",
+   "start": 7.48,
+   "end": 7.56
+  },
+  {
+   "word": "guys,",
+   "start": 7.56,
+   "end": 8
+  },
+  {
+   "word": "this",
+   "start": 8,
+   "end": 8.96
+  },
+  {
+   "word": "is",
+   "start": 8.96,
+   "end": 9.18
+  },
+  {
+   "word": "so",
+   "start": 9.18,
+   "end": 9.42
+  },
+  {
+   "word": "crazy.",
+   "start": 9.42,
+   "end": 10.42
+  },
+  {
+   "word": "The",
+   "start": 10.32,
+   "end": 10.54
+  },
+  {
+   "word": "whole",
+   "start": 10.54,
+   "end": 10.88
+  },
+  {
+   "word": "house",
+   "start": 10.88,
+   "end": 11.26
+  },
+  {
+   "word": "is",
+   "start": 11.26,
+   "end": 11.46
+  },
+  {
+   "word": "just",
+   "start": 11.46,
+   "end": 11.74
+  },
+  {
+   "word": "pink,",
+   "start": 11.74,
+   "end": 12.48
+  },
+  {
+   "word": "even",
+   "start": 12.48,
+   "end": 12.78
+  },
+  {
+   "word": "the",
+   "start": 12.78,
+   "end": 12.9
+  },
+  {
+   "word": "pool",
+   "start": 12.9,
+   "end": 13.18
+  },
+  {
+   "word": "and",
+   "start": 13.18,
+   "end": 13.42
+  },
+  {
+   "word": "everything",
+   "start": 13.42,
+   "end": 13.64
+  },
+  {
+   "word": "in",
+   "start": 13.64,
+   "end": 13.86
+  },
+  {
+   "word": "the",
+   "start": 13.86,
+   "end": 13.9
+  },
+  {
+   "word": "garden",
+   "start": 13.9,
+   "end": 14.16
+  },
+  {
+   "word": "is",
+   "start": 14.16,
+   "end": 14.32
+  },
+  {
+   "word": "full",
+   "start": 14.32,
+   "end": 14.5
+  },
+  {
+   "word": "with",
+   "start": 14.5,
+   "end": 14.66
+  },
+  {
+   "word": "pink",
+   "start": 14.66,
+   "end": 15.18
+  },
+  {
+   "word": "pelicans.",
+   "start": 15.18,
+   "end": 15.88
+  },
+  {
+   "word": "Fly",
+   "start": 15.9,
+   "end": 16.28
+  },
+  {
+   "word": "pelicans!",
+   "start": 16.28,
+   "end": 17
+  },
+  {
+   "word": "And",
+   "start": 19.14,
+   "end": 20.06
+  },
+  {
+   "word": "the",
+   "start": 20.06,
+   "end": 20.14
+  },
+  {
+   "word": "funny",
+   "start": 20.14,
+   "end": 20.34
+  },
+  {
+   "word": "thing",
+   "start": 20.34,
+   "end": 20.6
+  },
+  {
+   "word": "too",
+   "start": 20.6,
+   "end": 20.74
+  },
+  {
+   "word": "is,",
+   "start": 20.74,
+   "end": 21.12
+  },
+  {
+   "word": "if",
+   "start": 21.12,
+   "end": 21.24
+  },
+  {
+   "word": "you",
+   "start": 21.24,
+   "end": 21.3
+  },
+  {
+   "word": "open",
+   "start": 21.3,
+   "end": 21.56
+  },
+  {
+   "word": "this",
+   "start": 21.56,
+   "end": 21.74
+  },
+  {
+   "word": "door",
+   "start": 21.74,
+   "end": 21.94
+  },
+  {
+   "word": "right",
+   "start": 21.94,
+   "end": 22.18
+  },
+  {
+   "word": "here,",
+   "start": 22.18,
+   "end": 22.66
+  },
+  {
+   "word": "use",
+   "start": 22.66,
+   "end": 22.84
+  },
+  {
+   "word": "your",
+   "start": 22.84,
+   "end": 23.02
+  },
+  {
+   "word": "snap",
+   "start": 23.02,
+   "end": 23.24
+  },
+  {
+   "word": "gun",
+   "start": 23.24,
+   "end": 23.42
+  },
+  {
+   "word": "and",
+   "start": 23.42,
+   "end": 23.64
+  },
+  {
+   "word": "you",
+   "start": 23.64,
+   "end": 23.78
+  },
+  {
+   "word": "will",
+   "start": 23.78,
+   "end": 23.96
+  },
+  {
+   "word": "find",
+   "start": 23.96,
+   "end": 24.3
+  },
+  {
+   "word": "a",
+   "start": 24.3,
+   "end": 24.54
+  },
+  {
+   "word": "fully",
+   "start": 24.54,
+   "end": 25.4
+  },
+  {
+   "word": "pink",
+   "start": 25.4,
+   "end": 25.94
+  },
+  {
+   "word": "out",
+   "start": 25.94,
+   "end": 26.44
+  },
+  {
+   "word": "car",
+   "start": 26.44,
+   "end": 27.02
+  },
+  {
+   "word": "right",
+   "start": 27.02,
+   "end": 27.32
+  },
+  {
+   "word": "there.",
+   "start": 27.32,
+   "end": 27.84
+  },
+  {
+   "word": "Just",
+   "start": 27.74,
+   "end": 27.9
+  },
+  {
+   "word": "press",
+   "start": 27.9,
+   "end": 28.14
+  },
+  {
+   "word": "over",
+   "start": 28.14,
+   "end": 28.4
+  },
+  {
+   "word": "here,",
+   "start": 28.4,
+   "end": 28.82
+  },
+  {
+   "word": "you",
+   "start": 28.82,
+   "end": 28.88
+  },
+  {
+   "word": "open",
+   "start": 28.88,
+   "end": 29.22
+  },
+  {
+   "word": "it,",
+   "start": 29.22,
+   "end": 29.66
+  },
+  {
+   "word": "here",
+   "start": 29.66,
+   "end": 29.86
+  },
+  {
+   "word": "you",
+   "start": 29.86,
+   "end": 29.98
+  },
+  {
+   "word": "got",
+   "start": 29.98,
+   "end": 30.22
+  },
+  {
+   "word": "the",
+   "start": 30.22,
+   "end": 30.52
+  },
+  {
+   "word": "fully",
+   "start": 30.52,
+   "end": 31.1
+  },
+  {
+   "word": "pink",
+   "start": 31.1,
+   "end": 31.48
+  },
+  {
+   "word": "Barbie",
+   "start": 31.48,
+   "end": 31.92
+  },
+  {
+   "word": "car,",
+   "start": 31.92,
+   "end": 32.5
+  },
+  {
+   "word": "like",
+   "start": 32.5,
+   "end": 32.6
+  },
+  {
+   "word": "come",
+   "start": 32.6,
+   "end": 32.82
+  },
+  {
+   "word": "on.",
+   "start": 32.82,
+   "end": 33.14
+  },
+  {
+   "word": "Just",
+   "start": 33.12,
+   "end": 33.32
+  },
+  {
+   "word": "drive",
+   "start": 33.32,
+   "end": 33.6
+  },
+  {
+   "word": "out.",
+   "start": 33.6,
+   "end": 34.08
+  },
+  {
+   "word": "If",
+   "start": 34.62,
+   "end": 34.84
+  },
+  {
+   "word": "you",
+   "start": 34.84,
+   "end": 34.94
+  },
+  {
+   "word": "want",
+   "start": 34.94,
+   "end": 35.12
+  },
+  {
+   "word": "a",
+   "start": 35.12,
+   "end": 35.3
+  },
+  {
+   "word": "fully",
+   "start": 35.3,
+   "end": 35.54
+  },
+  {
+   "word": "pink",
+   "start": 35.54,
+   "end": 35.74
+  },
+  {
+   "word": "car,",
+   "start": 35.74,
+   "end": 36.3
+  },
+  {
+   "word": "I",
+   "start": 36.3,
+   "end": 36.8
+  },
+  {
+   "word": "don't",
+   "start": 36.8,
+   "end": 36.92
+  },
+  {
+   "word": "know,",
+   "start": 36.92,
+   "end": 37.2
+  },
+  {
+   "word": "if",
+   "start": 37.2,
+   "end": 37.48
+  },
+  {
+   "word": "you",
+   "start": 37.48,
+   "end": 37.52
+  },
+  {
+   "word": "really",
+   "start": 37.52,
+   "end": 37.68
+  },
+  {
+   "word": "want",
+   "start": 37.68,
+   "end": 37.94
+  },
+  {
+   "word": "it,",
+   "start": 37.94,
+   "end": 38.16
+  },
+  {
+   "word": "you",
+   "start": 38.16,
+   "end": 38.52
+  },
+  {
+   "word": "can",
+   "start": 38.52,
+   "end": 38.64
+  },
+  {
+   "word": "go",
+   "start": 38.64,
+   "end": 38.76
+  },
+  {
+   "word": "take",
+   "start": 38.76,
+   "end": 39
+  },
+  {
+   "word": "it.",
+   "start": 39,
+   "end": 39.28
+  },
+  {
+   "word": "And",
+   "start": 39.34,
+   "end": 39.5
+  },
+  {
+   "word": "when",
+   "start": 39.5,
+   "end": 39.6
+  },
+  {
+   "word": "you",
+   "start": 39.6,
+   "end": 39.7
+  },
+  {
+   "word": "scan",
+   "start": 39.7,
+   "end": 40
+  },
+  {
+   "word": "it,",
+   "start": 40,
+   "end": 40.22
+  },
+  {
+   "word": "it's",
+   "start": 40.22,
+   "end": 40.28
+  },
+  {
+   "word": "going",
+   "start": 40.28,
+   "end": 40.34
+  },
+  {
+   "word": "to",
+   "start": 40.34,
+   "end": 40.4
+  },
+  {
+   "word": "cost",
+   "start": 40.4,
+   "end": 40.62
+  },
+  {
+   "word": "21k",
+   "start": 40.62,
+   "end": 41.34
+  },
+  {
+   "word": "to",
+   "start": 41.34,
+   "end": 41.52
+  },
+  {
+   "word": "register",
+   "start": 41.52,
+   "end": 42.06
+  },
+  {
+   "word": "it.",
+   "start": 42.06,
+   "end": 42.42
+  },
+  {
+   "word": "And",
+   "start": 42.5,
+   "end": 42.78
+  },
+  {
+   "word": "the",
+   "start": 42.78,
+   "end": 42.9
+  },
+  {
+   "word": "tracker",
+   "start": 42.9,
+   "end": 43.3
+  },
+  {
+   "word": "is",
+   "start": 43.3,
+   "end": 43.52
+  },
+  {
+   "word": "going",
+   "start": 43.52,
+   "end": 43.62
+  },
+  {
+   "word": "to",
+   "start": 43.62,
+   "end": 43.66
+  },
+  {
+   "word": "be",
+   "start": 43.66,
+   "end": 43.78
+  },
+  {
+   "word": "a",
+   "start": 43.78,
+   "end": 43.9
+  },
+  {
+   "word": "standard,",
+   "start": 43.9,
+   "end": 44.5
+  },
+  {
+   "word": "so",
+   "start": 44.5,
+   "end": 44.58
+  },
+  {
+   "word": "you",
+   "start": 44.58,
+   "end": 44.74
+  },
+  {
+   "word": "can",
+   "start": 44.74,
+   "end": 44.9
+  },
+  {
+   "word": "go",
+   "start": 44.9,
+   "end": 45.06
+  },
+  {
+   "word": "to",
+   "start": 45.06,
+   "end": 45.22
+  },
+  {
+   "word": "Moses",
+   "start": 45.22,
+   "end": 45.6
+  },
+  {
+   "word": "and",
+   "start": 45.6,
+   "end": 45.82
+  },
+  {
+   "word": "just",
+   "start": 45.82,
+   "end": 46.1
+  },
+  {
+   "word": "fix",
+   "start": 46.1,
+   "end": 46.3
+  },
+  {
+   "word": "that.",
+   "start": 46.3,
+   "end": 46.66
+  },
+  {
+   "word": "Or",
+   "start": 46.58,
+   "end": 46.72
+  },
+  {
+   "word": "go",
+   "start": 46.72,
+   "end": 46.86
+  },
+  {
+   "word": "to",
+   "start": 46.86,
+   "end": 47
+  },
+  {
+   "word": "any",
+   "start": 47,
+   "end": 47.18
+  },
+  {
+   "word": "paint",
+   "start": 47.18,
+   "end": 47.38
+  },
+  {
+   "word": "shop",
+   "start": 47.38,
+   "end": 47.58
+  },
+  {
+   "word": "and",
+   "start": 47.58,
+   "end": 47.78
+  },
+  {
+   "word": "you",
+   "start": 47.78,
+   "end": 47.86
+  },
+  {
+   "word": "will",
+   "start": 47.86,
+   "end": 47.98
+  },
+  {
+   "word": "fix",
+   "start": 47.98,
+   "end": 48.18
+  },
+  {
+   "word": "that.",
+   "start": 48.18,
+   "end": 48.46
+  },
+  {
+   "word": "And",
+   "start": 48.5,
+   "end": 48.64
+  },
+  {
+   "word": "where",
+   "start": 48.64,
+   "end": 48.7
+  },
+  {
+   "word": "to",
+   "start": 48.7,
+   "end": 48.82
+  },
+  {
+   "word": "find",
+   "start": 48.82,
+   "end": 49.02
+  },
+  {
+   "word": "Barbie's",
+   "start": 49.02,
+   "end": 49.52
+  },
+  {
+   "word": "car",
+   "start": 49.52,
+   "end": 49.76
+  },
+  {
+   "word": "and",
+   "start": 49.76,
+   "end": 49.94
+  },
+  {
+   "word": "house",
+   "start": 49.94,
+   "end": 50.26
+  },
+  {
+   "word": "is",
+   "start": 50.26,
+   "end": 50.46
+  },
+  {
+   "word": "going",
+   "start": 50.46,
+   "end": 50.58
+  },
+  {
+   "word": "to",
+   "start": 50.58,
+   "end": 50.66
+  },
+  {
+   "word": "be",
+   "start": 50.66,
+   "end": 50.74
+  },
+  {
+   "word": "also",
+   "start": 50.74,
+   "end": 51.04
+  },
+  {
+   "word": "Leonardo",
+   "start": 51.04,
+   "end": 51.42
+  },
+  {
+   "word": "Conti,",
+   "start": 51.42,
+   "end": 52.12
+  },
+  {
+   "word": "right",
+   "start": 52.12,
+   "end": 52.44
+  },
+  {
+   "word": "here",
+   "start": 52.44,
+   "end": 52.68
+  },
+  {
+   "word": "in",
+   "start": 52.68,
+   "end": 52.78
+  },
+  {
+   "word": "this",
+   "start": 52.78,
+   "end": 52.96
+  },
+  {
+   "word": "location.",
+   "start": 52.96,
+   "end": 53.52
+  }
+ ]
+}
