@@ -1,0 +1,376 @@
+{
+ "start": 29.5,
+ "end": 58.5,
+ "words": [
+  {
+   "word": "Okay,",
+   "start": 0,
+   "end": 2.4
+  },
+  {
+   "word": "so",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "word": "whose",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "word": "is",
+   "start": 2.8,
+   "end": 3.06
+  },
+  {
+   "word": "it?",
+   "start": 3.06,
+   "end": 3.36
+  },
+  {
+   "word": "Bah-bah-bah!",
+   "start": 4.04,
+   "end": 5.14
+  },
+  {
+   "word": "Details!",
+   "start": 5.14,
+   "end": 5.48
+  },
+  {
+   "word": "It's",
+   "start": 4.5,
+   "end": 6.08
+  },
+  {
+   "word": "sitting",
+   "start": 6.08,
+   "end": 6.2
+  },
+  {
+   "word": "in",
+   "start": 6.2,
+   "end": 6.36
+  },
+  {
+   "word": "a",
+   "start": 6.36,
+   "end": 6.44
+  },
+  {
+   "word": "parking",
+   "start": 6.44,
+   "end": 6.74
+  },
+  {
+   "word": "lot",
+   "start": 6.74,
+   "end": 6.98
+  },
+  {
+   "word": "of",
+   "start": 6.98,
+   "end": 7.16
+  },
+  {
+   "word": "the",
+   "start": 7.16,
+   "end": 7.28
+  },
+  {
+   "word": "Hathaway",
+   "start": 7.28,
+   "end": 7.7
+  },
+  {
+   "word": "apartments",
+   "start": 7.7,
+   "end": 8.3
+  },
+  {
+   "word": "in",
+   "start": 8.3,
+   "end": 8.58
+  },
+  {
+   "word": "Ocean",
+   "start": 8.58,
+   "end": 9
+  },
+  {
+   "word": "Beach,",
+   "start": 9,
+   "end": 9.48
+  },
+  {
+   "word": "on",
+   "start": 8.5,
+   "end": 9.82
+  },
+  {
+   "word": "short",
+   "start": 9.82,
+   "end": 10.1
+  },
+  {
+   "word": "drive",
+   "start": 10.1,
+   "end": 10.38
+  },
+  {
+   "word": "in",
+   "start": 10.38,
+   "end": 10.58
+  },
+  {
+   "word": "Seaview",
+   "start": 10.58,
+   "end": 11
+  },
+  {
+   "word": "Boulevard.",
+   "start": 11,
+   "end": 11.48
+  },
+  {
+   "word": "Call",
+   "start": 11.86,
+   "end": 12.12
+  },
+  {
+   "word": "me",
+   "start": 12.12,
+   "end": 12.26
+  },
+  {
+   "word": "when",
+   "start": 12.26,
+   "end": 12.38
+  },
+  {
+   "word": "you",
+   "start": 12.38,
+   "end": 12.48
+  },
+  {
+   "word": "get",
+   "start": 12.48,
+   "end": 12.66
+  },
+  {
+   "word": "there.",
+   "start": 12.66,
+   "end": 13.18
+  },
+  {
+   "word": "Alright.",
+   "start": 13.64,
+   "end": 14.48
+  },
+  {
+   "word": "Good.",
+   "start": 15.18,
+   "end": 15.66
+  },
+  {
+   "word": "You",
+   "start": 15.66,
+   "end": 15.98
+  },
+  {
+   "word": "have",
+   "start": 15.98,
+   "end": 16.1
+  },
+  {
+   "word": "a",
+   "start": 16.1,
+   "end": 16.24
+  },
+  {
+   "word": "key",
+   "start": 16.24,
+   "end": 16.38
+  },
+  {
+   "word": "cloner,",
+   "start": 16.38,
+   "end": 16.84
+  },
+  {
+   "word": "yeah?",
+   "start": 16.84,
+   "end": 17.1
+  },
+  {
+   "word": "Key",
+   "start": 17.66,
+   "end": 17.94
+  },
+  {
+   "word": "cloner?",
+   "start": 17.94,
+   "end": 18.64
+  },
+  {
+   "word": "No.",
+   "start": 18.64,
+   "end": 19.48
+  },
+  {
+   "word": "Oh,",
+   "start": 20.52,
+   "end": 20.7
+  },
+  {
+   "word": "hey,",
+   "start": 20.7,
+   "end": 20.88
+  },
+  {
+   "word": "we're",
+   "start": 20.88,
+   "end": 20.96
+  },
+  {
+   "word": "in",
+   "start": 20.96,
+   "end": 21.08
+  },
+  {
+   "word": "a",
+   "start": 21.08,
+   "end": 21.14
+  },
+  {
+   "word": "key",
+   "start": 21.14,
+   "end": 21.24
+  },
+  {
+   "word": "cloner.",
+   "start": 21.24,
+   "end": 21.48
+  },
+  {
+   "word": "In",
+   "start": 20.52,
+   "end": 21.46
+  },
+  {
+   "word": "your",
+   "start": 21.46,
+   "end": 21.58
+  },
+  {
+   "word": "line",
+   "start": 21.58,
+   "end": 21.88
+  },
+  {
+   "word": "of",
+   "start": 21.88,
+   "end": 22.04
+  },
+  {
+   "word": "work.",
+   "start": 22.04,
+   "end": 22.4
+  },
+  {
+   "word": "For",
+   "start": 22.4,
+   "end": 22.62
+  },
+  {
+   "word": "the",
+   "start": 22.62,
+   "end": 22.76
+  },
+  {
+   "word": "keyless",
+   "start": 22.76,
+   "end": 23.18
+  },
+  {
+   "word": "cars!",
+   "start": 23.18,
+   "end": 23.72
+  },
+  {
+   "word": "Okay,",
+   "start": 24.94,
+   "end": 25.22
+  },
+  {
+   "word": "I",
+   "start": 25.22,
+   "end": 25.34
+  },
+  {
+   "word": "will",
+   "start": 25.34,
+   "end": 25.44
+  },
+  {
+   "word": "arrange",
+   "start": 25.44,
+   "end": 25.7
+  },
+  {
+   "word": "this",
+   "start": 25.7,
+   "end": 25.92
+  },
+  {
+   "word": "for",
+   "start": 25.92,
+   "end": 26.08
+  },
+  {
+   "word": "you",
+   "start": 26.08,
+   "end": 26.24
+  },
+  {
+   "word": "too,",
+   "start": 26.24,
+   "end": 26.48
+  },
+  {
+   "word": "because",
+   "start": 26.24,
+   "end": 26.68
+  },
+  {
+   "word": "I",
+   "start": 26.68,
+   "end": 27.04
+  },
+  {
+   "word": "am",
+   "start": 27.04,
+   "end": 27.28
+  },
+  {
+   "word": "so",
+   "start": 27.28,
+   "end": 27.52
+  },
+  {
+   "word": "good",
+   "start": 27.52,
+   "end": 27.8
+  },
+  {
+   "word": "to",
+   "start": 27.8,
+   "end": 28.06
+  },
+  {
+   "word": "you.",
+   "start": 28.06,
+   "end": 28.38
+  }
+ ]
+}
