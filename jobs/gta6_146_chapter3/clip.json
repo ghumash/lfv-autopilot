@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dgl8uPxifqs.mp4",
+ "prep": {"game": "0,450,720,830", "cam": "0,0,720,350", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 50.4,
+ "streamer": "eyszo", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgl8uPxifqs/", "clip_no": 146,
+ "hook": "Why he is *never leaving* Chapter 3",
+ "punches": [17.6, 31.0, 41.9],
+ "title": "He's NEVER Leaving Chapter 3 in GTA 6 😂", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "NEVER *LEAVING*", "t": 19.0}
+}
