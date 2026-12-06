@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgllGpyIqD5.mp4",
+ "prep": {"game": "0,490,720,790", "cam": "0,0,720,380", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 44.2,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgllGpyIqD5/", "clip_no": 145,
+ "hook": "How to *ghost ride* any car in GTA 6",
+ "punches": [13.0, 22.5, 36.5],
+ "title": "How to GHOST RIDE Any Vehicle in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "GHOST *RIDE*", "t": 13.0}
+}
