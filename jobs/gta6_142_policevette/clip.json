@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dgk-2s8Tj7f.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,420", "clean": [], "hide": ["100,545,520,70"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 43.9, "trim_reason": "cut the creator's follow/save outro",
+ "streamer": "stractgaming", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgk-2s8Tj7f/", "clip_no": 142,
+ "hook": "How to get the *police Corvette* in GTA 6",
+ "punches": [3.7, 27.5, 38.0],
+ "title": "How to Get the POLICE Corvette in GTA 6 🚨", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "POLICE *CORVETTE*", "t": 28.0}
+}
