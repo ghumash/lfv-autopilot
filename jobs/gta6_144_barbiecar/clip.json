@@ -1,11 +1,11 @@
 {
  "src_asset": "ig_DgjXQchCPTa.mp4",
- "prep": {"game": "0,520,720,760", "cam": "0,0,720,420", "clean": [], "hide": ["0,520,720,760@17.9-19.9"]},
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,420", "clean": [], "hide": ["0,520,720,760@17.0-20.2"]},
  "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 54.1,
  "streamer": "1chr1zz", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgjXQchCPTa/", "clip_no": 144,
  "hook": "Hidden *Barbie car* in GTA 6",
  "punches": [14.6, 29.9, 39.7],
  "title": "How to Find BARBIE'S Pink Car in GTA 6 💖", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BARBIE *CAR*", "t": 31.0}
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BARBIE *CAR*", "t": 35.5}
 }
