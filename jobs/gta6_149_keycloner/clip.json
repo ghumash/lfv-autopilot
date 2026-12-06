@@ -1,0 +1,10 @@
+{
+ "src_asset": "kc_WG5KA0G815VC.mp4", "cam": [20, 352, 478, 270],
+ "out": "clip.mp4", "src": "src.mp4", "start": 29.5, "end": 58.5,
+ "streamer": "BowlerAJ", "platform": "kick",
+ "source_url": "https://kick.com/bowleraj/clips/clip_01M90K1BRBPQSRWG5KA0G815VC", "clip_no": 149,
+ "hook": "How to unlock the *key cloner* in GTA 6",
+ "punches": [43.5],
+ "title": "How to Unlock the KEY CLONER in GTA 6 🔑", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "KEY *CLONER*", "t": 14.0}
+}
