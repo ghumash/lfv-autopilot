@@ -1,0 +1,30 @@
+{
+ "ok": false,
+ "errors": [
+  "стык монтажа режет слово «six-pack.» (40.20 с исходника)"
+ ],
+ "warnings": [
+  "первое слово только на 3.0 с - зрители уходят до начала действия, начать раньше"
+ ],
+ "info": {
+  "duration": 40.2,
+  "subtitle_words": 134,
+  "intro_purple": [
+   0.72,
+   0.05
+  ],
+  "lufs": -13.9,
+  "true_peak": -1.5,
+  "first_sub": 3.02,
+  "last_sub_end": 40.18,
+  "watermark": {
+   "text": "@LIVEFROMVICE",
+   "box": [
+    419,
+    638,
+    661,
+    673
+   ]
+  }
+ }
+}
