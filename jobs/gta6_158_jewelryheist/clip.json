@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_Dgk9TWdzjun.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "80,0,560,430", "clean": [], "hide": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 83.0, "end": 125.0,
+ "trim_reason": "original Reel is a 173 s full walkthrough; keeping the heist payoff (robbing the jewelry store) as a 42 s cut",
+ "streamer": "stractgaming", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgk9TWdzjun/", "clip_no": 158,
+ "hook": "A *flawless* jewelry store heist in GTA 6",
+ "punches": [94.0, 104.0, 119.0],
+ "title": "A FLAWLESS Jewelry Store Heist in GTA 6 💰", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "JEWELRY *HEIST*", "t": 20.0}
+}
