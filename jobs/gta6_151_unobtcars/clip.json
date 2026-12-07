@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_Dgnjpm7IjOn.mp4",
+ "prep": {"game": "0,400,720,880", "cam": "0,0,720,400", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 60.4, "trim_reason": "96 s tutorial: cut the long save/reload and follow outro, keep the glitch itself",
+ "cuts": [[11.6, 22.0]],
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgnjpm7IjOn/", "clip_no": 151,
+ "hook": "How to own *any* unobtainable car in GTA 6",
+ "punches": [38.0, 55.0],
+ "title": "How to Own ANY Unobtainable Car in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *SUPERCAR*", "t": 30.0}
+}

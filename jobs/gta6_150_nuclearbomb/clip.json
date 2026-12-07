@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgoEa3wRHI8.mp4",
+ "prep": {"game": "0,450,720,830", "cam": "0,0,720,420", "clean": [], "hide": ["60,462,600,50"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 15.2,
+ "streamer": "Formula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgoEa3wRHI8/", "clip_no": 150,
+ "hook": "Formula set off a *nuclear bomb* in GTA 6",
+ "punches": [8.8, 10.5],
+ "title": "Formula Set Off a NUCLEAR BOMB in GTA 6 💀", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "NUCLEAR *BOMB*", "t": 9.5}
+}
