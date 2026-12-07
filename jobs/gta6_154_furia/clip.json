@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgoIVbORRTC.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,420", "clean": [], "hide": ["0,535,720,60", "280,580,160,150@12-14"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 40.0,
+ "streamer": "stractgaming", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgoIVbORRTC/", "clip_no": 154,
+ "hook": "The *only* supercar with no tracker in GTA 6",
+ "punches": [20.8, 27.5],
+ "title": "The ONLY Supercar With No Tracker in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "NO *TRACKER*", "t": 8.0}
+}
