@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_DgodPVficXZ.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "0,0,720,420", "clean": [], "hide": ["60,1160,600,100@17-31"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 60.1,
+ "cuts": [[54.9, 58.0]],
+ "streamer": "nixstahh", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgodPVficXZ/", "clip_no": 157,
+ "hook": "How to *steal* any race car in GTA 6",
+ "punches": [17.0, 38.6],
+ "title": "How to STEAL Any Race Car in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "STEAL ANY *CAR*", "t": 40.0}
+}
