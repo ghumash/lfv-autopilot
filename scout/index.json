@@ -2631,9 +2631,10 @@
   "url": "https://www.instagram.com/reel/DgoIJhQR6AG/"
  },
  "ig_Dgol8eNK63b": {
-  "status": "skip: duplicate of gta6_152_bulletproofcar (bulletproof car guide)",
-  "found": "2026-12-07T08:03:45+00:00",
-  "url": "https://www.instagram.com/reel/Dgol8eNK63b/"
+  "status": "new",
+  "found": "2026-12-07T14:05:41+00:00",
+  "url": "https://www.instagram.com/reel/Dgol8eNK63b/",
+  "again": true
  },
  "ig_DgoH-8VRMuD": {
   "status": "skip: random-spawn Bugatti-lookalike guide, 69 s, has tracker, weak",
@@ -2719,5 +2720,10 @@
   "status": "skip: duplicate of gta6_152_bulletproofcar (same bulletproof car find, 1.0x usual)",
   "found": "2026-12-07T12:03:49+00:00",
   "url": "https://www.instagram.com/reel/Dgon5XeiuoL/"
+ },
+ "ig_Dgo01abNnd_": {
+  "status": "new",
+  "found": "2026-12-07T14:05:41+00:00",
+  "url": "https://www.instagram.com/reel/Dgo01abNnd_/"
  }
 }
