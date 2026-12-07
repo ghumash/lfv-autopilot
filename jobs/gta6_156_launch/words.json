@@ -1,0 +1,121 @@
+{
+ "start": 0.0,
+ "end": 14.142,
+ "words": [
+  {
+   "word": "Yo!",
+   "start": 1.2,
+   "end": 5.76
+  },
+  {
+   "word": "Oh",
+   "start": 5.76,
+   "end": 6.18
+  },
+  {
+   "word": "my-",
+   "start": 6.18,
+   "end": 6.5
+  },
+  {
+   "word": "what",
+   "start": 6.5,
+   "end": 6.78
+  },
+  {
+   "word": "the-",
+   "start": 6.78,
+   "end": 7.3
+  },
+  {
+   "word": "How",
+   "start": 7.02,
+   "end": 9.32
+  },
+  {
+   "word": "did",
+   "start": 9.32,
+   "end": 9.6
+  },
+  {
+   "word": "bro",
+   "start": 9.6,
+   "end": 9.76
+  },
+  {
+   "word": "just",
+   "start": 9.76,
+   "end": 9.98
+  },
+  {
+   "word": "launch",
+   "start": 9.98,
+   "end": 10.28
+  },
+  {
+   "word": "like",
+   "start": 10.28,
+   "end": 10.5
+  },
+  {
+   "word": "30",
+   "start": 10.5,
+   "end": 10.72
+  },
+  {
+   "word": "feet",
+   "start": 10.72,
+   "end": 10.94
+  },
+  {
+   "word": "into",
+   "start": 10.94,
+   "end": 11.18
+  },
+  {
+   "word": "the",
+   "start": 11.18,
+   "end": 11.34
+  },
+  {
+   "word": "air?",
+   "start": 11.34,
+   "end": 11.8
+  },
+  {
+   "word": "Is",
+   "start": 12.36,
+   "end": 12.5
+  },
+  {
+   "word": "there",
+   "start": 12.5,
+   "end": 12.58
+  },
+  {
+   "word": "a",
+   "start": 12.58,
+   "end": 12.76
+  },
+  {
+   "word": "trampoline",
+   "start": 12.76,
+   "end": 13.14
+  },
+  {
+   "word": "in",
+   "start": 13.14,
+   "end": 13.36
+  },
+  {
+   "word": "the",
+   "start": 13.36,
+   "end": 13.44
+  },
+  {
+   "word": "box?",
+   "start": 13.44,
+   "end": 13.96
+  }
+ ]
+}
