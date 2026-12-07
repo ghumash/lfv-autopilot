@@ -6,23 +6,11 @@
 [13.9] Hey, how you doing?
 [15.4] Welcome.
 [31.3] God, I had to...
-[60.2] me Gotta stop meeting like I'm going to go.
-[81.4] Oh!
-[82.9] Oh!
-[84.9] Oh, good fuck!
-[86.9] What is this?
-[91.9] There's literally no point!
-[93.4] No fucking around!
-[95.9] One second!
-[94.9] I'm not gonna hit you!
-[96.9] Now, or I'll kill you!
-[99.8] That's simple!
-[101.8] Stay for yourself!
-[103.3] It's empty!
-[102.9] Now stay here, I'll fucking kill you!
-[105.9] The money's in the...
-[108.0] the register!
-[107.3] It's just take it!
-[109.4] Just take it!
+[60.0] You're welcome.
+[76.8] Gotta stop meeting like this.
+[78.7] Welcome.
+[90.0] I'm going to go.
+[81.4] Oh Really no point No, I kill you let's do Stay here.
+[106.8] Oh fucking kill you Hey!
 [144.8] We're literally about to steal everything in here.
-[170.6] Bye bye.
+[171.4] Thank you.

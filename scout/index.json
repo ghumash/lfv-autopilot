@@ -2420,9 +2420,10 @@
   "url": "https://www.instagram.com/reel/Dgk93ylTD18/"
  },
  "ig_Dgk9TWdzjun": {
-  "status": "skip: 173 s tutorial, no clear find",
-  "found": "2026-12-06T02:03:27+00:00",
-  "url": "https://www.instagram.com/reel/Dgk9TWdzjun/"
+  "status": "new",
+  "found": "2026-12-07T22:03:49+00:00",
+  "url": "https://www.instagram.com/reel/Dgk9TWdzjun/",
+  "again": true
  },
  "ig_DglB-JKNCXp": {
   "status": "skip: Fortnite Drake talk, not a GTA find, no streamer cam",
@@ -2750,5 +2751,10 @@
   "status": "skip: Spanish-speaking streamer, no find",
   "found": "2026-12-07T16:05:30+00:00",
   "url": "https://kick.com/soydairi/clips/clip_01M95MSNSZ96BAPXGE3N4RJ842"
+ },
+ "kc_SSNS40ADDYDQ": {
+  "status": "new",
+  "found": "2026-12-07T22:03:49+00:00",
+  "url": "https://kick.com/gattouz0/clips/clip_01M96CYASQN54WSSNS40ADDYDQ"
  }
 }
