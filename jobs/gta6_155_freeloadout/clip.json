@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgoISsMR8To.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,400", "clean": [], "hide": ["0,535,720,60"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 50.2,
+ "streamer": "stractgaming", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgoISsMR8To/", "clip_no": 155,
+ "hook": "Grab a *full loadout* for free in GTA 6",
+ "punches": [5.4, 42.2],
+ "title": "Get a FREE Full Loadout in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *LOADOUT*", "t": 40.0}
+}

@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgoNSEVhDvG.mp4",
+ "prep": {"game": "0,400,720,880", "cam": "0,0,720,350", "clean": [], "hide": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 14.2,
+ "streamer": "itshipe_", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgoNSEVhDvG/", "clip_no": 156,
+ "hook": "Wait for it... *30 feet* into the air",
+ "punches": [5.5],
+ "title": "NPC Launched 30 FEET Into the Air in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "LAUNCHED *30 FT*", "t": 6.0}
+}
