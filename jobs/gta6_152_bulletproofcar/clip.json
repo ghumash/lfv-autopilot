@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_DgoHTWZxLyw.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,420", "clean": [], "hide": ["40,545,640,70"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 67.6,
+ "cuts": [[7.7, 13.2], [20.2, 29.4]],
+ "streamer": "stractgaming", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgoHTWZxLyw/", "clip_no": 152,
+ "hook": "How to find the *only* bulletproof car in GTA 6",
+ "punches": [4.5, 44.5],
+ "title": "How to Find the ONLY Bulletproof Car in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BULLETPROOF *CAR*", "t": 5.0}
+}

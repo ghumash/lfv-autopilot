@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_Dgn-A22ibDZ.mp4",
+ "prep": {"game": "0,480,720,800", "cam": "0,0,720,370", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 84.9,
+ "cuts": [[22.1, 44.9], [57.3, 70.8]],
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgn-A22ibDZ/", "clip_no": 153,
+ "hook": "How to make *cops* rob a compound for you in GTA 6",
+ "punches": [19.6, 73.0],
+ "title": "How to Make COPS Raid Any Compound in GTA 6 🚨", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "COPS DO *IT*", "t": 19.8}
+}
