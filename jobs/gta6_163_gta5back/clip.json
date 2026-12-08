@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_Dgq9td-Cy86.mp4",
+ "prep": {"game": "0,480,720,800", "cam": "150,20,420,310", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 53.5,
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgq9td-Cy86/",
+ "clip_no": 163,
+ "hook": "Going back to *GTA 5* after GTA 6",
+ "punches": [23.3, 33.5],
+ "title": "Going Back to GTA 5 After GTA 6 Is BRUTAL 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "GTA 5 *DOWNGRADE*", "t": 24.0, "face": "right"}
+}

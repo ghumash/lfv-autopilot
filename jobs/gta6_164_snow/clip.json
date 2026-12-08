@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_DgrJoMKCUuo.mp4",
+ "prep": {"game": "0,510,720,770", "cam": "130,50,440,330", "clean": [], "hide": ["150,505,420,90@0-40"]},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 39.0,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgrJoMKCUuo/",
+ "clip_no": 164,
+ "hook": "*Snow* in GTA 6 looks insane",
+ "punches": [9.0, 29.9],
+ "title": "SNOW in GTA 6 Looks INSANE ❄️",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "GTA 6 *SNOW*", "t": 9.0, "face": "right"}
+}
