@@ -1,0 +1,451 @@
+{
+ "start": 0.0,
+ "end": 53.8,
+ "words": [
+  {
+   "word": "There's",
+   "start": 0.36,
+   "end": 0.64
+  },
+  {
+   "word": "always",
+   "start": 0.64,
+   "end": 0.76
+  },
+  {
+   "word": "a",
+   "start": 0.76,
+   "end": 0.94
+  },
+  {
+   "word": "guy",
+   "start": 0.94,
+   "end": 1.12
+  },
+  {
+   "word": "back.",
+   "start": 1.12,
+   "end": 1.4
+  },
+  {
+   "word": "Yeah,",
+   "start": 1.4,
+   "end": 1.56
+  },
+  {
+   "word": "he's",
+   "start": 1.56,
+   "end": 1.94
+  },
+  {
+   "word": "doing",
+   "start": 1.94,
+   "end": 2.04
+  },
+  {
+   "word": "this",
+   "start": 2.04,
+   "end": 2.22
+  },
+  {
+   "word": "one",
+   "start": 2.22,
+   "end": 2.3
+  },
+  {
+   "word": "on",
+   "start": 2.3,
+   "end": 2.46
+  },
+  {
+   "word": "his",
+   "start": 2.46,
+   "end": 2.56
+  },
+  {
+   "word": "phone.",
+   "start": 2.56,
+   "end": 2.88
+  },
+  {
+   "word": "Let's",
+   "start": 2.88,
+   "end": 3.08
+  },
+  {
+   "word": "whistle",
+   "start": 3.08,
+   "end": 3.3
+  },
+  {
+   "word": "at",
+   "start": 3.3,
+   "end": 3.48
+  },
+  {
+   "word": "him",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "word": "here",
+   "start": 3.6,
+   "end": 3.94
+  },
+  {
+   "word": "That's",
+   "start": 6.02,
+   "end": 6.3
+  },
+  {
+   "word": "what",
+   "start": 6.3,
+   "end": 6.34
+  },
+  {
+   "word": "you",
+   "start": 6.34,
+   "end": 6.44
+  },
+  {
+   "word": "get",
+   "start": 6.44,
+   "end": 6.56
+  },
+  {
+   "word": "for",
+   "start": 6.56,
+   "end": 6.7
+  },
+  {
+   "word": "doom",
+   "start": 6.7,
+   "end": 6.86
+  },
+  {
+   "word": "scrolling",
+   "start": 6.86,
+   "end": 7.1
+  },
+  {
+   "word": "on",
+   "start": 7.1,
+   "end": 7.28
+  },
+  {
+   "word": "the",
+   "start": 7.28,
+   "end": 7.42
+  },
+  {
+   "word": "job",
+   "start": 7.42,
+   "end": 7.68
+  },
+  {
+   "word": "Take",
+   "start": 9.52,
+   "end": 9.76
+  },
+  {
+   "word": "this",
+   "start": 9.76,
+   "end": 10.02
+  },
+  {
+   "word": "guy",
+   "start": 10.02,
+   "end": 10.2
+  },
+  {
+   "word": "out",
+   "start": 10.2,
+   "end": 10.38
+  },
+  {
+   "word": "first",
+   "start": 10.38,
+   "end": 10.74
+  },
+  {
+   "word": "Adios",
+   "start": 12.78,
+   "end": 13.14
+  },
+  {
+   "word": "amigo",
+   "start": 13.14,
+   "end": 13.52
+  },
+  {
+   "word": "this",
+   "start": 13.52,
+   "end": 14.56
+  },
+  {
+   "word": "one",
+   "start": 14.56,
+   "end": 14.82
+  },
+  {
+   "word": "I'm",
+   "start": 14.82,
+   "end": 14.92
+  },
+  {
+   "word": "talking",
+   "start": 14.92,
+   "end": 15.06
+  },
+  {
+   "word": "about",
+   "start": 15.06,
+   "end": 15.26
+  },
+  {
+   "word": "this",
+   "start": 15.26,
+   "end": 15.58
+  },
+  {
+   "word": "guy",
+   "start": 15.58,
+   "end": 15.7
+  },
+  {
+   "word": "just",
+   "start": 15.7,
+   "end": 15.84
+  },
+  {
+   "word": "got",
+   "start": 15.84,
+   "end": 15.98
+  },
+  {
+   "word": "triggered",
+   "start": 15.98,
+   "end": 16.22
+  },
+  {
+   "word": "oh",
+   "start": 30.8,
+   "end": 30.98
+  },
+  {
+   "word": "yeah",
+   "start": 30.98,
+   "end": 31.68
+  },
+  {
+   "word": "yeah",
+   "start": 31.68,
+   "end": 31.9
+  },
+  {
+   "word": "he's",
+   "start": 31.9,
+   "end": 32.14
+  },
+  {
+   "word": "running",
+   "start": 32.14,
+   "end": 32.3
+  },
+  {
+   "word": "over",
+   "start": 32.3,
+   "end": 32.5
+  },
+  {
+   "word": "here",
+   "start": 32.5,
+   "end": 32.62
+  },
+  {
+   "word": "he's",
+   "start": 32.12,
+   "end": 37.66
+  },
+  {
+   "word": "also",
+   "start": 37.66,
+   "end": 37.88
+  },
+  {
+   "word": "dude",
+   "start": 37.88,
+   "end": 38.2
+  },
+  {
+   "word": "dude",
+   "start": 38.2,
+   "end": 39.06
+  },
+  {
+   "word": "there's",
+   "start": 39.06,
+   "end": 39.28
+  },
+  {
+   "word": "someone",
+   "start": 39.28,
+   "end": 39.56
+  },
+  {
+   "word": "in",
+   "start": 39.56,
+   "end": 39.74
+  },
+  {
+   "word": "that",
+   "start": 39.24,
+   "end": 39.9
+  },
+  {
+   "word": "box",
+   "start": 39.9,
+   "end": 40.38
+  },
+  {
+   "word": "hold",
+   "start": 40.38,
+   "end": 41.12
+  },
+  {
+   "word": "on",
+   "start": 41.12,
+   "end": 41.32
+  },
+  {
+   "word": "okay",
+   "start": 41.32,
+   "end": 42.36
+  },
+  {
+   "word": "I'm",
+   "start": 42.36,
+   "end": 42.6
+  },
+  {
+   "word": "gonna",
+   "start": 42.6,
+   "end": 42.62
+  },
+  {
+   "word": "take",
+   "start": 42.62,
+   "end": 42.76
+  },
+  {
+   "word": "out",
+   "start": 42.76,
+   "end": 42.86
+  },
+  {
+   "word": "this",
+   "start": 42.38,
+   "end": 43.04
+  },
+  {
+   "word": "guy",
+   "start": 43.04,
+   "end": 43.16
+  },
+  {
+   "word": "first",
+   "start": 43.16,
+   "end": 43.5
+  },
+  {
+   "word": "yo",
+   "start": 43.5,
+   "end": 44.54
+  },
+  {
+   "word": "there's",
+   "start": 44.54,
+   "end": 45.2
+  },
+  {
+   "word": "actually",
+   "start": 45.2,
+   "end": 45.52
+  },
+  {
+   "word": "a",
+   "start": 45.52,
+   "end": 45.68
+  },
+  {
+   "word": "guy",
+   "start": 45.68,
+   "end": 45.78
+  },
+  {
+   "word": "in",
+   "start": 45.32,
+   "end": 45.94
+  },
+  {
+   "word": "the",
+   "start": 45.94,
+   "end": 45.98
+  },
+  {
+   "word": "box",
+   "start": 45.98,
+   "end": 46.3
+  },
+  {
+   "word": "oh",
+   "start": 46.3,
+   "end": 47.28
+  },
+  {
+   "word": "my",
+   "start": 47.28,
+   "end": 47.54
+  },
+  {
+   "word": "gosh",
+   "start": 47.54,
+   "end": 48.28
+  },
+  {
+   "word": "what",
+   "start": 48.28,
+   "end": 50.08
+  },
+  {
+   "word": "this",
+   "start": 50.08,
+   "end": 52.96
+  },
+  {
+   "word": "guy",
+   "start": 52.96,
+   "end": 53.16
+  },
+  {
+   "word": "was",
+   "start": 53.16,
+   "end": 53.38
+  },
+  {
+   "word": "hiding",
+   "start": 52.9,
+   "end": 53.62
+  },
+  {
+   "word": "in",
+   "start": 53.62,
+   "end": 53.8
+  },
+  {
+   "word": "the",
+   "start": 53.8,
+   "end": 53.86
+  }
+ ]
+}

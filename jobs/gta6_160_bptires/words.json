@@ -1,0 +1,956 @@
+{
+ "start": 0.0,
+ "end": 59.5,
+ "words": [
+  {
+   "word": "Guys",
+   "start": 0,
+   "end": 0.18
+  },
+  {
+   "word": "did",
+   "start": 0.18,
+   "end": 0.4
+  },
+  {
+   "word": "you",
+   "start": 0.4,
+   "end": 0.5
+  },
+  {
+   "word": "know",
+   "start": 0.5,
+   "end": 0.62
+  },
+  {
+   "word": "you",
+   "start": 0.62,
+   "end": 0.76
+  },
+  {
+   "word": "can",
+   "start": 0.76,
+   "end": 0.88
+  },
+  {
+   "word": "find",
+   "start": 0.88,
+   "end": 1.1
+  },
+  {
+   "word": "this",
+   "start": 1.1,
+   "end": 1.42
+  },
+  {
+   "word": "supercar",
+   "start": 1.42,
+   "end": 2.04
+  },
+  {
+   "word": "with",
+   "start": 2.04,
+   "end": 2.22
+  },
+  {
+   "word": "bulletproof",
+   "start": 2.22,
+   "end": 2.68
+  },
+  {
+   "word": "tires?",
+   "start": 2.68,
+   "end": 3.44
+  },
+  {
+   "word": "Like",
+   "start": 3.24,
+   "end": 3.54
+  },
+  {
+   "word": "look",
+   "start": 3.54,
+   "end": 3.68
+  },
+  {
+   "word": "at",
+   "start": 3.68,
+   "end": 3.86
+  },
+  {
+   "word": "it.",
+   "start": 3.86,
+   "end": 4.16
+  },
+  {
+   "word": "I'm",
+   "start": 6.9,
+   "end": 7.1
+  },
+  {
+   "word": "just",
+   "start": 7.1,
+   "end": 7.22
+  },
+  {
+   "word": "spamming.",
+   "start": 7.22,
+   "end": 8.08
+  },
+  {
+   "word": "Nothing",
+   "start": 9.4,
+   "end": 9.74
+  },
+  {
+   "word": "happens",
+   "start": 9.74,
+   "end": 10.14
+  },
+  {
+   "word": "to",
+   "start": 10.14,
+   "end": 10.32
+  },
+  {
+   "word": "it.",
+   "start": 10.32,
+   "end": 10.62
+  },
+  {
+   "word": "In",
+   "start": 10.14,
+   "end": 10.92
+  },
+  {
+   "word": "previous",
+   "start": 10.92,
+   "end": 11.24
+  },
+  {
+   "word": "video",
+   "start": 11.24,
+   "end": 11.56
+  },
+  {
+   "word": "we",
+   "start": 11.56,
+   "end": 11.68
+  },
+  {
+   "word": "found",
+   "start": 11.68,
+   "end": 11.88
+  },
+  {
+   "word": "this",
+   "start": 11.88,
+   "end": 12.08
+  },
+  {
+   "word": "Hellcat",
+   "start": 12.08,
+   "end": 12.46
+  },
+  {
+   "word": "with",
+   "start": 12.46,
+   "end": 12.62
+  },
+  {
+   "word": "bulletproof",
+   "start": 12.62,
+   "end": 13.08
+  },
+  {
+   "word": "window",
+   "start": 13.08,
+   "end": 13.4
+  },
+  {
+   "word": "like.",
+   "start": 13.4,
+   "end": 13.8
+  },
+  {
+   "word": "Now",
+   "start": 16.6,
+   "end": 16.84
+  },
+  {
+   "word": "we",
+   "start": 16.84,
+   "end": 16.98
+  },
+  {
+   "word": "use",
+   "start": 16.98,
+   "end": 17.26
+  },
+  {
+   "word": "Unstoppable",
+   "start": 17.26,
+   "end": 17.82
+  },
+  {
+   "word": "guys.",
+   "start": 17.82,
+   "end": 18.36
+  },
+  {
+   "word": "Now",
+   "start": 17.82,
+   "end": 18.64
+  },
+  {
+   "word": "you",
+   "start": 18.64,
+   "end": 18.8
+  },
+  {
+   "word": "have",
+   "start": 18.8,
+   "end": 18.92
+  },
+  {
+   "word": "the",
+   "start": 18.92,
+   "end": 19.08
+  },
+  {
+   "word": "two",
+   "start": 19.08,
+   "end": 19.32
+  },
+  {
+   "word": "best",
+   "start": 19.32,
+   "end": 19.92
+  },
+  {
+   "word": "gateway",
+   "start": 19.92,
+   "end": 20.48
+  },
+  {
+   "word": "cars",
+   "start": 20.48,
+   "end": 21.02
+  },
+  {
+   "word": "like",
+   "start": 21.02,
+   "end": 21.34
+  },
+  {
+   "word": "no",
+   "start": 21.34,
+   "end": 21.68
+  },
+  {
+   "word": "cops,",
+   "start": 21.68,
+   "end": 22.26
+  },
+  {
+   "word": "no",
+   "start": 22.26,
+   "end": 22.3
+  },
+  {
+   "word": "FBI,",
+   "start": 22.3,
+   "end": 23.06
+  },
+  {
+   "word": "no",
+   "start": 23.06,
+   "end": 23.16
+  },
+  {
+   "word": "one's",
+   "start": 23.16,
+   "end": 23.58
+  },
+  {
+   "word": "gonna",
+   "start": 23.58,
+   "end": 23.66
+  },
+  {
+   "word": "take",
+   "start": 23.66,
+   "end": 23.9
+  },
+  {
+   "word": "you",
+   "start": 23.9,
+   "end": 24.1
+  },
+  {
+   "word": "guys",
+   "start": 24.1,
+   "end": 24.24
+  },
+  {
+   "word": "like",
+   "start": 24.24,
+   "end": 24.56
+  },
+  {
+   "word": "come",
+   "start": 23.98,
+   "end": 24.8
+  },
+  {
+   "word": "on.",
+   "start": 24.8,
+   "end": 25.06
+  },
+  {
+   "word": "Only",
+   "start": 24.54,
+   "end": 25.44
+  },
+  {
+   "word": "downside",
+   "start": 25.44,
+   "end": 25.78
+  },
+  {
+   "word": "with",
+   "start": 25.78,
+   "end": 25.98
+  },
+  {
+   "word": "this",
+   "start": 25.98,
+   "end": 26.16
+  },
+  {
+   "word": "supercar",
+   "start": 26.16,
+   "end": 26.64
+  },
+  {
+   "word": "is",
+   "start": 26.64,
+   "end": 26.84
+  },
+  {
+   "word": "gonna",
+   "start": 26.84,
+   "end": 26.96
+  },
+  {
+   "word": "have",
+   "start": 26.96,
+   "end": 27.18
+  },
+  {
+   "word": "an",
+   "start": 27.18,
+   "end": 27.3
+  },
+  {
+   "word": "advanced",
+   "start": 27.3,
+   "end": 27.6
+  },
+  {
+   "word": "tracker,",
+   "start": 27.6,
+   "end": 28.26
+  },
+  {
+   "word": "it's",
+   "start": 28.26,
+   "end": 28.36
+  },
+  {
+   "word": "gonna",
+   "start": 28.36,
+   "end": 28.44
+  },
+  {
+   "word": "have",
+   "start": 28.44,
+   "end": 28.64
+  },
+  {
+   "word": "a",
+   "start": 28.64,
+   "end": 28.78
+  },
+  {
+   "word": "key",
+   "start": 28.78,
+   "end": 28.98
+  },
+  {
+   "word": "cloners.",
+   "start": 28.98,
+   "end": 29.52
+  },
+  {
+   "word": "I",
+   "start": 29.36,
+   "end": 29.6
+  },
+  {
+   "word": "recommend",
+   "start": 29.6,
+   "end": 29.92
+  },
+  {
+   "word": "you",
+   "start": 29.92,
+   "end": 30.12
+  },
+  {
+   "word": "to",
+   "start": 30.12,
+   "end": 30.26
+  },
+  {
+   "word": "do",
+   "start": 30.26,
+   "end": 30.38
+  },
+  {
+   "word": "this",
+   "start": 30.38,
+   "end": 30.58
+  },
+  {
+   "word": "in",
+   "start": 30.58,
+   "end": 30.72
+  },
+  {
+   "word": "chapter",
+   "start": 30.72,
+   "end": 30.88
+  },
+  {
+   "word": "4",
+   "start": 30.88,
+   "end": 31.24
+  },
+  {
+   "word": "where",
+   "start": 31.24,
+   "end": 31.48
+  },
+  {
+   "word": "Randy",
+   "start": 31.48,
+   "end": 31.68
+  },
+  {
+   "word": "gives",
+   "start": 31.68,
+   "end": 31.94
+  },
+  {
+   "word": "you",
+   "start": 31.94,
+   "end": 32.08
+  },
+  {
+   "word": "the",
+   "start": 32.08,
+   "end": 32.2
+  },
+  {
+   "word": "ability",
+   "start": 32.2,
+   "end": 32.54
+  },
+  {
+   "word": "to",
+   "start": 32.54,
+   "end": 32.86
+  },
+  {
+   "word": "keyclone",
+   "start": 32.86,
+   "end": 33.46
+  },
+  {
+   "word": "and",
+   "start": 33.46,
+   "end": 33.76
+  },
+  {
+   "word": "register",
+   "start": 33.76,
+   "end": 34.14
+  },
+  {
+   "word": "advanced",
+   "start": 34.14,
+   "end": 34.66
+  },
+  {
+   "word": "tracking",
+   "start": 34.66,
+   "end": 34.94
+  },
+  {
+   "word": "cars.",
+   "start": 34.94,
+   "end": 35.38
+  },
+  {
+   "word": "So",
+   "start": 35.54,
+   "end": 35.68
+  },
+  {
+   "word": "the",
+   "start": 35.68,
+   "end": 35.76
+  },
+  {
+   "word": "location",
+   "start": 35.76,
+   "end": 36.1
+  },
+  {
+   "word": "for",
+   "start": 36.1,
+   "end": 36.32
+  },
+  {
+   "word": "the",
+   "start": 36.32,
+   "end": 36.46
+  },
+  {
+   "word": "supercar",
+   "start": 36.46,
+   "end": 36.94
+  },
+  {
+   "word": "with",
+   "start": 36.94,
+   "end": 37.16
+  },
+  {
+   "word": "the",
+   "start": 37.16,
+   "end": 37.26
+  },
+  {
+   "word": "bulletproof",
+   "start": 37.26,
+   "end": 37.66
+  },
+  {
+   "word": "tires",
+   "start": 37.66,
+   "end": 37.94
+  },
+  {
+   "word": "is",
+   "start": 37.94,
+   "end": 38.14
+  },
+  {
+   "word": "going",
+   "start": 38.14,
+   "end": 38.18
+  },
+  {
+   "word": "to",
+   "start": 38.18,
+   "end": 38.24
+  },
+  {
+   "word": "be",
+   "start": 38.24,
+   "end": 38.36
+  },
+  {
+   "word": "outside",
+   "start": 38.36,
+   "end": 38.84
+  },
+  {
+   "word": "of",
+   "start": 38.84,
+   "end": 39.18
+  },
+  {
+   "word": "Vice",
+   "start": 39.18,
+   "end": 39.36
+  },
+  {
+   "word": "City",
+   "start": 39.36,
+   "end": 39.66
+  },
+  {
+   "word": "right",
+   "start": 39.66,
+   "end": 39.92
+  },
+  {
+   "word": "here",
+   "start": 39.92,
+   "end": 40.2
+  },
+  {
+   "word": "beside",
+   "start": 40.2,
+   "end": 40.6
+  },
+  {
+   "word": "South",
+   "start": 40.6,
+   "end": 41.38
+  },
+  {
+   "word": "Vice",
+   "start": 41.38,
+   "end": 41.7
+  },
+  {
+   "word": "Daly",
+   "start": 41.7,
+   "end": 42.04
+  },
+  {
+   "word": "County",
+   "start": 42.04,
+   "end": 42.46
+  },
+  {
+   "word": "right",
+   "start": 42.46,
+   "end": 42.96
+  },
+  {
+   "word": "in",
+   "start": 42.96,
+   "end": 43.2
+  },
+  {
+   "word": "this",
+   "start": 43.2,
+   "end": 43.46
+  },
+  {
+   "word": "mansion",
+   "start": 43.46,
+   "end": 43.74
+  },
+  {
+   "word": "right",
+   "start": 43.74,
+   "end": 44.02
+  },
+  {
+   "word": "here.",
+   "start": 44.02,
+   "end": 44.44
+  },
+  {
+   "word": "So",
+   "start": 45.08,
+   "end": 45.18
+  },
+  {
+   "word": "now",
+   "start": 45.18,
+   "end": 45.34
+  },
+  {
+   "word": "we're",
+   "start": 45.34,
+   "end": 45.48
+  },
+  {
+   "word": "in",
+   "start": 45.48,
+   "end": 45.56
+  },
+  {
+   "word": "the",
+   "start": 45.56,
+   "end": 45.62
+  },
+  {
+   "word": "location",
+   "start": 45.62,
+   "end": 45.92
+  },
+  {
+   "word": "where",
+   "start": 45.92,
+   "end": 46.12
+  },
+  {
+   "word": "you",
+   "start": 46.12,
+   "end": 46.22
+  },
+  {
+   "word": "can",
+   "start": 46.22,
+   "end": 46.36
+  },
+  {
+   "word": "find",
+   "start": 46.36,
+   "end": 46.54
+  },
+  {
+   "word": "the",
+   "start": 46.54,
+   "end": 46.66
+  },
+  {
+   "word": "supercar",
+   "start": 46.66,
+   "end": 47.18
+  },
+  {
+   "word": "with",
+   "start": 47.18,
+   "end": 47.36
+  },
+  {
+   "word": "the",
+   "start": 47.36,
+   "end": 47.46
+  },
+  {
+   "word": "bulletproof",
+   "start": 47.46,
+   "end": 47.86
+  },
+  {
+   "word": "tires.",
+   "start": 47.86,
+   "end": 48.26
+  },
+  {
+   "word": "So",
+   "start": 48.56,
+   "end": 48.7
+  },
+  {
+   "word": "the",
+   "start": 48.7,
+   "end": 48.82
+  },
+  {
+   "word": "only",
+   "start": 48.82,
+   "end": 48.92
+  },
+  {
+   "word": "thing",
+   "start": 48.92,
+   "end": 49.06
+  },
+  {
+   "word": "we",
+   "start": 49.06,
+   "end": 49.16
+  },
+  {
+   "word": "need",
+   "start": 49.16,
+   "end": 49.28
+  },
+  {
+   "word": "to",
+   "start": 49.28,
+   "end": 49.4
+  },
+  {
+   "word": "do",
+   "start": 49.4,
+   "end": 49.54
+  },
+  {
+   "word": "is",
+   "start": 49.54,
+   "end": 49.7
+  },
+  {
+   "word": "jump",
+   "start": 49.7,
+   "end": 49.92
+  },
+  {
+   "word": "over",
+   "start": 49.92,
+   "end": 50.12
+  },
+  {
+   "word": "here.",
+   "start": 50.12,
+   "end": 50.42
+  },
+  {
+   "word": "It's",
+   "start": 50.84,
+   "end": 51.04
+  },
+  {
+   "word": "really",
+   "start": 51.04,
+   "end": 51.24
+  },
+  {
+   "word": "simple.",
+   "start": 51.24,
+   "end": 51.82
+  },
+  {
+   "word": "The",
+   "start": 51.82,
+   "end": 51.9
+  },
+  {
+   "word": "car",
+   "start": 51.9,
+   "end": 52.14
+  },
+  {
+   "word": "is",
+   "start": 52.14,
+   "end": 52.28
+  },
+  {
+   "word": "going",
+   "start": 52.28,
+   "end": 52.36
+  },
+  {
+   "word": "to",
+   "start": 52.36,
+   "end": 52.38
+  },
+  {
+   "word": "be",
+   "start": 52.38,
+   "end": 52.52
+  },
+  {
+   "word": "in",
+   "start": 52.52,
+   "end": 52.62
+  },
+  {
+   "word": "this",
+   "start": 52.62,
+   "end": 52.78
+  },
+  {
+   "word": "garage",
+   "start": 52.78,
+   "end": 53.04
+  },
+  {
+   "word": "right",
+   "start": 53.04,
+   "end": 53.28
+  },
+  {
+   "word": "here.",
+   "start": 53.28,
+   "end": 53.66
+  },
+  {
+   "word": "So",
+   "start": 53.62,
+   "end": 53.82
+  },
+  {
+   "word": "open",
+   "start": 53.82,
+   "end": 54
+  },
+  {
+   "word": "this",
+   "start": 54,
+   "end": 54.14
+  },
+  {
+   "word": "up.",
+   "start": 54.14,
+   "end": 54.52
+  },
+  {
+   "word": "And",
+   "start": 55.74,
+   "end": 55.92
+  },
+  {
+   "word": "there",
+   "start": 55.92,
+   "end": 56.08
+  },
+  {
+   "word": "you",
+   "start": 56.08,
+   "end": 56.28
+  },
+  {
+   "word": "find",
+   "start": 56.28,
+   "end": 56.64
+  },
+  {
+   "word": "it.",
+   "start": 56.64,
+   "end": 56.92
+  },
+  {
+   "word": "Now",
+   "start": 57.22,
+   "end": 57.38
+  },
+  {
+   "word": "we",
+   "start": 57.38,
+   "end": 57.56
+  },
+  {
+   "word": "have",
+   "start": 57.56,
+   "end": 57.74
+  },
+  {
+   "word": "the",
+   "start": 57.74,
+   "end": 57.88
+  },
+  {
+   "word": "supercar",
+   "start": 57.88,
+   "end": 58.54
+  },
+  {
+   "word": "with",
+   "start": 58.54,
+   "end": 58.7
+  },
+  {
+   "word": "bulletproof",
+   "start": 58.7,
+   "end": 59.32
+  },
+  {
+   "word": "tires.",
+   "start": 59.32,
+   "end": 59.98
+  }
+ ]
+}
