@@ -1,22 +1,20 @@
 {
- "ok": false,
- "errors": [
-  "стык монтажа режет слово «party.» (16.80 с исходника)"
- ],
+ "ok": true,
+ "errors": [],
  "warnings": [
   "первое слово только на 3.0 с - зрители уходят до начала действия, начать раньше"
  ],
  "info": {
-  "duration": 16.8,
-  "subtitle_words": 49,
+  "duration": 14.5,
+  "subtitle_words": 37,
   "intro_purple": [
    0.72,
-   0.03
+   0.02
   ],
   "lufs": -14.3,
   "true_peak": -1.8,
   "first_sub": 3.02,
-  "last_sub_end": 16.78,
+  "last_sub_end": 14.48,
   "watermark": {
    "text": "@LIVEFROMVICE",
    "box": [

@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 16.8,
+ "end": 14.5,
  "words": [
   {
    "word": "No",
@@ -15,11 +15,11 @@
   {
    "word": "we",
    "start": 0.48,
-   "end": 0.64
+   "end": 0.66
   },
   {
    "word": "got",
-   "start": 0.64,
+   "start": 0.66,
    "end": 0.8
   },
   {
@@ -30,31 +30,31 @@
   {
    "word": "yacht",
    "start": 1.4,
-   "end": 1.64
+   "end": 1.66
   },
   {
    "word": "in",
-   "start": 1.64,
-   "end": 1.9
+   "start": 1.66,
+   "end": 1.92
   },
   {
    "word": "GTA",
-   "start": 1.9,
+   "start": 1.92,
    "end": 2.4
   },
   {
    "word": "6.",
    "start": 2.4,
-   "end": 3.14
+   "end": 3.2
   },
   {
    "word": "Yeah,",
-   "start": 3.14,
-   "end": 3.46
+   "start": 2.74,
+   "end": 3.48
   },
   {
    "word": "the",
-   "start": 3.46,
+   "start": 3.48,
    "end": 3.56
   },
   {
@@ -68,33 +68,28 @@
    "end": 3.94
   },
   {
-   "word": "boat.",
+   "word": "boat,",
    "start": 3.94,
-   "end": 4.3
+   "end": 4.38
   },
   {
-   "word": "That's",
-   "start": 4.54,
+   "word": "that's",
+   "start": 4.06,
    "end": 4.8
   },
   {
-   "word": "got",
+   "word": "gotta",
    "start": 4.8,
-   "end": 4.9
-  },
-  {
-   "word": "to",
-   "start": 4.9,
-   "end": 4.98
+   "end": 4.92
   },
   {
    "word": "be",
-   "start": 4.98,
-   "end": 5.06
+   "start": 4.92,
+   "end": 5.08
   },
   {
    "word": "the",
-   "start": 5.06,
+   "start": 5.08,
    "end": 5.2
   },
   {
@@ -110,56 +105,56 @@
   {
    "word": "in",
    "start": 5.58,
-   "end": 5.72
+   "end": 5.74
   },
   {
    "word": "the",
-   "start": 5.72,
-   "end": 5.76
+   "start": 5.74,
+   "end": 5.78
   },
   {
    "word": "game.",
-   "start": 5.76,
-   "end": 6.02
+   "start": 5.78,
+   "end": 6.18
   },
   {
    "word": "They",
-   "start": 6.1,
-   "end": 6.32
+   "start": 5.7,
+   "end": 6.3
   },
   {
    "word": "named",
-   "start": 6.32,
-   "end": 6.66
+   "start": 6.3,
+   "end": 6.68
   },
   {
-   "word": "it.",
-   "start": 6.66,
-   "end": 6.84
+   "word": "it,",
+   "start": 6.68,
+   "end": 7.1
   },
   {
    "word": "Ain't",
-   "start": 6.9,
+   "start": 7.1,
    "end": 7.24
   },
   {
-   "word": "she",
+   "word": "She",
    "start": 7.24,
-   "end": 7.54
+   "end": 7.48
   },
   {
-   "word": "cracking?",
-   "start": 7.54,
-   "end": 8.6
+   "word": "Crackin'.",
+   "start": 7.48,
+   "end": 8.3
   },
   {
-   "word": "Oh,",
-   "start": 8.34,
-   "end": 8.58
+   "word": "Go",
+   "start": 8.3,
+   "end": 8.48
   },
   {
-   "word": "board",
-   "start": 8.58,
+   "word": "aboard",
+   "start": 8.48,
    "end": 8.72
   },
   {
@@ -170,51 +165,51 @@
   {
    "word": "thing.",
    "start": 8.94,
-   "end": 9.22
+   "end": 9.32
   },
   {
    "word": "Yo,",
-   "start": 9.48,
-   "end": 10.14
+   "start": 8.9,
+   "end": 10.04
   },
   {
    "word": "this",
-   "start": 10.14,
-   "end": 10.3
+   "start": 10.04,
+   "end": 10.34
   },
   {
    "word": "looks",
-   "start": 10.3,
-   "end": 10.58
+   "start": 10.34,
+   "end": 10.6
   },
   {
    "word": "mad",
-   "start": 10.58,
+   "start": 10.6,
    "end": 11
   },
   {
    "word": "cozy.",
    "start": 11,
-   "end": 11.88
+   "end": 11.82
   },
   {
    "word": "Even",
-   "start": 11.74,
-   "end": 11.94
+   "start": 11.36,
+   "end": 11.96
   },
   {
    "word": "the",
-   "start": 11.94,
-   "end": 12.08
+   "start": 11.96,
+   "end": 12.06
   },
   {
    "word": "windows",
-   "start": 12.08,
-   "end": 12.36
+   "start": 12.06,
+   "end": 12.42
   },
   {
    "word": "are",
-   "start": 12.36,
+   "start": 12.42,
    "end": 12.58
   },
   {
@@ -225,11 +220,11 @@
   {
    "word": "pink.",
    "start": 12.94,
-   "end": 13.3
+   "end": 13.28
   },
   {
    "word": "That's",
-   "start": 13.22,
+   "start": 13.02,
    "end": 13.48
   },
   {
@@ -251,46 +246,6 @@
    "word": "touch.",
    "start": 14,
    "end": 14.48
-  },
-  {
-   "word": "This",
-   "start": 14.4,
-   "end": 14.64
-  },
-  {
-   "word": "is",
-   "start": 14.64,
-   "end": 14.8
-  },
-  {
-   "word": "so",
-   "start": 14.8,
-   "end": 15.06
-  },
-  {
-   "word": "perfect",
-   "start": 15.06,
-   "end": 15.42
-  },
-  {
-   "word": "for",
-   "start": 15.42,
-   "end": 15.62
-  },
-  {
-   "word": "a",
-   "start": 15.62,
-   "end": 15.74
-  },
-  {
-   "word": "bachelorette",
-   "start": 15.74,
-   "end": 16.2
-  },
-  {
-   "word": "party.",
-   "start": 16.2,
-   "end": 17.06
   }
  ]
 }
