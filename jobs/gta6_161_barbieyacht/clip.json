@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_DgqLzGJTZIY.mp4",
+ "prep": {"game": "0,448,720,832", "cam": "100,0,520,390", "clean": [], "hide": ["100,455,520,60@0-17"]},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 16.9,
+ "streamer": "akaformula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgqLzGJTZIY/",
+ "clip_no": 161,
+ "hook": "Barbie's *pink yacht* is in GTA 6",
+ "punches": [0.5, 8.5],
+ "title": "Barbie's PINK YACHT Is Real in GTA 6 💖",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "BARBIE *YACHT*", "t": 7.5}
+}
