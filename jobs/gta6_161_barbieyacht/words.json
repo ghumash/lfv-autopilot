@@ -1,0 +1,296 @@
+{
+ "start": 0.0,
+ "end": 16.8,
+ "words": [
+  {
+   "word": "No",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "word": "way",
+   "start": 0.16,
+   "end": 0.48
+  },
+  {
+   "word": "we",
+   "start": 0.48,
+   "end": 0.64
+  },
+  {
+   "word": "got",
+   "start": 0.64,
+   "end": 0.8
+  },
+  {
+   "word": "Barbie's",
+   "start": 0.8,
+   "end": 1.4
+  },
+  {
+   "word": "yacht",
+   "start": 1.4,
+   "end": 1.64
+  },
+  {
+   "word": "in",
+   "start": 1.64,
+   "end": 1.9
+  },
+  {
+   "word": "GTA",
+   "start": 1.9,
+   "end": 2.4
+  },
+  {
+   "word": "6.",
+   "start": 2.4,
+   "end": 3.14
+  },
+  {
+   "word": "Yeah,",
+   "start": 3.14,
+   "end": 3.46
+  },
+  {
+   "word": "the",
+   "start": 3.46,
+   "end": 3.56
+  },
+  {
+   "word": "all",
+   "start": 3.56,
+   "end": 3.72
+  },
+  {
+   "word": "pink",
+   "start": 3.72,
+   "end": 3.94
+  },
+  {
+   "word": "boat.",
+   "start": 3.94,
+   "end": 4.3
+  },
+  {
+   "word": "That's",
+   "start": 4.54,
+   "end": 4.8
+  },
+  {
+   "word": "got",
+   "start": 4.8,
+   "end": 4.9
+  },
+  {
+   "word": "to",
+   "start": 4.9,
+   "end": 4.98
+  },
+  {
+   "word": "be",
+   "start": 4.98,
+   "end": 5.06
+  },
+  {
+   "word": "the",
+   "start": 5.06,
+   "end": 5.2
+  },
+  {
+   "word": "best",
+   "start": 5.2,
+   "end": 5.4
+  },
+  {
+   "word": "yacht",
+   "start": 5.4,
+   "end": 5.58
+  },
+  {
+   "word": "in",
+   "start": 5.58,
+   "end": 5.72
+  },
+  {
+   "word": "the",
+   "start": 5.72,
+   "end": 5.76
+  },
+  {
+   "word": "game.",
+   "start": 5.76,
+   "end": 6.02
+  },
+  {
+   "word": "They",
+   "start": 6.1,
+   "end": 6.32
+  },
+  {
+   "word": "named",
+   "start": 6.32,
+   "end": 6.66
+  },
+  {
+   "word": "it.",
+   "start": 6.66,
+   "end": 6.84
+  },
+  {
+   "word": "Ain't",
+   "start": 6.9,
+   "end": 7.24
+  },
+  {
+   "word": "she",
+   "start": 7.24,
+   "end": 7.54
+  },
+  {
+   "word": "cracking?",
+   "start": 7.54,
+   "end": 8.6
+  },
+  {
+   "word": "Oh,",
+   "start": 8.34,
+   "end": 8.58
+  },
+  {
+   "word": "board",
+   "start": 8.58,
+   "end": 8.72
+  },
+  {
+   "word": "this",
+   "start": 8.72,
+   "end": 8.94
+  },
+  {
+   "word": "thing.",
+   "start": 8.94,
+   "end": 9.22
+  },
+  {
+   "word": "Yo,",
+   "start": 9.48,
+   "end": 10.14
+  },
+  {
+   "word": "this",
+   "start": 10.14,
+   "end": 10.3
+  },
+  {
+   "word": "looks",
+   "start": 10.3,
+   "end": 10.58
+  },
+  {
+   "word": "mad",
+   "start": 10.58,
+   "end": 11
+  },
+  {
+   "word": "cozy.",
+   "start": 11,
+   "end": 11.88
+  },
+  {
+   "word": "Even",
+   "start": 11.74,
+   "end": 11.94
+  },
+  {
+   "word": "the",
+   "start": 11.94,
+   "end": 12.08
+  },
+  {
+   "word": "windows",
+   "start": 12.08,
+   "end": 12.36
+  },
+  {
+   "word": "are",
+   "start": 12.36,
+   "end": 12.58
+  },
+  {
+   "word": "tinted",
+   "start": 12.58,
+   "end": 12.94
+  },
+  {
+   "word": "pink.",
+   "start": 12.94,
+   "end": 13.3
+  },
+  {
+   "word": "That's",
+   "start": 13.22,
+   "end": 13.48
+  },
+  {
+   "word": "such",
+   "start": 13.48,
+   "end": 13.66
+  },
+  {
+   "word": "a",
+   "start": 13.66,
+   "end": 13.78
+  },
+  {
+   "word": "nice",
+   "start": 13.78,
+   "end": 14
+  },
+  {
+   "word": "touch.",
+   "start": 14,
+   "end": 14.48
+  },
+  {
+   "word": "This",
+   "start": 14.4,
+   "end": 14.64
+  },
+  {
+   "word": "is",
+   "start": 14.64,
+   "end": 14.8
+  },
+  {
+   "word": "so",
+   "start": 14.8,
+   "end": 15.06
+  },
+  {
+   "word": "perfect",
+   "start": 15.06,
+   "end": 15.42
+  },
+  {
+   "word": "for",
+   "start": 15.42,
+   "end": 15.62
+  },
+  {
+   "word": "a",
+   "start": 15.62,
+   "end": 15.74
+  },
+  {
+   "word": "bachelorette",
+   "start": 15.74,
+   "end": 16.2
+  },
+  {
+   "word": "party.",
+   "start": 16.2,
+   "end": 17.06
+  }
+ ]
+}
