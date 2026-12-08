@@ -2828,9 +2828,10 @@
   "url": "https://www.instagram.com/reel/DgrJoMKCUuo/"
  },
  "ig_DgrBq-UB1mc": {
-  "status": "skip: 60+ s talking-head theory (\"rich cult\"), no visual find, 0.63x usual, stock 14",
-  "found": "2026-12-08T08:03:40+00:00",
-  "url": "https://www.instagram.com/reel/DgrBq-UB1mc/"
+  "status": "new",
+  "found": "2026-12-08T14:03:55+00:00",
+  "url": "https://www.instagram.com/reel/DgrBq-UB1mc/",
+  "again": true
  },
  "ig_Dgq4BNfiJHI": {
   "status": "skip: AI voiceover lore text over driving, no real find, 7.5K views",
