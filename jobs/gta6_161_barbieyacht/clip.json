@@ -5,6 +5,7 @@
  "src": "src.mp4",
  "start": 0.0,
  "end": 14.5,
+ "trim_reason": "source Reels ends mid-word (party), stop after the full sentence",
  "streamer": "akaformula",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DgqLzGJTZIY/",
