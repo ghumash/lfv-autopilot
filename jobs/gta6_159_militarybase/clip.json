@@ -1,11 +1,31 @@
 {
  "src_asset": "ig_Dgp_UMUhIxp.mp4",
- "prep": {"game": "0,450,720,830", "cam": "130,0,453,340", "clean": []},
- "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 56.7,
- "streamer": "itshipe_", "platform": "instagram",
- "source_url": "https://www.instagram.com/reel/Dgp_UMUhIxp/", "clip_no": 159,
+ "prep": {
+  "game": "0,450,720,830",
+  "cam": "130,0,453,340",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 53.8,
+ "streamer": "itshipe_",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgp_UMUhIxp/",
+ "clip_no": 159,
  "hook": "He wiped a *military base* in GTA 6 undetected",
- "punches": [14.8, 44.5],
- "title": "He Wiped Out a Military Base in GTA 6 With ZERO Alarms 😳", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "MILITARY *BASE*", "t": 46.0}
+ "punches": [
+  14.8,
+  44.5
+ ],
+ "title": "He Wiped Out a Military Base in GTA 6 With ZERO Alarms \ud83d\ude33",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "MILITARY *BASE*",
+  "t": 46.0
+ },
+ "trim_reason": "source ends mid-phrase; end after the hidden-in-box reveal"
 }

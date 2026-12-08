@@ -1,13 +1,41 @@
 {
  "src_asset": "ig_Dgp4GLGqeux.mp4",
- "prep": {"game": "0,460,720,820", "cam": "100,0,520,390", "clean": []},
- "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 59.5,
+ "prep": {
+  "game": "0,482,720,798",
+  "cam": "100,0,520,390",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 59.5,
  "trim_reason": "long tutorial: cut the closing outro and extra tips, keep the find and its location",
- "cuts": [[10.0, 16.6], [29.4, 35.5]],
- "streamer": "1chr1zz", "platform": "instagram",
- "source_url": "https://www.instagram.com/reel/Dgp4GLGqeux/", "clip_no": 160,
+ "cuts": [
+  [
+   10.0,
+   16.6
+  ],
+  [
+   29.4,
+   35.5
+  ]
+ ],
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgp4GLGqeux/",
+ "clip_no": 160,
  "hook": "How to get a supercar with *bulletproof tires*",
- "punches": [8.0, 55.7],
- "title": "How to Get a Supercar With BULLETPROOF Tires in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BULLETPROOF *TIRES*", "t": 4.0}
+ "punches": [
+  8.0,
+  55.7
+ ],
+ "title": "How to Get a Supercar With BULLETPROOF Tires in GTA 6 \ud83d\udd25",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "BULLETPROOF *TIRES*",
+  "t": 4.0
+ }
 }
