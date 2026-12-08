@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgoIK7gxos-.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,420", "clean": [], "hide": ["40,545,640,70"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 48.6,
+ "streamer": "stractgaming", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgoIK7gxos-/", "clip_no": 165,
+ "hook": "Hidden *FREE* OG Porsche in GTA 6",
+ "punches": [25.8, 37.0],
+ "title": "How to Get the Hidden OG Porsche in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "HIDDEN *PORSCHE*", "t": 28.0}
+}
