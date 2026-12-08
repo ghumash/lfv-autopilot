@@ -1,0 +1,21 @@
+{
+ "src_asset": "ig_DgqxcmGiXDK.mp4",
+ "prep": {"game": "0,460,720,820", "cam": "150,40,420,320", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 50.6,
+ "trim_reason": "64 s source: cut the repetitive outro, end on the 'same game?' reaction",
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgqxcmGiXDK/",
+ "clip_no": 162,
+ "hook": "He's stealing *supercars* with a yacht in GTA 6",
+ "punches": [9.3, 33.4],
+ "title": "He Stole a Whole Fleet of Supercars Onto a Yacht in GTA 6 😳",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "STEALING *SUPERCARS*", "t": 20.0}
+}
