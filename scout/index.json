@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-12-05 run e: BBL/body-focus gym, never-list doubt",
+  "status": "skip: rocket re-judged 2026-12-08: gym/body-focus, never-list doubt",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket kept run e: undressing/shower, never-list",
+  "status": "skip: rocket re-judged 2026-12-08: undressing/shower, never-list",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1098,7 +1098,7 @@
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged 2026-12-05 run e: gym body-focus, never-list doubt",
+  "status": "skip: rocket re-judged 2026-12-08: mostly map-talk, gym/woman body-focus, never-list doubt",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -2828,12 +2828,12 @@
   "url": "https://www.instagram.com/reel/DgrJoMKCUuo/"
  },
  "ig_DgrBq-UB1mc": {
-  "status": "new",
+  "status": "skip: 60+ s talking-head theory (\"rich cult\"), no visual find, 0.63x usual, stock 14",
   "found": "2026-12-08T08:03:40+00:00",
   "url": "https://www.instagram.com/reel/DgrBq-UB1mc/"
  },
  "ig_Dgq4BNfiJHI": {
-  "status": "new",
+  "status": "skip: AI voiceover lore text over driving, no real find, 7.5K views",
   "found": "2026-12-08T08:03:40+00:00",
   "url": "https://www.instagram.com/reel/Dgq4BNfiJHI/"
  }
