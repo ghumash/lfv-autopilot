@@ -17,5 +17,5 @@
  "tighten": false,
  "game_center_x": 960,
  "word_fixes": {},
- "cover": {"text": "STEALING *SUPERCARS*", "t": 20.0}
+ "cover": {"text": "STEALING *SUPERCARS*", "t": 45.0, "face": "right"}
 }
