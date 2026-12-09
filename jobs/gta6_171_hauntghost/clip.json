@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_Dgtuixkit_c.mp4",
+ "prep": {"game": "0,504,720,776", "cam": "150,0,453,340", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 60.2,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgtuixkit_c/",
+ "clip_no": 171,
+ "hook": "A *ghost* haunts you in GTA 6",
+ "punches": [13.5, 34.5],
+ "title": "A GHOST Haunts You on a Foggy Road in GTA 6 👻",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "GTA 6 *GHOST*", "t": 14.0}
+}
