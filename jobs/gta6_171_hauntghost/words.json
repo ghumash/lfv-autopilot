@@ -1,0 +1,346 @@
+{
+ "start": 0.0,
+ "end": 60.08,
+ "words": [
+  {
+   "word": "What",
+   "start": 0,
+   "end": 0.2
+  },
+  {
+   "word": "is",
+   "start": 0.2,
+   "end": 0.4
+  },
+  {
+   "word": "that?",
+   "start": 0.4,
+   "end": 0.88
+  },
+  {
+   "word": "What",
+   "start": 0.88,
+   "end": 1.12
+  },
+  {
+   "word": "is",
+   "start": 1.12,
+   "end": 1.34
+  },
+  {
+   "word": "that?",
+   "start": 1.34,
+   "end": 1.66
+  },
+  {
+   "word": "Oh",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "word": "my",
+   "start": 2.32,
+   "end": 2.48
+  },
+  {
+   "word": "god!",
+   "start": 2.48,
+   "end": 2.96
+  },
+  {
+   "word": "Oh",
+   "start": 3.48,
+   "end": 3.7
+  },
+  {
+   "word": "my",
+   "start": 3.7,
+   "end": 3.84
+  },
+  {
+   "word": "god!",
+   "start": 3.84,
+   "end": 4.28
+  },
+  {
+   "word": "What",
+   "start": 4.62,
+   "end": 4.76
+  },
+  {
+   "word": "is",
+   "start": 4.76,
+   "end": 5
+  },
+  {
+   "word": "that?",
+   "start": 5,
+   "end": 5.34
+  },
+  {
+   "word": "Yo!",
+   "start": 13,
+   "end": 13.36
+  },
+  {
+   "word": "Bro,",
+   "start": 30.04,
+   "end": 37.96
+  },
+  {
+   "word": "what",
+   "start": 37.96,
+   "end": 38.12
+  },
+  {
+   "word": "is",
+   "start": 38.12,
+   "end": 38.28
+  },
+  {
+   "word": "going",
+   "start": 38.28,
+   "end": 38.54
+  },
+  {
+   "word": "on?",
+   "start": 38.54,
+   "end": 39.04
+  },
+  {
+   "word": "Hello?",
+   "start": 39.2,
+   "end": 40.04
+  },
+  {
+   "word": "Huh?",
+   "start": 40.14,
+   "end": 40.5
+  },
+  {
+   "word": "Huh?",
+   "start": 40.96,
+   "end": 41.16
+  },
+  {
+   "word": "You're",
+   "start": 41,
+   "end": 41.76
+  },
+  {
+   "word": "here",
+   "start": 41.76,
+   "end": 41.88
+  },
+  {
+   "word": "for",
+   "start": 41.88,
+   "end": 42.08
+  },
+  {
+   "word": "reading.",
+   "start": 42.08,
+   "end": 42.66
+  },
+  {
+   "word": "Oh,",
+   "start": 42.72,
+   "end": 43.2
+  },
+  {
+   "word": "whoa,",
+   "start": 43.2,
+   "end": 43.94
+  },
+  {
+   "word": "shh.",
+   "start": 43.94,
+   "end": 44.38
+  },
+  {
+   "word": "Your",
+   "start": 44.74,
+   "end": 44.96
+  },
+  {
+   "word": "car.",
+   "start": 44.96,
+   "end": 45.98
+  },
+  {
+   "word": "Dear",
+   "start": 45.54,
+   "end": 45.8
+  },
+  {
+   "word": "Lord,",
+   "start": 45.8,
+   "end": 46.58
+  },
+  {
+   "word": "get",
+   "start": 46.58,
+   "end": 46.82
+  },
+  {
+   "word": "a",
+   "start": 46.82,
+   "end": 46.98
+  },
+  {
+   "word": "priest.",
+   "start": 46.98,
+   "end": 47.9
+  },
+  {
+   "word": "Get",
+   "start": 48.12,
+   "end": 48.22
+  },
+  {
+   "word": "a",
+   "start": 48.22,
+   "end": 48.34
+  },
+  {
+   "word": "shaman.",
+   "start": 48.34,
+   "end": 49.16
+  },
+  {
+   "word": "Get",
+   "start": 49.46,
+   "end": 49.64
+  },
+  {
+   "word": "something.",
+   "start": 49.64,
+   "end": 50.02
+  },
+  {
+   "word": "She",
+   "start": 50.22,
+   "end": 50.46
+  },
+  {
+   "word": "is",
+   "start": 50.46,
+   "end": 50.82
+  },
+  {
+   "word": "in",
+   "start": 50.82,
+   "end": 51.3
+  },
+  {
+   "word": "there.",
+   "start": 51.3,
+   "end": 51.68
+  },
+  {
+   "word": "Oh,",
+   "start": 52,
+   "end": 52.54
+  },
+  {
+   "word": "dude,",
+   "start": 52.54,
+   "end": 52.76
+  },
+  {
+   "word": "I",
+   "start": 52.76,
+   "end": 52.92
+  },
+  {
+   "word": "don't",
+   "start": 52.92,
+   "end": 53.1
+  },
+  {
+   "word": "want",
+   "start": 53.1,
+   "end": 53.12
+  },
+  {
+   "word": "to",
+   "start": 53.12,
+   "end": 53.22
+  },
+  {
+   "word": "get",
+   "start": 53.22,
+   "end": 53.36
+  },
+  {
+   "word": "back",
+   "start": 53.36,
+   "end": 53.52
+  },
+  {
+   "word": "in",
+   "start": 53.52,
+   "end": 53.62
+  },
+  {
+   "word": "this",
+   "start": 53.62,
+   "end": 53.7
+  },
+  {
+   "word": "car.",
+   "start": 53.7,
+   "end": 53.88
+  },
+  {
+   "word": "Make",
+   "start": 53.36,
+   "end": 54.3
+  },
+  {
+   "word": "sure",
+   "start": 54.3,
+   "end": 54.66
+  },
+  {
+   "word": "the",
+   "start": 54.66,
+   "end": 54.78
+  },
+  {
+   "word": "ghost",
+   "start": 54.78,
+   "end": 54.92
+  },
+  {
+   "word": "is",
+   "start": 54.92,
+   "end": 55.04
+  },
+  {
+   "word": "not",
+   "start": 55.04,
+   "end": 55.16
+  },
+  {
+   "word": "in",
+   "start": 55.16,
+   "end": 55.2
+  },
+  {
+   "word": "my",
+   "start": 55.2,
+   "end": 55.36
+  },
+  {
+   "word": "truck.",
+   "start": 55.36,
+   "end": 55.72
+  },
+  {
+   "word": "you",
+   "start": 60,
+   "end": 60.98
+  }
+ ]
+}
