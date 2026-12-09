@@ -1,23 +1,21 @@
 {
- "ok": false,
- "errors": [
-  "стык монтажа режет слово «this.» (70.80 с исходника)"
- ],
+ "ok": true,
+ "errors": [],
  "warnings": [
-  "длина 57.8 с > 45 с - досмотр падает, ужать до 15-35 с",
+  "длина 55.8 с > 45 с - досмотр падает, ужать до 15-35 с",
   "первое слово только на 3.0 с - зрители уходят до начала действия, начать раньше"
  ],
  "info": {
-  "duration": 57.8,
-  "subtitle_words": 160,
+  "duration": 55.8,
+  "subtitle_words": 150,
   "intro_purple": [
    0.72,
    0.04
   ],
   "lufs": -14.3,
-  "true_peak": -2.1,
+  "true_peak": -2.2,
   "first_sub": 3.02,
-  "last_sub_end": 57.76,
+  "last_sub_end": 55.74,
   "watermark": {
    "text": "@LIVEFROMVICE",
    "box": [

@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 70.8,
+ "end": 68.85,
  "words": [
   {
    "word": "Guys",
@@ -890,56 +890,56 @@
   {
    "word": "window.",
    "start": 57.66,
-   "end": 58.58
+   "end": 58.46
   },
   {
    "word": "The",
-   "start": 58.34,
-   "end": 58.52
+   "start": 58.24,
+   "end": 58.56
   },
   {
    "word": "most",
-   "start": 58.52,
+   "start": 58.56,
    "end": 58.7
   },
   {
    "word": "important",
    "start": 58.7,
-   "end": 59.18
+   "end": 59.2
   },
   {
-   "word": "guys.",
-   "start": 59.18,
-   "end": 59.5
+   "word": "guys,",
+   "start": 59.2,
+   "end": 59.46
   },
   {
-   "word": "You",
-   "start": 59.42,
+   "word": "you",
+   "start": 59.46,
    "end": 59.54
   },
   {
    "word": "remember",
    "start": 59.54,
-   "end": 59.98
+   "end": 60.02
   },
   {
    "word": "the",
-   "start": 59.98,
-   "end": 60.46
+   "start": 60.02,
+   "end": 60.44
   },
   {
    "word": "Hellcat",
-   "start": 60.46,
-   "end": 60.86
+   "start": 60.44,
+   "end": 60.88
   },
   {
    "word": "doesn't",
-   "start": 60.86,
-   "end": 61.12
+   "start": 60.88,
+   "end": 61.14
   },
   {
    "word": "have",
-   "start": 61.12,
+   "start": 61.14,
    "end": 61.38
   },
   {
@@ -948,48 +948,48 @@
    "end": 61.88
   },
   {
-   "word": "wheels.",
+   "word": "wheels,",
    "start": 61.88,
-   "end": 62.26
+   "end": 62.38
   },
   {
-   "word": "This",
-   "start": 62.62,
-   "end": 62.8
+   "word": "this",
+   "start": 62.38,
+   "end": 62.78
   },
   {
    "word": "does.",
-   "start": 62.8,
-   "end": 63.2
+   "start": 62.56,
+   "end": 63.24
   },
   {
    "word": "Look",
-   "start": 62.72,
+   "start": 63.24,
    "end": 63.32
   },
   {
    "word": "at",
    "start": 63.32,
-   "end": 63.4
+   "end": 63.44
   },
   {
    "word": "it.",
-   "start": 63.4,
-   "end": 63.64
+   "start": 63.44,
+   "end": 63.78
   },
   {
    "word": "Bulletproof",
-   "start": 64.9,
-   "end": 65.74
+   "start": 65.24,
+   "end": 65.76
   },
   {
    "word": "wheels.",
-   "start": 65.74,
-   "end": 66.22
+   "start": 65.76,
+   "end": 66.48
   },
   {
    "word": "Can",
-   "start": 67.06,
+   "start": 66.88,
    "end": 67.38
   },
   {
@@ -1000,57 +1000,7 @@
   {
    "word": "imagine?",
    "start": 67.56,
-   "end": 68.5
-  },
-  {
-   "word": "So",
-   "start": 68.72,
-   "end": 68.86
-  },
-  {
-   "word": "like",
-   "start": 68.86,
-   "end": 68.96
-  },
-  {
-   "word": "and",
-   "start": 68.96,
-   "end": 69.12
-  },
-  {
-   "word": "follow",
-   "start": 69.12,
-   "end": 69.32
-  },
-  {
-   "word": "to",
-   "start": 69.32,
-   "end": 69.44
-  },
-  {
-   "word": "never",
-   "start": 69.44,
-   "end": 69.62
-  },
-  {
-   "word": "miss",
-   "start": 69.62,
-   "end": 69.82
-  },
-  {
-   "word": "videos",
-   "start": 69.82,
-   "end": 70.08
-  },
-  {
-   "word": "like",
-   "start": 70.08,
-   "end": 70.34
-  },
-  {
-   "word": "this.",
-   "start": 70.34,
-   "end": 71.14
+   "end": 68.56
   }
  ]
 }
