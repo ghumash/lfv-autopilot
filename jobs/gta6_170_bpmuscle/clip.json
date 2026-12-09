@@ -1,0 +1,21 @@
+{
+ "src_asset": "ig_Dgte94voScL.mp4",
+ "prep": {"game": "0,440,720,840", "cam": "200,0,453,340", "clean": [], "hide": ["0,436,720,48@0-10.5"]},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 70.9,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgte94voScL/",
+ "clip_no": 170,
+ "hook": "Free *bulletproof* muscle car in GTA 6",
+ "punches": [6.2, 62.7],
+ "title": "How to Get a BULLETPROOF Muscle Car in GTA 6 (Free Garage Code) 🔥",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "*BULLETPROOF* MUSCLE", "t": 6.0},
+ "cuts": [[9.0, 18.6], [26.4, 29.1]]
+}
