@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_Dgs1LbdtQSn.mp4",
+ "prep": {"game": "0,430,720,660", "cam": "0,0,720,420", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 49.0,
+ "trim_reason": "outro: like-and-follow call to action and repeated recap, cut at the last useful tip",
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgs1LbdtQSn/", "clip_no": 167,
+ "hook": "Find *every outfit* in GTA 6",
+ "punches": [16.5, 22.5],
+ "title": "How to Find EVERY Outfit and Mask in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "EVERY *OUTFIT*", "t": 3.0}
+}
