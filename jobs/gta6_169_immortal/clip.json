@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_DgtmPZ5KEVz.mp4",
+ "prep": {"game": "0,440,720,840", "cam": "200,0,453,340", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 76.1,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgtmPZ5KEVz/",
+ "clip_no": 169,
+ "hook": "How to become *immortal* in GTA 6",
+ "punches": [18.4, 66.0],
+ "title": "How to Become IMMORTAL in GTA 6 (Military Base Glitch) 🔥",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "*IMMORTAL* GLITCH", "t": 14.0}
+}
