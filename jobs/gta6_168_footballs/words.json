@@ -1,0 +1,56 @@
+{
+ "start": 0.0,
+ "end": 9.32,
+ "words": [
+  {
+   "word": "Yo,",
+   "start": 0,
+   "end": 0.12
+  },
+  {
+   "word": "here,",
+   "start": 0.12,
+   "end": 0.34
+  },
+  {
+   "word": "catch!",
+   "start": 0.34,
+   "end": 0.82
+  },
+  {
+   "word": "Hey,",
+   "start": 2.68,
+   "end": 2.86
+  },
+  {
+   "word": "you",
+   "start": 2.86,
+   "end": 2.96
+  },
+  {
+   "word": "there.",
+   "start": 2.96,
+   "end": 3.32
+  },
+  {
+   "word": "Catch",
+   "start": 3.32,
+   "end": 3.64
+  },
+  {
+   "word": "the",
+   "start": 3.64,
+   "end": 3.8
+  },
+  {
+   "word": "football.",
+   "start": 3.8,
+   "end": 4.32
+  },
+  {
+   "word": "Yo!",
+   "start": 8.7,
+   "end": 9.2
+  }
+ ]
+}
