@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_DgvCctsoOnB.mp4",
+ "prep": {"game": "0,470,720,810", "cam": "150,0,453,340", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 59.5,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgvCctsoOnB/",
+ "clip_no": 172,
+ "hook": "New *duplication* money glitch in GTA 6",
+ "punches": [37.5, 48.5],
+ "title": "NEW Money DUPLICATION Glitch in GTA 6 💰",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "DUPE *GLITCH*", "t": 48.5}
+}
