@@ -1,0 +1,9 @@
+[0.0] The next day, I'm going to get a break.
+[8.9] What are you doing?
+[9.9] I'm doing it every day.
+[13.7] I'm going to get a break.
+[16.2] What are you doing?
+[18.5] What are you doing?
+[20.5] What are you doing?
+[22.5] What are you doing?
+[27.0] Oh

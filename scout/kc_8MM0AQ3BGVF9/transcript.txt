@@ -1,0 +1,28 @@
+[0.0] I got a seat.
+[1.7] Get back.
+[2.3] I got a seat.
+[6.9] Driver down.
+[7.5] Sport driver down.
+[8.5] Let's go.
+[9.0] What the hell is that?
+[10.2] I have left over there.
+[11.0] I have left over there.
+[13.4] Oh, one more.
+[13.5] I have left over there.
+[14.5] Three.
+[15.0] Oh, three.
+[15.5] What was that?
+[16.5] Oh, three.
+[17.6] Let's go.
+[18.1] Let's go.
+[19.3] Share.
+[19.9] Share.
+[20.2] Share.
+[20.4] Share.
+[21.1] Take a melee gun from him.
+[23.3] Let's go.
+[24.9] My P is my P.
+[26.0] I'm going to take this.
+[27.2] I'm going to take this.
+[28.0] I'm going to take this.
+[33.4] I'm going to go to the next one.

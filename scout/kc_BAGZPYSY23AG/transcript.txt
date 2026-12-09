@@ -1,0 +1,10 @@
+[0.0] I'm not going to kill you.
+[8.4] Don't kill me!
+[19.3] Listen!
+[20.4] Listen!
+[20.6] Where do you kill me?
+[24.3] Oh, Bumet!
+[28.3] Bumet?
+[30.0] Go go go.
+[31.8] Hey dude!
+[40.0] Friendly fire light.
