@@ -2965,9 +2965,10 @@
   "url": "https://www.instagram.com/reel/DgtHOGvtizY/"
  },
  "ig_DgtlFEIidNq": {
-  "status": "skip: GTA 5 footage, not GTA 6; no find (comparison rant), body-focused character",
-  "found": "2026-12-09T06:03:47+00:00",
-  "url": "https://www.instagram.com/reel/DgtlFEIidNq/"
+  "status": "new",
+  "found": "2026-12-09T08:04:35+00:00",
+  "url": "https://www.instagram.com/reel/DgtlFEIidNq/",
+  "again": true
  },
  "ig_DgtG5IkC8oD": {
   "status": "skip: GTA 5 footage, not GTA 6, no find",
@@ -2983,5 +2984,15 @@
   "status": "skip: weak (immortal man NPC), stock >=10",
   "found": "2026-12-09T06:03:47+00:00",
   "url": "https://www.instagram.com/reel/DgtNcRUBQmv/"
+ },
+ "ig_DgtmPZ5KEVz": {
+  "status": "new",
+  "found": "2026-12-09T08:04:35+00:00",
+  "url": "https://www.instagram.com/reel/DgtmPZ5KEVz/"
+ },
+ "ig_DgtV40TCmx0": {
+  "status": "new",
+  "found": "2026-12-09T08:04:35+00:00",
+  "url": "https://www.instagram.com/reel/DgtV40TCmx0/"
  }
 }
