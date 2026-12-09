@@ -1,0 +1,9 @@
+[0.0] Oh...
+[1.8] No time.
+[2.3] I have something waiting on me.
+[13.8] Hey, you around?
+[16.3] Yup.
+[16.8] I'm in the alley.
+[18.2] Hurry up.
+[30.0] Oh Jason is so surprised.
+[60.0] We're going to be a little bit.
