@@ -2591,9 +2591,10 @@
   "url": "https://www.instagram.com/reel/Dgn-A22ibDZ/"
  },
  "ig_Dgn2NUfCuSj": {
-  "status": "skip: weak Kick clip (130-337 views), stock already >=10, not viewed in detail",
-  "found": "2026-12-07T04:03:32+00:00",
-  "url": "https://www.instagram.com/reel/Dgn2NUfCuSj/"
+  "status": "new",
+  "found": "2026-12-09T02:04:02+00:00",
+  "url": "https://www.instagram.com/reel/Dgn2NUfCuSj/",
+  "again": true
  },
  "kc_1VP0PTBR1W07": {
   "status": "skip: weak Kick clip (130-337 views), stock already >=10, not viewed in detail",
