@@ -1,0 +1,546 @@
+{
+ "start": 95.5,
+ "end": 144.4,
+ "words": [
+  {
+   "word": "Okay,",
+   "start": 0.38,
+   "end": 1.04
+  },
+  {
+   "word": "we've",
+   "start": 1.04,
+   "end": 1.2
+  },
+  {
+   "word": "arrived",
+   "start": 1.2,
+   "end": 1.48
+  },
+  {
+   "word": "at",
+   "start": 1.48,
+   "end": 1.66
+  },
+  {
+   "word": "a",
+   "start": 1.66,
+   "end": 1.76
+  },
+  {
+   "word": "location.",
+   "start": 1.76,
+   "end": 2.44
+  },
+  {
+   "word": "Let's",
+   "start": 2.44,
+   "end": 2.6
+  },
+  {
+   "word": "see",
+   "start": 2.6,
+   "end": 2.7
+  },
+  {
+   "word": "what",
+   "start": 2.7,
+   "end": 2.8
+  },
+  {
+   "word": "happens.",
+   "start": 2.8,
+   "end": 3.3
+  },
+  {
+   "word": "Okay",
+   "start": 4.84,
+   "end": 5.18
+  },
+  {
+   "word": "Here's",
+   "start": 8,
+   "end": 8.24
+  },
+  {
+   "word": "the",
+   "start": 8.24,
+   "end": 8.38
+  },
+  {
+   "word": "sick",
+   "start": 8.38,
+   "end": 8.56
+  },
+  {
+   "word": "who",
+   "start": 8.56,
+   "end": 8.7
+  },
+  {
+   "word": "is",
+   "start": 8.7,
+   "end": 8.96
+  },
+  {
+   "word": "this",
+   "start": 8.96,
+   "end": 9.14
+  },
+  {
+   "word": "guy",
+   "start": 9.14,
+   "end": 9.38
+  },
+  {
+   "word": "car",
+   "start": 9.38,
+   "end": 9.78
+  },
+  {
+   "word": "is",
+   "start": 9.78,
+   "end": 10.26
+  },
+  {
+   "word": "on",
+   "start": 10.26,
+   "end": 10.4
+  },
+  {
+   "word": "every",
+   "start": 10.4,
+   "end": 10.82
+  },
+  {
+   "word": "traffic",
+   "start": 10.82,
+   "end": 11.26
+  },
+  {
+   "word": "cam",
+   "start": 11.26,
+   "end": 11.54
+  },
+  {
+   "word": "for",
+   "start": 11.54,
+   "end": 11.84
+  },
+  {
+   "word": "the",
+   "start": 11.84,
+   "end": 11.98
+  },
+  {
+   "word": "last",
+   "start": 11.98,
+   "end": 12.14
+  },
+  {
+   "word": "five",
+   "start": 12.14,
+   "end": 12.38
+  },
+  {
+   "word": "miles",
+   "start": 12.38,
+   "end": 12.74
+  },
+  {
+   "word": "with",
+   "start": 12.74,
+   "end": 13.48
+  },
+  {
+   "word": "your",
+   "start": 13.48,
+   "end": 13.66
+  },
+  {
+   "word": "face",
+   "start": 13.66,
+   "end": 14.02
+  },
+  {
+   "word": "front",
+   "start": 14.58,
+   "end": 14.94
+  },
+  {
+   "word": "and",
+   "start": 14.94,
+   "end": 15.38
+  },
+  {
+   "word": "center",
+   "start": 15.38,
+   "end": 15.82
+  },
+  {
+   "word": "now",
+   "start": 15.82,
+   "end": 16.64
+  },
+  {
+   "word": "in",
+   "start": 16.64,
+   "end": 17.68
+  },
+  {
+   "word": "a",
+   "start": 17.68,
+   "end": 17.82
+  },
+  {
+   "word": "couple",
+   "start": 17.82,
+   "end": 17.96
+  },
+  {
+   "word": "minutes",
+   "start": 17.96,
+   "end": 18.26
+  },
+  {
+   "word": "There's",
+   "start": 19.32,
+   "end": 19.6
+  },
+  {
+   "word": "gonna",
+   "start": 19.6,
+   "end": 19.62
+  },
+  {
+   "word": "be",
+   "start": 19.62,
+   "end": 19.74
+  },
+  {
+   "word": "a",
+   "start": 19.74,
+   "end": 19.88
+  },
+  {
+   "word": "whole",
+   "start": 19.88,
+   "end": 20
+  },
+  {
+   "word": "lot",
+   "start": 20,
+   "end": 20.26
+  },
+  {
+   "word": "of",
+   "start": 20.26,
+   "end": 20.38
+  },
+  {
+   "word": "cops",
+   "start": 20.38,
+   "end": 20.58
+  },
+  {
+   "word": "here.",
+   "start": 20.58,
+   "end": 21.02
+  },
+  {
+   "word": "What",
+   "start": 21.02,
+   "end": 21.34
+  },
+  {
+   "word": "and",
+   "start": 21.34,
+   "end": 22.14
+  },
+  {
+   "word": "it",
+   "start": 22.14,
+   "end": 22.26
+  },
+  {
+   "word": "won't",
+   "start": 22.26,
+   "end": 22.4
+  },
+  {
+   "word": "be",
+   "start": 22.4,
+   "end": 22.56
+  },
+  {
+   "word": "for",
+   "start": 22.56,
+   "end": 22.68
+  },
+  {
+   "word": "a",
+   "start": 22.68,
+   "end": 22.8
+  },
+  {
+   "word": "traffic",
+   "start": 22.8,
+   "end": 23.1
+  },
+  {
+   "word": "violation",
+   "start": 23.1,
+   "end": 23.64
+  },
+  {
+   "word": "sounds",
+   "start": 23.64,
+   "end": 24.14
+  },
+  {
+   "word": "like",
+   "start": 24.14,
+   "end": 24.34
+  },
+  {
+   "word": "you're",
+   "start": 24.34,
+   "end": 24.46
+  },
+  {
+   "word": "saying",
+   "start": 24.46,
+   "end": 24.64
+  },
+  {
+   "word": "I",
+   "start": 24.64,
+   "end": 24.76
+  },
+  {
+   "word": "should",
+   "start": 24.76,
+   "end": 24.88
+  },
+  {
+   "word": "get",
+   "start": 24.88,
+   "end": 25.02
+  },
+  {
+   "word": "out",
+   "start": 25.02,
+   "end": 25.2
+  },
+  {
+   "word": "of",
+   "start": 25.2,
+   "end": 25.24
+  },
+  {
+   "word": "here",
+   "start": 25.24,
+   "end": 25.38
+  },
+  {
+   "word": "Thanks",
+   "start": 26.24,
+   "end": 26.7
+  },
+  {
+   "word": "for",
+   "start": 26.7,
+   "end": 26.86
+  },
+  {
+   "word": "the",
+   "start": 26.86,
+   "end": 26.96
+  },
+  {
+   "word": "ride",
+   "start": 26.96,
+   "end": 27.26
+  },
+  {
+   "word": "Did",
+   "start": 30,
+   "end": 30.22
+  },
+  {
+   "word": "I",
+   "start": 30.22,
+   "end": 30.4
+  },
+  {
+   "word": "just",
+   "start": 30.4,
+   "end": 30.78
+  },
+  {
+   "word": "rescue",
+   "start": 30.78,
+   "end": 31.32
+  },
+  {
+   "word": "a",
+   "start": 31.32,
+   "end": 31.7
+  },
+  {
+   "word": "criminal?",
+   "start": 31.7,
+   "end": 32.48
+  },
+  {
+   "word": "Alright,",
+   "start": 40.72,
+   "end": 41.3
+  },
+  {
+   "word": "so",
+   "start": 41.3,
+   "end": 41.42
+  },
+  {
+   "word": "this",
+   "start": 41.42,
+   "end": 41.6
+  },
+  {
+   "word": "guy",
+   "start": 41.6,
+   "end": 41.78
+  },
+  {
+   "word": "just",
+   "start": 41.78,
+   "end": 41.94
+  },
+  {
+   "word": "made",
+   "start": 41.94,
+   "end": 42.16
+  },
+  {
+   "word": "me",
+   "start": 42.16,
+   "end": 42.32
+  },
+  {
+   "word": "his",
+   "start": 42.32,
+   "end": 42.5
+  },
+  {
+   "word": "getaway",
+   "start": 42.5,
+   "end": 42.8
+  },
+  {
+   "word": "driver,",
+   "start": 42.8,
+   "end": 43.52
+  },
+  {
+   "word": "and",
+   "start": 43.52,
+   "end": 43.92
+  },
+  {
+   "word": "it",
+   "start": 43.92,
+   "end": 44.34
+  },
+  {
+   "word": "all",
+   "start": 44.34,
+   "end": 44.58
+  },
+  {
+   "word": "went",
+   "start": 44.58,
+   "end": 44.74
+  },
+  {
+   "word": "well.",
+   "start": 44.74,
+   "end": 45.16
+  },
+  {
+   "word": "So,",
+   "start": 45.34,
+   "end": 45.74
+  },
+  {
+   "word": "I",
+   "start": 45.74,
+   "end": 46.22
+  },
+  {
+   "word": "mean,",
+   "start": 46.22,
+   "end": 46.24
+  },
+  {
+   "word": "I",
+   "start": 46.24,
+   "end": 46.42
+  },
+  {
+   "word": "guess",
+   "start": 46.42,
+   "end": 46.52
+  },
+  {
+   "word": "I",
+   "start": 46.52,
+   "end": 46.64
+  },
+  {
+   "word": "can't",
+   "start": 46.64,
+   "end": 46.86
+  },
+  {
+   "word": "be",
+   "start": 46.86,
+   "end": 46.96
+  },
+  {
+   "word": "too",
+   "start": 46.96,
+   "end": 47.16
+  },
+  {
+   "word": "mad",
+   "start": 47.16,
+   "end": 47.34
+  },
+  {
+   "word": "about",
+   "start": 47.34,
+   "end": 47.54
+  },
+  {
+   "word": "that,",
+   "start": 47.54,
+   "end": 47.92
+  },
+  {
+   "word": "but",
+   "start": 47.92,
+   "end": 48.04
+  },
+  {
+   "word": "that",
+   "start": 48.04,
+   "end": 48.22
+  },
+  {
+   "word": "was...",
+   "start": 48.22,
+   "end": 49.38
+  }
+ ]
+}
