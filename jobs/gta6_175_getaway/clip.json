@@ -1,6 +1,6 @@
 {
  "src_asset": "ig_DgvvcUsxMci.mp4",
- "prep": {"game": "0,470,720,810", "cam": "150,0,453,340", "clean": []},
+ "prep": {"game": "0,512,720,768", "cam": "150,0,453,340", "clean": []},
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 95.5,
