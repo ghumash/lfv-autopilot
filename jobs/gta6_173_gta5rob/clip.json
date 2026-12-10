@@ -1,20 +1,32 @@
 {
  "src_asset": "ig_Dgvxwrfiy88.mp4",
- "prep": {"game": "0,490,720,790", "cam": "150,20,420,310", "clean": []},
+ "prep": {
+  "game": "0,490,720,790",
+  "cam": "150,20,420,310",
+  "clean": []
+ },
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 55.6,
+ "end": 50.8,
  "streamer": "eyszo",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/Dgvxwrfiy88/",
  "clip_no": 173,
  "hook": "Robbing a store in *GTA 5* after GTA 6",
- "punches": [18.8, 35.0],
+ "punches": [
+  18.8,
+  35.0
+ ],
  "title": "Robbing a Store in GTA 5 After GTA 6 Is PAINFUL 😭",
  "mute_music": "keep_sfx",
  "tighten": false,
  "game_center_x": 960,
  "word_fixes": {},
- "cover": {"text": "GTA 5 *ROBBERY*", "t": 20.0, "face": "right"}
+ "cover": {
+  "text": "GTA 5 *ROBBERY*",
+  "t": 20.0,
+  "face": "right"
+ },
+ "trim_reason": "end of Reels is a black GTA V logo screen and a Rockstar promo (not our footage); cut right after \"13 years man\""
 }
