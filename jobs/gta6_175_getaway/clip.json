@@ -1,0 +1,22 @@
+{
+ "src_asset": "ig_DgvvcUsxMci.mp4",
+ "prep": {"game": "0,470,720,810", "cam": "150,0,453,340", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 95.5,
+ "end": 144.4,
+ "cuts": [[128.5, 137.0]],
+ "streamer": "stractgaming",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgvvcUsxMci/",
+ "clip_no": 175,
+ "hook": "An NPC made him his *getaway driver* in GTA 6",
+ "punches": [104.8, 118.0],
+ "title": "An NPC Made Him His GETAWAY Driver in GTA 6 😳",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "GETAWAY *DRIVER*", "t": 8.0},
+ "trim_reason": "Reel is 145 s of driving; keep only the payoff (arrival, criminal reveal, getaway) and cut the dead drive"
+}
