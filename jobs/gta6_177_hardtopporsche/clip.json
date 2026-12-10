@@ -1,0 +1,13 @@
+{
+ "src_asset": "ig_DgoIb7BR7Lv.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,420", "clean": [], "hide": ["60,545,600,70"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 46.3,
+ "trim_reason": "cut the paint-shop extras and follow outro; the find (how to get the hard top) ends with the steal",
+ "cuts": [[29.2, 36.0]],
+ "streamer": "stractgaming", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgoIb7BR7Lv/", "clip_no": 177,
+ "hook": "How to get the *RAREST* Porsche in GTA 6",
+ "punches": [4.0, 38.5],
+ "title": "How to Get the RAREST Hard Top Porsche in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "HARD TOP *PORSCHE*", "t": 30.0}
+}
