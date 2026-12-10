@@ -291,7 +291,7 @@
   "url": "https://www.twitch.tv/videos/2939550825"
  },
  "ig_DgGQ0OnTewf": {
-  "status": "skip: rocket re-judged 2026-12-08: gym/body-focus, never-list doubt",
+  "status": "skip: rocket re-judged 2026-12-08: gym/body-focus, never-list doubt [re-checked 2026-12-10, confirmed]",
   "found": "2026-11-25T20:04:12+00:00",
   "url": "https://www.instagram.com/reel/DgGQ0OnTewf/",
   "again": true
@@ -955,7 +955,7 @@
   "url": "https://www.twitch.tv/videos/2942559633"
  },
  "ig_DgQw1waooQn": {
-  "status": "skip: rocket re-judged 2026-12-08: undressing/shower, never-list",
+  "status": "skip: rocket re-judged 2026-12-08: undressing/shower, never-list [re-checked 2026-12-10, confirmed]",
   "found": "2026-11-28T08:03:18+00:00",
   "url": "https://www.instagram.com/reel/DgQw1waooQn/",
   "again": true
@@ -1098,7 +1098,7 @@
   "again": true
  },
  "ig_DgS3G-1Iecz": {
-  "status": "skip: rocket re-judged 2026-12-08: mostly map-talk, gym/woman body-focus, never-list doubt",
+  "status": "skip: rocket re-judged 2026-12-08: mostly map-talk, gym/woman body-focus, never-list doubt [re-checked 2026-12-10, confirmed]",
   "found": "2026-11-28T22:03:38+00:00",
   "url": "https://www.instagram.com/reel/DgS3G-1Iecz/",
   "again": true
@@ -3076,7 +3076,7 @@
   "url": "https://www.twitch.tv/kaicenat/clip/SecretiveBreakablePuddingSeemsGood-F2M2IjeEfRCMc3fw"
  },
  "ig_Dgvcbm6RvGS": {
-  "status": "new",
+  "status": "skip: rocket 12.9x but duplicate of gta6_164_snow (same snow mod/Porsche footage, published 2026-12-08)",
   "found": "2026-12-10T10:03:56+00:00",
   "url": "https://www.instagram.com/reel/Dgvcbm6RvGS/",
   "again": true
@@ -3147,37 +3147,37 @@
   "url": "https://www.instagram.com/reel/Dgv3oCox6Zu/"
  },
  "ig_DgwAF9fNrgM": {
-  "status": "error",
+  "status": "skip: 1chr1zz 85 s, 0.84x, ffmpeg error, stock 10",
   "found": "2026-12-10T08:04:27+00:00",
   "url": "https://www.instagram.com/reel/DgwAF9fNrgM/"
  },
  "ig_DgwDdaXCnG0": {
-  "status": "new",
+  "status": "skip: 61 s GTA5 footage comparison, weak, stock 10",
   "found": "2026-12-10T10:03:56+00:00",
   "url": "https://www.instagram.com/reel/DgwDdaXCnG0/"
  },
  "kc_7486WK42JJXE": {
-  "status": "new",
+  "status": "skip: weak Kick clip, no find, stock 10",
   "found": "2026-12-10T10:03:56+00:00",
   "url": "https://kick.com/kuji_hd/clips/clip_01M9F1CG30EXHA7486WK42JJXE"
  },
  "kc_G5JWZE8N74J2": {
-  "status": "new",
+  "status": "skip: non-English, stock 10",
   "found": "2026-12-10T10:03:56+00:00",
   "url": "https://kick.com/teamtemaki/clips/clip_01M9FEWA0R770NG5JWZE8N74J2"
  },
  "kc_GRX704ZR3BXK": {
-  "status": "new",
+  "status": "skip: weak, no find, stock 10",
   "found": "2026-12-10T10:03:56+00:00",
   "url": "https://kick.com/bokoen/clips/clip_01M9ETRHVAK8JKGRX704ZR3BXK"
  },
  "kc_KP3483VA30GS": {
-  "status": "new",
+  "status": "skip: non-English, stock 10",
   "found": "2026-12-10T10:03:56+00:00",
   "url": "https://kick.com/chrissloralive/clips/clip_01M9C7AP2BPZ5EKP3483VA30GS"
  },
  "kc_GXFW09BF4C2Q": {
-  "status": "new",
+  "status": "skip: 181 s talk, no find",
   "found": "2026-12-10T10:03:56+00:00",
   "url": "https://kick.com/kaashplays/clips/clip_01M9CFZ5N6W07KGXFW09BF4C2Q"
  }
