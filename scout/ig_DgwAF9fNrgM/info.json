@@ -1,0 +1,26 @@
+{
+ "id": "ig_DgwAF9fNrgM",
+ "kind": "reel",
+ "handle": "1chr1zz",
+ "url": "https://www.instagram.com/reel/DgwAF9fNrgM/",
+ "caption": "We can now own any car from any MOD SHOP in GTA6🔥 #gta6 #gta #grandtheftauto6 #gaming #foryou",
+ "views": 35411,
+ "likes": 1201,
+ "comments": 47,
+ "posted": "2026-12-10T01:45:05+0000",
+ "hours": 6.3,
+ "views_per_hour": 5600,
+ "views_vs_usual": 0.84,
+ "rocket": false,
+ "again": false,
+ "followers": 11250,
+ "duration_s": 85.0,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_DgwAF9fNrgM.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '85.0', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_DgwAF9fNrgM.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-12-10T08:04:27+00:00"
+}
