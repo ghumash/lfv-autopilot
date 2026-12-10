@@ -1,0 +1,1111 @@
+{
+ "start": 0.0,
+ "end": 55.52,
+ "words": [
+  {
+   "word": "Oh",
+   "start": 0.02,
+   "end": 0.26
+  },
+  {
+   "word": "my",
+   "start": 0.26,
+   "end": 0.54
+  },
+  {
+   "word": "gosh,",
+   "start": 0.54,
+   "end": 1.5
+  },
+  {
+   "word": "bro.",
+   "start": 1.5,
+   "end": 1.62
+  },
+  {
+   "word": "This",
+   "start": 1.62,
+   "end": 2.04
+  },
+  {
+   "word": "game",
+   "start": 2.04,
+   "end": 2.26
+  },
+  {
+   "word": "looks",
+   "start": 2.26,
+   "end": 2.54
+  },
+  {
+   "word": "horrible.",
+   "start": 2.54,
+   "end": 3.12
+  },
+  {
+   "word": "Let's",
+   "start": 3.12,
+   "end": 3.7
+  },
+  {
+   "word": "see",
+   "start": 3.7,
+   "end": 3.8
+  },
+  {
+   "word": "how",
+   "start": 3.8,
+   "end": 3.96
+  },
+  {
+   "word": "it",
+   "start": 3.96,
+   "end": 4.16
+  },
+  {
+   "word": "is",
+   "start": 4.16,
+   "end": 4.28
+  },
+  {
+   "word": "to",
+   "start": 4.28,
+   "end": 4.4
+  },
+  {
+   "word": "rob",
+   "start": 4.4,
+   "end": 4.56
+  },
+  {
+   "word": "a",
+   "start": 4.56,
+   "end": 4.74
+  },
+  {
+   "word": "store",
+   "start": 4.74,
+   "end": 4.92
+  },
+  {
+   "word": "in",
+   "start": 4.92,
+   "end": 5.06
+  },
+  {
+   "word": "GTA",
+   "start": 5.06,
+   "end": 5.22
+  },
+  {
+   "word": "5",
+   "start": 5.22,
+   "end": 5.44
+  },
+  {
+   "word": "again,",
+   "start": 5.44,
+   "end": 5.92
+  },
+  {
+   "word": "bro.",
+   "start": 5.88,
+   "end": 6.1
+  },
+  {
+   "word": "Let's",
+   "start": 6.1,
+   "end": 6.34
+  },
+  {
+   "word": "see",
+   "start": 6.34,
+   "end": 6.42
+  },
+  {
+   "word": "the",
+   "start": 6.42,
+   "end": 6.6
+  },
+  {
+   "word": "store.",
+   "start": 6.6,
+   "end": 7.04
+  },
+  {
+   "word": "I",
+   "start": 7.04,
+   "end": 7.36
+  },
+  {
+   "word": "can't",
+   "start": 7.36,
+   "end": 7.62
+  },
+  {
+   "word": "even",
+   "start": 7.62,
+   "end": 7.76
+  },
+  {
+   "word": "interact",
+   "start": 7.76,
+   "end": 8.34
+  },
+  {
+   "word": "with",
+   "start": 8.34,
+   "end": 8.58
+  },
+  {
+   "word": "anything.",
+   "start": 8.58,
+   "end": 8.88
+  },
+  {
+   "word": "I",
+   "start": 8.88,
+   "end": 9.56
+  },
+  {
+   "word": "can't",
+   "start": 9.56,
+   "end": 9.82
+  },
+  {
+   "word": "buy",
+   "start": 9.82,
+   "end": 9.96
+  },
+  {
+   "word": "snacks.",
+   "start": 9.96,
+   "end": 10.36
+  },
+  {
+   "word": "I",
+   "start": 10.36,
+   "end": 11
+  },
+  {
+   "word": "can't",
+   "start": 11,
+   "end": 11.22
+  },
+  {
+   "word": "buy",
+   "start": 11.22,
+   "end": 11.34
+  },
+  {
+   "word": "drinks.",
+   "start": 10.9,
+   "end": 11.86
+  },
+  {
+   "word": "No",
+   "start": 11.86,
+   "end": 12.02
+  },
+  {
+   "word": "beer.",
+   "start": 12.02,
+   "end": 12.4
+  },
+  {
+   "word": "No",
+   "start": 12.4,
+   "end": 12.52
+  },
+  {
+   "word": "nothing.",
+   "start": 12.52,
+   "end": 13.06
+  },
+  {
+   "word": "There's",
+   "start": 13.06,
+   "end": 13.38
+  },
+  {
+   "word": "nothing",
+   "start": 13.38,
+   "end": 13.6
+  },
+  {
+   "word": "in",
+   "start": 13.6,
+   "end": 13.82
+  },
+  {
+   "word": "here",
+   "start": 13.82,
+   "end": 13.9
+  },
+  {
+   "word": "that",
+   "start": 13.9,
+   "end": 14.04
+  },
+  {
+   "word": "I",
+   "start": 14.04,
+   "end": 14.16
+  },
+  {
+   "word": "can",
+   "start": 14.16,
+   "end": 14.24
+  },
+  {
+   "word": "actually",
+   "start": 14.24,
+   "end": 14.58
+  },
+  {
+   "word": "buy.",
+   "start": 14.58,
+   "end": 15.02
+  },
+  {
+   "word": "Everything's",
+   "start": 15.02,
+   "end": 15.3
+  },
+  {
+   "word": "decoration.",
+   "start": 14.82,
+   "end": 16.08
+  },
+  {
+   "word": "All",
+   "start": 16.08,
+   "end": 16.3
+  },
+  {
+   "word": "right,",
+   "start": 16.3,
+   "end": 16.38
+  },
+  {
+   "word": "let's",
+   "start": 16.38,
+   "end": 16.48
+  },
+  {
+   "word": "get",
+   "start": 16.48,
+   "end": 16.58
+  },
+  {
+   "word": "to",
+   "start": 16.58,
+   "end": 16.74
+  },
+  {
+   "word": "robbing,",
+   "start": 16.74,
+   "end": 17.12
+  },
+  {
+   "word": "bro.",
+   "start": 17.12,
+   "end": 17.3
+  },
+  {
+   "word": "Come",
+   "start": 17.3,
+   "end": 17.44
+  },
+  {
+   "word": "on.",
+   "start": 17.44,
+   "end": 17.8
+  },
+  {
+   "word": "Give",
+   "start": 17.8,
+   "end": 17.92
+  },
+  {
+   "word": "me",
+   "start": 17.92,
+   "end": 18
+  },
+  {
+   "word": "the",
+   "start": 18,
+   "end": 18.4
+  },
+  {
+   "word": "money,",
+   "start": 18.4,
+   "end": 18.64
+  },
+  {
+   "word": "bro.",
+   "start": 18.64,
+   "end": 18.76
+  },
+  {
+   "word": "Look",
+   "start": 18.76,
+   "end": 19.36
+  },
+  {
+   "word": "at",
+   "start": 19.36,
+   "end": 19.5
+  },
+  {
+   "word": "this",
+   "start": 19.26,
+   "end": 19.7
+  },
+  {
+   "word": "dude's",
+   "start": 19.7,
+   "end": 20
+  },
+  {
+   "word": "reaction,",
+   "start": 20,
+   "end": 20.68
+  },
+  {
+   "word": "bro.",
+   "start": 20.68,
+   "end": 20.96
+  },
+  {
+   "word": "He's",
+   "start": 20.96,
+   "end": 21.2
+  },
+  {
+   "word": "been",
+   "start": 21.2,
+   "end": 21.32
+  },
+  {
+   "word": "getting",
+   "start": 21.32,
+   "end": 21.52
+  },
+  {
+   "word": "robbed",
+   "start": 21.52,
+   "end": 21.7
+  },
+  {
+   "word": "for",
+   "start": 21.7,
+   "end": 21.86
+  },
+  {
+   "word": "13",
+   "start": 21.86,
+   "end": 22.16
+  },
+  {
+   "word": "years",
+   "start": 22.16,
+   "end": 22.54
+  },
+  {
+   "word": "and",
+   "start": 22.54,
+   "end": 22.76
+  },
+  {
+   "word": "he",
+   "start": 22.76,
+   "end": 22.88
+  },
+  {
+   "word": "still",
+   "start": 22.88,
+   "end": 23.02
+  },
+  {
+   "word": "has",
+   "start": 23.02,
+   "end": 23.18
+  },
+  {
+   "word": "the",
+   "start": 23.18,
+   "end": 23.3
+  },
+  {
+   "word": "same",
+   "start": 23.3,
+   "end": 23.5
+  },
+  {
+   "word": "animations.",
+   "start": 23.08,
+   "end": 24.14
+  },
+  {
+   "word": "What",
+   "start": 24.14,
+   "end": 24.88
+  },
+  {
+   "word": "about",
+   "start": 24.88,
+   "end": 25
+  },
+  {
+   "word": "security",
+   "start": 25,
+   "end": 25.36
+  },
+  {
+   "word": "footage?",
+   "start": 25.36,
+   "end": 25.84
+  },
+  {
+   "word": "That",
+   "start": 25.84,
+   "end": 25.98
+  },
+  {
+   "word": "way",
+   "start": 25.98,
+   "end": 26.02
+  },
+  {
+   "word": "the",
+   "start": 26.02,
+   "end": 26.16
+  },
+  {
+   "word": "cops",
+   "start": 26.16,
+   "end": 26.42
+  },
+  {
+   "word": "don't",
+   "start": 26.42,
+   "end": 26.5
+  },
+  {
+   "word": "get",
+   "start": 26.5,
+   "end": 26.62
+  },
+  {
+   "word": "called.",
+   "start": 26.62,
+   "end": 27.42
+  },
+  {
+   "word": "No",
+   "start": 27.42,
+   "end": 27.94
+  },
+  {
+   "word": "security",
+   "start": 27.94,
+   "end": 28.28
+  },
+  {
+   "word": "footage?",
+   "start": 28.28,
+   "end": 28.86
+  },
+  {
+   "word": "no",
+   "start": 28.76,
+   "end": 28.94
+  },
+  {
+   "word": "nothing",
+   "start": 28.94,
+   "end": 29.26
+  },
+  {
+   "word": "this",
+   "start": 29.26,
+   "end": 29.78
+  },
+  {
+   "word": "is",
+   "start": 29.78,
+   "end": 29.9
+  },
+  {
+   "word": "horrible",
+   "start": 29.9,
+   "end": 30.22
+  },
+  {
+   "word": "just",
+   "start": 30.22,
+   "end": 30.78
+  },
+  {
+   "word": "give",
+   "start": 30.78,
+   "end": 30.9
+  },
+  {
+   "word": "me",
+   "start": 30.9,
+   "end": 30.96
+  },
+  {
+   "word": "the",
+   "start": 30.96,
+   "end": 31.1
+  },
+  {
+   "word": "money",
+   "start": 31.1,
+   "end": 31.28
+  },
+  {
+   "word": "bro",
+   "start": 31.28,
+   "end": 31.5
+  },
+  {
+   "word": "hurry",
+   "start": 31.5,
+   "end": 31.72
+  },
+  {
+   "word": "up",
+   "start": 31.72,
+   "end": 32
+  },
+  {
+   "word": "all",
+   "start": 32,
+   "end": 32.64
+  },
+  {
+   "word": "for",
+   "start": 32.64,
+   "end": 32.8
+  },
+  {
+   "word": "1200",
+   "start": 32.8,
+   "end": 33.08
+  },
+  {
+   "word": "bucks",
+   "start": 33.08,
+   "end": 33.58
+  },
+  {
+   "word": "there",
+   "start": 33.58,
+   "end": 33.78
+  },
+  {
+   "word": "was",
+   "start": 33.78,
+   "end": 33.92
+  },
+  {
+   "word": "not",
+   "start": 33.78,
+   "end": 34.06
+  },
+  {
+   "word": "even",
+   "start": 34.06,
+   "end": 34.22
+  },
+  {
+   "word": "a",
+   "start": 34.22,
+   "end": 34.42
+  },
+  {
+   "word": "safe",
+   "start": 34.42,
+   "end": 34.7
+  },
+  {
+   "word": "in",
+   "start": 34.7,
+   "end": 34.96
+  },
+  {
+   "word": "there",
+   "start": 34.96,
+   "end": 35.12
+  },
+  {
+   "word": "man",
+   "start": 35.12,
+   "end": 35.44
+  },
+  {
+   "word": "i",
+   "start": 35.44,
+   "end": 36
+  },
+  {
+   "word": "get",
+   "start": 36,
+   "end": 36.16
+  },
+  {
+   "word": "three",
+   "start": 36.16,
+   "end": 36.38
+  },
+  {
+   "word": "stars",
+   "start": 36.38,
+   "end": 36.7
+  },
+  {
+   "word": "for",
+   "start": 36.7,
+   "end": 36.92
+  },
+  {
+   "word": "that",
+   "start": 36.92,
+   "end": 37.12
+  },
+  {
+   "word": "and",
+   "start": 37.12,
+   "end": 37.6
+  },
+  {
+   "word": "gta",
+   "start": 37.6,
+   "end": 38.18
+  },
+  {
+   "word": "6",
+   "start": 38.18,
+   "end": 38.44
+  },
+  {
+   "word": "bro",
+   "start": 38.44,
+   "end": 38.72
+  },
+  {
+   "word": "the",
+   "start": 38.72,
+   "end": 38.9
+  },
+  {
+   "word": "whole",
+   "start": 38.9,
+   "end": 39.04
+  },
+  {
+   "word": "swat",
+   "start": 39.04,
+   "end": 39.34
+  },
+  {
+   "word": "team",
+   "start": 39.34,
+   "end": 39.44
+  },
+  {
+   "word": "will",
+   "start": 39.44,
+   "end": 39.58
+  },
+  {
+   "word": "be",
+   "start": 39.08,
+   "end": 39.68
+  },
+  {
+   "word": "on",
+   "start": 39.68,
+   "end": 39.84
+  },
+  {
+   "word": "me",
+   "start": 39.84,
+   "end": 39.94
+  },
+  {
+   "word": "already",
+   "start": 39.94,
+   "end": 40.22
+  },
+  {
+   "word": "for",
+   "start": 40.22,
+   "end": 40.4
+  },
+  {
+   "word": "at",
+   "start": 40.4,
+   "end": 40.54
+  },
+  {
+   "word": "three",
+   "start": 40.54,
+   "end": 40.64
+  },
+  {
+   "word": "stars",
+   "start": 40.64,
+   "end": 40.96
+  },
+  {
+   "word": "i",
+   "start": 40.96,
+   "end": 41.4
+  },
+  {
+   "word": "robbed",
+   "start": 41.4,
+   "end": 41.66
+  },
+  {
+   "word": "the",
+   "start": 41.66,
+   "end": 41.8
+  },
+  {
+   "word": "store",
+   "start": 41.8,
+   "end": 41.98
+  },
+  {
+   "word": "that",
+   "start": 41.98,
+   "end": 42.22
+  },
+  {
+   "word": "quick",
+   "start": 42.22,
+   "end": 42.5
+  },
+  {
+   "word": "i",
+   "start": 42.5,
+   "end": 42.78
+  },
+  {
+   "word": "couldn't",
+   "start": 42.78,
+   "end": 43
+  },
+  {
+   "word": "get",
+   "start": 43,
+   "end": 43.16
+  },
+  {
+   "word": "nothing",
+   "start": 43.16,
+   "end": 43.36
+  },
+  {
+   "word": "out",
+   "start": 43.36,
+   "end": 43.66
+  },
+  {
+   "word": "of",
+   "start": 43.66,
+   "end": 43.76
+  },
+  {
+   "word": "the",
+   "start": 43.76,
+   "end": 43.88
+  },
+  {
+   "word": "store",
+   "start": 43.5,
+   "end": 44.16
+  },
+  {
+   "word": "there",
+   "start": 44.16,
+   "end": 44.58
+  },
+  {
+   "word": "was",
+   "start": 44.58,
+   "end": 44.7
+  },
+  {
+   "word": "no",
+   "start": 44.7,
+   "end": 44.84
+  },
+  {
+   "word": "safe",
+   "start": 44.84,
+   "end": 45.12
+  },
+  {
+   "word": "there",
+   "start": 45.12,
+   "end": 45.28
+  },
+  {
+   "word": "was",
+   "start": 45.28,
+   "end": 45.42
+  },
+  {
+   "word": "nothing",
+   "start": 45.42,
+   "end": 45.64
+  },
+  {
+   "word": "and",
+   "start": 45.64,
+   "end": 45.96
+  },
+  {
+   "word": "i",
+   "start": 45.96,
+   "end": 46.02
+  },
+  {
+   "word": "lost",
+   "start": 46.02,
+   "end": 46.2
+  },
+  {
+   "word": "the",
+   "start": 46.2,
+   "end": 46.32
+  },
+  {
+   "word": "cops",
+   "start": 46.32,
+   "end": 46.68
+  },
+  {
+   "word": "this",
+   "start": 46.68,
+   "end": 47.08
+  },
+  {
+   "word": "game",
+   "start": 47.08,
+   "end": 47.26
+  },
+  {
+   "word": "is",
+   "start": 47.26,
+   "end": 47.38
+  },
+  {
+   "word": "actually",
+   "start": 47.38,
+   "end": 47.64
+  },
+  {
+   "word": "trash",
+   "start": 47.64,
+   "end": 48.06
+  },
+  {
+   "word": "bro",
+   "start": 48.06,
+   "end": 48.32
+  },
+  {
+   "word": "i",
+   "start": 47.9,
+   "end": 48.66
+  },
+  {
+   "word": "can't",
+   "start": 48.66,
+   "end": 48.86
+  },
+  {
+   "word": "believe",
+   "start": 48.86,
+   "end": 49.08
+  },
+  {
+   "word": "we",
+   "start": 49.08,
+   "end": 49.26
+  },
+  {
+   "word": "played",
+   "start": 49.26,
+   "end": 49.44
+  },
+  {
+   "word": "like",
+   "start": 49.44,
+   "end": 49.72
+  },
+  {
+   "word": "this",
+   "start": 49.72,
+   "end": 49.84
+  },
+  {
+   "word": "for",
+   "start": 49.84,
+   "end": 49.96
+  },
+  {
+   "word": "13",
+   "start": 49.96,
+   "end": 50.16
+  },
+  {
+   "word": "years",
+   "start": 50.16,
+   "end": 50.38
+  },
+  {
+   "word": "man",
+   "start": 50.38,
+   "end": 50.6
+  },
+  {
+   "word": "make",
+   "start": 50.6,
+   "end": 51.1
+  },
+  {
+   "word": "sure",
+   "start": 51.1,
+   "end": 51.18
+  },
+  {
+   "word": "you",
+   "start": 51.18,
+   "end": 51.26
+  },
+  {
+   "word": "follow",
+   "start": 51.26,
+   "end": 51.48
+  },
+  {
+   "word": "me",
+   "start": 51.48,
+   "end": 51.6
+  },
+  {
+   "word": "for",
+   "start": 51.6,
+   "end": 51.72
+  },
+  {
+   "word": "more",
+   "start": 51.72,
+   "end": 51.86
+  },
+  {
+   "word": "videos",
+   "start": 51.86,
+   "end": 52.1
+  },
+  {
+   "word": "like",
+   "start": 52.1,
+   "end": 52.3
+  },
+  {
+   "word": "this",
+   "start": 51.82,
+   "end": 52.44
+  },
+  {
+   "word": "and",
+   "start": 52.44,
+   "end": 52.64
+  },
+  {
+   "word": "let",
+   "start": 52.64,
+   "end": 52.76
+  },
+  {
+   "word": "me",
+   "start": 52.76,
+   "end": 52.84
+  },
+  {
+   "word": "know",
+   "start": 52.84,
+   "end": 52.96
+  },
+  {
+   "word": "what",
+   "start": 52.96,
+   "end": 53.12
+  },
+  {
+   "word": "to",
+   "start": 53.12,
+   "end": 53.24
+  },
+  {
+   "word": "do",
+   "start": 53.24,
+   "end": 53.34
+  },
+  {
+   "word": "next",
+   "start": 53.34,
+   "end": 53.54
+  },
+  {
+   "word": "in",
+   "start": 53.54,
+   "end": 53.7
+  },
+  {
+   "word": "gta",
+   "start": 53.7,
+   "end": 53.9
+  },
+  {
+   "word": "5",
+   "start": 53.9,
+   "end": 54.06
+  },
+  {
+   "word": "to",
+   "start": 54.06,
+   "end": 54.3
+  },
+  {
+   "word": "compare",
+   "start": 54.3,
+   "end": 54.54
+  },
+  {
+   "word": "to",
+   "start": 54.54,
+   "end": 54.68
+  },
+  {
+   "word": "gta",
+   "start": 54.68,
+   "end": 54.96
+  },
+  {
+   "word": "6",
+   "start": 54.96,
+   "end": 55.18
+  }
+ ]
+}
