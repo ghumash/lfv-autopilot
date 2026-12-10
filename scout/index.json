@@ -3076,9 +3076,10 @@
   "url": "https://www.twitch.tv/kaicenat/clip/SecretiveBreakablePuddingSeemsGood-F2M2IjeEfRCMc3fw"
  },
  "ig_Dgvcbm6RvGS": {
-  "status": "skip: duplicate of published gta6_164_snow (same snow-mod find, nixstahh, same day)",
-  "found": "2026-12-10T00:03:56+00:00",
-  "url": "https://www.instagram.com/reel/Dgvcbm6RvGS/"
+  "status": "new",
+  "found": "2026-12-10T10:03:56+00:00",
+  "url": "https://www.instagram.com/reel/Dgvcbm6RvGS/",
+  "again": true
  },
  "ig_DgvHrPIBhhj": {
   "status": "skip: duplicate of gta6_159_militarybase (same itshipe_ military-base stealth run)",
@@ -3149,5 +3150,35 @@
   "status": "error",
   "found": "2026-12-10T08:04:27+00:00",
   "url": "https://www.instagram.com/reel/DgwAF9fNrgM/"
+ },
+ "ig_DgwDdaXCnG0": {
+  "status": "new",
+  "found": "2026-12-10T10:03:56+00:00",
+  "url": "https://www.instagram.com/reel/DgwDdaXCnG0/"
+ },
+ "kc_7486WK42JJXE": {
+  "status": "new",
+  "found": "2026-12-10T10:03:56+00:00",
+  "url": "https://kick.com/kuji_hd/clips/clip_01M9F1CG30EXHA7486WK42JJXE"
+ },
+ "kc_G5JWZE8N74J2": {
+  "status": "new",
+  "found": "2026-12-10T10:03:56+00:00",
+  "url": "https://kick.com/teamtemaki/clips/clip_01M9FEWA0R770NG5JWZE8N74J2"
+ },
+ "kc_GRX704ZR3BXK": {
+  "status": "new",
+  "found": "2026-12-10T10:03:56+00:00",
+  "url": "https://kick.com/bokoen/clips/clip_01M9ETRHVAK8JKGRX704ZR3BXK"
+ },
+ "kc_KP3483VA30GS": {
+  "status": "new",
+  "found": "2026-12-10T10:03:56+00:00",
+  "url": "https://kick.com/chrissloralive/clips/clip_01M9C7AP2BPZ5EKP3483VA30GS"
+ },
+ "kc_GXFW09BF4C2Q": {
+  "status": "new",
+  "found": "2026-12-10T10:03:56+00:00",
+  "url": "https://kick.com/kaashplays/clips/clip_01M9CFZ5N6W07KGXFW09BF4C2Q"
  }
 }

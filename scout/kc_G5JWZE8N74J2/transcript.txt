@@ -1,0 +1,25 @@
+[1.4] Yeah, just save it.
+[2.5] I'm going to save it.
+[5.0] I'm going to watch this one.
+[8.5] Hey.
+[8.5] Hey.
+[12.4] Hey.
+[14.7] Hey.
+[15.5] What's wrong?
+[17.5] Hey.
+[18.7] Hey.
+[19.5] Hey.
+[20.8] Hey.
+[23.3] Hey.
+[24.5] Hey.
+[27.9] Hey.
+[27.8] Hey.
+[29.4] It's a fan of DEV.
+[32.7] He's a fan of DEV.
+[34.5] What are you doing?
+[37.9] What are you doing?
+[40.7] I'm doing this.
+[47.6] I'm not doing this.
+[49.9] I'm doing this.
+[52.6] I'm doing this.
+[59.1] Bye bye!
