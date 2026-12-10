@@ -1,0 +1,21 @@
+{
+ "src_asset": "ig_Dgv3oCox6Zu.mp4",
+ "prep": {"game": "0,400,720,880", "cam": "0,0,720,400", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 50.0,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dgv3oCox6Zu/",
+ "clip_no": 176,
+ "hook": "He found a creepy *giant* in a GTA 6 forest",
+ "punches": [9.9, 23.2],
+ "title": "He Found a Creepy GIANT in the Bonanza Forest in GTA 6 😨",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "FOREST *GIANT*", "t": 16.0},
+ "trim_reason": "Reel is 70 s; keep the giant find and the location, drop the long unrelated camper-van tail"
+}
