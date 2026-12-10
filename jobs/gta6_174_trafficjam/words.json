@@ -1,0 +1,96 @@
+{
+ "start": 0.0,
+ "end": 13.92,
+ "words": [
+  {
+   "word": "No",
+   "start": 0.08,
+   "end": 0.26
+  },
+  {
+   "word": "one's",
+   "start": 0.26,
+   "end": 0.56
+  },
+  {
+   "word": "getting",
+   "start": 0.56,
+   "end": 0.72
+  },
+  {
+   "word": "over",
+   "start": 0.72,
+   "end": 1.02
+  },
+  {
+   "word": "this.",
+   "start": 1.02,
+   "end": 1.44
+  },
+  {
+   "word": "Guys,",
+   "start": 1.4,
+   "end": 1.62
+  },
+  {
+   "word": "don't",
+   "start": 1.62,
+   "end": 1.76
+  },
+  {
+   "word": "be",
+   "start": 1.76,
+   "end": 1.88
+  },
+  {
+   "word": "afraid.",
+   "start": 1.88,
+   "end": 2.2
+  },
+  {
+   "word": "It's",
+   "start": 2.92,
+   "end": 3.1
+  },
+  {
+   "word": "just",
+   "start": 3.1,
+   "end": 3.22
+  },
+  {
+   "word": "a",
+   "start": 3.22,
+   "end": 3.36
+  },
+  {
+   "word": "small",
+   "start": 3.36,
+   "end": 3.56
+  },
+  {
+   "word": "traffic",
+   "start": 3.56,
+   "end": 3.88
+  },
+  {
+   "word": "jam.",
+   "start": 3.88,
+   "end": 4.34
+  },
+  {
+   "word": "Yo!",
+   "start": 7.92,
+   "end": 8.22
+  },
+  {
+   "word": "No!",
+   "start": 9.98,
+   "end": 10.32
+  },
+  {
+   "word": "Dog!",
+   "start": 13.06,
+   "end": 13.4
+  }
+ ]
+}
