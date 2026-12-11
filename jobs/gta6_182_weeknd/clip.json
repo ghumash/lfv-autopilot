@@ -14,16 +14,25 @@
   "clean": []
  },
  "start": 0.0,
- "end": 40.0,
- "trim_reason": "65s Reel, second half is a repeat of dark silhouette shots; cut after the 'he looks crazy' reaction",
+ "end": 31.4,
+ "trim_reason": "65s Reel, rest is dark repeat shots; ends on the 'What?' reaction",
  "streamer": "nixstahh",
  "source_url": "https://www.instagram.com/reel/DgyhGxzCWlv/",
  "hook": "The *Weeknd* is in GTA 6?!",
- "punches": [2.3, 25.2],
- "title": "The Weeknd Is Actually in GTA 6 😭",
+ "punches": [
+  2.3,
+  25.2
+ ],
+ "title": "The Weeknd Is Actually in GTA 6 \ud83d\ude2d",
  "cover": {
-  "text": "WEEKND *IN GTA 6*",
+  "text": "THE *WEEKND*",
   "t": 4.0,
   "face": "right"
- }
+ },
+ "cuts": [
+  [
+   10.5,
+   11.6
+  ]
+ ]
 }
