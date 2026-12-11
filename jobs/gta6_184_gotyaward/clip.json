@@ -1,0 +1,30 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 184,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_Dgy2OViCvFh.mp4",
+ "prep": {
+  "game": "0,500,720,780",
+  "cam": "0,0,720,500",
+  "clean": []
+ },
+ "start": 0.0,
+ "end": 15.5,
+ "streamer": "nixstahh",
+ "source_url": "https://www.instagram.com/reel/Dgy2OViCvFh/",
+ "hook": "GTA 6 just won *Game of the Year*",
+ "punches": [
+  10.3,
+  13.2
+ ],
+ "title": "GTA 6 WINS Game of the Year 2026 and Streamer Loses It 🏆",
+ "cover": {
+  "text": "GTA 6 *WON*",
+  "t": 13.5
+ }
+}
