@@ -8,16 +8,16 @@
   "первое слово только на 3.0 с - зрители уходят до начала действия, начать раньше"
  ],
  "info": {
-  "duration": 43.3,
-  "subtitle_words": 54,
+  "duration": 39.4,
+  "subtitle_words": 53,
   "intro_purple": [
    0.72,
    0.02
   ],
-  "lufs": -13.9,
-  "true_peak": -1.4,
+  "lufs": -14.0,
+  "true_peak": -1.5,
   "first_sub": 3.02,
-  "last_sub_end": 43.24,
+  "last_sub_end": 39.34,
   "watermark": {
    "text": "@LIVEFROMVICE",
    "box": [
