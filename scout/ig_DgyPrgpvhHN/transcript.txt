@@ -1,0 +1,9 @@
+[0.0] What happens if you shoot the pilot?
+[8.0] Oh my god, the plane's tilting.
+[10.6] Wait.
+[12.7] Hold on.
+[14.0] It's about to go down!
+[15.9] Oh my god, it's going down!
+[18.8] Yo!
+[20.7] No!
+[23.5] Oh my god!
