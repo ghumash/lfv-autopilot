@@ -1,0 +1,21 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 186,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_DgyjedwCgk0.mp4",
+ "prep": {"game": "0,490,720,790", "cam": "100,40,420,310", "clean": []},
+ "start": 0.0,
+ "end": 50.4,
+ "trim_reason": "full Reel is 55.8 s; cut ends after 'ridiculous', before the sign-off ask",
+ "streamer": "eyszo",
+ "source_url": "https://www.instagram.com/reel/DgyjedwCgk0/",
+ "hook": "GTA 5 beaches feel *empty* after GTA 6",
+ "punches": [17.2, 39.7],
+ "title": "GTA 5 Beaches Feel EMPTY After GTA 6 😂",
+ "cover": {"text": "NOBODY *HERE*", "t": 22.5}
+}

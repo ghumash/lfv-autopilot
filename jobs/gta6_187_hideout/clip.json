@@ -1,0 +1,21 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 187,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_DgyhMFDxVi1.mp4",
+ "prep": {"game": "0,505,720,725", "cam": "140,30,400,300", "clean": []},
+ "start": 0.0,
+ "end": 50.0,
+ "trim_reason": "full Reel is 65.7 s, over the 60 s limit; cut ends after the safe payout, before the loot-up tail and follow/save ask",
+ "streamer": "stractgaming",
+ "source_url": "https://www.instagram.com/reel/DgyhMFDxVi1/",
+ "hook": "Easiest gang hideout: *$40K* fast",
+ "punches": [2.0, 47.0],
+ "title": "Easiest Gang Hideout = FREE $40,000 in GTA 6 💰",
+ "cover": {"text": "FREE *$40K*", "t": 38.5}
+}
