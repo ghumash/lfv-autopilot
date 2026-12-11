@@ -1,0 +1,22 @@
+{
+ "src_asset": "ig_DgyK75pCriV.mp4",
+ "prep": {"game": "0,405,720,865", "cam": "0,0,720,400", "clean": [], "hide": ["0,400,720,90@0-10"]},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 60.4,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgyK75pCriV/",
+ "clip_no": 188,
+ "hook": "*Easier* money glitch in GTA 6",
+ "punches": [44.4, 50.0],
+ "title": "NEW EASIER Money Glitch in GTA 6 💸",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cuts": [[4.9, 12.8]],
+ "cover": {"text": "EASY *MONEY*", "t": 40.0},
+ "trim_reason": "source Reel ends on a like-and-follow CTA; cut after the last full sentence about the glitch"
+}
