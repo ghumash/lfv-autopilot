@@ -1,0 +1,886 @@
+{
+ "start": 0.0,
+ "end": 56.3,
+ "words": [
+  {
+   "word": "Oh",
+   "start": 0,
+   "end": 0.24
+  },
+  {
+   "word": "my",
+   "start": 0.24,
+   "end": 0.48
+  },
+  {
+   "word": "gosh,",
+   "start": 0.48,
+   "end": 1.46
+  },
+  {
+   "word": "bro.",
+   "start": 1.46,
+   "end": 1.66
+  },
+  {
+   "word": "This",
+   "start": 1.66,
+   "end": 1.92
+  },
+  {
+   "word": "looks",
+   "start": 1.92,
+   "end": 2.22
+  },
+  {
+   "word": "horrible.",
+   "start": 2.22,
+   "end": 3.3
+  },
+  {
+   "word": "Bro,",
+   "start": 3.22,
+   "end": 3.54
+  },
+  {
+   "word": "GTA",
+   "start": 3.54,
+   "end": 3.88
+  },
+  {
+   "word": "6",
+   "start": 3.88,
+   "end": 4.18
+  },
+  {
+   "word": "phone",
+   "start": 4.18,
+   "end": 4.54
+  },
+  {
+   "word": "looks",
+   "start": 4.54,
+   "end": 4.8
+  },
+  {
+   "word": "way",
+   "start": 4.8,
+   "end": 5.04
+  },
+  {
+   "word": "better",
+   "start": 5.04,
+   "end": 5.32
+  },
+  {
+   "word": "than",
+   "start": 5.32,
+   "end": 5.5
+  },
+  {
+   "word": "this,",
+   "start": 5.5,
+   "end": 5.9
+  },
+  {
+   "word": "bro.",
+   "start": 5.9,
+   "end": 6.1
+  },
+  {
+   "word": "Like,",
+   "start": 6.1,
+   "end": 6.34
+  },
+  {
+   "word": "this",
+   "start": 6.34,
+   "end": 6.52
+  },
+  {
+   "word": "looks",
+   "start": 6.52,
+   "end": 6.74
+  },
+  {
+   "word": "like",
+   "start": 6.74,
+   "end": 6.94
+  },
+  {
+   "word": "it's",
+   "start": 6.94,
+   "end": 7.12
+  },
+  {
+   "word": "Roblox.",
+   "start": 7.12,
+   "end": 7.86
+  },
+  {
+   "word": "Alright,",
+   "start": 8.08,
+   "end": 8.28
+  },
+  {
+   "word": "let's",
+   "start": 8.28,
+   "end": 8.46
+  },
+  {
+   "word": "see",
+   "start": 8.46,
+   "end": 8.58
+  },
+  {
+   "word": "the",
+   "start": 8.58,
+   "end": 8.74
+  },
+  {
+   "word": "damage",
+   "start": 8.74,
+   "end": 9.04
+  },
+  {
+   "word": "it",
+   "start": 9.04,
+   "end": 9.26
+  },
+  {
+   "word": "takes",
+   "start": 9.26,
+   "end": 9.48
+  },
+  {
+   "word": "for",
+   "start": 9.48,
+   "end": 9.62
+  },
+  {
+   "word": "this",
+   "start": 9.62,
+   "end": 9.78
+  },
+  {
+   "word": "car",
+   "start": 9.78,
+   "end": 9.94
+  },
+  {
+   "word": "to",
+   "start": 9.94,
+   "end": 10.06
+  },
+  {
+   "word": "stop",
+   "start": 10.06,
+   "end": 10.26
+  },
+  {
+   "word": "running",
+   "start": 10.26,
+   "end": 10.6
+  },
+  {
+   "word": "in",
+   "start": 10.6,
+   "end": 10.8
+  },
+  {
+   "word": "GTA",
+   "start": 10.8,
+   "end": 11.04
+  },
+  {
+   "word": "5.",
+   "start": 11.04,
+   "end": 11.44
+  },
+  {
+   "word": "Alright,",
+   "start": 12.28,
+   "end": 12.52
+  },
+  {
+   "word": "run",
+   "start": 12.52,
+   "end": 12.72
+  },
+  {
+   "word": "into",
+   "start": 12.72,
+   "end": 12.88
+  },
+  {
+   "word": "a",
+   "start": 12.88,
+   "end": 13.06
+  },
+  {
+   "word": "pull.",
+   "start": 13.06,
+   "end": 13.28
+  },
+  {
+   "word": "My",
+   "start": 15.52,
+   "end": 15.64
+  },
+  {
+   "word": "car",
+   "start": 15.64,
+   "end": 15.94
+  },
+  {
+   "word": "is",
+   "start": 15.94,
+   "end": 16.22
+  },
+  {
+   "word": "literally",
+   "start": 16.22,
+   "end": 16.48
+  },
+  {
+   "word": "fine",
+   "start": 16.48,
+   "end": 16.86
+  },
+  {
+   "word": "in",
+   "start": 16.86,
+   "end": 16.98
+  },
+  {
+   "word": "GTA",
+   "start": 16.98,
+   "end": 17.24
+  },
+  {
+   "word": "6,",
+   "start": 17.24,
+   "end": 17.78
+  },
+  {
+   "word": "bro.",
+   "start": 17.78,
+   "end": 17.94
+  },
+  {
+   "word": "I'll",
+   "start": 17.98,
+   "end": 18.42
+  },
+  {
+   "word": "be",
+   "start": 18.42,
+   "end": 18.56
+  },
+  {
+   "word": "handicapped",
+   "start": 18.56,
+   "end": 19
+  },
+  {
+   "word": "right",
+   "start": 19,
+   "end": 19.14
+  },
+  {
+   "word": "now,",
+   "start": 19.14,
+   "end": 19.34
+  },
+  {
+   "word": "not",
+   "start": 19.34,
+   "end": 19.44
+  },
+  {
+   "word": "gonna",
+   "start": 19.44,
+   "end": 19.58
+  },
+  {
+   "word": "lie.",
+   "start": 19.58,
+   "end": 19.88
+  },
+  {
+   "word": "Alright,",
+   "start": 20,
+   "end": 20.18
+  },
+  {
+   "word": "let's",
+   "start": 20.18,
+   "end": 20.34
+  },
+  {
+   "word": "do",
+   "start": 20.34,
+   "end": 20.46
+  },
+  {
+   "word": "it",
+   "start": 20.46,
+   "end": 20.5
+  },
+  {
+   "word": "again,",
+   "start": 20.5,
+   "end": 20.88
+  },
+  {
+   "word": "bro.",
+   "start": 20.88,
+   "end": 21
+  },
+  {
+   "word": "Head",
+   "start": 21,
+   "end": 21.24
+  },
+  {
+   "word": "on",
+   "start": 21.24,
+   "end": 21.44
+  },
+  {
+   "word": "to",
+   "start": 21.44,
+   "end": 22.08
+  },
+  {
+   "word": "a",
+   "start": 22.08,
+   "end": 22.22
+  },
+  {
+   "word": "semi-truck.",
+   "start": 22.22,
+   "end": 22.72
+  },
+  {
+   "word": "Let's",
+   "start": 22.72,
+   "end": 22.92
+  },
+  {
+   "word": "see.",
+   "start": 22.92,
+   "end": 23.16
+  },
+  {
+   "word": "The",
+   "start": 24.62,
+   "end": 24.8
+  },
+  {
+   "word": "car's",
+   "start": 24.8,
+   "end": 25.08
+  },
+  {
+   "word": "fine.",
+   "start": 25.08,
+   "end": 25.34
+  },
+  {
+   "word": "One",
+   "start": 25.34,
+   "end": 25.98
+  },
+  {
+   "word": "scratch.",
+   "start": 25.98,
+   "end": 26.98
+  },
+  {
+   "word": "Bro,",
+   "start": 26.78,
+   "end": 27
+  },
+  {
+   "word": "this",
+   "start": 27,
+   "end": 27.14
+  },
+  {
+   "word": "is",
+   "start": 27.14,
+   "end": 27.28
+  },
+  {
+   "word": "actually",
+   "start": 27.28,
+   "end": 27.6
+  },
+  {
+   "word": "crazy.",
+   "start": 27.6,
+   "end": 28.18
+  },
+  {
+   "word": "This",
+   "start": 27.58,
+   "end": 28.32
+  },
+  {
+   "word": "feels",
+   "start": 28.32,
+   "end": 28.54
+  },
+  {
+   "word": "like",
+   "start": 28.54,
+   "end": 28.66
+  },
+  {
+   "word": "an",
+   "start": 28.66,
+   "end": 28.8
+  },
+  {
+   "word": "arcade",
+   "start": 28.8,
+   "end": 29.22
+  },
+  {
+   "word": "game.",
+   "start": 29.22,
+   "end": 29.66
+  },
+  {
+   "word": "Like,",
+   "start": 29.56,
+   "end": 29.74
+  },
+  {
+   "word": "I",
+   "start": 29.74,
+   "end": 29.82
+  },
+  {
+   "word": "feel",
+   "start": 29.82,
+   "end": 29.96
+  },
+  {
+   "word": "like",
+   "start": 29.96,
+   "end": 30.06
+  },
+  {
+   "word": "I'm",
+   "start": 30.06,
+   "end": 30.18
+  },
+  {
+   "word": "playing",
+   "start": 30.18,
+   "end": 30.36
+  },
+  {
+   "word": "San",
+   "start": 30.36,
+   "end": 30.54
+  },
+  {
+   "word": "Andreas.",
+   "start": 30.54,
+   "end": 30.9
+  },
+  {
+   "word": "I'm",
+   "start": 30.98,
+   "end": 31.08
+  },
+  {
+   "word": "not",
+   "start": 31.08,
+   "end": 31.18
+  },
+  {
+   "word": "gonna",
+   "start": 31.18,
+   "end": 31.22
+  },
+  {
+   "word": "lie.",
+   "start": 31.22,
+   "end": 31.42
+  },
+  {
+   "word": "Look,",
+   "start": 31.42,
+   "end": 31.82
+  },
+  {
+   "word": "head",
+   "start": 31.82,
+   "end": 32.04
+  },
+  {
+   "word": "ahead",
+   "start": 32.04,
+   "end": 32.14
+  },
+  {
+   "word": "again.",
+   "start": 32.14,
+   "end": 32.44
+  },
+  {
+   "word": "The",
+   "start": 34.08,
+   "end": 34.22
+  },
+  {
+   "word": "bumper's",
+   "start": 34.22,
+   "end": 34.64
+  },
+  {
+   "word": "not",
+   "start": 34.64,
+   "end": 34.74
+  },
+  {
+   "word": "even",
+   "start": 34.74,
+   "end": 34.88
+  },
+  {
+   "word": "off",
+   "start": 34.88,
+   "end": 35.2
+  },
+  {
+   "word": "the",
+   "start": 35.2,
+   "end": 35.38
+  },
+  {
+   "word": "car",
+   "start": 35.38,
+   "end": 35.62
+  },
+  {
+   "word": "yet,",
+   "start": 35.62,
+   "end": 36
+  },
+  {
+   "word": "bro.",
+   "start": 36,
+   "end": 36.12
+  },
+  {
+   "word": "No",
+   "start": 36.38,
+   "end": 36.56
+  },
+  {
+   "word": "engine",
+   "start": 36.56,
+   "end": 37.02
+  },
+  {
+   "word": "damage,",
+   "start": 37.02,
+   "end": 37.4
+  },
+  {
+   "word": "no",
+   "start": 37.4,
+   "end": 37.68
+  },
+  {
+   "word": "nothing.",
+   "start": 37.68,
+   "end": 38.04
+  },
+  {
+   "word": "No $5,000",
+   "start": 38.16,
+   "end": 39.12
+  },
+  {
+   "word": "in",
+   "start": 39.12,
+   "end": 39.56
+  },
+  {
+   "word": "repairs,",
+   "start": 39.56,
+   "end": 40.14
+  },
+  {
+   "word": "no",
+   "start": 40.14,
+   "end": 40.26
+  },
+  {
+   "word": "nothing.",
+   "start": 40.26,
+   "end": 40.6
+  },
+  {
+   "word": "Look",
+   "start": 40.72,
+   "end": 40.9
+  },
+  {
+   "word": "at",
+   "start": 40.9,
+   "end": 41
+  },
+  {
+   "word": "this.",
+   "start": 41,
+   "end": 41.28
+  },
+  {
+   "word": "The",
+   "start": 41.92,
+   "end": 42.08
+  },
+  {
+   "word": "bumper's",
+   "start": 42.08,
+   "end": 42.6
+  },
+  {
+   "word": "still",
+   "start": 42.6,
+   "end": 42.82
+  },
+  {
+   "word": "on,",
+   "start": 42.82,
+   "end": 43.32
+  },
+  {
+   "word": "bro.",
+   "start": 43.32,
+   "end": 43.42
+  },
+  {
+   "word": "Yeah,",
+   "start": 43.82,
+   "end": 43.98
+  },
+  {
+   "word": "the",
+   "start": 43.98,
+   "end": 44.16
+  },
+  {
+   "word": "car",
+   "start": 44.16,
+   "end": 44.36
+  },
+  {
+   "word": "physics",
+   "start": 44.36,
+   "end": 44.72
+  },
+  {
+   "word": "in",
+   "start": 44.72,
+   "end": 45.02
+  },
+  {
+   "word": "GTA",
+   "start": 45.02,
+   "end": 45.28
+  },
+  {
+   "word": "V",
+   "start": 45.28,
+   "end": 45.54
+  },
+  {
+   "word": "is",
+   "start": 45.54,
+   "end": 45.92
+  },
+  {
+   "word": "nowhere",
+   "start": 45.92,
+   "end": 46.14
+  },
+  {
+   "word": "near",
+   "start": 46.14,
+   "end": 46.44
+  },
+  {
+   "word": "GTA",
+   "start": 46.44,
+   "end": 46.72
+  },
+  {
+   "word": "VI.",
+   "start": 46.72,
+   "end": 47.32
+  },
+  {
+   "word": "Like,",
+   "start": 47.12,
+   "end": 47.46
+  },
+  {
+   "word": "this",
+   "start": 47.46,
+   "end": 47.84
+  },
+  {
+   "word": "is",
+   "start": 47.84,
+   "end": 48.02
+  },
+  {
+   "word": "trash,",
+   "start": 48.02,
+   "end": 48.56
+  },
+  {
+   "word": "bro.",
+   "start": 48.56,
+   "end": 48.7
+  },
+  {
+   "word": "Look,",
+   "start": 48.16,
+   "end": 49.04
+  },
+  {
+   "word": "100",
+   "start": 49.04,
+   "end": 49.26
+  },
+  {
+   "word": "miles",
+   "start": 49.26,
+   "end": 49.4
+  },
+  {
+   "word": "an",
+   "start": 49.4,
+   "end": 49.58
+  },
+  {
+   "word": "hour.",
+   "start": 49.58,
+   "end": 49.76
+  },
+  {
+   "word": "My",
+   "start": 50.44,
+   "end": 50.62
+  },
+  {
+   "word": "bumper's",
+   "start": 50.62,
+   "end": 51.08
+  },
+  {
+   "word": "still",
+   "start": 51.08,
+   "end": 51.2
+  },
+  {
+   "word": "on!",
+   "start": 51.2,
+   "end": 51.64
+  },
+  {
+   "word": "What",
+   "start": 51.98,
+   "end": 52.12
+  },
+  {
+   "word": "do",
+   "start": 52.12,
+   "end": 52.18
+  },
+  {
+   "word": "you",
+   "start": 52.18,
+   "end": 52.26
+  },
+  {
+   "word": "guys",
+   "start": 52.26,
+   "end": 52.38
+  },
+  {
+   "word": "prefer?",
+   "start": 52.38,
+   "end": 52.7
+  },
+  {
+   "word": "GTA",
+   "start": 52.8,
+   "end": 53.08
+  },
+  {
+   "word": "V",
+   "start": 53.08,
+   "end": 53.44
+  },
+  {
+   "word": "driving",
+   "start": 53.44,
+   "end": 53.82
+  },
+  {
+   "word": "style",
+   "start": 53.82,
+   "end": 54.18
+  },
+  {
+   "word": "like",
+   "start": 54.18,
+   "end": 54.42
+  },
+  {
+   "word": "this",
+   "start": 54.42,
+   "end": 54.66
+  },
+  {
+   "word": "or",
+   "start": 54.66,
+   "end": 54.84
+  },
+  {
+   "word": "GTA",
+   "start": 54.84,
+   "end": 55.2
+  },
+  {
+   "word": "VI?",
+   "start": 55.2,
+   "end": 55.66
+  },
+  {
+   "word": "Let",
+   "start": 55.64,
+   "end": 55.8
+  },
+  {
+   "word": "me",
+   "start": 55.8,
+   "end": 55.92
+  },
+  {
+   "word": "know.",
+   "start": 55.92,
+   "end": 56.78
+  }
+ ]
+}

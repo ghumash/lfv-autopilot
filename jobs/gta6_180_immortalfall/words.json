@@ -1,0 +1,301 @@
+{
+ "start": 0.0,
+ "end": 43.26,
+ "words": [
+  {
+   "word": "Number",
+   "start": 0.22,
+   "end": 0.46
+  },
+  {
+   "word": "one",
+   "start": 0.46,
+   "end": 0.88
+  },
+  {
+   "word": "BAM",
+   "start": 0.88,
+   "end": 2.22
+  },
+  {
+   "word": "or",
+   "start": 2.22,
+   "end": 3.16
+  },
+  {
+   "word": "he",
+   "start": 3.16,
+   "end": 3.26
+  },
+  {
+   "word": "got",
+   "start": 3.26,
+   "end": 3.36
+  },
+  {
+   "word": "hit",
+   "start": 3.36,
+   "end": 3.48
+  },
+  {
+   "word": "by",
+   "start": 3.48,
+   "end": 3.6
+  },
+  {
+   "word": "a",
+   "start": 3.6,
+   "end": 3.7
+  },
+  {
+   "word": "car",
+   "start": 3.7,
+   "end": 3.86
+  },
+  {
+   "word": "where'd",
+   "start": 3.86,
+   "end": 4.84
+  },
+  {
+   "word": "he",
+   "start": 4.84,
+   "end": 4.86
+  },
+  {
+   "word": "go?",
+   "start": 4.86,
+   "end": 5.18
+  },
+  {
+   "word": "Oh",
+   "start": 5.18,
+   "end": 5.74
+  },
+  {
+   "word": "shit",
+   "start": 5.74,
+   "end": 6.16
+  },
+  {
+   "word": "Bet",
+   "start": 19.64,
+   "end": 19.9
+  },
+  {
+   "word": "it's",
+   "start": 19.9,
+   "end": 20.08
+  },
+  {
+   "word": "gonna",
+   "start": 20.08,
+   "end": 20.12
+  },
+  {
+   "word": "be",
+   "start": 20.12,
+   "end": 20.24
+  },
+  {
+   "word": "this",
+   "start": 20.24,
+   "end": 20.38
+  },
+  {
+   "word": "guy",
+   "start": 20.38,
+   "end": 20.58
+  },
+  {
+   "word": "I",
+   "start": 20.58,
+   "end": 21.64
+  },
+  {
+   "word": "mean",
+   "start": 21.64,
+   "end": 21.9
+  },
+  {
+   "word": "oh",
+   "start": 21.9,
+   "end": 23.88
+  },
+  {
+   "word": "my",
+   "start": 23.88,
+   "end": 23.98
+  },
+  {
+   "word": "god.",
+   "start": 23.98,
+   "end": 24.24
+  },
+  {
+   "word": "Oh",
+   "start": 24.24,
+   "end": 24.88
+  },
+  {
+   "word": "my",
+   "start": 24.88,
+   "end": 24.98
+  },
+  {
+   "word": "god",
+   "start": 24.98,
+   "end": 25.08
+  },
+  {
+   "word": "I",
+   "start": 32.86,
+   "end": 32.96
+  },
+  {
+   "word": "got",
+   "start": 32.96,
+   "end": 33.22
+  },
+  {
+   "word": "him!",
+   "start": 33.22,
+   "end": 33.78
+  },
+  {
+   "word": "All",
+   "start": 34.1,
+   "end": 34.42
+  },
+  {
+   "word": "you",
+   "start": 34.42,
+   "end": 34.98
+  },
+  {
+   "word": "had",
+   "start": 34.98,
+   "end": 35.14
+  },
+  {
+   "word": "to",
+   "start": 35.14,
+   "end": 35.26
+  },
+  {
+   "word": "do",
+   "start": 35.26,
+   "end": 35.42
+  },
+  {
+   "word": "was",
+   "start": 35.42,
+   "end": 35.58
+  },
+  {
+   "word": "throw",
+   "start": 35.58,
+   "end": 35.82
+  },
+  {
+   "word": "him",
+   "start": 35.82,
+   "end": 36.02
+  },
+  {
+   "word": "over",
+   "start": 36.02,
+   "end": 36.18
+  },
+  {
+   "word": "the",
+   "start": 36.18,
+   "end": 36.36
+  },
+  {
+   "word": "edge.",
+   "start": 36.36,
+   "end": 37.18
+  },
+  {
+   "word": "I",
+   "start": 37.5,
+   "end": 37.68
+  },
+  {
+   "word": "got",
+   "start": 37.68,
+   "end": 38.06
+  },
+  {
+   "word": "the",
+   "start": 38.06,
+   "end": 38.34
+  },
+  {
+   "word": "immortal",
+   "start": 38.34,
+   "end": 38.78
+  },
+  {
+   "word": "man.",
+   "start": 38.78,
+   "end": 39.52
+  },
+  {
+   "word": "Look",
+   "start": 39.96,
+   "end": 40.1
+  },
+  {
+   "word": "at",
+   "start": 40.1,
+   "end": 40.2
+  },
+  {
+   "word": "me",
+   "start": 40.2,
+   "end": 40.32
+  },
+  {
+   "word": "and",
+   "start": 40.32,
+   "end": 40.46
+  },
+  {
+   "word": "my",
+   "start": 40.46,
+   "end": 40.62
+  },
+  {
+   "word": "immortal",
+   "start": 40.62,
+   "end": 41.04
+  },
+  {
+   "word": "man",
+   "start": 41.04,
+   "end": 41.48
+  },
+  {
+   "word": "right",
+   "start": 41.48,
+   "end": 41.94
+  },
+  {
+   "word": "here",
+   "start": 41.94,
+   "end": 42.18
+  },
+  {
+   "word": "right",
+   "start": 42.18,
+   "end": 42.44
+  },
+  {
+   "word": "now.",
+   "start": 42.44,
+   "end": 42.94
+  }
+ ]
+}

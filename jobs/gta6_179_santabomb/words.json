@@ -1,0 +1,736 @@
+{
+ "start": 0.0,
+ "end": 54.9,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0,
+   "end": 0.44
+  },
+  {
+   "word": "Santa",
+   "start": 0.44,
+   "end": 0.58
+  },
+  {
+   "word": "Claus",
+   "start": 0.58,
+   "end": 0.72
+  },
+  {
+   "word": "just",
+   "start": 0.72,
+   "end": 0.98
+  },
+  {
+   "word": "borrowed",
+   "start": 0.98,
+   "end": 1.22
+  },
+  {
+   "word": "me",
+   "start": 1.22,
+   "end": 1.38
+  },
+  {
+   "word": "his",
+   "start": 1.38,
+   "end": 1.58
+  },
+  {
+   "word": "car",
+   "start": 1.58,
+   "end": 1.9
+  },
+  {
+   "word": "and",
+   "start": 1.9,
+   "end": 2.14
+  },
+  {
+   "word": "he",
+   "start": 2.14,
+   "end": 2.26
+  },
+  {
+   "word": "told",
+   "start": 2.26,
+   "end": 2.5
+  },
+  {
+   "word": "me",
+   "start": 2.5,
+   "end": 2.7
+  },
+  {
+   "word": "to",
+   "start": 2.7,
+   "end": 2.96
+  },
+  {
+   "word": "drive",
+   "start": 2.96,
+   "end": 3.18
+  },
+  {
+   "word": "to",
+   "start": 3.18,
+   "end": 3.36
+  },
+  {
+   "word": "Ocean",
+   "start": 3.36,
+   "end": 3.66
+  },
+  {
+   "word": "Beach",
+   "start": 3.66,
+   "end": 3.98
+  },
+  {
+   "word": "to",
+   "start": 3.98,
+   "end": 4.3
+  },
+  {
+   "word": "give",
+   "start": 4.3,
+   "end": 4.44
+  },
+  {
+   "word": "everybody",
+   "start": 4.44,
+   "end": 4.78
+  },
+  {
+   "word": "a",
+   "start": 4.78,
+   "end": 5.04
+  },
+  {
+   "word": "Christmas",
+   "start": 5.04,
+   "end": 5.24
+  },
+  {
+   "word": "present.",
+   "start": 5.24,
+   "end": 5.76
+  },
+  {
+   "word": "So",
+   "start": 5.98,
+   "end": 6.12
+  },
+  {
+   "word": "let's",
+   "start": 6.12,
+   "end": 6.3
+  },
+  {
+   "word": "go.",
+   "start": 6.3,
+   "end": 6.56
+  },
+  {
+   "word": "The",
+   "start": 6.54,
+   "end": 6.7
+  },
+  {
+   "word": "bonus,",
+   "start": 6.7,
+   "end": 7.12
+  },
+  {
+   "word": "I",
+   "start": 7.12,
+   "end": 7.22
+  },
+  {
+   "word": "like",
+   "start": 7.22,
+   "end": 7.44
+  },
+  {
+   "word": "the",
+   "start": 7.44,
+   "end": 7.6
+  },
+  {
+   "word": "taste",
+   "start": 7.6,
+   "end": 7.82
+  },
+  {
+   "word": "of",
+   "start": 7.82,
+   "end": 7.96
+  },
+  {
+   "word": "Santa",
+   "start": 7.96,
+   "end": 8.24
+  },
+  {
+   "word": "Claus",
+   "start": 8.24,
+   "end": 8.44
+  },
+  {
+   "word": "because",
+   "start": 8.44,
+   "end": 8.64
+  },
+  {
+   "word": "look",
+   "start": 8.64,
+   "end": 8.94
+  },
+  {
+   "word": "at",
+   "start": 8.94,
+   "end": 9.1
+  },
+  {
+   "word": "the",
+   "start": 9.1,
+   "end": 9.22
+  },
+  {
+   "word": "car",
+   "start": 9.22,
+   "end": 9.52
+  },
+  {
+   "word": "bro.",
+   "start": 9.52,
+   "end": 9.8
+  },
+  {
+   "word": "With",
+   "start": 9.3,
+   "end": 9.98
+  },
+  {
+   "word": "all",
+   "start": 9.98,
+   "end": 10.16
+  },
+  {
+   "word": "lights",
+   "start": 10.16,
+   "end": 10.54
+  },
+  {
+   "word": "blinking",
+   "start": 10.54,
+   "end": 11
+  },
+  {
+   "word": "and",
+   "start": 11,
+   "end": 11.16
+  },
+  {
+   "word": "everything",
+   "start": 11.16,
+   "end": 11.4
+  },
+  {
+   "word": "bro.",
+   "start": 11.4,
+   "end": 11.68
+  },
+  {
+   "word": "This",
+   "start": 11.52,
+   "end": 11.92
+  },
+  {
+   "word": "car",
+   "start": 11.92,
+   "end": 12.14
+  },
+  {
+   "word": "looks",
+   "start": 12.14,
+   "end": 12.32
+  },
+  {
+   "word": "so",
+   "start": 12.32,
+   "end": 12.56
+  },
+  {
+   "word": "dope",
+   "start": 12.56,
+   "end": 12.9
+  },
+  {
+   "word": "when",
+   "start": 12.9,
+   "end": 13.1
+  },
+  {
+   "word": "you're",
+   "start": 13.1,
+   "end": 13.2
+  },
+  {
+   "word": "driving",
+   "start": 13.2,
+   "end": 13.38
+  },
+  {
+   "word": "fast.",
+   "start": 13.38,
+   "end": 13.86
+  },
+  {
+   "word": "Like",
+   "start": 14.12,
+   "end": 14.38
+  },
+  {
+   "word": "look",
+   "start": 14.38,
+   "end": 14.54
+  },
+  {
+   "word": "at",
+   "start": 14.54,
+   "end": 14.68
+  },
+  {
+   "word": "it.",
+   "start": 14.68,
+   "end": 14.8
+  },
+  {
+   "word": "Here",
+   "start": 15.98,
+   "end": 16.14
+  },
+  {
+   "word": "we",
+   "start": 16.14,
+   "end": 16.32
+  },
+  {
+   "word": "are.",
+   "start": 16.32,
+   "end": 16.82
+  },
+  {
+   "word": "Santa",
+   "start": 16.98,
+   "end": 17.18
+  },
+  {
+   "word": "told",
+   "start": 17.18,
+   "end": 17.4
+  },
+  {
+   "word": "me",
+   "start": 17.4,
+   "end": 17.5
+  },
+  {
+   "word": "to",
+   "start": 17.5,
+   "end": 17.66
+  },
+  {
+   "word": "park",
+   "start": 17.66,
+   "end": 17.84
+  },
+  {
+   "word": "the",
+   "start": 17.84,
+   "end": 18
+  },
+  {
+   "word": "car",
+   "start": 18,
+   "end": 18.18
+  },
+  {
+   "word": "right",
+   "start": 18.18,
+   "end": 18.38
+  },
+  {
+   "word": "here",
+   "start": 18.38,
+   "end": 18.6
+  },
+  {
+   "word": "and",
+   "start": 18.6,
+   "end": 18.82
+  },
+  {
+   "word": "tell",
+   "start": 18.82,
+   "end": 19.06
+  },
+  {
+   "word": "everybody",
+   "start": 19.06,
+   "end": 19.48
+  },
+  {
+   "word": "to",
+   "start": 19.48,
+   "end": 19.76
+  },
+  {
+   "word": "have",
+   "start": 19.76,
+   "end": 19.88
+  },
+  {
+   "word": "a",
+   "start": 19.88,
+   "end": 20
+  },
+  {
+   "word": "happy",
+   "start": 20,
+   "end": 20.26
+  },
+  {
+   "word": "Merry",
+   "start": 20.26,
+   "end": 20.52
+  },
+  {
+   "word": "Christmas.",
+   "start": 20.52,
+   "end": 21
+  },
+  {
+   "word": "But",
+   "start": 21.22,
+   "end": 21.38
+  },
+  {
+   "word": "he",
+   "start": 21.38,
+   "end": 21.44
+  },
+  {
+   "word": "told",
+   "start": 21.44,
+   "end": 21.64
+  },
+  {
+   "word": "me",
+   "start": 21.64,
+   "end": 21.78
+  },
+  {
+   "word": "to",
+   "start": 21.78,
+   "end": 21.9
+  },
+  {
+   "word": "stand",
+   "start": 21.9,
+   "end": 22.18
+  },
+  {
+   "word": "a",
+   "start": 22.18,
+   "end": 22.32
+  },
+  {
+   "word": "little",
+   "start": 22.32,
+   "end": 22.4
+  },
+  {
+   "word": "bit",
+   "start": 22.4,
+   "end": 22.54
+  },
+  {
+   "word": "outside",
+   "start": 22.54,
+   "end": 23
+  },
+  {
+   "word": "of",
+   "start": 23,
+   "end": 23.38
+  },
+  {
+   "word": "the",
+   "start": 23.38,
+   "end": 23.54
+  },
+  {
+   "word": "range",
+   "start": 23.54,
+   "end": 23.88
+  },
+  {
+   "word": "because",
+   "start": 23.88,
+   "end": 24.1
+  },
+  {
+   "word": "he",
+   "start": 24.1,
+   "end": 24.36
+  },
+  {
+   "word": "said",
+   "start": 24.36,
+   "end": 24.74
+  },
+  {
+   "word": "it's",
+   "start": 24.74,
+   "end": 25.04
+  },
+  {
+   "word": "gonna",
+   "start": 25.04,
+   "end": 25.08
+  },
+  {
+   "word": "be",
+   "start": 25.08,
+   "end": 25.28
+  },
+  {
+   "word": "a",
+   "start": 25.28,
+   "end": 25.4
+  },
+  {
+   "word": "big",
+   "start": 25.4,
+   "end": 25.74
+  },
+  {
+   "word": "surprise",
+   "start": 25.74,
+   "end": 26.12
+  },
+  {
+   "word": "to",
+   "start": 26.12,
+   "end": 26.42
+  },
+  {
+   "word": "everybody.",
+   "start": 26.42,
+   "end": 27.22
+  },
+  {
+   "word": "So",
+   "start": 26.26,
+   "end": 27.1
+  },
+  {
+   "word": "one,",
+   "start": 27.1,
+   "end": 28
+  },
+  {
+   "word": "two,",
+   "start": 28,
+   "end": 28.7
+  },
+  {
+   "word": "three.",
+   "start": 28.7,
+   "end": 29.4
+  },
+  {
+   "word": "Merry",
+   "start": 29.6,
+   "end": 29.8
+  },
+  {
+   "word": "Christmas",
+   "start": 29.8,
+   "end": 30.42
+  },
+  {
+   "word": "everybody.",
+   "start": 30.42,
+   "end": 31.26
+  },
+  {
+   "word": "Oh",
+   "start": 31.26,
+   "end": 33.62
+  },
+  {
+   "word": "what",
+   "start": 33.62,
+   "end": 34.7
+  },
+  {
+   "word": "the",
+   "start": 34.7,
+   "end": 34.98
+  },
+  {
+   "word": "Santa",
+   "start": 34.98,
+   "end": 35.72
+  },
+  {
+   "word": "Santa",
+   "start": 35.72,
+   "end": 36.9
+  },
+  {
+   "word": "Santa",
+   "start": 36.9,
+   "end": 38.12
+  },
+  {
+   "word": "Santa",
+   "start": 38.12,
+   "end": 41.66
+  },
+  {
+   "word": "Santa",
+   "start": 41.66,
+   "end": 42.26
+  },
+  {
+   "word": "Santa",
+   "start": 42.26,
+   "end": 43.72
+  },
+  {
+   "word": "what",
+   "start": 43.72,
+   "end": 45.96
+  },
+  {
+   "word": "the",
+   "start": 45.96,
+   "end": 46.34
+  },
+  {
+   "word": "fuck",
+   "start": 46.34,
+   "end": 46.88
+  },
+  {
+   "word": "Santa",
+   "start": 46.54,
+   "end": 47.46
+  },
+  {
+   "word": "oh",
+   "start": 47.46,
+   "end": 49.02
+  },
+  {
+   "word": "my",
+   "start": 49.02,
+   "end": 49.34
+  },
+  {
+   "word": "days",
+   "start": 49.34,
+   "end": 49.86
+  },
+  {
+   "word": "oh",
+   "start": 49.86,
+   "end": 50.7
+  },
+  {
+   "word": "my",
+   "start": 50.7,
+   "end": 50.94
+  },
+  {
+   "word": "days",
+   "start": 50.94,
+   "end": 51.18
+  },
+  {
+   "word": "Santa",
+   "start": 51.18,
+   "end": 51.52
+  },
+  {
+   "word": "oh",
+   "start": 51.52,
+   "end": 52.08
+  },
+  {
+   "word": "my",
+   "start": 52.08,
+   "end": 52.4
+  },
+  {
+   "word": "days",
+   "start": 52.4,
+   "end": 52.84
+  },
+  {
+   "word": "we",
+   "start": 52.84,
+   "end": 53.06
+  },
+  {
+   "word": "have",
+   "start": 53.06,
+   "end": 53.16
+  },
+  {
+   "word": "to",
+   "start": 53.16,
+   "end": 53.28
+  },
+  {
+   "word": "run",
+   "start": 53.28,
+   "end": 53.48
+  },
+  {
+   "word": "away",
+   "start": 53.48,
+   "end": 53.82
+  },
+  {
+   "word": "and",
+   "start": 53.82,
+   "end": 54.14
+  },
+  {
+   "word": "then",
+   "start": 54.14,
+   "end": 54.26
+  },
+  {
+   "word": "we",
+   "start": 54.26,
+   "end": 54.36
+  },
+  {
+   "word": "managed",
+   "start": 54.36,
+   "end": 54.72
+  },
+  {
+   "word": "to",
+   "start": 54.72,
+   "end": 54.92
+  }
+ ]
+}
