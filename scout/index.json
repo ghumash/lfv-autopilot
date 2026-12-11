@@ -3233,9 +3233,10 @@
   "url": "https://www.instagram.com/reel/DgyPrgpvhHN/"
  },
  "ig_DgyK75pCriV": {
-  "status": "skip: 63s long money-glitch tutorial, near-duplicate of gta6_172_dupeglitch, stock reaches 10 without it",
-  "found": "2026-12-11T02:03:46+00:00",
-  "url": "https://www.instagram.com/reel/DgyK75pCriV/"
+  "status": "new",
+  "found": "2026-12-11T22:03:56+00:00",
+  "url": "https://www.instagram.com/reel/DgyK75pCriV/",
+  "again": true
  },
  "ig_Dgx5_tTRBYf": {
   "status": "skip: 73s long guide, 0.07x usual, weak",
@@ -3355,5 +3356,20 @@
   "status": "skip: Game Awards GOTY reaction, 71 s, 6K views (0.08x usual), not a find; award theme already covered by gta6_184/185; stock 10",
   "found": "2026-12-11T12:03:53+00:00",
   "url": "https://www.instagram.com/reel/Dgy32ZeIrOq/"
+ },
+ "ig_Dg0GmwootAE": {
+  "status": "new",
+  "found": "2026-12-11T22:03:56+00:00",
+  "url": "https://www.instagram.com/reel/Dg0GmwootAE/"
+ },
+ "kc_K7A9P07ZMK1B": {
+  "status": "new",
+  "found": "2026-12-11T22:03:56+00:00",
+  "url": "https://kick.com/sornerking/clips/clip_01M9KA6WSZQ1Z3K7A9P07ZMK1B"
+ },
+ "tc_1584824829": {
+  "status": "new",
+  "found": "2026-12-11T22:03:56+00:00",
+  "url": "https://www.twitch.tv/kaicenat/clip/CogentNimbleMoonKeyboardCat-Egm9z4LnXIH9DDtN"
  }
 }
