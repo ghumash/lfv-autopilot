@@ -112,6 +112,7 @@ def publish(yt, folder: str) -> bool:
 
 
 COVER_LATE = timedelta(hours=6)       # дольше без обложки после загрузки - сбой для доктора (health/open)
+COVER_FIX = datetime(2026, 12, 11, 5, tzinfo=timezone.utc)   # старые без вертикальной (30 шт.) догоняет по лимиту - не сбой
 
 
 def covers_due() -> list[Path]:
@@ -145,7 +146,7 @@ def covers(yt) -> None:
         if ok:
             (job / "thumb.txt").write_text(now.isoformat(timespec="seconds") + "\n", encoding="utf-8")
             print(f"ok: обложка {job.name} (и вертикальная Shorts)")
-        elif pub.get("uploaded") and now - datetime.fromisoformat(pub["uploaded"]) > COVER_LATE:
+        elif pub.get("uploaded") and COVER_FIX < datetime.fromisoformat(pub["uploaded"]) < now - COVER_LATE:
             late.append(job.name)
     if late:
         h = REPO / "health" / "open" / f"{now:%Y-%m-%d}_cover_late.md"

@@ -150,10 +150,13 @@ def put_cover(yt, vid: str, cover: Path, force: bool = False) -> bool:
     но только после обработки видео: поставленная раньше - только горизонтальная (так у семейного канала 2026-12-03 и
     у LFV 2026-12-11). Видео ещё обрабатывается - False, ничего не ставим, следующий запуск догонит."""
     def state():
-        v = yt.videos().list(part="snippet,processingDetails", id=vid).execute().get("items", [])
+        v = yt.videos().list(part="snippet,status,processingDetails", id=vid).execute().get("items", [])
         return v[0] if v else None
     v = state()
-    if not v or v.get("processingDetails", {}).get("processingStatus") != "succeeded":
+    proc = (v or {}).get("processingDetails", {}).get("processingStatus")
+    up = (v or {}).get("status", {}).get("uploadStatus")
+    if not v or (proc != "succeeded" and up != "processed"):   # 4K60 доделывается часами, а ролик уже готов (processed)
+        print(f"  {vid}: обработка {proc}, загрузка {up} - обложку позже")
         return False
     if force or "shortsAspectRatio" not in v["snippet"].get("thumbnails", {}):
         yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
