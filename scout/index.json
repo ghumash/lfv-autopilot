@@ -3279,9 +3279,10 @@
   "again": true
  },
  "ig_DgysCDviXgn": {
-  "status": "skip: 65s award-speech reaction, no GTA 6 gameplay",
-  "found": "2026-12-11T06:03:51+00:00",
-  "url": "https://www.instagram.com/reel/DgysCDviXgn/"
+  "status": "new",
+  "found": "2026-12-11T10:04:02+00:00",
+  "url": "https://www.instagram.com/reel/DgysCDviXgn/",
+  "again": true
  },
  "ig_DgyjedwCgk0": {
   "status": "skip: GTA 5 footage, not GTA 6",
@@ -3307,5 +3308,45 @@
   "status": "skip: 65 s hideout guide, vs_usual 0.96, stock already 10",
   "found": "2026-12-11T08:03:45+00:00",
   "url": "https://www.instagram.com/reel/DgyhMFDxVi1/"
+ },
+ "ig_DgyrJBBianS": {
+  "status": "new",
+  "found": "2026-12-11T10:04:02+00:00",
+  "url": "https://www.instagram.com/reel/DgyrJBBianS/"
+ },
+ "ig_DgyvTProKDI": {
+  "status": "new",
+  "found": "2026-12-11T10:04:02+00:00",
+  "url": "https://www.instagram.com/reel/DgyvTProKDI/"
+ },
+ "ig_DgyxHQWo7c_": {
+  "status": "new",
+  "found": "2026-12-11T10:04:02+00:00",
+  "url": "https://www.instagram.com/reel/DgyxHQWo7c_/"
+ },
+ "ig_DgyxZxjiRST": {
+  "status": "new",
+  "found": "2026-12-11T10:04:02+00:00",
+  "url": "https://www.instagram.com/reel/DgyxZxjiRST/"
+ },
+ "ig_DgyyN5RBlfd": {
+  "status": "new",
+  "found": "2026-12-11T10:04:02+00:00",
+  "url": "https://www.instagram.com/reel/DgyyN5RBlfd/"
+ },
+ "kc_XSJE143N9RC3": {
+  "status": "new",
+  "found": "2026-12-11T10:04:02+00:00",
+  "url": "https://kick.com/mannin1337/clips/clip_01M9H1XDM8ZM1JXSJE143N9RC3"
+ },
+ "kc_YCH12DZBW59W": {
+  "status": "new",
+  "found": "2026-12-11T10:04:02+00:00",
+  "url": "https://kick.com/bamanmistre/clips/clip_01M9GZ050MA0S5YCH12DZBW59W"
+ },
+ "kc_AFBX308EPV32": {
+  "status": "new",
+  "found": "2026-12-11T10:04:02+00:00",
+  "url": "https://kick.com/poncito/clips/clip_01M9F9TQHRDWPTAFBX308EPV32"
  }
 }
