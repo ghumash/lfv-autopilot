@@ -1,0 +1,32 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 178,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_DgwDdaXCnG0.mp4",
+ "prep": {
+  "game": "0,480,720,800",
+  "cam": "150,20,420,310",
+  "clean": []
+ },
+ "start": 0.0,
+ "end": 56.3,
+ "trim_reason": "cut the creator's own 'follow me' outro",
+ "streamer": "eyszo",
+ "source_url": "https://www.instagram.com/reel/DgwDdaXCnG0/",
+ "hook": "GTA 5 crashes feel *fake* after GTA 6",
+ "punches": [
+  13.3,
+  23.0
+ ],
+ "title": "GTA 5 Car Crashes Feel FAKE After GTA 6 😭",
+ "cover": {
+  "text": "ZERO *DAMAGE*",
+  "t": 23.5,
+  "face": "right"
+ }
+}

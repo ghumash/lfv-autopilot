@@ -1,0 +1,31 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 180,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_DgtNcRUBQmv.mp4",
+ "prep": {
+  "game": "0,490,720,790",
+  "cam": "180,20,420,310",
+  "clean": []
+ },
+ "start": 0.0,
+ "end": 43.3,
+ "streamer": "its_egg24",
+ "source_url": "https://www.instagram.com/reel/DgtNcRUBQmv/",
+ "hook": "He killed the *immortal man* in GTA 6",
+ "punches": [
+  29.5,
+  38.0
+ ],
+ "title": "The Immortal Man Is NOT Immortal in GTA 6 💀",
+ "cover": {
+  "text": "NOT *IMMORTAL*",
+  "t": 30.0,
+  "face": "right"
+ }
+}

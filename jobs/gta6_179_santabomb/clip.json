@@ -1,0 +1,38 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 179,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_Dgxl08OIS_T.mp4",
+ "prep": {
+  "game": "0,490,720,790",
+  "cam": "140,20,420,310",
+  "clean": []
+ },
+ "start": 0.0,
+ "end": 54.9,
+ "trim_reason": "drop the closing map screens after the escape",
+ "cuts": [
+  [
+   11.3,
+   15.9
+  ]
+ ],
+ "streamer": "1chr1zz",
+ "source_url": "https://www.instagram.com/reel/Dgxl08OIS_T/",
+ "hook": "Santa's Christmas gift *blew up* Vice City",
+ "punches": [
+  34.5,
+  38.5
+ ],
+ "title": "Santa's Christmas Gift BLEW UP Vice City in GTA 6 💥",
+ "cover": {
+  "text": "CHRISTMAS *BOOM*",
+  "t": 33.4,
+  "face": "right"
+ }
+}

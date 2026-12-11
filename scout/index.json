@@ -2981,7 +2981,7 @@
   "url": "https://www.instagram.com/reel/DgtKVMTKvq7/"
  },
  "ig_DgtNcRUBQmv": {
-  "status": "skip: weak (immortal man NPC), stock >=10",
+  "status": "taken: gta6_180_immortalfall",
   "found": "2026-12-09T06:03:47+00:00",
   "url": "https://www.instagram.com/reel/DgtNcRUBQmv/"
  },
@@ -3152,7 +3152,7 @@
   "url": "https://www.instagram.com/reel/DgwAF9fNrgM/"
  },
  "ig_DgwDdaXCnG0": {
-  "status": "new",
+  "status": "taken: gta6_178_gta5crash",
   "found": "2026-12-11T00:04:37+00:00",
   "url": "https://www.instagram.com/reel/DgwDdaXCnG0/",
   "again": true
@@ -3218,12 +3218,12 @@
   "url": "https://kick.com/xenathewitch/clips/clip_01M9F9T4DW1WWJRZ3SM8K1FD3Q"
  },
  "ig_Dgxl08OIS_T": {
-  "status": "new",
+  "status": "taken: gta6_179_santabomb",
   "found": "2026-12-11T00:04:37+00:00",
   "url": "https://www.instagram.com/reel/Dgxl08OIS_T/"
  },
  "ig_DgxodKSBXoI": {
-  "status": "new",
+  "status": "skip: duplicate of gta6_159_militarybase (same itshipe_ military-base stealth run), 0.19x",
   "found": "2026-12-11T00:04:37+00:00",
   "url": "https://www.instagram.com/reel/DgxodKSBXoI/"
  }
