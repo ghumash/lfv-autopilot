@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 54.6,
+ "end": 53.2,
  "words": [
   {
    "word": "Game",
@@ -520,11 +520,11 @@
   {
    "word": "happens",
    "start": 31.88,
-   "end": 32.28
+   "end": 32.26
   },
   {
    "word": "when",
-   "start": 32.28,
+   "start": 32.26,
    "end": 33.04
   },
   {
@@ -540,31 +540,31 @@
   {
    "word": "real",
    "start": 34.42,
-   "end": 34.56
+   "end": 34.58
   },
   {
    "word": "people,",
-   "start": 34.56,
+   "start": 34.58,
    "end": 35.18
   },
   {
    "word": "real",
    "start": 34.7,
-   "end": 35.28
+   "end": 35.3
   },
   {
    "word": "creatives",
-   "start": 35.28,
+   "start": 35.3,
    "end": 35.82
   },
   {
    "word": "come",
    "start": 35.82,
-   "end": 36.08
+   "end": 36.1
   },
   {
    "word": "together",
-   "start": 36.08,
+   "start": 36.1,
    "end": 36.54
   },
   {
@@ -575,11 +575,11 @@
   {
    "word": "collaborate",
    "start": 37.3,
-   "end": 37.88
+   "end": 37.9
   },
   {
    "word": "on",
-   "start": 37.88,
+   "start": 37.9,
    "end": 39.16
   },
   {
@@ -590,11 +590,11 @@
   {
    "word": "Not",
    "start": 39.82,
-   "end": 39.86
+   "end": 39.88
   },
   {
    "word": "just",
-   "start": 39.86,
+   "start": 39.88,
    "end": 40.14
   },
   {
@@ -619,17 +619,17 @@
   },
   {
    "word": "but",
-   "start": 41.66,
+   "start": 41.62,
    "end": 41.8
   },
   {
    "word": "people.",
    "start": 41.8,
-   "end": 42.3
+   "end": 42.78
   },
   {
    "word": "And",
-   "start": 42.3,
+   "start": 42.78,
    "end": 42.88
   },
   {
@@ -680,11 +680,11 @@
   {
    "word": "work",
    "start": 45.66,
-   "end": 45.86
+   "end": 45.88
   },
   {
    "word": "with,",
-   "start": 45.86,
+   "start": 45.88,
    "end": 46.06
   },
   {
@@ -695,26 +695,26 @@
   {
    "word": "privilege",
    "start": 46.4,
-   "end": 46.9
+   "end": 46.92
   },
   {
    "word": "of",
-   "start": 46.9,
+   "start": 46.92,
    "end": 47.12
   },
   {
    "word": "working",
-   "start": 46.64,
-   "end": 47.38
+   "start": 47.12,
+   "end": 47.36
   },
   {
    "word": "with.",
-   "start": 47.38,
+   "start": 47.36,
    "end": 47.74
   },
   {
    "word": "And",
-   "start": 47.74,
+   "start": 47.66,
    "end": 47.8
   },
   {
@@ -730,11 +730,11 @@
   {
    "word": "these",
    "start": 48.16,
-   "end": 48.36
+   "end": 48.38
   },
   {
    "word": "people",
-   "start": 48.36,
+   "start": 48.38,
    "end": 48.72
   },
   {
@@ -745,16 +745,16 @@
   {
    "word": "tirelessly",
    "start": 48.96,
-   "end": 49.52
+   "end": 49.54
   },
   {
    "word": "day",
-   "start": 49.52,
-   "end": 49.82
+   "start": 49.54,
+   "end": 49.84
   },
   {
    "word": "in",
-   "start": 49.82,
+   "start": 49.84,
    "end": 49.94
   },
   {
@@ -780,62 +780,47 @@
   {
    "word": "make",
    "start": 51.14,
-   "end": 51.34
+   "end": 51.36
   },
   {
    "word": "sure",
-   "start": 51.34,
-   "end": 51.62
+   "start": 51.36,
+   "end": 51.64
   },
   {
    "word": "that",
-   "start": 51.62,
+   "start": 51.64,
    "end": 51.84
   },
   {
    "word": "this",
-   "start": 51.36,
-   "end": 52.02
+   "start": 51.84,
+   "end": 52
   },
   {
    "word": "game",
-   "start": 52.02,
+   "start": 52,
    "end": 52.18
   },
   {
    "word": "was",
    "start": 52.18,
-   "end": 52.34
+   "end": 52.32
   },
   {
    "word": "done",
-   "start": 52.34,
-   "end": 52.48
+   "start": 52.32,
+   "end": 52.46
   },
   {
    "word": "eight",
-   "start": 52.48,
+   "start": 52.46,
    "end": 52.74
   },
   {
    "word": "years.",
    "start": 52.74,
-   "end": 53.54
-  },
-  {
-   "word": "So",
-   "start": 53.54,
    "end": 53.68
-  },
-  {
-   "word": "I",
-   "start": 53.68,
-   "end": 54.54
-  },
-  {
-   "word": "was...",
-   "start": 54.54,
-   "end": 55.08
   }
  ]
 }
