@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 40.0,
+ "end": 31.4,
  "words": [
   {
    "word": "Wait,",
@@ -229,28 +229,8 @@
   },
   {
    "word": "What?",
-   "start": 30.5,
-   "end": 31.24
-  },
-  {
-   "word": "Oh,",
-   "start": 37.2,
-   "end": 37.58
-  },
-  {
-   "word": "he",
-   "start": 37.58,
-   "end": 37.72
-  },
-  {
-   "word": "looks",
-   "start": 37.72,
-   "end": 37.92
-  },
-  {
-   "word": "crazy!",
-   "start": 37.92,
-   "end": 39.08
+   "start": 30.52,
+   "end": 31.06
   }
  ]
 }
