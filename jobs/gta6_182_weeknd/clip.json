@@ -1,0 +1,29 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 182,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_DgyhGxzCWlv.mp4",
+ "prep": {
+  "game": "0,590,720,690",
+  "cam": "150,20,420,310",
+  "clean": []
+ },
+ "start": 0.0,
+ "end": 40.0,
+ "trim_reason": "65s Reel, second half is a repeat of dark silhouette shots; cut after the 'he looks crazy' reaction",
+ "streamer": "nixstahh",
+ "source_url": "https://www.instagram.com/reel/DgyhGxzCWlv/",
+ "hook": "The *Weeknd* is in GTA 6?!",
+ "punches": [2.3, 25.2],
+ "title": "The Weeknd Is Actually in GTA 6 😭",
+ "cover": {
+  "text": "WEEKND *IN GTA 6*",
+  "t": 4.0,
+  "face": "right"
+ }
+}
