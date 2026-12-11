@@ -1,0 +1,21 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 185,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_DgysCDviXgn.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "0,0,720,500", "clean": []},
+ "start": 0.0,
+ "end": 54.6,
+ "trim_reason": "full Reel is 65 s, over the 60 s Shorts limit; cut ends after the thank-you to Rockstar's team, before the repeated sign-off",
+ "streamer": "nixstahh",
+ "source_url": "https://www.instagram.com/reel/DgysCDviXgn/",
+ "hook": "Lucia's actress just *won* at the Game Awards",
+ "punches": [3.6, 14.5, 39.8],
+ "title": "GTA 6 Lucia WINS Best Performance and Streamer Goes Wild 🏆",
+ "cover": {"text": "LUCIA *WON*", "t": 3.6}
+}
