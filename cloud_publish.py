@@ -3,14 +3,16 @@
 Клип готов к выходу, когда в jobs/<папка>/ есть approved.txt (его ставит Claude после проверки кадров) и
 caption.txt (подпись для Instagram/Facebook/TikTok), а в релизе «clips» - <папка>_full.mp4, <папка>.mp4 и обложки.
 Скрипт для каждого такого клипа без published.json:
-  1) грузит <папка>_full.mp4 на YouTube на ближайший свободный час 9-23 ET (fast_slot, не ждёт сетку 5 слотов;
-     обложка - <папка>_yt.jpg);
+  1) грузит <папка>_full.mp4 на YouTube на ближайший свободный час 9-23 ET (fast_slot, не ждёт сетку 5 слотов);
   2) ставит тот же клип в очередь Instagram/Facebook (queue.json) на то же время, подпись -> captions/;
   3) дописывает videos.json (для аналитики) и jobs/<папка>/published.json.
 Ровно, без рывков (Тигран 2026-11-28: «YouTube любит стабильность»): за запуск - не больше одного клипа, между загрузками
 не меньше GAP, за сутки не больше DAY_CAP (суточный лимит канала ~10 - запас, чтобы не упираться и расписание не пустело).
 Очередь - сначала самые свежие одобренные (больший номер папки). Выход - не раньше чем через LEAD (3 ч, HD успевает).
 На суточном лимите загрузок YouTube тихо останавливается - следующий час будильник запустит снова.
+Обложка YouTube (<папка>_yt.jpg) - отдельным шагом covers() в каждом запуске (каждый час), когда YouTube закончил
+обработку видео: только тогда встаёт и вертикальная обложка для ленты и сетки Shorts (2026-12-11: при обложке сразу после
+загрузки 30 роликов остались без неё). Итог - jobs/<папка>/thumb.txt; лимит обложек - стоп до следующего часа.
 Запуск: python cloud_publish.py (из корня репозитория, окружение как в publish.yml).
 """
 import json
@@ -109,29 +111,75 @@ def publish(yt, folder: str) -> bool:
     return True
 
 
+COVER_LATE = timedelta(hours=6)       # дольше без обложки после загрузки - сбой для доктора (health/open)
+
+
+def covers_due() -> list[Path]:
+    """Выложенные на YouTube без обложки (нет thumb.txt), сначала самые свежие загрузки."""
+    due = []
+    for pj in (REPO / "jobs").glob("*/published.json"):
+        j = json.loads(pj.read_text(encoding="utf-8"))
+        if j.get("youtube") and not (pj.parent / "thumb.txt").exists():
+            due.append((j.get("uploaded") or "", pj.parent))
+    return [d for _, d in sorted(due, key=lambda x: x[0], reverse=True)]
+
+
+def covers(yt) -> None:
+    """Обложки YouTube по одной на ролик, когда YouTube закончил обработку (иначе нет вертикальной для Shorts)."""
+    now = datetime.now(timezone.utc)
+    late = []
+    for job in covers_due():
+        pub = json.loads((job / "published.json").read_text(encoding="utf-8"))
+        d = WORK / job.name
+        d.mkdir(parents=True, exist_ok=True)
+        if not (d / "cover_yt.jpg").exists():
+            for name, target in ((f"{job.name}_yt.jpg", "cover_yt.jpg"), (f"{job.name}.jpg", "cover.jpg")):
+                if subprocess.run(["gh", "release", "download", "clips", "-p", name, "-O", str(d / target), "--clobber"],
+                                  capture_output=True).returncode == 0:
+                    break
+        try:
+            ok = yt_upload.set_thumb(yt, pub["youtube"], d)
+        except yt_upload.LimitReached:
+            print("лимит обложек YouTube - остальные в следующий запуск")
+            break
+        if ok:
+            (job / "thumb.txt").write_text(now.isoformat(timespec="seconds") + "\n", encoding="utf-8")
+            print(f"ok: обложка {job.name} (и вертикальная Shorts)")
+        elif pub.get("uploaded") and now - datetime.fromisoformat(pub["uploaded"]) > COVER_LATE:
+            late.append(job.name)
+    if late:
+        h = REPO / "health" / "open" / f"{now:%Y-%m-%d}_cover_late.md"
+        h.parent.mkdir(parents=True, exist_ok=True)
+        h.write_text("# Сбой: обложки YouTube не встали\n\nБольше 6 ч после загрузки нет своей обложки (или вертикальной "
+                     "для Shorts):\n" + "".join(f"- {f}\n" for f in late) + "\nПричины: нет файла обложки в релизе clips, "
+                     "лимит обложек YouTube, видео не обработалось. Смотреть лог publish.yml.\n", encoding="utf-8")
+
+
 def main():
     ready = sorted((p.parent.name for p in (REPO / "jobs").glob("*/approved.txt")
                     if not (p.parent / "published.json").exists() and (p.parent / "caption.txt").exists()),
                    key=lambda f: int(f.split("_")[1]) if f.split("_")[1:2] and f.split("_")[1].isdigit() else 0, reverse=True)
+    yt = None
     if not ready:
         print("нечего публиковать")
-        return
-    now = datetime.now(timezone.utc)
-    done = []
-    for pj in (REPO / "jobs").glob("*/published.json"):
-        up = json.loads(pj.read_text(encoding="utf-8")).get("uploaded")
-        if up:
-            done.append(datetime.fromisoformat(up))
-    day = [d for d in done if now - d < timedelta(hours=24)]
-    if len(day) >= DAY_CAP:
-        print(f"за сутки уже {len(day)} загрузок (потолок {DAY_CAP}) - ждём; в очереди {len(ready)}")
-        return
-    if done and now - max(done) < GAP:
-        print(f"последняя загрузка {(now - max(done)).seconds // 60} мин назад (интервал {GAP}) - ждём; в очереди {len(ready)}")
-        return
-    yt = yt_upload.service(interactive=False)
-    publish(yt, ready[0])
-    print(f"в очереди осталось {len(ready) - 1}")
+    else:
+        now = datetime.now(timezone.utc)
+        done = []
+        for pj in (REPO / "jobs").glob("*/published.json"):
+            up = json.loads(pj.read_text(encoding="utf-8")).get("uploaded")
+            if up:
+                done.append(datetime.fromisoformat(up))
+        day = [d for d in done if now - d < timedelta(hours=24)]
+        if len(day) >= DAY_CAP:
+            print(f"за сутки уже {len(day)} загрузок (потолок {DAY_CAP}) - ждём; в очереди {len(ready)}")
+        elif done and now - max(done) < GAP:
+            print(f"последняя загрузка {(now - max(done)).seconds // 60} мин назад (интервал {GAP}) - ждём; в очереди {len(ready)}")
+        else:
+            yt = yt_upload.service(interactive=False)
+            publish(yt, ready[0])
+            print(f"в очереди осталось {len(ready) - 1}")
+    if covers_due():
+        covers(yt or yt_upload.service(interactive=False))
 
 
 if __name__ == "__main__":

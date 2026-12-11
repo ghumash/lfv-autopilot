@@ -1,7 +1,11 @@
 # Публикация проверенных клипов с сервера (исходник - pipeline/cloud/publish.yml в репозитории Claude):
 # YouTube (отложенный выход) + очередь Instagram/Facebook на то же время. Скрипт - cloud_publish.py.
+# Обложки YouTube - тем же скриптом каждый час, когда YouTube обработал видео (иначе нет вертикальной для Shorts):
+# jobs/<папка>/thumb.txt. Поэтому запуск и по часам, и когда публиковать нечего, но обложка ещё не стоит.
 name: publish
 on:
+  schedule:
+    - cron: "47 * * * *"          # запасной час: будильник tick.txt бывает пропущен, обложки не должны ждать
   workflow_dispatch:
   push:
     branches: [main]
@@ -23,7 +27,8 @@ jobs:
         id: check
         run: |
           n=0; for a in jobs/*/approved.txt; do [ -f "$a" ] || continue; d=$(dirname "$a"); [ -f "$d/published.json" ] || n=$((n+1)); done
-          echo "n=$n" >> $GITHUB_OUTPUT; echo "к публикации: $n"
+          c=0; for p in jobs/*/published.json; do [ -f "$p" ] || continue; [ -f "$(dirname "$p")/thumb.txt" ] || c=$((c+1)); done
+          echo "к публикации: $n, без обложки: $c"; echo "n=$((n+c))" >> $GITHUB_OUTPUT
       - uses: actions/setup-python@v6
         if: steps.check.outputs.n != '0'
         with:
@@ -44,8 +49,8 @@ jobs:
         run: |
           git config user.name "lfv-publish"
           git config user.email "lfv-publish@users.noreply.github.com"
-          git add queue.json captions videos.json jobs; [ -f thumbs_done.json ] && git add thumbs_done.json
+          git add queue.json captions videos.json jobs; [ -f thumbs_done.json ] && git add thumbs_done.json; [ -d health ] && git add health
           git diff --cached --quiet && exit 0
-          git commit -m "publish: new clips queued"
+          git commit -m "publish: clips and covers"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
           exit 1

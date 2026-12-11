@@ -132,10 +132,8 @@ def upload(yt, folder: Path, at: datetime, dry: bool) -> str:
         st, resp = req.next_chunk()
         if st:
             print(f"  {int(st.progress() * 100)}%", flush=True)
-    try:
-        set_thumb(yt, resp["id"], folder)
-    except LimitReached:
-        pass                                              # поставит `thumbs` завтра
+    # обложку сразу не ставим: до конца обработки YouTube ставит только горизонтальную, вертикальной в ленте и сетке
+    # Shorts нет (2026-12-11: 30 роликов без неё). Ставит cloud_publish.covers() каждый час, когда обработка закончена.
     return resp["id"]
 
 
@@ -146,8 +144,26 @@ class LimitReached(Exception):
 THUMBS = Path(__file__).with_name("thumbs_done.json")     # какие обложки (id: хеш cover.jpg) уже стоят на YouTube
 
 
+def put_cover(yt, vid: str, cover: Path, force: bool = False) -> bool:
+    """Своя обложка ролику, вертикальная для Shorts тоже (лента и сетка Shorts в приложении). True - вертикальная стоит.
+    С 2026-11-03 thumbnails.set ставит и вертикальную (snippet.thumbnails.shortsAspectRatio, картинка sardefault.jpg),
+    но только после обработки видео: поставленная раньше - только горизонтальная (так у семейного канала 2026-12-03 и
+    у LFV 2026-12-11). Видео ещё обрабатывается - False, ничего не ставим, следующий запуск догонит."""
+    def state():
+        v = yt.videos().list(part="snippet,processingDetails", id=vid).execute().get("items", [])
+        return v[0] if v else None
+    v = state()
+    if not v or v.get("processingDetails", {}).get("processingStatus") != "succeeded":
+        return False
+    if force or "shortsAspectRatio" not in v["snippet"].get("thumbnails", {}):
+        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
+        v = state()
+    return bool(v) and "shortsAspectRatio" in v["snippet"].get("thumbnails", {})
+
+
 def set_thumb(yt, vid: str, folder: Path) -> bool:
-    """Своя обложка (cover.jpg) - видна в поиске, на странице канала, в подписках. Лимит YouTube ~10 в сутки (429)."""
+    """Своя обложка (cover_yt.jpg / cover.jpg): видна в поиске, на странице канала, в подписках и в ленте Shorts.
+    Отмечается в thumbs_done.json только когда стоит и вертикальная. Лимит YouTube ~10 в сутки (429) - LimitReached."""
     import hashlib
     import ig_publish
     cover = (next((folder / n for n in ("cover_yt.jpg", "cover.jpg") if (folder / n).exists()), None)
@@ -159,11 +175,14 @@ def set_thumb(yt, vid: str, folder: Path) -> bool:
     if done.get(vid) == mark:
         return True
     try:
-        yt.thumbnails().set(videoId=vid, media_body=MediaFileUpload(str(cover), mimetype="image/jpeg")).execute()
-    except Exception as e:  # noqa: BLE001 - лимит обложек: доставит `thumbs` в следующий раз
+        ok = put_cover(yt, vid, cover, force=vid in done)                       # в done другая отметка - обложку меняли
+    except Exception as e:  # noqa: BLE001 - лимит обложек: доставит следующий запуск
         print(f"  обложка не встала ({folder.name}): {str(e)[:80]}")
-        if "429" in str(e) or "uploadRateLimitExceeded" in str(e):
+        if "429" in str(e) or "uploadRateLimitExceeded" in str(e) or "RateLimit" in str(e):
             raise LimitReached() from e
+        return False
+    if not ok:
+        print(f"  обложка {folder.name}: YouTube ещё обрабатывает видео - позже")
         return False
     done[vid] = mark
     THUMBS.write_text(json.dumps(done, indent=1), encoding="utf-8")
