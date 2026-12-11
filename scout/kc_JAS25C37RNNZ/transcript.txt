@@ -1,0 +1,4 @@
+[0.1] We are going to go to the screen.
+[30.0] I'm sorry.
+[60.0] I'm sorry.
+[90.0] .
