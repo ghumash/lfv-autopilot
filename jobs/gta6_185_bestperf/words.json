@@ -1,0 +1,841 @@
+{
+ "start": 0.0,
+ "end": 54.6,
+ "words": [
+  {
+   "word": "Game",
+   "start": 0,
+   "end": 0.2
+  },
+  {
+   "word": "award",
+   "start": 0.2,
+   "end": 0.62
+  },
+  {
+   "word": "goes",
+   "start": 0.62,
+   "end": 1.12
+  },
+  {
+   "word": "to",
+   "start": 1.12,
+   "end": 1.48
+  },
+  {
+   "word": "Manny",
+   "start": 1.48,
+   "end": 1.84
+  },
+  {
+   "word": "L.",
+   "start": 1.84,
+   "end": 2.52
+  },
+  {
+   "word": "Perez.",
+   "start": 2.52,
+   "end": 2.9
+  },
+  {
+   "word": "Let's",
+   "start": 2.92,
+   "end": 3.26
+  },
+  {
+   "word": "go!",
+   "start": 3.26,
+   "end": 3.72
+  },
+  {
+   "word": "Lucia",
+   "start": 3.72,
+   "end": 4.32
+  },
+  {
+   "word": "wins,",
+   "start": 4.32,
+   "end": 4.94
+  },
+  {
+   "word": "baby!",
+   "start": 4.94,
+   "end": 5.6
+  },
+  {
+   "word": "Let's",
+   "start": 6.12,
+   "end": 6.48
+  },
+  {
+   "word": "go!",
+   "start": 6.48,
+   "end": 7.02
+  },
+  {
+   "word": "Oh",
+   "start": 7.02,
+   "end": 7.26
+  },
+  {
+   "word": "my",
+   "start": 7.26,
+   "end": 7.4
+  },
+  {
+   "word": "gosh,",
+   "start": 7.4,
+   "end": 7.7
+  },
+  {
+   "word": "she's",
+   "start": 7.7,
+   "end": 7.9
+  },
+  {
+   "word": "so",
+   "start": 7.9,
+   "end": 8.08
+  },
+  {
+   "word": "hype,",
+   "start": 8.08,
+   "end": 8.5
+  },
+  {
+   "word": "bro.",
+   "start": 8.5,
+   "end": 8.76
+  },
+  {
+   "word": "Let's",
+   "start": 8.78,
+   "end": 9.18
+  },
+  {
+   "word": "see",
+   "start": 9.18,
+   "end": 9.26
+  },
+  {
+   "word": "her",
+   "start": 9.26,
+   "end": 9.38
+  },
+  {
+   "word": "speech.",
+   "start": 9.38,
+   "end": 10.02
+  },
+  {
+   "word": "Goodness,",
+   "start": 9.94,
+   "end": 10.4
+  },
+  {
+   "word": "you",
+   "start": 10.4,
+   "end": 10.46
+  },
+  {
+   "word": "know,",
+   "start": 10.46,
+   "end": 10.8
+  },
+  {
+   "word": "I",
+   "start": 10.8,
+   "end": 10.92
+  },
+  {
+   "word": "had",
+   "start": 10.92,
+   "end": 11.12
+  },
+  {
+   "word": "this",
+   "start": 11.12,
+   "end": 11.32
+  },
+  {
+   "word": "whole",
+   "start": 11.32,
+   "end": 11.56
+  },
+  {
+   "word": "speech",
+   "start": 11.56,
+   "end": 11.92
+  },
+  {
+   "word": "planned",
+   "start": 11.92,
+   "end": 12.36
+  },
+  {
+   "word": "and",
+   "start": 12.36,
+   "end": 12.56
+  },
+  {
+   "word": "everything,",
+   "start": 12.56,
+   "end": 13.44
+  },
+  {
+   "word": "but,",
+   "start": 12.5,
+   "end": 13.88
+  },
+  {
+   "word": "you",
+   "start": 13.88,
+   "end": 13.9
+  },
+  {
+   "word": "know,",
+   "start": 13.9,
+   "end": 14.18
+  },
+  {
+   "word": "I",
+   "start": 14.18,
+   "end": 14.32
+  },
+  {
+   "word": "feel",
+   "start": 14.32,
+   "end": 14.5
+  },
+  {
+   "word": "like",
+   "start": 14.5,
+   "end": 14.62
+  },
+  {
+   "word": "I'm",
+   "start": 14.62,
+   "end": 14.72
+  },
+  {
+   "word": "gonna",
+   "start": 14.72,
+   "end": 14.76
+  },
+  {
+   "word": "win",
+   "start": 14.76,
+   "end": 14.86
+  },
+  {
+   "word": "it.",
+   "start": 14.86,
+   "end": 15.48
+  },
+  {
+   "word": "Sorry,",
+   "start": 14.5,
+   "end": 15.44
+  },
+  {
+   "word": "Rockstar.",
+   "start": 15.44,
+   "end": 16.16
+  },
+  {
+   "word": "Honestly,",
+   "start": 17.5,
+   "end": 18.08
+  },
+  {
+   "word": "I'm",
+   "start": 18.08,
+   "end": 18.18
+  },
+  {
+   "word": "truly",
+   "start": 18.18,
+   "end": 18.44
+  },
+  {
+   "word": "humbled",
+   "start": 18.44,
+   "end": 18.76
+  },
+  {
+   "word": "to",
+   "start": 18.76,
+   "end": 18.96
+  },
+  {
+   "word": "be",
+   "start": 18.96,
+   "end": 19.08
+  },
+  {
+   "word": "up",
+   "start": 19.08,
+   "end": 19.24
+  },
+  {
+   "word": "here,",
+   "start": 19.24,
+   "end": 19.9
+  },
+  {
+   "word": "and",
+   "start": 19.5,
+   "end": 20.04
+  },
+  {
+   "word": "I",
+   "start": 20.04,
+   "end": 20.1
+  },
+  {
+   "word": "want",
+   "start": 20.1,
+   "end": 20.18
+  },
+  {
+   "word": "to",
+   "start": 20.18,
+   "end": 20.26
+  },
+  {
+   "word": "say",
+   "start": 20.26,
+   "end": 20.38
+  },
+  {
+   "word": "thank",
+   "start": 20.38,
+   "end": 20.6
+  },
+  {
+   "word": "you",
+   "start": 20.6,
+   "end": 20.74
+  },
+  {
+   "word": "to",
+   "start": 20.74,
+   "end": 20.86
+  },
+  {
+   "word": "the",
+   "start": 20.86,
+   "end": 20.96
+  },
+  {
+   "word": "nominees",
+   "start": 20.96,
+   "end": 21.32
+  },
+  {
+   "word": "that",
+   "start": 21.32,
+   "end": 21.54
+  },
+  {
+   "word": "were",
+   "start": 21.54,
+   "end": 21.64
+  },
+  {
+   "word": "also",
+   "start": 21.64,
+   "end": 21.86
+  },
+  {
+   "word": "in",
+   "start": 21.86,
+   "end": 21.96
+  },
+  {
+   "word": "this",
+   "start": 21.96,
+   "end": 22.08
+  },
+  {
+   "word": "category.",
+   "start": 22.08,
+   "end": 22.74
+  },
+  {
+   "word": "You",
+   "start": 22.5,
+   "end": 22.84
+  },
+  {
+   "word": "guys",
+   "start": 22.84,
+   "end": 23.02
+  },
+  {
+   "word": "are",
+   "start": 23.02,
+   "end": 23.18
+  },
+  {
+   "word": "amazing,",
+   "start": 23.18,
+   "end": 23.78
+  },
+  {
+   "word": "and",
+   "start": 23.78,
+   "end": 23.86
+  },
+  {
+   "word": "to",
+   "start": 23.86,
+   "end": 23.94
+  },
+  {
+   "word": "everyone",
+   "start": 23.94,
+   "end": 24.22
+  },
+  {
+   "word": "in",
+   "start": 24.22,
+   "end": 24.46
+  },
+  {
+   "word": "this",
+   "start": 24.46,
+   "end": 24.66
+  },
+  {
+   "word": "room.",
+   "start": 24.66,
+   "end": 25.12
+  },
+  {
+   "word": "Seeing",
+   "start": 25.1,
+   "end": 25.58
+  },
+  {
+   "word": "how",
+   "start": 25.58,
+   "end": 26.02
+  },
+  {
+   "word": "great",
+   "start": 26.02,
+   "end": 27.04
+  },
+  {
+   "word": "of,",
+   "start": 27.04,
+   "end": 27.3
+  },
+  {
+   "word": "like,",
+   "start": 27.3,
+   "end": 27.42
+  },
+  {
+   "word": "this",
+   "start": 27.42,
+   "end": 27.52
+  },
+  {
+   "word": "cultural",
+   "start": 27.52,
+   "end": 27.92
+  },
+  {
+   "word": "phenomenon",
+   "start": 27.92,
+   "end": 28.36
+  },
+  {
+   "word": "G.T.",
+   "start": 28.36,
+   "end": 28.88
+  },
+  {
+   "word": "has",
+   "start": 28.88,
+   "end": 29
+  },
+  {
+   "word": "become,",
+   "start": 29,
+   "end": 29.48
+  },
+  {
+   "word": "become.",
+   "start": 29,
+   "end": 29.7
+  },
+  {
+   "word": "I",
+   "start": 29.7,
+   "end": 29.72
+  },
+  {
+   "word": "truly",
+   "start": 29.72,
+   "end": 30.02
+  },
+  {
+   "word": "believe",
+   "start": 30.02,
+   "end": 30.4
+  },
+  {
+   "word": "that",
+   "start": 30.4,
+   "end": 30.6
+  },
+  {
+   "word": "it's",
+   "start": 30.6,
+   "end": 30.76
+  },
+  {
+   "word": "a",
+   "start": 30.76,
+   "end": 30.88
+  },
+  {
+   "word": "testament",
+   "start": 30.88,
+   "end": 31.16
+  },
+  {
+   "word": "of",
+   "start": 31.16,
+   "end": 31.7
+  },
+  {
+   "word": "what",
+   "start": 31.7,
+   "end": 31.88
+  },
+  {
+   "word": "happens",
+   "start": 31.88,
+   "end": 32.28
+  },
+  {
+   "word": "when",
+   "start": 32.28,
+   "end": 33.04
+  },
+  {
+   "word": "actual",
+   "start": 33.04,
+   "end": 33.56
+  },
+  {
+   "word": "artists,",
+   "start": 33.56,
+   "end": 34.42
+  },
+  {
+   "word": "real",
+   "start": 34.42,
+   "end": 34.56
+  },
+  {
+   "word": "people,",
+   "start": 34.56,
+   "end": 35.18
+  },
+  {
+   "word": "real",
+   "start": 34.7,
+   "end": 35.28
+  },
+  {
+   "word": "creatives",
+   "start": 35.28,
+   "end": 35.82
+  },
+  {
+   "word": "come",
+   "start": 35.82,
+   "end": 36.08
+  },
+  {
+   "word": "together",
+   "start": 36.08,
+   "end": 36.54
+  },
+  {
+   "word": "and",
+   "start": 36.54,
+   "end": 37.3
+  },
+  {
+   "word": "collaborate",
+   "start": 37.3,
+   "end": 37.88
+  },
+  {
+   "word": "on",
+   "start": 37.88,
+   "end": 39.16
+  },
+  {
+   "word": "something.",
+   "start": 39.16,
+   "end": 39.82
+  },
+  {
+   "word": "Not",
+   "start": 39.82,
+   "end": 39.86
+  },
+  {
+   "word": "just",
+   "start": 39.86,
+   "end": 40.14
+  },
+  {
+   "word": "systems,",
+   "start": 40.14,
+   "end": 40.84
+  },
+  {
+   "word": "not",
+   "start": 40.84,
+   "end": 40.96
+  },
+  {
+   "word": "just",
+   "start": 40.96,
+   "end": 41.16
+  },
+  {
+   "word": "AI,",
+   "start": 41.16,
+   "end": 41.66
+  },
+  {
+   "word": "but",
+   "start": 41.66,
+   "end": 41.8
+  },
+  {
+   "word": "people.",
+   "start": 41.8,
+   "end": 42.3
+  },
+  {
+   "word": "And",
+   "start": 42.3,
+   "end": 42.88
+  },
+  {
+   "word": "Rockstar",
+   "start": 42.88,
+   "end": 43.18
+  },
+  {
+   "word": "has",
+   "start": 43.18,
+   "end": 43.4
+  },
+  {
+   "word": "5,000",
+   "start": 43.4,
+   "end": 44
+  },
+  {
+   "word": "plus",
+   "start": 44,
+   "end": 44.22
+  },
+  {
+   "word": "employees",
+   "start": 44.22,
+   "end": 44.76
+  },
+  {
+   "word": "that",
+   "start": 44.76,
+   "end": 45.06
+  },
+  {
+   "word": "I've",
+   "start": 45.06,
+   "end": 45.36
+  },
+  {
+   "word": "got",
+   "start": 45.36,
+   "end": 45.5
+  },
+  {
+   "word": "to",
+   "start": 45.5,
+   "end": 45.66
+  },
+  {
+   "word": "work",
+   "start": 45.66,
+   "end": 45.86
+  },
+  {
+   "word": "with,",
+   "start": 45.86,
+   "end": 46.06
+  },
+  {
+   "word": "the",
+   "start": 46.06,
+   "end": 46.4
+  },
+  {
+   "word": "privilege",
+   "start": 46.4,
+   "end": 46.9
+  },
+  {
+   "word": "of",
+   "start": 46.9,
+   "end": 47.12
+  },
+  {
+   "word": "working",
+   "start": 46.64,
+   "end": 47.38
+  },
+  {
+   "word": "with.",
+   "start": 47.38,
+   "end": 47.74
+  },
+  {
+   "word": "And",
+   "start": 47.74,
+   "end": 47.8
+  },
+  {
+   "word": "I've",
+   "start": 47.8,
+   "end": 47.98
+  },
+  {
+   "word": "seen",
+   "start": 47.98,
+   "end": 48.16
+  },
+  {
+   "word": "these",
+   "start": 48.16,
+   "end": 48.36
+  },
+  {
+   "word": "people",
+   "start": 48.36,
+   "end": 48.72
+  },
+  {
+   "word": "work",
+   "start": 48.72,
+   "end": 48.96
+  },
+  {
+   "word": "tirelessly",
+   "start": 48.96,
+   "end": 49.52
+  },
+  {
+   "word": "day",
+   "start": 49.52,
+   "end": 49.82
+  },
+  {
+   "word": "in",
+   "start": 49.82,
+   "end": 49.94
+  },
+  {
+   "word": "and",
+   "start": 49.94,
+   "end": 50.08
+  },
+  {
+   "word": "day",
+   "start": 50.08,
+   "end": 50.2
+  },
+  {
+   "word": "out",
+   "start": 50.2,
+   "end": 50.48
+  },
+  {
+   "word": "to",
+   "start": 50.48,
+   "end": 51.14
+  },
+  {
+   "word": "make",
+   "start": 51.14,
+   "end": 51.34
+  },
+  {
+   "word": "sure",
+   "start": 51.34,
+   "end": 51.62
+  },
+  {
+   "word": "that",
+   "start": 51.62,
+   "end": 51.84
+  },
+  {
+   "word": "this",
+   "start": 51.36,
+   "end": 52.02
+  },
+  {
+   "word": "game",
+   "start": 52.02,
+   "end": 52.18
+  },
+  {
+   "word": "was",
+   "start": 52.18,
+   "end": 52.34
+  },
+  {
+   "word": "done",
+   "start": 52.34,
+   "end": 52.48
+  },
+  {
+   "word": "eight",
+   "start": 52.48,
+   "end": 52.74
+  },
+  {
+   "word": "years.",
+   "start": 52.74,
+   "end": 53.54
+  },
+  {
+   "word": "So",
+   "start": 53.54,
+   "end": 53.68
+  },
+  {
+   "word": "I",
+   "start": 53.68,
+   "end": 54.54
+  },
+  {
+   "word": "was...",
+   "start": 54.54,
+   "end": 55.08
+  }
+ ]
+}
