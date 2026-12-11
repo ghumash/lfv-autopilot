@@ -1,0 +1,20 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 183,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_DgyY0cShHG4.mp4",
+ "prep": {"game": "0,400,720,880", "cam": "170,70,440,330", "clean": []},
+ "start": 0.0,
+ "end": 26.6,
+ "streamer": "its_egg24",
+ "source_url": "https://www.instagram.com/reel/DgyY0cShHG4/",
+ "hook": "20 cars on one *ferry* in GTA 6",
+ "punches": [14.0, 23.5],
+ "title": "He Loaded 20 CARS Onto a Ferry in GTA 6 😭",
+ "cover": {"text": "20 CARS, 1 *FERRY*", "t": 13.0, "face": "right"}
+}
