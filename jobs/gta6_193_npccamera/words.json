@@ -1,0 +1,536 @@
+{
+ "start": 0.0,
+ "end": 29.44,
+ "words": [
+  {
+   "word": "So",
+   "start": 0,
+   "end": 0.12
+  },
+  {
+   "word": "apparently",
+   "start": 0.12,
+   "end": 0.44
+  },
+  {
+   "word": "we",
+   "start": 0.44,
+   "end": 0.66
+  },
+  {
+   "word": "can",
+   "start": 0.66,
+   "end": 0.78
+  },
+  {
+   "word": "get",
+   "start": 0.78,
+   "end": 1.06
+  },
+  {
+   "word": "this",
+   "start": 1.06,
+   "end": 1.3
+  },
+  {
+   "word": "NPC's",
+   "start": 1.3,
+   "end": 2.08
+  },
+  {
+   "word": "DSLR",
+   "start": 2.08,
+   "end": 2.68
+  },
+  {
+   "word": "camera",
+   "start": 2.68,
+   "end": 3.18
+  },
+  {
+   "word": "and",
+   "start": 2.88,
+   "end": 3.52
+  },
+  {
+   "word": "keep",
+   "start": 3.52,
+   "end": 3.78
+  },
+  {
+   "word": "it",
+   "start": 3.78,
+   "end": 3.94
+  },
+  {
+   "word": "for",
+   "start": 3.94,
+   "end": 4.18
+  },
+  {
+   "word": "ourselves",
+   "start": 4.18,
+   "end": 4.56
+  },
+  {
+   "word": "forever.",
+   "start": 4.56,
+   "end": 5.12
+  },
+  {
+   "word": "And",
+   "start": 4.58,
+   "end": 5.2
+  },
+  {
+   "word": "you",
+   "start": 5.2,
+   "end": 5.22
+  },
+  {
+   "word": "can",
+   "start": 5.22,
+   "end": 5.34
+  },
+  {
+   "word": "find",
+   "start": 5.34,
+   "end": 5.52
+  },
+  {
+   "word": "the",
+   "start": 5.52,
+   "end": 5.68
+  },
+  {
+   "word": "NPCs",
+   "start": 5.68,
+   "end": 6.08
+  },
+  {
+   "word": "with",
+   "start": 6.08,
+   "end": 6.18
+  },
+  {
+   "word": "cameras",
+   "start": 6.18,
+   "end": 6.52
+  },
+  {
+   "word": "right",
+   "start": 6.1,
+   "end": 6.8
+  },
+  {
+   "word": "here",
+   "start": 6.8,
+   "end": 7
+  },
+  {
+   "word": "at",
+   "start": 7,
+   "end": 7.16
+  },
+  {
+   "word": "the",
+   "start": 7.16,
+   "end": 7.26
+  },
+  {
+   "word": "Grass",
+   "start": 7.26,
+   "end": 7.62
+  },
+  {
+   "word": "Rivers",
+   "start": 7.62,
+   "end": 7.9
+  },
+  {
+   "word": "Center.",
+   "start": 7.9,
+   "end": 8.54
+  },
+  {
+   "word": "All",
+   "start": 7.98,
+   "end": 8.56
+  },
+  {
+   "word": "we",
+   "start": 8.56,
+   "end": 8.66
+  },
+  {
+   "word": "gotta",
+   "start": 8.66,
+   "end": 8.8
+  },
+  {
+   "word": "do",
+   "start": 8.8,
+   "end": 9.04
+  },
+  {
+   "word": "is",
+   "start": 9.04,
+   "end": 9.16
+  },
+  {
+   "word": "make",
+   "start": 9.16,
+   "end": 9.36
+  },
+  {
+   "word": "it",
+   "start": 9.36,
+   "end": 9.44
+  },
+  {
+   "word": "drop",
+   "start": 9.44,
+   "end": 9.58
+  },
+  {
+   "word": "it.",
+   "start": 9.58,
+   "end": 9.82
+  },
+  {
+   "word": "Run",
+   "start": 9.36,
+   "end": 9.98
+  },
+  {
+   "word": "it",
+   "start": 9.98,
+   "end": 10.14
+  },
+  {
+   "word": "to",
+   "start": 10.14,
+   "end": 10.24
+  },
+  {
+   "word": "him.",
+   "start": 10.24,
+   "end": 11.02
+  },
+  {
+   "word": "Yup,",
+   "start": 10.36,
+   "end": 11.18
+  },
+  {
+   "word": "yup,",
+   "start": 11.18,
+   "end": 11.56
+  },
+  {
+   "word": "yup,",
+   "start": 11.56,
+   "end": 11.94
+  },
+  {
+   "word": "yup,",
+   "start": 11.94,
+   "end": 12.26
+  },
+  {
+   "word": "yup,",
+   "start": 12.26,
+   "end": 12.92
+  },
+  {
+   "word": "yup.",
+   "start": 12.92,
+   "end": 13.5
+  },
+  {
+   "word": "Keep",
+   "start": 13.7,
+   "end": 13.98
+  },
+  {
+   "word": "running",
+   "start": 13.98,
+   "end": 14.16
+  },
+  {
+   "word": "it",
+   "start": 14.16,
+   "end": 14.32
+  },
+  {
+   "word": "to",
+   "start": 14.32,
+   "end": 14.4
+  },
+  {
+   "word": "him.",
+   "start": 14.4,
+   "end": 14.6
+  },
+  {
+   "word": "He",
+   "start": 14.22,
+   "end": 14.94
+  },
+  {
+   "word": "dropped",
+   "start": 14.94,
+   "end": 15.22
+  },
+  {
+   "word": "it,",
+   "start": 15.22,
+   "end": 15.46
+  },
+  {
+   "word": "it",
+   "start": 15.46,
+   "end": 15.54
+  },
+  {
+   "word": "fell",
+   "start": 15.54,
+   "end": 15.84
+  },
+  {
+   "word": "under",
+   "start": 15.84,
+   "end": 16.04
+  },
+  {
+   "word": "the",
+   "start": 16.04,
+   "end": 16.2
+  },
+  {
+   "word": "map,",
+   "start": 16.2,
+   "end": 16.6
+  },
+  {
+   "word": "what",
+   "start": 16.6,
+   "end": 16.66
+  },
+  {
+   "word": "the",
+   "start": 16.66,
+   "end": 16.8
+  },
+  {
+   "word": "fuck?",
+   "start": 16.8,
+   "end": 17.26
+  },
+  {
+   "word": "Push",
+   "start": 17,
+   "end": 17.5
+  },
+  {
+   "word": "him,",
+   "start": 17.5,
+   "end": 18.2
+  },
+  {
+   "word": "grab",
+   "start": 18.2,
+   "end": 18.36
+  },
+  {
+   "word": "him.",
+   "start": 18.36,
+   "end": 19.12
+  },
+  {
+   "word": "We",
+   "start": 19.98,
+   "end": 20.42
+  },
+  {
+   "word": "got",
+   "start": 20.42,
+   "end": 20.64
+  },
+  {
+   "word": "it,",
+   "start": 20.64,
+   "end": 20.88
+  },
+  {
+   "word": "we",
+   "start": 20.88,
+   "end": 21
+  },
+  {
+   "word": "got",
+   "start": 21,
+   "end": 21.16
+  },
+  {
+   "word": "the",
+   "start": 21.16,
+   "end": 21.3
+  },
+  {
+   "word": "camera,",
+   "start": 21.3,
+   "end": 21.96
+  },
+  {
+   "word": "let's",
+   "start": 21.96,
+   "end": 22.22
+  },
+  {
+   "word": "go!",
+   "start": 22.22,
+   "end": 23.02
+  },
+  {
+   "word": "We",
+   "start": 22.66,
+   "end": 23.32
+  },
+  {
+   "word": "actually",
+   "start": 23.32,
+   "end": 23.68
+  },
+  {
+   "word": "have",
+   "start": 23.68,
+   "end": 23.96
+  },
+  {
+   "word": "a",
+   "start": 23.96,
+   "end": 24.06
+  },
+  {
+   "word": "camera",
+   "start": 24.06,
+   "end": 24.36
+  },
+  {
+   "word": "now",
+   "start": 24.36,
+   "end": 24.56
+  },
+  {
+   "word": "in",
+   "start": 24.56,
+   "end": 24.76
+  },
+  {
+   "word": "our",
+   "start": 24.76,
+   "end": 24.88
+  },
+  {
+   "word": "inventory.",
+   "start": 24.88,
+   "end": 25.42
+  },
+  {
+   "word": "You",
+   "start": 24.86,
+   "end": 25.54
+  },
+  {
+   "word": "can",
+   "start": 25.54,
+   "end": 25.66
+  },
+  {
+   "word": "only",
+   "start": 25.66,
+   "end": 25.94
+  },
+  {
+   "word": "zoom",
+   "start": 25.94,
+   "end": 26.36
+  },
+  {
+   "word": "in",
+   "start": 26.36,
+   "end": 26.62
+  },
+  {
+   "word": "and",
+   "start": 26.62,
+   "end": 26.72
+  },
+  {
+   "word": "out,",
+   "start": 26.72,
+   "end": 26.94
+  },
+  {
+   "word": "you",
+   "start": 26.38,
+   "end": 26.98
+  },
+  {
+   "word": "can't",
+   "start": 26.98,
+   "end": 27.24
+  },
+  {
+   "word": "take",
+   "start": 27.24,
+   "end": 27.38
+  },
+  {
+   "word": "any",
+   "start": 27.38,
+   "end": 27.52
+  },
+  {
+   "word": "pictures",
+   "start": 27.52,
+   "end": 27.88
+  },
+  {
+   "word": "with",
+   "start": 27.88,
+   "end": 28.08
+  },
+  {
+   "word": "it,",
+   "start": 28.08,
+   "end": 28.3
+  },
+  {
+   "word": "but",
+   "start": 27.86,
+   "end": 28.5
+  },
+  {
+   "word": "it",
+   "start": 28.5,
+   "end": 28.7
+  },
+  {
+   "word": "does",
+   "start": 28.7,
+   "end": 28.88
+  },
+  {
+   "word": "look",
+   "start": 28.88,
+   "end": 29.1
+  },
+  {
+   "word": "cool.",
+   "start": 29.1,
+   "end": 29.9
+  }
+ ]
+}
