@@ -3409,9 +3409,10 @@
   "url": "https://www.instagram.com/reel/Dg07lkDRcHG/"
  },
  "ig_Dg1MKbozZ5W": {
-  "status": "skip: GTA 5 PS3 footage only, no GTA 6 find",
-  "found": "2026-12-12T06:03:48+00:00",
-  "url": "https://www.instagram.com/reel/Dg1MKbozZ5W/"
+  "status": "new",
+  "found": "2026-12-12T16:03:54+00:00",
+  "url": "https://www.instagram.com/reel/Dg1MKbozZ5W/",
+  "again": true
  },
  "ig_Dg03uxoz-OY": {
   "status": "skip: GTA 5 vs GTA 6 driving comparison, no find; same author skipped above",
@@ -3477,5 +3478,30 @@
   "status": "skip: 178 s sniper-guard gameplay, no find, 0.11x usual; stock is 10",
   "found": "2026-12-12T14:03:39+00:00",
   "url": "https://www.instagram.com/reel/Dg1pwtYRa0m/"
+ },
+ "kc_AHH8SZPQN2KT": {
+  "status": "new",
+  "found": "2026-12-12T16:03:54+00:00",
+  "url": "https://kick.com/thezeusgames/clips/clip_01M9MRN40TNSCHAHH8SZPQN2KT"
+ },
+ "kc_4M8M0YYEB018": {
+  "status": "new",
+  "found": "2026-12-12T16:03:54+00:00",
+  "url": "https://kick.com/roytec/clips/clip_01M9KBWR8KP2A34M8M0YYEB018"
+ },
+ "kc_4V6DV4VWEATZ": {
+  "status": "new",
+  "found": "2026-12-12T16:03:54+00:00",
+  "url": "https://kick.com/thezeusgames/clips/clip_01M9MRYPQ44FM94V6DV4VWEATZ"
+ },
+ "kc_SVG86TFW3RJW": {
+  "status": "new",
+  "found": "2026-12-12T16:03:54+00:00",
+  "url": "https://kick.com/akera-gg/clips/clip_01M9HPHSKZEJ7YSVG86TFW3RJW"
+ },
+ "kc_0DJ6G67S0G8N": {
+  "status": "new",
+  "found": "2026-12-12T16:03:54+00:00",
+  "url": "https://kick.com/kaashplays/clips/clip_01M9H8WSXN8WEY0DJ6G67S0G8N"
  }
 }
