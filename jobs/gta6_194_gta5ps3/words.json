@@ -1,0 +1,911 @@
+{
+ "start": 0.0,
+ "end": 55.0,
+ "words": [
+  {
+   "word": "Oh",
+   "start": 0.2,
+   "end": 0.46
+  },
+  {
+   "word": "my",
+   "start": 0.46,
+   "end": 1.06
+  },
+  {
+   "word": "gosh,",
+   "start": 1.06,
+   "end": 2.1
+  },
+  {
+   "word": "there's",
+   "start": 2.1,
+   "end": 2.64
+  },
+  {
+   "word": "actually",
+   "start": 2.64,
+   "end": 3
+  },
+  {
+   "word": "no",
+   "start": 3,
+   "end": 3.32
+  },
+  {
+   "word": "way",
+   "start": 3.32,
+   "end": 3.52
+  },
+  {
+   "word": "this",
+   "start": 3.52,
+   "end": 3.7
+  },
+  {
+   "word": "is",
+   "start": 3.7,
+   "end": 3.84
+  },
+  {
+   "word": "real",
+   "start": 3.84,
+   "end": 4.1
+  },
+  {
+   "word": "bro.",
+   "start": 4.1,
+   "end": 4.54
+  },
+  {
+   "word": "This",
+   "start": 4.54,
+   "end": 4.96
+  },
+  {
+   "word": "is",
+   "start": 4.96,
+   "end": 5.12
+  },
+  {
+   "word": "GTA",
+   "start": 5.12,
+   "end": 5.5
+  },
+  {
+   "word": "5",
+   "start": 5.5,
+   "end": 5.86
+  },
+  {
+   "word": "on",
+   "start": 5.86,
+   "end": 6.2
+  },
+  {
+   "word": "the",
+   "start": 6.2,
+   "end": 6.36
+  },
+  {
+   "word": "PS3",
+   "start": 6.36,
+   "end": 7.32
+  },
+  {
+   "word": "gang?",
+   "start": 7.32,
+   "end": 7.98
+  },
+  {
+   "word": "Yeah,",
+   "start": 8.28,
+   "end": 8.64
+  },
+  {
+   "word": "this",
+   "start": 8.64,
+   "end": 9.02
+  },
+  {
+   "word": "couldn't",
+   "start": 9.02,
+   "end": 9.34
+  },
+  {
+   "word": "have",
+   "start": 9.34,
+   "end": 9.48
+  },
+  {
+   "word": "been",
+   "start": 9.48,
+   "end": 9.62
+  },
+  {
+   "word": "released.",
+   "start": 9.62,
+   "end": 10.06
+  },
+  {
+   "word": "This",
+   "start": 10.06,
+   "end": 10.18
+  },
+  {
+   "word": "is",
+   "start": 10.18,
+   "end": 10.32
+  },
+  {
+   "word": "literally",
+   "start": 10.32,
+   "end": 10.58
+  },
+  {
+   "word": "San",
+   "start": 10.58,
+   "end": 10.94
+  },
+  {
+   "word": "Andreas",
+   "start": 10.94,
+   "end": 11.26
+  },
+  {
+   "word": "right",
+   "start": 11.26,
+   "end": 11.56
+  },
+  {
+   "word": "here",
+   "start": 11.56,
+   "end": 11.68
+  },
+  {
+   "word": "bro.",
+   "start": 11.68,
+   "end": 12.04
+  },
+  {
+   "word": "How",
+   "start": 12.22,
+   "end": 12.38
+  },
+  {
+   "word": "did",
+   "start": 12.38,
+   "end": 12.54
+  },
+  {
+   "word": "they",
+   "start": 12.54,
+   "end": 12.64
+  },
+  {
+   "word": "release",
+   "start": 12.64,
+   "end": 12.94
+  },
+  {
+   "word": "this",
+   "start": 12.94,
+   "end": 13.16
+  },
+  {
+   "word": "game",
+   "start": 13.16,
+   "end": 13.46
+  },
+  {
+   "word": "dude?",
+   "start": 13.46,
+   "end": 13.68
+  },
+  {
+   "word": "Yeah,",
+   "start": 13.68,
+   "end": 14.36
+  },
+  {
+   "word": "everybody",
+   "start": 14.36,
+   "end": 14.66
+  },
+  {
+   "word": "in",
+   "start": 14.66,
+   "end": 14.86
+  },
+  {
+   "word": "my",
+   "start": 14.86,
+   "end": 14.92
+  },
+  {
+   "word": "comments",
+   "start": 14.92,
+   "end": 15.22
+  },
+  {
+   "word": "have",
+   "start": 15.22,
+   "end": 15.4
+  },
+  {
+   "word": "been",
+   "start": 15.4,
+   "end": 15.46
+  },
+  {
+   "word": "saying",
+   "start": 15.46,
+   "end": 15.62
+  },
+  {
+   "word": "GTA",
+   "start": 15.16,
+   "end": 15.88
+  },
+  {
+   "word": "5",
+   "start": 15.88,
+   "end": 16.08
+  },
+  {
+   "word": "is",
+   "start": 16.08,
+   "end": 16.26
+  },
+  {
+   "word": "a",
+   "start": 16.26,
+   "end": 16.32
+  },
+  {
+   "word": "great",
+   "start": 16.32,
+   "end": 16.5
+  },
+  {
+   "word": "game.",
+   "start": 16.5,
+   "end": 17.12
+  },
+  {
+   "word": "Nah",
+   "start": 17.12,
+   "end": 17.26
+  },
+  {
+   "word": "gang,",
+   "start": 17.26,
+   "end": 18.14
+  },
+  {
+   "word": "nah",
+   "start": 18.14,
+   "end": 18.22
+  },
+  {
+   "word": "the",
+   "start": 18.22,
+   "end": 18.46
+  },
+  {
+   "word": "graphics",
+   "start": 18.46,
+   "end": 18.74
+  },
+  {
+   "word": "are",
+   "start": 18.74,
+   "end": 18.94
+  },
+  {
+   "word": "horrible",
+   "start": 18.94,
+   "end": 19.22
+  },
+  {
+   "word": "bro.",
+   "start": 19.22,
+   "end": 19.5
+  },
+  {
+   "word": "This",
+   "start": 19.5,
+   "end": 20.06
+  },
+  {
+   "word": "is",
+   "start": 20.06,
+   "end": 20.24
+  },
+  {
+   "word": "how",
+   "start": 20.24,
+   "end": 20.36
+  },
+  {
+   "word": "the",
+   "start": 20.36,
+   "end": 20.52
+  },
+  {
+   "word": "game",
+   "start": 20.52,
+   "end": 20.7
+  },
+  {
+   "word": "originally",
+   "start": 20.7,
+   "end": 21.2
+  },
+  {
+   "word": "looked",
+   "start": 20.84,
+   "end": 21.74
+  },
+  {
+   "word": "when",
+   "start": 21.74,
+   "end": 22.02
+  },
+  {
+   "word": "it",
+   "start": 22.02,
+   "end": 22.14
+  },
+  {
+   "word": "first",
+   "start": 22.14,
+   "end": 22.36
+  },
+  {
+   "word": "dropped.",
+   "start": 22.36,
+   "end": 22.94
+  },
+  {
+   "word": "Compare",
+   "start": 22.94,
+   "end": 23.18
+  },
+  {
+   "word": "this",
+   "start": 23.18,
+   "end": 23.44
+  },
+  {
+   "word": "to",
+   "start": 23.44,
+   "end": 23.56
+  },
+  {
+   "word": "GTA",
+   "start": 23.56,
+   "end": 23.88
+  },
+  {
+   "word": "6.",
+   "start": 23.88,
+   "end": 24.54
+  },
+  {
+   "word": "I",
+   "start": 24.54,
+   "end": 24.66
+  },
+  {
+   "word": "think",
+   "start": 24.66,
+   "end": 24.84
+  },
+  {
+   "word": "GTA-",
+   "start": 24.84,
+   "end": 25.2
+  },
+  {
+   "word": "look",
+   "start": 25.2,
+   "end": 25.44
+  },
+  {
+   "word": "at",
+   "start": 25.44,
+   "end": 25.56
+  },
+  {
+   "word": "the",
+   "start": 25.56,
+   "end": 25.66
+  },
+  {
+   "word": "physics",
+   "start": 25.66,
+   "end": 25.96
+  },
+  {
+   "word": "on",
+   "start": 25.96,
+   "end": 26.18
+  },
+  {
+   "word": "the",
+   "start": 26.18,
+   "end": 26.28
+  },
+  {
+   "word": "car",
+   "start": 26.32,
+   "end": 26.46
+  },
+  {
+   "word": "crashes",
+   "start": 26.46,
+   "end": 26.72
+  },
+  {
+   "word": "too,",
+   "start": 26.72,
+   "end": 27.06
+  },
+  {
+   "word": "bro.",
+   "start": 27.06,
+   "end": 27.28
+  },
+  {
+   "word": "I",
+   "start": 27.28,
+   "end": 27.68
+  },
+  {
+   "word": "think",
+   "start": 27.68,
+   "end": 27.86
+  },
+  {
+   "word": "GTA",
+   "start": 27.86,
+   "end": 28.18
+  },
+  {
+   "word": "6",
+   "start": 28.18,
+   "end": 28.48
+  },
+  {
+   "word": "will",
+   "start": 28.48,
+   "end": 28.74
+  },
+  {
+   "word": "still",
+   "start": 28.74,
+   "end": 28.94
+  },
+  {
+   "word": "hold",
+   "start": 28.94,
+   "end": 29.24
+  },
+  {
+   "word": "up",
+   "start": 29.24,
+   "end": 29.42
+  },
+  {
+   "word": "in",
+   "start": 29.42,
+   "end": 29.6
+  },
+  {
+   "word": "like",
+   "start": 29.6,
+   "end": 29.82
+  },
+  {
+   "word": "10",
+   "start": 29.82,
+   "end": 29.94
+  },
+  {
+   "word": "years.",
+   "start": 29.94,
+   "end": 30.24
+  },
+  {
+   "word": "This",
+   "start": 30.24,
+   "end": 30.8
+  },
+  {
+   "word": "got",
+   "start": 30.8,
+   "end": 31.1
+  },
+  {
+   "word": "outdated",
+   "start": 31.1,
+   "end": 31.56
+  },
+  {
+   "word": "so",
+   "start": 31.56,
+   "end": 31.92
+  },
+  {
+   "word": "quick.",
+   "start": 31.48,
+   "end": 32.4
+  },
+  {
+   "word": "Just",
+   "start": 32.4,
+   "end": 32.78
+  },
+  {
+   "word": "look",
+   "start": 32.78,
+   "end": 32.92
+  },
+  {
+   "word": "at",
+   "start": 32.92,
+   "end": 33.06
+  },
+  {
+   "word": "the",
+   "start": 33.06,
+   "end": 33.2
+  },
+  {
+   "word": "map",
+   "start": 33.2,
+   "end": 33.54
+  },
+  {
+   "word": "too,",
+   "start": 33.54,
+   "end": 33.98
+  },
+  {
+   "word": "bro.",
+   "start": 33.98,
+   "end": 34.24
+  },
+  {
+   "word": "That",
+   "start": 34.24,
+   "end": 34.44
+  },
+  {
+   "word": "might",
+   "start": 34.44,
+   "end": 34.8
+  },
+  {
+   "word": "be",
+   "start": 34.8,
+   "end": 34.98
+  },
+  {
+   "word": "the",
+   "start": 34.98,
+   "end": 35.12
+  },
+  {
+   "word": "worst",
+   "start": 35.12,
+   "end": 35.3
+  },
+  {
+   "word": "map",
+   "start": 35.3,
+   "end": 35.5
+  },
+  {
+   "word": "I",
+   "start": 35.5,
+   "end": 35.66
+  },
+  {
+   "word": "think",
+   "start": 35.66,
+   "end": 35.74
+  },
+  {
+   "word": "I've",
+   "start": 35.74,
+   "end": 35.8
+  },
+  {
+   "word": "ever",
+   "start": 35.8,
+   "end": 36
+  },
+  {
+   "word": "seen",
+   "start": 36,
+   "end": 36.12
+  },
+  {
+   "word": "in",
+   "start": 36.12,
+   "end": 36.22
+  },
+  {
+   "word": "my",
+   "start": 36.22,
+   "end": 36.34
+  },
+  {
+   "word": "life,",
+   "start": 35.88,
+   "end": 36.76
+  },
+  {
+   "word": "gang.",
+   "start": 36.76,
+   "end": 37.18
+  },
+  {
+   "word": "Dude,",
+   "start": 37.18,
+   "end": 37.64
+  },
+  {
+   "word": "look",
+   "start": 37.64,
+   "end": 37.98
+  },
+  {
+   "word": "at",
+   "start": 37.98,
+   "end": 38.14
+  },
+  {
+   "word": "the",
+   "start": 38.14,
+   "end": 38.28
+  },
+  {
+   "word": "frames",
+   "start": 38.28,
+   "end": 38.82
+  },
+  {
+   "word": "on",
+   "start": 38.82,
+   "end": 39.2
+  },
+  {
+   "word": "this",
+   "start": 39.2,
+   "end": 39.42
+  },
+  {
+   "word": "airplane.",
+   "start": 39.42,
+   "end": 39.82
+  },
+  {
+   "word": "Look",
+   "start": 39.82,
+   "end": 40.4
+  },
+  {
+   "word": "at",
+   "start": 40.4,
+   "end": 40.56
+  },
+  {
+   "word": "the",
+   "start": 40.56,
+   "end": 40.72
+  },
+  {
+   "word": "city.",
+   "start": 40.72,
+   "end": 41.1
+  },
+  {
+   "word": "Wow.",
+   "start": 41.1,
+   "end": 41.72
+  },
+  {
+   "word": "I",
+   "start": 41.72,
+   "end": 42.46
+  },
+  {
+   "word": "forgot",
+   "start": 42.46,
+   "end": 42.74
+  },
+  {
+   "word": "how",
+   "start": 42.74,
+   "end": 43
+  },
+  {
+   "word": "bad",
+   "start": 42.58,
+   "end": 43.3
+  },
+  {
+   "word": "the",
+   "start": 43.3,
+   "end": 43.5
+  },
+  {
+   "word": "PS3",
+   "start": 43.5,
+   "end": 43.88
+  },
+  {
+   "word": "graphics",
+   "start": 43.88,
+   "end": 44.24
+  },
+  {
+   "word": "were,",
+   "start": 44.24,
+   "end": 44.62
+  },
+  {
+   "word": "dude.",
+   "start": 44.62,
+   "end": 44.92
+  },
+  {
+   "word": "This",
+   "start": 44.92,
+   "end": 45.36
+  },
+  {
+   "word": "actually",
+   "start": 45.36,
+   "end": 45.8
+  },
+  {
+   "word": "looks",
+   "start": 45.8,
+   "end": 46.14
+  },
+  {
+   "word": "like",
+   "start": 46.14,
+   "end": 46.28
+  },
+  {
+   "word": "a",
+   "start": 46.28,
+   "end": 46.38
+  },
+  {
+   "word": "Roblox",
+   "start": 46.38,
+   "end": 46.84
+  },
+  {
+   "word": "game.",
+   "start": 46.84,
+   "end": 47.34
+  },
+  {
+   "word": "The",
+   "start": 47.34,
+   "end": 47.56
+  },
+  {
+   "word": "detail",
+   "start": 47.56,
+   "end": 47.98
+  },
+  {
+   "word": "is",
+   "start": 47.98,
+   "end": 48.08
+  },
+  {
+   "word": "horrible.",
+   "start": 48.08,
+   "end": 48.46
+  },
+  {
+   "word": "Nothing's",
+   "start": 48.44,
+   "end": 48.84
+  },
+  {
+   "word": "loading",
+   "start": 48.84,
+   "end": 49.1
+  },
+  {
+   "word": "in.",
+   "start": 49.1,
+   "end": 49.5
+  },
+  {
+   "word": "Everything",
+   "start": 49.5,
+   "end": 49.74
+  },
+  {
+   "word": "is",
+   "start": 49.74,
+   "end": 50.06
+  },
+  {
+   "word": "spawning",
+   "start": 50.06,
+   "end": 50.32
+  },
+  {
+   "word": "as",
+   "start": 50.32,
+   "end": 50.62
+  },
+  {
+   "word": "you",
+   "start": 50.62,
+   "end": 50.78
+  },
+  {
+   "word": "go.",
+   "start": 50.78,
+   "end": 51.4
+  },
+  {
+   "word": "Wow.",
+   "start": 51.4,
+   "end": 52.4
+  },
+  {
+   "word": "Chat,",
+   "start": 52.4,
+   "end": 52.88
+  },
+  {
+   "word": "you",
+   "start": 52.88,
+   "end": 52.92
+  },
+  {
+   "word": "can",
+   "start": 52.92,
+   "end": 53.04
+  },
+  {
+   "word": "see",
+   "start": 53.04,
+   "end": 53.16
+  },
+  {
+   "word": "the",
+   "start": 53.16,
+   "end": 53.32
+  },
+  {
+   "word": "pixels.",
+   "start": 53.32,
+   "end": 53.64
+  },
+  {
+   "word": "You",
+   "start": 53.64,
+   "end": 54.36
+  },
+  {
+   "word": "can",
+   "start": 54.36,
+   "end": 54.5
+  }
+ ]
+}
