@@ -1,0 +1,21 @@
+{
+ "src_asset": "ig_Dg1MKbozZ5W.mp4",
+ "prep": {"game": "0,490,720,790", "cam": "100,20,420,310", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 55.0,
+ "trim_reason": "full Reel is 61.9 s; cut ends after 'you can see the pixels', before the sign-off ask",
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg1MKbozZ5W/",
+ "clip_no": 194,
+ "hook": "GTA 5 on *PS3* after GTA 6",
+ "punches": [22.9, 43.4],
+ "title": "GTA 5 on PS3 After GTA 6 Looks HORRIBLE 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "PS3 *DOWNGRADE*", "t": 24.0, "face": "right"}
+}
