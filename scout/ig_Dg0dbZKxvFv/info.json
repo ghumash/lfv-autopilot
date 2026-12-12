@@ -1,0 +1,26 @@
+{
+ "id": "ig_Dg0dbZKxvFv",
+ "kind": "reel",
+ "handle": "1chr1zz",
+ "url": "https://www.instagram.com/reel/Dg0dbZKxvFv/",
+ "caption": "New invisible glitch in GTA6 🔥 #gta6 #gta #grandtheftauto6 #gaming #foryou",
+ "views": 61834,
+ "likes": 1898,
+ "comments": 82,
+ "posted": "2026-12-11T19:18:37+0000",
+ "hours": 6.8,
+ "views_per_hour": 9146,
+ "views_vs_usual": 1.36,
+ "rocket": false,
+ "again": false,
+ "followers": 11806,
+ "duration_s": 112.8,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_Dg0dbZKxvFv.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '112.766667', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_Dg0dbZKxvFv.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-12-12T02:04:13+00:00"
+}
