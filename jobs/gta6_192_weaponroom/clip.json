@@ -1,0 +1,22 @@
+{
+ "src_asset": "ig_Dg1KjXOCjro.mp4",
+ "prep": {"game": "0,405,720,865", "cam": "0,0,720,400", "clean": [], "hide": ["0,395,720,85@0-8"]},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 65.5,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg1KjXOCjro/",
+ "clip_no": 192,
+ "hook": "Free *secret weapon room* in GTA 6",
+ "punches": [4.5, 48.0],
+ "title": "Hidden FREE Weapon Room in GTA 6 🔫",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cuts": [[12.5, 20.0], [28.0, 40.5]],
+ "cover": {"text": "FREE *ARMORY*", "t": 4.5},
+ "trim_reason": "source Reel is 70 s; keep the room, location and door trick, cut the item list repeat and map recap and the outro"
+}
