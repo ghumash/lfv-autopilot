@@ -6,5 +6,5 @@
  "hook": "OxFive rode a *tunnel wall* in GTA 6",
  "punches": [5.0, 9.5],
  "title": "He RODE a Tunnel WALL in GTA 6 😱", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "WALL *RIDE*", "t": 6.0}
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "WALL *RIDE*", "t": 7.5, "face": "left"}
 }
