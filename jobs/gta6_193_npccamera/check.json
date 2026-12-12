@@ -1,22 +1,20 @@
 {
- "ok": false,
- "errors": [
-  "стык монтажа режет слово «cool.» (29.44 с исходника)"
- ],
+ "ok": true,
+ "errors": [],
  "warnings": [
   "первое слово только на 3.0 с - зрители уходят до начала действия, начать раньше"
  ],
  "info": {
-  "duration": 29.4,
-  "subtitle_words": 90,
+  "duration": 25.6,
+  "subtitle_words": 74,
   "intro_purple": [
    0.72,
    0.03
   ],
-  "lufs": -13.6,
-  "true_peak": -1.4,
+  "lufs": -14.0,
+  "true_peak": -2.1,
   "first_sub": 3.02,
-  "last_sub_end": 29.42,
+  "last_sub_end": 25.61,
   "watermark": {
    "text": "@LIVEFROMVICE",
    "box": [
