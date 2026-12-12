@@ -1,0 +1,41 @@
+{
+ "start": 0.0,
+ "end": 18.0,
+ "words": [
+  {
+   "word": "Let's",
+   "start": 0,
+   "end": 10.64
+  },
+  {
+   "word": "go!",
+   "start": 10.64,
+   "end": 11.1
+  },
+  {
+   "word": "Let's",
+   "start": 10.5,
+   "end": 13.42
+  },
+  {
+   "word": "go!",
+   "start": 13.42,
+   "end": 14.28
+  },
+  {
+   "word": "One",
+   "start": 14.62,
+   "end": 15.02
+  },
+  {
+   "word": "ride,",
+   "start": 15.02,
+   "end": 15.48
+  },
+  {
+   "word": "motherfucker!",
+   "start": 15.48,
+   "end": 16.54
+  }
+ ]
+}
