@@ -3425,9 +3425,10 @@
   "url": "https://www.instagram.com/reel/Dg0yb9-u27p/"
  },
  "ig_Dg1WAx9xaGD": {
-  "status": "skip: GTA 5 empty-city comparison, not a GTA 6 find",
-  "found": "2026-12-12T08:03:39+00:00",
-  "url": "https://www.instagram.com/reel/Dg1WAx9xaGD/"
+  "status": "new",
+  "found": "2026-12-12T22:03:42+00:00",
+  "url": "https://www.instagram.com/reel/Dg1WAx9xaGD/",
+  "again": true
  },
  "ig_Dg1KjXOCjro": {
   "status": "taken: gta6_192_weaponroom",
@@ -3508,5 +3509,30 @@
   "status": "skip: 1chr1zz Raul haircut fan-edit, no streamer cam (pipeline needs cam), 0.65x usual",
   "found": "2026-12-12T20:03:21+00:00",
   "url": "https://www.instagram.com/reel/Dg2YEiQoiSU/"
+ },
+ "ig_Dg2pwBZIG0B": {
+  "status": "new",
+  "found": "2026-12-12T22:03:42+00:00",
+  "url": "https://www.instagram.com/reel/Dg2pwBZIG0B/"
+ },
+ "kc_YGQGS6RWMWMF": {
+  "status": "new",
+  "found": "2026-12-12T22:03:42+00:00",
+  "url": "https://kick.com/capo9687/clips/clip_01M9HKMHPH7P7WYGQGS6RWMWMF"
+ },
+ "kc_89H6P4E68Q5T": {
+  "status": "new",
+  "found": "2026-12-12T22:03:42+00:00",
+  "url": "https://kick.com/fernandopombo/clips/clip_01M9H6MN2F5WRR89H6P4E68Q5T"
+ },
+ "kc_XR5MVM93RSK1": {
+  "status": "new",
+  "found": "2026-12-12T22:03:42+00:00",
+  "url": "https://kick.com/csuspend/clips/clip_01M9M6KN51YN0RXR5MVM93RSK1"
+ },
+ "kc_K9W3R43FZ0XH": {
+  "status": "new",
+  "found": "2026-12-12T22:03:42+00:00",
+  "url": "https://kick.com/oguzsasi/clips/clip_01M9J6R4TDSJC2K9W3R43FZ0XH"
  }
 }
