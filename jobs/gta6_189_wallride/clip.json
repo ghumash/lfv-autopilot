@@ -1,0 +1,10 @@
+{
+ "src_asset": "kc_6NVPDZDR020K.mp4", "cam": [1425, 530, 495, 320],
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 18.0,
+ "streamer": "OxFive", "platform": "kick",
+ "source_url": "https://kick.com/oxfive/clips/clip_01M9K79ZFMPSKB6NVPDZDR020K", "clip_no": 189,
+ "hook": "OxFive rode a *tunnel wall* in GTA 6",
+ "punches": [5.0, 9.5],
+ "title": "He RODE a Tunnel WALL in GTA 6 😱", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "WALL *RIDE*", "t": 6.0}
+}
