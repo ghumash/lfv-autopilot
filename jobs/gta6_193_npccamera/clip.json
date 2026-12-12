@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_Dg1kMXHCl-_.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "150,0,453,340", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 29.5,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg1kMXHCl-_/",
+ "clip_no": 193,
+ "hook": "How to steal a *secret camera* in GTA 6",
+ "punches": [17.5, 20.5],
+ "title": "How to Get a SECRET Camera in GTA 6 📸",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "SECRET *CAMERA*", "t": 20.5}
+}
