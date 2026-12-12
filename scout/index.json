@@ -3358,9 +3358,10 @@
   "url": "https://www.instagram.com/reel/Dgy32ZeIrOq/"
  },
  "ig_Dg0GmwootAE": {
-  "status": "skip: no streamer cam, hair-style comparison, not a find",
-  "found": "2026-12-11T22:03:56+00:00",
-  "url": "https://www.instagram.com/reel/Dg0GmwootAE/"
+  "status": "new",
+  "found": "2026-12-12T04:04:27+00:00",
+  "url": "https://www.instagram.com/reel/Dg0GmwootAE/",
+  "again": true
  },
  "kc_K7A9P07ZMK1B": {
   "status": "skip: Spanish-speaking streamer, 129 s, no clear find",
@@ -3376,5 +3377,30 @@
   "found": "2026-12-12T02:04:13+00:00",
   "url": "https://www.instagram.com/reel/Dg0dbZKxvFv/",
   "status": "skip: 113 s, no audio/sheet (scout ffmpeg error), vs_usual 1.36, not rocket"
+ },
+ "kc_M3DVTBNXAZJJ": {
+  "status": "new",
+  "found": "2026-12-12T04:04:27+00:00",
+  "url": "https://kick.com/bokoen/clips/clip_01M9M39XBR770QM3DVTBNXAZJJ"
+ },
+ "kc_32GKNAXA8MHT": {
+  "status": "new",
+  "found": "2026-12-12T04:04:27+00:00",
+  "url": "https://kick.com/weekndshyla/clips/clip_01M9H9KD05FTRN32GKNAXA8MHT"
+ },
+ "kc_6NVPDZDR020K": {
+  "status": "new",
+  "found": "2026-12-12T04:04:27+00:00",
+  "url": "https://kick.com/oxfive/clips/clip_01M9K79ZFMPSKB6NVPDZDR020K"
+ },
+ "kc_B4W51EVXPQTY": {
+  "status": "new",
+  "found": "2026-12-12T04:04:27+00:00",
+  "url": "https://kick.com/mamm0n/clips/clip_01M9HQ50JD742MB4W51EVXPQTY"
+ },
+ "kc_V257C3B2K61V": {
+  "status": "new",
+  "found": "2026-12-12T04:04:27+00:00",
+  "url": "https://kick.com/gaules/clips/clip_01M9K2FRG86CTCV257C3B2K61V"
  }
 }
