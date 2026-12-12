@@ -1,0 +1,22 @@
+{
+ "src_asset": "ig_Dg0yb9-u27p.mp4",
+ "prep": {"game": "0,405,720,865", "cam": "0,0,720,400", "clean": [], "hide": ["0,400,720,90@0-8"]},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 60.3,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg0yb9-u27p/",
+ "clip_no": 191,
+ "hook": "Hunt the *mutated crab* for $20K",
+ "punches": [9.5, 48.0],
+ "title": "How to Hunt the MUTATED Crab for $20K in GTA 6 🦀",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cuts": [[22.4, 41.8]],
+ "cover": {"text": "CRAB = *$20K*", "t": 9.5},
+ "trim_reason": "source Reel is 90 s; keep the hunt itself and the photo to Brett, cut the long mission recap and the yayo boat tail"
+}

@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_Dg07lkDRcHG.mp4",
+ "prep": {"game": "0,520,720,760", "cam": "0,0,720,445", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 15.1,
+ "streamer": "akaformula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg07lkDRcHG/",
+ "clip_no": 190,
+ "hook": "Formula found the *Spider-Man car* in GTA 6",
+ "punches": [3.5, 9.5],
+ "title": "The SPIDER-MAN Car Is in GTA 6 🕷️",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "SPIDER-MAN *CAR*", "t": 7.0}
+}
