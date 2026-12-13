@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DgbLxUNoSLb.mp4",
+ "prep": {"game": "0,450,720,780", "hide": ["0,400,720,60@0-8"], "cam": "300,0,420,400", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 30.2,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgbLxUNoSLb/", "clip_no": 202,
+ "hook": "This *bike* launched him up a *building*",
+ "punches": [9.5, 14.5],
+ "title": "GTA 6 Bike Launched Him Up a BUILDING 💀", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*BIKE* vs BUILDING", "t": 11.0}
+}
