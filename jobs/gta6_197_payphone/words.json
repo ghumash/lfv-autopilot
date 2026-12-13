@@ -1,0 +1,641 @@
+{
+ "start": 0.0,
+ "end": 59.6,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0.1,
+   "end": 0.54
+  },
+  {
+   "word": "we",
+   "start": 0.54,
+   "end": 0.66
+  },
+  {
+   "word": "just",
+   "start": 0.66,
+   "end": 0.86
+  },
+  {
+   "word": "found",
+   "start": 0.86,
+   "end": 1.12
+  },
+  {
+   "word": "two",
+   "start": 1.12,
+   "end": 1.32
+  },
+  {
+   "word": "different",
+   "start": 1.32,
+   "end": 1.74
+  },
+  {
+   "word": "payphones",
+   "start": 1.74,
+   "end": 2.36
+  },
+  {
+   "word": "that",
+   "start": 2.36,
+   "end": 2.6
+  },
+  {
+   "word": "starts",
+   "start": 2.6,
+   "end": 2.92
+  },
+  {
+   "word": "calling",
+   "start": 2.92,
+   "end": 3.24
+  },
+  {
+   "word": "you",
+   "start": 3.24,
+   "end": 3.46
+  },
+  {
+   "word": "at",
+   "start": 3.46,
+   "end": 3.64
+  },
+  {
+   "word": "midnight",
+   "start": 3.64,
+   "end": 4.1
+  },
+  {
+   "word": "at",
+   "start": 4.1,
+   "end": 4.56
+  },
+  {
+   "word": "Mount",
+   "start": 4.56,
+   "end": 4.96
+  },
+  {
+   "word": "Callaghe",
+   "start": 4.7,
+   "end": 5.64
+  },
+  {
+   "word": "National",
+   "start": 5.64,
+   "end": 5.98
+  },
+  {
+   "word": "Park.",
+   "start": 5.98,
+   "end": 6.66
+  },
+  {
+   "word": "So",
+   "start": 6.78,
+   "end": 6.92
+  },
+  {
+   "word": "let's",
+   "start": 6.92,
+   "end": 7.12
+  },
+  {
+   "word": "watch",
+   "start": 7.12,
+   "end": 7.34
+  },
+  {
+   "word": "my",
+   "start": 7.34,
+   "end": 7.52
+  },
+  {
+   "word": "first",
+   "start": 7.52,
+   "end": 7.82
+  },
+  {
+   "word": "interaction",
+   "start": 7.82,
+   "end": 8.38
+  },
+  {
+   "word": "with",
+   "start": 8.38,
+   "end": 8.66
+  },
+  {
+   "word": "them.",
+   "start": 8.66,
+   "end": 8.96
+  },
+  {
+   "word": "What?",
+   "start": 12.46,
+   "end": 12.9
+  },
+  {
+   "word": "Am",
+   "start": 16.28,
+   "end": 16.68
+  },
+  {
+   "word": "I",
+   "start": 16.68,
+   "end": 16.8
+  },
+  {
+   "word": "the",
+   "start": 16.8,
+   "end": 16.96
+  },
+  {
+   "word": "only",
+   "start": 16.96,
+   "end": 17.08
+  },
+  {
+   "word": "one",
+   "start": 17.08,
+   "end": 17.24
+  },
+  {
+   "word": "who",
+   "start": 17.24,
+   "end": 17.36
+  },
+  {
+   "word": "hears",
+   "start": 17.36,
+   "end": 17.54
+  },
+  {
+   "word": "that?",
+   "start": 17.54,
+   "end": 17.9
+  },
+  {
+   "word": "I",
+   "start": 18.02,
+   "end": 18.2
+  },
+  {
+   "word": "swear",
+   "start": 18.2,
+   "end": 18.46
+  },
+  {
+   "word": "to",
+   "start": 18.46,
+   "end": 18.66
+  },
+  {
+   "word": "God,",
+   "start": 18.66,
+   "end": 18.96
+  },
+  {
+   "word": "I",
+   "start": 18.96,
+   "end": 18.98
+  },
+  {
+   "word": "heard",
+   "start": 18.98,
+   "end": 19.1
+  },
+  {
+   "word": "the",
+   "start": 19.1,
+   "end": 19.26
+  },
+  {
+   "word": "payphone",
+   "start": 19.26,
+   "end": 19.56
+  },
+  {
+   "word": "ring.",
+   "start": 19.56,
+   "end": 19.96
+  },
+  {
+   "word": "What?",
+   "start": 20.16,
+   "end": 20.64
+  },
+  {
+   "word": "No",
+   "start": 21.12,
+   "end": 21.32
+  },
+  {
+   "word": "way.",
+   "start": 21.32,
+   "end": 21.54
+  },
+  {
+   "word": "That",
+   "start": 22.02,
+   "end": 22.2
+  },
+  {
+   "word": "phone",
+   "start": 22.2,
+   "end": 22.48
+  },
+  {
+   "word": "called.",
+   "start": 22.48,
+   "end": 22.98
+  },
+  {
+   "word": "I'm",
+   "start": 23.04,
+   "end": 23.32
+  },
+  {
+   "word": "100%",
+   "start": 23.32,
+   "end": 24.1
+  },
+  {
+   "word": "that",
+   "start": 24.1,
+   "end": 24.28
+  },
+  {
+   "word": "phone",
+   "start": 24.28,
+   "end": 24.58
+  },
+  {
+   "word": "called",
+   "start": 24.58,
+   "end": 24.86
+  },
+  {
+   "word": "before.",
+   "start": 24.86,
+   "end": 25.18
+  },
+  {
+   "word": "So",
+   "start": 25.72,
+   "end": 25.84
+  },
+  {
+   "word": "we're",
+   "start": 25.84,
+   "end": 26.04
+  },
+  {
+   "word": "back",
+   "start": 26.04,
+   "end": 26.32
+  },
+  {
+   "word": "to",
+   "start": 26.32,
+   "end": 26.64
+  },
+  {
+   "word": "the",
+   "start": 26.64,
+   "end": 26.72
+  },
+  {
+   "word": "same",
+   "start": 26.72,
+   "end": 26.92
+  },
+  {
+   "word": "location",
+   "start": 26.92,
+   "end": 27.36
+  },
+  {
+   "word": "where",
+   "start": 27.36,
+   "end": 27.84
+  },
+  {
+   "word": "I",
+   "start": 27.84,
+   "end": 27.98
+  },
+  {
+   "word": "found",
+   "start": 27.98,
+   "end": 28.22
+  },
+  {
+   "word": "the",
+   "start": 28.22,
+   "end": 28.38
+  },
+  {
+   "word": "phone",
+   "start": 28.38,
+   "end": 28.84
+  },
+  {
+   "word": "calling.",
+   "start": 28.84,
+   "end": 29.78
+  },
+  {
+   "word": "This",
+   "start": 28.82,
+   "end": 29.58
+  },
+  {
+   "word": "one.",
+   "start": 29.58,
+   "end": 29.98
+  },
+  {
+   "word": "I'm",
+   "start": 29.82,
+   "end": 30
+  },
+  {
+   "word": "100%.",
+   "start": 30,
+   "end": 30.98
+  },
+  {
+   "word": "You",
+   "start": 30.74,
+   "end": 31.32
+  },
+  {
+   "word": "can't",
+   "start": 31.32,
+   "end": 31.44
+  },
+  {
+   "word": "even",
+   "start": 31.44,
+   "end": 31.56
+  },
+  {
+   "word": "find",
+   "start": 31.56,
+   "end": 31.78
+  },
+  {
+   "word": "somebody's",
+   "start": 31.78,
+   "end": 32.24
+  },
+  {
+   "word": "bicycle",
+   "start": 32.24,
+   "end": 32.64
+  },
+  {
+   "word": "right",
+   "start": 32.64,
+   "end": 32.9
+  },
+  {
+   "word": "here.",
+   "start": 32.9,
+   "end": 33.26
+  },
+  {
+   "word": "This",
+   "start": 33.2,
+   "end": 33.42
+  },
+  {
+   "word": "will",
+   "start": 33.42,
+   "end": 33.54
+  },
+  {
+   "word": "mean",
+   "start": 33.54,
+   "end": 33.78
+  },
+  {
+   "word": "nothing.",
+   "start": 33.78,
+   "end": 34.64
+  },
+  {
+   "word": "What?",
+   "start": 37.74,
+   "end": 37.92
+  },
+  {
+   "word": "From",
+   "start": 40.92,
+   "end": 41.22
+  },
+  {
+   "word": "where?",
+   "start": 41.22,
+   "end": 41.8
+  },
+  {
+   "word": "What?",
+   "start": 44.6,
+   "end": 44.86
+  },
+  {
+   "word": "You",
+   "start": 45.32,
+   "end": 45.48
+  },
+  {
+   "word": "hear",
+   "start": 45.48,
+   "end": 45.64
+  },
+  {
+   "word": "that?",
+   "start": 45.64,
+   "end": 46.04
+  },
+  {
+   "word": "What?",
+   "start": 49.16,
+   "end": 49.46
+  },
+  {
+   "word": "There's",
+   "start": 49.84,
+   "end": 49.98
+  },
+  {
+   "word": "not",
+   "start": 49.98,
+   "end": 50.1
+  },
+  {
+   "word": "even",
+   "start": 50.1,
+   "end": 50.24
+  },
+  {
+   "word": "nothing",
+   "start": 50.24,
+   "end": 50.44
+  },
+  {
+   "word": "here.",
+   "start": 50.44,
+   "end": 51
+  },
+  {
+   "word": "What's",
+   "start": 51.3,
+   "end": 51.62
+  },
+  {
+   "word": "in",
+   "start": 51.62,
+   "end": 51.8
+  },
+  {
+   "word": "here,",
+   "start": 51.8,
+   "end": 52.18
+  },
+  {
+   "word": "bro?",
+   "start": 52.18,
+   "end": 52.46
+  },
+  {
+   "word": "Should",
+   "start": 52.56,
+   "end": 52.78
+  },
+  {
+   "word": "I",
+   "start": 52.78,
+   "end": 52.82
+  },
+  {
+   "word": "look",
+   "start": 52.82,
+   "end": 53
+  },
+  {
+   "word": "up",
+   "start": 53,
+   "end": 53.18
+  },
+  {
+   "word": "or",
+   "start": 53.18,
+   "end": 53.32
+  },
+  {
+   "word": "something?",
+   "start": 53.32,
+   "end": 53.58
+  },
+  {
+   "word": "What?",
+   "start": 54.14,
+   "end": 54.46
+  },
+  {
+   "word": "I",
+   "start": 55.1,
+   "end": 55.28
+  },
+  {
+   "word": "knew",
+   "start": 55.28,
+   "end": 55.46
+  },
+  {
+   "word": "I",
+   "start": 55.46,
+   "end": 55.6
+  },
+  {
+   "word": "was",
+   "start": 55.6,
+   "end": 55.78
+  },
+  {
+   "word": "not",
+   "start": 55.78,
+   "end": 55.9
+  },
+  {
+   "word": "tripping,",
+   "start": 55.9,
+   "end": 56.46
+  },
+  {
+   "word": "guys.",
+   "start": 56.46,
+   "end": 56.68
+  },
+  {
+   "word": "And",
+   "start": 56.2,
+   "end": 57
+  },
+  {
+   "word": "when",
+   "start": 57,
+   "end": 57.14
+  },
+  {
+   "word": "I'm",
+   "start": 57.14,
+   "end": 57.26
+  },
+  {
+   "word": "standing",
+   "start": 57.26,
+   "end": 57.56
+  },
+  {
+   "word": "right",
+   "start": 57.56,
+   "end": 58.06
+  },
+  {
+   "word": "in",
+   "start": 58.06,
+   "end": 58.42
+  },
+  {
+   "word": "front",
+   "start": 58.42,
+   "end": 58.52
+  },
+  {
+   "word": "of",
+   "start": 58.52,
+   "end": 58.72
+  },
+  {
+   "word": "it,",
+   "start": 58.72,
+   "end": 58.94
+  },
+  {
+   "word": "it's",
+   "start": 58.94,
+   "end": 59.58
+  },
+  {
+   "word": "not...",
+   "start": 59.58,
+   "end": 59.68
+  }
+ ]
+}
