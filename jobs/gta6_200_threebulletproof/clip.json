@@ -1,0 +1,20 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 200,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_DgrRzNKCKhU.mp4",
+ "prep": {"game": "0,610,720,670", "cam": "100,40,420,310", "clean": []},
+ "start": 0.0,
+ "end": 61.9,
+ "streamer": "nixstahh",
+ "source_url": "https://www.instagram.com/reel/DgrRzNKCKhU/",
+ "hook": "Where to find *3* bulletproof cars",
+ "punches": [23.6, 43.4, 59.8],
+ "title": "Where to Find 3 BULLETPROOF Cars in GTA 6 🔥",
+ "cover": {"text": "3 BULLETPROOF *CARS*", "t": 44.0}
+}
