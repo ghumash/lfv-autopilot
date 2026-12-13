@@ -1,0 +1,1016 @@
+{
+ "start": 0.0,
+ "end": 60.08,
+ "words": [
+  {
+   "word": "So",
+   "start": 0,
+   "end": 0.12
+  },
+  {
+   "word": "apparently",
+   "start": 0.12,
+   "end": 0.56
+  },
+  {
+   "word": "you",
+   "start": 0.56,
+   "end": 0.86
+  },
+  {
+   "word": "can",
+   "start": 0.86,
+   "end": 1.02
+  },
+  {
+   "word": "actually",
+   "start": 1.02,
+   "end": 1.36
+  },
+  {
+   "word": "steal",
+   "start": 1.36,
+   "end": 1.88
+  },
+  {
+   "word": "and",
+   "start": 1.88,
+   "end": 2.08
+  },
+  {
+   "word": "register",
+   "start": 2.08,
+   "end": 2.54
+  },
+  {
+   "word": "Giorgio's",
+   "start": 2.62,
+   "end": 3.4
+  },
+  {
+   "word": "one",
+   "start": 3.4,
+   "end": 3.72
+  },
+  {
+   "word": "of",
+   "start": 3.72,
+   "end": 3.9
+  },
+  {
+   "word": "one",
+   "start": 3.9,
+   "end": 4.1
+  },
+  {
+   "word": "Zeruso.",
+   "start": 4.1,
+   "end": 4.68
+  },
+  {
+   "word": "You",
+   "start": 4.6,
+   "end": 4.78
+  },
+  {
+   "word": "can",
+   "start": 4.78,
+   "end": 4.92
+  },
+  {
+   "word": "see",
+   "start": 4.92,
+   "end": 5.1
+  },
+  {
+   "word": "it",
+   "start": 5.1,
+   "end": 5.24
+  },
+  {
+   "word": "doesn't",
+   "start": 5.24,
+   "end": 5.44
+  },
+  {
+   "word": "let",
+   "start": 5.44,
+   "end": 5.56
+  },
+  {
+   "word": "you",
+   "start": 5.56,
+   "end": 5.72
+  },
+  {
+   "word": "drive",
+   "start": 5.72,
+   "end": 6.04
+  },
+  {
+   "word": "it",
+   "start": 6.04,
+   "end": 6.24
+  },
+  {
+   "word": "unless",
+   "start": 6.12,
+   "end": 6.48
+  },
+  {
+   "word": "you",
+   "start": 6.48,
+   "end": 6.7
+  },
+  {
+   "word": "do",
+   "start": 6.7,
+   "end": 6.82
+  },
+  {
+   "word": "this.",
+   "start": 6.82,
+   "end": 7.78
+  },
+  {
+   "word": "First",
+   "start": 6.8,
+   "end": 7.48
+  },
+  {
+   "word": "we",
+   "start": 7.48,
+   "end": 7.64
+  },
+  {
+   "word": "gotta",
+   "start": 7.64,
+   "end": 7.74
+  },
+  {
+   "word": "go",
+   "start": 7.74,
+   "end": 7.96
+  },
+  {
+   "word": "all",
+   "start": 7.96,
+   "end": 8.48
+  },
+  {
+   "word": "the",
+   "start": 8.48,
+   "end": 8.78
+  },
+  {
+   "word": "way",
+   "start": 8.78,
+   "end": 8.9
+  },
+  {
+   "word": "up",
+   "start": 8.9,
+   "end": 9.02
+  },
+  {
+   "word": "to",
+   "start": 9.02,
+   "end": 9.14
+  },
+  {
+   "word": "the",
+   "start": 9.14,
+   "end": 9.22
+  },
+  {
+   "word": "roof.",
+   "start": 9.22,
+   "end": 9.68
+  },
+  {
+   "word": "I",
+   "start": 9.44,
+   "end": 9.7
+  },
+  {
+   "word": "know",
+   "start": 9.7,
+   "end": 9.8
+  },
+  {
+   "word": "you",
+   "start": 9.8,
+   "end": 9.88
+  },
+  {
+   "word": "wanna",
+   "start": 9.88,
+   "end": 9.98
+  },
+  {
+   "word": "go",
+   "start": 9.98,
+   "end": 10.14
+  },
+  {
+   "word": "all",
+   "start": 10.14,
+   "end": 10.24
+  },
+  {
+   "word": "the",
+   "start": 10.24,
+   "end": 10.36
+  },
+  {
+   "word": "way",
+   "start": 10.36,
+   "end": 10.42
+  },
+  {
+   "word": "up",
+   "start": 10.42,
+   "end": 10.5
+  },
+  {
+   "word": "to",
+   "start": 10.5,
+   "end": 10.6
+  },
+  {
+   "word": "the",
+   "start": 10.6,
+   "end": 10.74
+  },
+  {
+   "word": "helicopter",
+   "start": 10.74,
+   "end": 11.12
+  },
+  {
+   "word": "like",
+   "start": 10.72,
+   "end": 11.34
+  },
+  {
+   "word": "this,",
+   "start": 11.34,
+   "end": 11.96
+  },
+  {
+   "word": "get",
+   "start": 11.96,
+   "end": 12.18
+  },
+  {
+   "word": "parachute",
+   "start": 12.18,
+   "end": 12.6
+  },
+  {
+   "word": "right",
+   "start": 12.6,
+   "end": 12.96
+  },
+  {
+   "word": "here.",
+   "start": 12.96,
+   "end": 13.28
+  },
+  {
+   "word": "Now",
+   "start": 12.74,
+   "end": 13.38
+  },
+  {
+   "word": "you",
+   "start": 13.38,
+   "end": 13.44
+  },
+  {
+   "word": "just",
+   "start": 13.44,
+   "end": 13.56
+  },
+  {
+   "word": "wanna",
+   "start": 13.56,
+   "end": 13.66
+  },
+  {
+   "word": "get",
+   "start": 13.66,
+   "end": 13.88
+  },
+  {
+   "word": "inside",
+   "start": 13.88,
+   "end": 14.26
+  },
+  {
+   "word": "of",
+   "start": 14.26,
+   "end": 14.4
+  },
+  {
+   "word": "Giorgio's",
+   "start": 14.4,
+   "end": 14.84
+  },
+  {
+   "word": "helicopter",
+   "start": 14.84,
+   "end": 15.2
+  },
+  {
+   "word": "like",
+   "start": 14.88,
+   "end": 15.52
+  },
+  {
+   "word": "this,",
+   "start": 15.52,
+   "end": 16.08
+  },
+  {
+   "word": "you",
+   "start": 16.08,
+   "end": 16.12
+  },
+  {
+   "word": "wanna",
+   "start": 16.12,
+   "end": 16.26
+  },
+  {
+   "word": "fly",
+   "start": 16.26,
+   "end": 16.6
+  },
+  {
+   "word": "to",
+   "start": 16.6,
+   "end": 16.74
+  },
+  {
+   "word": "angle",
+   "start": 16.74,
+   "end": 16.96
+  },
+  {
+   "word": "like",
+   "start": 16.96,
+   "end": 17.22
+  },
+  {
+   "word": "this",
+   "start": 17.22,
+   "end": 17.64
+  },
+  {
+   "word": "and",
+   "start": 17.22,
+   "end": 17.82
+  },
+  {
+   "word": "hop",
+   "start": 17.82,
+   "end": 18.14
+  },
+  {
+   "word": "out",
+   "start": 18.14,
+   "end": 18.46
+  },
+  {
+   "word": "and",
+   "start": 18.46,
+   "end": 18.7
+  },
+  {
+   "word": "instantly",
+   "start": 18.7,
+   "end": 19.34
+  },
+  {
+   "word": "pull",
+   "start": 19.34,
+   "end": 19.52
+  },
+  {
+   "word": "your",
+   "start": 19.52,
+   "end": 19.64
+  },
+  {
+   "word": "parachute.",
+   "start": 19.64,
+   "end": 20.36
+  },
+  {
+   "word": "We",
+   "start": 22.1,
+   "end": 22.26
+  },
+  {
+   "word": "just",
+   "start": 22.26,
+   "end": 22.4
+  },
+  {
+   "word": "wanna",
+   "start": 22.4,
+   "end": 22.52
+  },
+  {
+   "word": "land",
+   "start": 22.52,
+   "end": 22.96
+  },
+  {
+   "word": "on",
+   "start": 22.96,
+   "end": 23.12
+  },
+  {
+   "word": "this",
+   "start": 23.12,
+   "end": 23.32
+  },
+  {
+   "word": "floor",
+   "start": 23.32,
+   "end": 23.68
+  },
+  {
+   "word": "that",
+   "start": 23.68,
+   "end": 23.86
+  },
+  {
+   "word": "has",
+   "start": 23.86,
+   "end": 24.1
+  },
+  {
+   "word": "red",
+   "start": 24.1,
+   "end": 24.36
+  },
+  {
+   "word": "on",
+   "start": 24.36,
+   "end": 24.56
+  },
+  {
+   "word": "it.",
+   "start": 24.56,
+   "end": 24.84
+  },
+  {
+   "word": "This",
+   "start": 25.06,
+   "end": 25.54
+  },
+  {
+   "word": "red",
+   "start": 25.54,
+   "end": 25.76
+  },
+  {
+   "word": "racetrack.",
+   "start": 25.76,
+   "end": 26.6
+  },
+  {
+   "word": "Nice.",
+   "start": 27.38,
+   "end": 28.34
+  },
+  {
+   "word": "And",
+   "start": 29,
+   "end": 29.16
+  },
+  {
+   "word": "just",
+   "start": 29.16,
+   "end": 29.4
+  },
+  {
+   "word": "like",
+   "start": 29.4,
+   "end": 29.58
+  },
+  {
+   "word": "that,",
+   "start": 29.58,
+   "end": 29.96
+  },
+  {
+   "word": "you",
+   "start": 29.96,
+   "end": 30
+  },
+  {
+   "word": "see",
+   "start": 30,
+   "end": 30.16
+  },
+  {
+   "word": "if",
+   "start": 30.16,
+   "end": 30.34
+  },
+  {
+   "word": "you",
+   "start": 30.34,
+   "end": 30.36
+  },
+  {
+   "word": "get",
+   "start": 30.36,
+   "end": 30.52
+  },
+  {
+   "word": "back",
+   "start": 30.52,
+   "end": 30.82
+  },
+  {
+   "word": "inside",
+   "start": 30.82,
+   "end": 31.18
+  },
+  {
+   "word": "of",
+   "start": 31.18,
+   "end": 31.32
+  },
+  {
+   "word": "the",
+   "start": 31.32,
+   "end": 31.44
+  },
+  {
+   "word": "Pegasi",
+   "start": 31.44,
+   "end": 31.88
+  },
+  {
+   "word": "residence.",
+   "start": 31.88,
+   "end": 32.58
+  },
+  {
+   "word": "But",
+   "start": 32.48,
+   "end": 32.66
+  },
+  {
+   "word": "now",
+   "start": 32.66,
+   "end": 32.78
+  },
+  {
+   "word": "that",
+   "start": 32.78,
+   "end": 32.94
+  },
+  {
+   "word": "we",
+   "start": 32.94,
+   "end": 33.1
+  },
+  {
+   "word": "entered",
+   "start": 33.1,
+   "end": 33.4
+  },
+  {
+   "word": "it",
+   "start": 33.4,
+   "end": 33.58
+  },
+  {
+   "word": "through",
+   "start": 33.58,
+   "end": 33.94
+  },
+  {
+   "word": "the",
+   "start": 33.94,
+   "end": 34.48
+  },
+  {
+   "word": "balcony",
+   "start": 34.48,
+   "end": 35.02
+  },
+  {
+   "word": "from",
+   "start": 35.02,
+   "end": 35.32
+  },
+  {
+   "word": "the",
+   "start": 35.32,
+   "end": 35.44
+  },
+  {
+   "word": "helicopter,",
+   "start": 35.44,
+   "end": 36.18
+  },
+  {
+   "word": "it'll",
+   "start": 36.16,
+   "end": 36.44
+  },
+  {
+   "word": "let",
+   "start": 36.44,
+   "end": 36.64
+  },
+  {
+   "word": "you",
+   "start": 36.64,
+   "end": 36.82
+  },
+  {
+   "word": "clone",
+   "start": 36.82,
+   "end": 37.14
+  },
+  {
+   "word": "the",
+   "start": 37.14,
+   "end": 37.3
+  },
+  {
+   "word": "key",
+   "start": 37.3,
+   "end": 37.46
+  },
+  {
+   "word": "now.",
+   "start": 37.46,
+   "end": 37.74
+  },
+  {
+   "word": "And",
+   "start": 37.94,
+   "end": 38.1
+  },
+  {
+   "word": "just",
+   "start": 38.1,
+   "end": 38.22
+  },
+  {
+   "word": "like",
+   "start": 38.22,
+   "end": 38.46
+  },
+  {
+   "word": "that,",
+   "start": 38.46,
+   "end": 38.76
+  },
+  {
+   "word": "we",
+   "start": 38.76,
+   "end": 38.88
+  },
+  {
+   "word": "are",
+   "start": 38.88,
+   "end": 39.02
+  },
+  {
+   "word": "in",
+   "start": 39.02,
+   "end": 39.24
+  },
+  {
+   "word": "Giorgio's",
+   "start": 39.24,
+   "end": 40
+  },
+  {
+   "word": "super",
+   "start": 40,
+   "end": 41.14
+  },
+  {
+   "word": "exclusive",
+   "start": 41.14,
+   "end": 41.78
+  },
+  {
+   "word": "Zoruso.",
+   "start": 41.78,
+   "end": 43.22
+  },
+  {
+   "word": "And",
+   "start": 43.18,
+   "end": 43.32
+  },
+  {
+   "word": "we",
+   "start": 43.32,
+   "end": 43.38
+  },
+  {
+   "word": "just",
+   "start": 43.38,
+   "end": 43.52
+  },
+  {
+   "word": "drive",
+   "start": 43.52,
+   "end": 43.78
+  },
+  {
+   "word": "it",
+   "start": 43.78,
+   "end": 43.92
+  },
+  {
+   "word": "out",
+   "start": 43.92,
+   "end": 44.04
+  },
+  {
+   "word": "now,",
+   "start": 44.04,
+   "end": 44.32
+  },
+  {
+   "word": "like",
+   "start": 44.32,
+   "end": 44.8
+  },
+  {
+   "word": "it's",
+   "start": 44.8,
+   "end": 44.98
+  },
+  {
+   "word": "ours.",
+   "start": 44.98,
+   "end": 45.18
+  },
+  {
+   "word": "Now",
+   "start": 45.44,
+   "end": 45.58
+  },
+  {
+   "word": "we",
+   "start": 45.58,
+   "end": 45.72
+  },
+  {
+   "word": "could",
+   "start": 45.72,
+   "end": 45.82
+  },
+  {
+   "word": "go",
+   "start": 45.82,
+   "end": 45.9
+  },
+  {
+   "word": "register",
+   "start": 45.9,
+   "end": 46.28
+  },
+  {
+   "word": "it.",
+   "start": 46.28,
+   "end": 46.48
+  },
+  {
+   "word": "Giorgio,",
+   "start": 46.48,
+   "end": 47.22
+  },
+  {
+   "word": "bro,",
+   "start": 47.22,
+   "end": 47.32
+  },
+  {
+   "word": "he",
+   "start": 47.32,
+   "end": 47.44
+  },
+  {
+   "word": "deserves",
+   "start": 47.44,
+   "end": 47.72
+  },
+  {
+   "word": "this.",
+   "start": 47.72,
+   "end": 48
+  },
+  {
+   "word": "Now",
+   "start": 48.06,
+   "end": 48.26
+  },
+  {
+   "word": "we",
+   "start": 48.26,
+   "end": 48.38
+  },
+  {
+   "word": "can",
+   "start": 48.38,
+   "end": 48.48
+  },
+  {
+   "word": "just",
+   "start": 48.48,
+   "end": 48.62
+  },
+  {
+   "word": "take",
+   "start": 48.62,
+   "end": 48.78
+  },
+  {
+   "word": "his",
+   "start": 48.78,
+   "end": 48.94
+  },
+  {
+   "word": "car",
+   "start": 48.94,
+   "end": 49.14
+  },
+  {
+   "word": "to",
+   "start": 49.14,
+   "end": 49.24
+  },
+  {
+   "word": "paint",
+   "start": 49.24,
+   "end": 49.56
+  },
+  {
+   "word": "spray.",
+   "start": 49.56,
+   "end": 50.16
+  },
+  {
+   "word": "And",
+   "start": 50.08,
+   "end": 50.42
+  },
+  {
+   "word": "we",
+   "start": 50.42,
+   "end": 50.62
+  },
+  {
+   "word": "could",
+   "start": 50.62,
+   "end": 50.76
+  },
+  {
+   "word": "register",
+   "start": 50.76,
+   "end": 51.22
+  },
+  {
+   "word": "for $87,000.",
+   "start": 51.22,
+   "end": 53.44
+  },
+  {
+   "word": "And",
+   "start": 53.34,
+   "end": 53.5
+  },
+  {
+   "word": "now",
+   "start": 53.5,
+   "end": 53.86
+  },
+  {
+   "word": "it",
+   "start": 53.86,
+   "end": 54.68
+  },
+  {
+   "word": "is",
+   "start": 54.68,
+   "end": 54.82
+  },
+  {
+   "word": "ours.",
+   "start": 54.82,
+   "end": 55.36
+  },
+  {
+   "word": "Let's",
+   "start": 55.68,
+   "end": 55.88
+  },
+  {
+   "word": "go.",
+   "start": 55.88,
+   "end": 56.1
+  },
+  {
+   "word": "Oh",
+   "start": 56.28,
+   "end": 56.42
+  },
+  {
+   "word": "my",
+   "start": 56.42,
+   "end": 56.54
+  },
+  {
+   "word": "God.",
+   "start": 56.54,
+   "end": 56.84
+  },
+  {
+   "word": "And",
+   "start": 56.28,
+   "end": 56.86
+  },
+  {
+   "word": "when",
+   "start": 56.86,
+   "end": 56.96
+  },
+  {
+   "word": "you",
+   "start": 56.96,
+   "end": 57.06
+  },
+  {
+   "word": "come",
+   "start": 57.06,
+   "end": 57.26
+  },
+  {
+   "word": "back,",
+   "start": 57.26,
+   "end": 57.54
+  },
+  {
+   "word": "his",
+   "start": 57.54,
+   "end": 57.72
+  },
+  {
+   "word": "car",
+   "start": 57.72,
+   "end": 58.04
+  },
+  {
+   "word": "is",
+   "start": 58.04,
+   "end": 58.28
+  },
+  {
+   "word": "gone.",
+   "start": 58.28,
+   "end": 58.64
+  },
+  {
+   "word": "He's",
+   "start": 58.64,
+   "end": 58.96
+  },
+  {
+   "word": "gonna",
+   "start": 58.96,
+   "end": 59.06
+  },
+  {
+   "word": "be",
+   "start": 59.06,
+   "end": 59.24
+  },
+  {
+   "word": "so",
+   "start": 59.24,
+   "end": 59.56
+  },
+  {
+   "word": "mad",
+   "start": 59.56,
+   "end": 59.9
+  }
+ ]
+}
