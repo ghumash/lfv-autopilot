@@ -1,0 +1,20 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 196,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_Dg1BISDi2NN.mp4",
+ "prep": {"game": "0,505,720,650", "cam": "100,40,420,310", "clean": []},
+ "start": 0.0,
+ "end": 60.3,
+ "streamer": "eyszo",
+ "source_url": "https://www.instagram.com/reel/Dg1BISDi2NN/",
+ "hook": "He robbed a store and the clerk asked for a *selfie*",
+ "punches": [11.0, 38.0, 56.0],
+ "title": "GTA 6 Store Clerk Takes a SELFIE With the Robber 😂",
+ "cover": {"text": "ROBBERY *SELFIE*", "t": 57.0}
+}
