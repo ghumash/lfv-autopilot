@@ -1,0 +1,21 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 199,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_Dg3kz19obsO.mp4",
+ "prep": {"game": "0,490,720,790", "cam": "100,40,420,310", "clean": []},
+ "start": 0.0,
+ "end": 58.9,
+ "trim_reason": "original Reel is 72 s; keep the glitch walkthrough, drop the map recap and like/follow outro",
+ "streamer": "1chr1zz",
+ "source_url": "https://www.instagram.com/reel/Dg3kz19obsO/",
+ "hook": "*Infinite* loot respawn in a swamp car in GTA 6",
+ "punches": [8.5, 37.8, 44.5],
+ "title": "Infinite Loot Respawn Glitch in a Swamp Car in GTA 6 💰",
+ "cover": {"text": "INFINITE *LOOT*", "t": 8.0}
+}
