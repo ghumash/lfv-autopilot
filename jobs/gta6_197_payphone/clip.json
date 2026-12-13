@@ -1,0 +1,21 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 197,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_Dg3P7swRB_J.mp4",
+ "prep": {"game": "0,420,720,860", "cam": "100,40,420,310", "clean": []},
+ "start": 0.0,
+ "end": 59.6,
+ "trim_reason": "original Reel is 112 s with a long map recap; keep the ringing-payphone mystery only",
+ "streamer": "1chr1zz",
+ "source_url": "https://www.instagram.com/reel/Dg3P7swRB_J/",
+ "hook": "A *payphone* rings at midnight in GTA 6",
+ "punches": [12.5, 38.0, 55.0],
+ "title": "Mysterious Payphone Rings at MIDNIGHT in GTA 6 😨",
+ "cover": {"text": "MIDNIGHT *PAYPHONE*", "t": 20.0}
+}
