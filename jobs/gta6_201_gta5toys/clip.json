@@ -1,0 +1,21 @@
+{
+ "src_asset": "ig_Dg03uxoz-OY.mp4",
+ "prep": {"game": "0,490,720,790", "cam": "100,20,420,310", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 57.3,
+ "trim_reason": "cut after the closing question 'GTA VI driving or GTA V driving?', before the sign-off ask",
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg03uxoz-OY/",
+ "clip_no": 201,
+ "hook": "GTA 5 cars feel like *toys* after GTA 6",
+ "punches": [23.6, 43.0],
+ "title": "GTA 5 Cars Feel Like TOYS After GTA 6 😂",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "GTA 5 = *TOYS*", "t": 44.0, "face": "right"}
+}

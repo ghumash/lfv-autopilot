@@ -2865,7 +2865,7 @@
   "url": "https://kick.com/kosky/clips/clip_01M9761Z00ZGNGWRE3J37H6E2J"
  },
  "ig_DgrRzNKCKhU": {
-  "status": "taken: gta6_200_threebulletproof",
+  "status": "skip: source asset purged from release (render failed), cannot render",
   "found": "2026-12-08T12:03:42+00:00",
   "url": "https://www.instagram.com/reel/DgrRzNKCKhU/"
  },
@@ -3415,7 +3415,7 @@
   "again": true
  },
  "ig_Dg03uxoz-OY": {
-  "status": "skip: GTA 5 vs GTA 6 driving comparison, no find; same author skipped above",
+  "status": "taken: gta6_201_gta5toys",
   "found": "2026-12-12T06:03:48+00:00",
   "url": "https://www.instagram.com/reel/Dg03uxoz-OY/"
  },
