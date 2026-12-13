@@ -8,7 +8,7 @@
  "game_center_x": 960,
  "word_fixes": {},
  "src_asset": "ig_Dg3P7swRB_J.mp4",
- "prep": {"game": "0,420,720,860", "cam": "100,40,420,310", "clean": []},
+ "prep": {"game": "0,490,720,790", "cam": "100,40,420,310", "clean": []},
  "start": 0.0,
  "end": 59.6,
  "trim_reason": "original Reel is 112 s with a long map recap; keep the ringing-payphone mystery only",
