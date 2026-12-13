@@ -8,7 +8,7 @@
  "game_center_x": 960,
  "word_fixes": {},
  "src_asset": "ig_Dg4BrAti_SB.mp4",
- "prep": {"game": "0,500,720,780", "cam": "100,40,420,310", "clean": []},
+ "prep": {"game": "0,575,720,705", "cam": "100,40,420,310", "clean": []},
  "start": 0.0,
  "end": 60.2,
  "streamer": "nixstahh",
@@ -16,5 +16,5 @@
  "hook": "How to *steal* Giorgio's 1 of 1 car",
  "punches": [26.0, 37.9, 55.7],
  "title": "How to STEAL Giorgio's 1 of 1 Car in GTA 6 😮",
- "cover": {"text": "STEAL *GIORGIO'S* CAR", "t": 38.5}
+ "cover": {"text": "STEAL *GIORGIO'S* CAR", "t": 41.0}
 }
