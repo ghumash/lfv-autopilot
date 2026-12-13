@@ -1,0 +1,20 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 198,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_Dg4BrAti_SB.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "100,40,420,310", "clean": []},
+ "start": 0.0,
+ "end": 60.2,
+ "streamer": "nixstahh",
+ "source_url": "https://www.instagram.com/reel/Dg4BrAti_SB/",
+ "hook": "How to *steal* Giorgio's 1 of 1 car",
+ "punches": [26.0, 37.9, 55.7],
+ "title": "How to STEAL Giorgio's 1 of 1 Car in GTA 6 😮",
+ "cover": {"text": "STEAL *GIORGIO'S* CAR", "t": 38.5}
+}
