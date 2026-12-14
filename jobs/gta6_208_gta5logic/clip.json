@@ -18,5 +18,5 @@
  "tighten": false,
  "game_center_x": 960,
  "word_fixes": {},
- "cover": {"text": "BUSH *FAIL*", "t": 11.0, "face": "right"}
+ "cover": {"text": "BUSH *FAIL*", "t": 50.0, "face": "left"}
 }
