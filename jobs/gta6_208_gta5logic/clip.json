@@ -1,0 +1,22 @@
+{
+ "src_asset": "ig_Dg6Xd9Ti7Z2.mp4",
+ "prep": {"game": "0,480,720,800", "cam": "0,0,720,390", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 3.5,
+ "end": 67.6,
+ "trim_reason": "static intro and outro talk removed, ending on the arrest",
+ "cuts": [[26.2, 31.0], [44.6, 49.2]],
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg6Xd9Ti7Z2/",
+ "clip_no": 208,
+ "hook": "GTA 5 logic *doesn't work* in GTA 6",
+ "punches": [13.2, 36.7, 62.8],
+ "title": "GTA 5 Logic Does NOT Work in GTA 6 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "BUSH *FAIL*", "t": 11.0, "face": "right"}
+}
