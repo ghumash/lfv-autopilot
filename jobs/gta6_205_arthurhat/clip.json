@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DgOHp6RRUCL.mp4",
+ "prep": {
+  "game": "0,455,720,825",
+  "cam": "0,0,720,390",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 26.6,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DgOHp6RRUCL/",
+ "clip_no": 205,
+ "hook": "Arthur Morgan's *hat* is hidden in GTA 6",
+ "punches": [
+  7.5,
+  19.6
+ ],
+ "title": "Arthur Morgan's HAT Hidden in GTA 6 🤠",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "ARTHUR *MORGAN*",
+  "t": 8.0
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "src_asset": "ig_Dg56-U7Rj7O.mp4",
+ "prep": {
+  "game": "0,455,720,825",
+  "cam": "0,0,720,390",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 80.1,
+ "cuts": [
+  [
+   10.0,
+   14.3
+  ],
+  [
+   44.5,
+   49.3
+  ]
+ ],
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg56-U7Rj7O/",
+ "clip_no": 204,
+ "hook": "Rob a jewelry store with *poop* in GTA 6",
+ "punches": [
+  22.0,
+  46.0,
+  66.0
+ ],
+ "title": "Rob a Jewelry Store With POOP in GTA 6 💩",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*POOP* HEIST",
+  "t": 36.0
+ }
+}
