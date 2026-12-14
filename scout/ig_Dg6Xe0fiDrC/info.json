@@ -1,0 +1,26 @@
+{
+ "id": "ig_Dg6Xe0fiDrC",
+ "kind": "reel",
+ "handle": "nixstahh",
+ "url": "https://www.instagram.com/reel/Dg6Xe0fiDrC/",
+ "caption": "There’s so many dark secrets hiding in GTA 6 💀\n\n.\n.\n.\n.\n.\n#grandtheftauto6 #gta6 #ps5 #nixstah #gaming",
+ "views": 43717,
+ "likes": 2474,
+ "comments": 46,
+ "posted": "2026-12-14T02:22:07+0000",
+ "hours": 7.7,
+ "views_per_hour": 5681,
+ "views_vs_usual": 0.09,
+ "rocket": false,
+ "again": false,
+ "followers": 257345,
+ "duration_s": 64.1,
+ "size": [
+  720,
+  1280
+ ],
+ "src_asset": "ig_Dg6Xe0fiDrC.mp4",
+ "status": "error",
+ "error": "Command '['ffmpeg', '-v', 'error', '-y', '-ss', '0.0', '-to', '64.133333', '-i', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/ig_Dg6Xe0fiDrC.mp4', '-vn', '-ac', '1', '-ar', '16000', '/home/runner/work/lfv-autopilot/lfv-autopilot/work/scout/a.flac']' returned non-zero exit status 234.",
+ "found": "2026-12-14T10:03:48+00:00"
+}
