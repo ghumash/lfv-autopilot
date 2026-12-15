@@ -1,0 +1,1 @@
+2026-12-15 ok (check error 'off.' = STT word overshoots source end; Reel is whole)
