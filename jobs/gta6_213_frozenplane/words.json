@@ -1,0 +1,311 @@
+{
+ "start": 0.0,
+ "end": 28.04,
+ "words": [
+  {
+   "word": "Yo,",
+   "start": 0.04,
+   "end": 4.14
+  },
+  {
+   "word": "what",
+   "start": 4.14,
+   "end": 4.68
+  },
+  {
+   "word": "the",
+   "start": 4.68,
+   "end": 4.98
+  },
+  {
+   "word": "hell?",
+   "start": 4.98,
+   "end": 5.6
+  },
+  {
+   "word": "What",
+   "start": 6.58,
+   "end": 6.8
+  },
+  {
+   "word": "is",
+   "start": 6.8,
+   "end": 6.94
+  },
+  {
+   "word": "that",
+   "start": 6.94,
+   "end": 7.08
+  },
+  {
+   "word": "plane",
+   "start": 7.08,
+   "end": 7.36
+  },
+  {
+   "word": "doing?",
+   "start": 7.36,
+   "end": 7.98
+  },
+  {
+   "word": "Oh",
+   "start": 8.58,
+   "end": 8.74
+  },
+  {
+   "word": "my",
+   "start": 8.74,
+   "end": 8.9
+  },
+  {
+   "word": "gosh,",
+   "start": 8.9,
+   "end": 9.2
+  },
+  {
+   "word": "she's",
+   "start": 9.2,
+   "end": 9.34
+  },
+  {
+   "word": "about",
+   "start": 9.34,
+   "end": 9.46
+  },
+  {
+   "word": "to",
+   "start": 9.46,
+   "end": 9.56
+  },
+  {
+   "word": "hit",
+   "start": 9.56,
+   "end": 9.64
+  },
+  {
+   "word": "the",
+   "start": 9.64,
+   "end": 9.78
+  },
+  {
+   "word": "other",
+   "start": 9.78,
+   "end": 9.9
+  },
+  {
+   "word": "plane.",
+   "start": 9.9,
+   "end": 10.28
+  },
+  {
+   "word": "Yo!",
+   "start": 11.28,
+   "end": 11.54
+  },
+  {
+   "word": "Yo,",
+   "start": 13.26,
+   "end": 13.68
+  },
+  {
+   "word": "what",
+   "start": 13.68,
+   "end": 13.84
+  },
+  {
+   "word": "the",
+   "start": 13.84,
+   "end": 14.14
+  },
+  {
+   "word": "fuck?",
+   "start": 14.14,
+   "end": 14.7
+  },
+  {
+   "word": "Is",
+   "start": 15.24,
+   "end": 15.4
+  },
+  {
+   "word": "it",
+   "start": 15.4,
+   "end": 15.52
+  },
+  {
+   "word": "flying",
+   "start": 15.52,
+   "end": 15.84
+  },
+  {
+   "word": "on",
+   "start": 15.84,
+   "end": 16.1
+  },
+  {
+   "word": "its",
+   "start": 16.1,
+   "end": 16.24
+  },
+  {
+   "word": "own?",
+   "start": 16.24,
+   "end": 16.58
+  },
+  {
+   "word": "Bro,",
+   "start": 17.8,
+   "end": 18.02
+  },
+  {
+   "word": "is",
+   "start": 18.02,
+   "end": 18.14
+  },
+  {
+   "word": "that",
+   "start": 18.14,
+   "end": 18.2
+  },
+  {
+   "word": "the",
+   "start": 18.2,
+   "end": 18.36
+  },
+  {
+   "word": "Flying",
+   "start": 18.36,
+   "end": 18.66
+  },
+  {
+   "word": "Dutchman?",
+   "start": 18.66,
+   "end": 19.22
+  },
+  {
+   "word": "Wait,",
+   "start": 19.26,
+   "end": 19.48
+  },
+  {
+   "word": "why",
+   "start": 19.48,
+   "end": 19.6
+  },
+  {
+   "word": "did",
+   "start": 19.6,
+   "end": 19.74
+  },
+  {
+   "word": "it",
+   "start": 19.74,
+   "end": 19.84
+  },
+  {
+   "word": "just",
+   "start": 19.84,
+   "end": 20.02
+  },
+  {
+   "word": "pause?",
+   "start": 20.02,
+   "end": 20.46
+  },
+  {
+   "word": "What",
+   "start": 21.32,
+   "end": 21.48
+  },
+  {
+   "word": "the",
+   "start": 21.48,
+   "end": 21.66
+  },
+  {
+   "word": "fuck?",
+   "start": 21.66,
+   "end": 22.32
+  },
+  {
+   "word": "Just",
+   "start": 22.74,
+   "end": 22.96
+  },
+  {
+   "word": "stuck",
+   "start": 22.96,
+   "end": 23.3
+  },
+  {
+   "word": "in",
+   "start": 23.3,
+   "end": 23.5
+  },
+  {
+   "word": "the",
+   "start": 23.5,
+   "end": 23.62
+  },
+  {
+   "word": "air.",
+   "start": 23.62,
+   "end": 24.04
+  },
+  {
+   "word": "Alright,",
+   "start": 24.7,
+   "end": 25.02
+  },
+  {
+   "word": "well,",
+   "start": 25.02,
+   "end": 25.46
+  },
+  {
+   "word": "never",
+   "start": 25.46,
+   "end": 25.76
+  },
+  {
+   "word": "shoot",
+   "start": 25.76,
+   "end": 26.06
+  },
+  {
+   "word": "the",
+   "start": 26.06,
+   "end": 26.24
+  },
+  {
+   "word": "pilot",
+   "start": 26.24,
+   "end": 26.54
+  },
+  {
+   "word": "before",
+   "start": 26.54,
+   "end": 26.9
+  },
+  {
+   "word": "the",
+   "start": 26.9,
+   "end": 27.1
+  },
+  {
+   "word": "plane",
+   "start": 27.1,
+   "end": 27.32
+  },
+  {
+   "word": "takes",
+   "start": 27.32,
+   "end": 27.62
+  },
+  {
+   "word": "off.",
+   "start": 27.62,
+   "end": 28.5
+  }
+ ]
+}
