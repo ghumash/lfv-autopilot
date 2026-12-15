@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_Dg8cwWpxwvh.mp4",
+ "prep": {"game": "0,400,720,880", "cam": "120,0,500,345", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 44.3,
+ "trim_reason": "82s guide: keep where to find the Bugatti and the respawn trick, cut the long registration chatter",
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg8cwWpxwvh/", "clip_no": 210,
+ "hook": "How to find the *Bugatti* in GTA 6",
+ "punches": [8.2, 25.0, 39.4],
+ "title": "How to Find the FASTEST Car in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *BUGATTI*", "t": 9.0}
+}
