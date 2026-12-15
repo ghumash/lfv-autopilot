@@ -8,13 +8,30 @@
  "game_center_x": 960,
  "word_fixes": {},
  "src_asset": "ig_Dg9bkakC29G.mp4",
- "prep": {"game": "0,545,720,610", "cam": "100,40,420,310", "clean": []},
+ "prep": {
+  "game": "0,545,720,610",
+  "cam": "100,40,420,310",
+  "clean": []
+ },
  "start": 0.0,
  "end": 60.4,
  "streamer": "nixstahh",
  "source_url": "https://www.instagram.com/reel/Dg9bkakC29G/",
  "hook": "The *psychic* said: do not go to the pool",
- "punches": [24.5, 37.5, 57.0],
+ "punches": [
+  24.5,
+  37.5,
+  57.0
+ ],
  "title": "The Psychic Warned Him NOT to Go to the Pool in GTA 6 🔮",
- "cover": {"text": "NOT THE *POOL*", "t": 25.0}
+ "cover": {
+  "text": "NOT THE *POOL*",
+  "t": 25.0
+ },
+ "cuts": [
+  [
+   48.9,
+   54.4
+  ]
+ ]
 }
