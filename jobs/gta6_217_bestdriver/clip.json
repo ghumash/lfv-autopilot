@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dg-ZOYmPqOm.mp4",
+ "prep": {"game": "0,450,720,830", "cam": "120,0,500,345", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 22.7,
+ "streamer": "its_egg24", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg-ZOYmPqOm/", "clip_no": 217,
+ "hook": "The *best driver* in GTA 6",
+ "punches": [8.0, 13.5],
+ "title": "The BEST Driver in GTA 6 Crashes Instantly 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BEST *DRIVER*", "t": 13.5}
+}
