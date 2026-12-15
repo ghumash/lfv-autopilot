@@ -1,0 +1,8 @@
+{"src_asset": "ig_Dg68AnziTLV.mp4", "prep": {"game": "0,480,720,720", "cam": "0,0,720,340", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 45.2,
+ "trim_reason": "last 13 s is an unrelated character recap, cut after the key line",
+ "streamer": "eyszo", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg68AnziTLV/", "clip_no": 214,
+ "hook": "GTA 5's map feels *tiny* after GTA 6", "punches": [10.2, 38.7],
+ "title": "GTA 5's Map Feels TINY After GTA 6 😂", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "MAP *TINY*", "t": 6.5}}
