@@ -1,0 +1,20 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 215,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_Dg9VPf_CjlG.mp4",
+ "prep": {"game": "0,545,720,610", "cam": "100,40,420,310", "clean": []},
+ "start": 0.0,
+ "end": 24.8,
+ "streamer": "nixstahh",
+ "source_url": "https://www.instagram.com/reel/Dg9VPf_CjlG/",
+ "hook": "A *ghost* jumped into his car in GTA 6",
+ "punches": [7.6, 17.3],
+ "title": "A GHOST Jumped Into His Car and It Never Left in GTA 6 👻",
+ "cover": {"text": "HAUNTED *CAR*", "t": 12.0}
+}
