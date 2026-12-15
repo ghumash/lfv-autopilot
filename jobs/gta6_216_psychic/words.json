@@ -1,0 +1,486 @@
+{
+ "start": 0.0,
+ "end": 60.32,
+ "words": [
+  {
+   "word": "Whoa,",
+   "start": 0.04,
+   "end": 0.42
+  },
+  {
+   "word": "what",
+   "start": 0.42,
+   "end": 0.62
+  },
+  {
+   "word": "is",
+   "start": 0.62,
+   "end": 0.78
+  },
+  {
+   "word": "happening",
+   "start": 0.78,
+   "end": 1.06
+  },
+  {
+   "word": "here?",
+   "start": 1.06,
+   "end": 1.64
+  },
+  {
+   "word": "What",
+   "start": 1.62,
+   "end": 1.8
+  },
+  {
+   "word": "is",
+   "start": 1.8,
+   "end": 2
+  },
+  {
+   "word": "going",
+   "start": 2,
+   "end": 2.2
+  },
+  {
+   "word": "on?",
+   "start": 2.2,
+   "end": 2.62
+  },
+  {
+   "word": "Freedom!",
+   "start": 2.7,
+   "end": 3.42
+  },
+  {
+   "word": "Alright,",
+   "start": 4.9,
+   "end": 5.5
+  },
+  {
+   "word": "come",
+   "start": 5.5,
+   "end": 5.66
+  },
+  {
+   "word": "here.",
+   "start": 5.66,
+   "end": 5.92
+  },
+  {
+   "word": "Oh,",
+   "start": 5.5,
+   "end": 6
+  },
+  {
+   "word": "whoa,",
+   "start": 6,
+   "end": 6.46
+  },
+  {
+   "word": "whoa.",
+   "start": 6.46,
+   "end": 6.72
+  },
+  {
+   "word": "You",
+   "start": 7.34,
+   "end": 7.52
+  },
+  {
+   "word": "know,",
+   "start": 7.52,
+   "end": 8.14
+  },
+  {
+   "word": "UND,",
+   "start": 8.14,
+   "end": 9.82
+  },
+  {
+   "word": "do",
+   "start": 9.82,
+   "end": 10.46
+  },
+  {
+   "word": "not",
+   "start": 10.46,
+   "end": 11.3
+  },
+  {
+   "word": "go",
+   "start": 11.3,
+   "end": 12.24
+  },
+  {
+   "word": "to",
+   "start": 12.24,
+   "end": 13.08
+  },
+  {
+   "word": "the",
+   "start": 13.08,
+   "end": 13.64
+  },
+  {
+   "word": "pool.",
+   "start": 13.64,
+   "end": 13.98
+  },
+  {
+   "word": "Trust",
+   "start": 14.36,
+   "end": 14.64
+  },
+  {
+   "word": "me.",
+   "start": 14.64,
+   "end": 14.96
+  },
+  {
+   "word": "I",
+   "start": 15.08,
+   "end": 15.22
+  },
+  {
+   "word": "think",
+   "start": 15.22,
+   "end": 15.42
+  },
+  {
+   "word": "the",
+   "start": 15.42,
+   "end": 15.6
+  },
+  {
+   "word": "pool",
+   "start": 15.6,
+   "end": 15.84
+  },
+  {
+   "word": "has",
+   "start": 15.84,
+   "end": 16.08
+  },
+  {
+   "word": "to",
+   "start": 16.08,
+   "end": 16.24
+  },
+  {
+   "word": "do",
+   "start": 16.24,
+   "end": 16.46
+  },
+  {
+   "word": "with",
+   "start": 16.46,
+   "end": 16.96
+  },
+  {
+   "word": "the",
+   "start": 16.96,
+   "end": 17.2
+  },
+  {
+   "word": "president,",
+   "start": 17.2,
+   "end": 17.94
+  },
+  {
+   "word": "because",
+   "start": 17.94,
+   "end": 18.04
+  },
+  {
+   "word": "he",
+   "start": 18.04,
+   "end": 18.22
+  },
+  {
+   "word": "was",
+   "start": 18.22,
+   "end": 18.34
+  },
+  {
+   "word": "assassinated",
+   "start": 18.34,
+   "end": 18.98
+  },
+  {
+   "word": "in",
+   "start": 18.98,
+   "end": 19.2
+  },
+  {
+   "word": "the",
+   "start": 19.2,
+   "end": 19.3
+  },
+  {
+   "word": "pool.",
+   "start": 19.3,
+   "end": 20.04
+  },
+  {
+   "word": "In",
+   "start": 19.6,
+   "end": 19.82
+  },
+  {
+   "word": "memoriam",
+   "start": 19.82,
+   "end": 20.42
+  },
+  {
+   "word": "of",
+   "start": 20.42,
+   "end": 20.7
+  },
+  {
+   "word": "JSR.",
+   "start": 20.7,
+   "end": 21.42
+  },
+  {
+   "word": "Is",
+   "start": 21.66,
+   "end": 21.8
+  },
+  {
+   "word": "that",
+   "start": 21.8,
+   "end": 21.96
+  },
+  {
+   "word": "not",
+   "start": 21.96,
+   "end": 22.24
+  },
+  {
+   "word": "the",
+   "start": 22.24,
+   "end": 22.56
+  },
+  {
+   "word": "president?",
+   "start": 22.56,
+   "end": 22.86
+  },
+  {
+   "word": "That's",
+   "start": 22.98,
+   "end": 23.26
+  },
+  {
+   "word": "literally",
+   "start": 23.26,
+   "end": 23.5
+  },
+  {
+   "word": "him,",
+   "start": 23.5,
+   "end": 23.86
+  },
+  {
+   "word": "no?",
+   "start": 23.86,
+   "end": 24.14
+  },
+  {
+   "word": "And",
+   "start": 24.08,
+   "end": 24.28
+  },
+  {
+   "word": "they're",
+   "start": 24.28,
+   "end": 24.34
+  },
+  {
+   "word": "playing",
+   "start": 24.34,
+   "end": 24.6
+  },
+  {
+   "word": "mariachi",
+   "start": 24.6,
+   "end": 25
+  },
+  {
+   "word": "music.",
+   "start": 25,
+   "end": 25.44
+  },
+  {
+   "word": "Hold",
+   "start": 25.52,
+   "end": 25.82
+  },
+  {
+   "word": "on.",
+   "start": 25.82,
+   "end": 26.06
+  },
+  {
+   "word": "Hey!",
+   "start": 30.72,
+   "end": 31.46
+  },
+  {
+   "word": "Keep",
+   "start": 31.46,
+   "end": 32.1
+  },
+  {
+   "word": "playing",
+   "start": 32.1,
+   "end": 32.52
+  },
+  {
+   "word": "fellas!",
+   "start": 32.52,
+   "end": 33.36
+  },
+  {
+   "word": "What?",
+   "start": 32.5,
+   "end": 34.48
+  },
+  {
+   "word": "No!",
+   "start": 33.86,
+   "end": 35.48
+  },
+  {
+   "word": "No!",
+   "start": 34.5,
+   "end": 36.32
+  },
+  {
+   "word": "What's",
+   "start": 35.64,
+   "end": 36.96
+  },
+  {
+   "word": "here?",
+   "start": 36.96,
+   "end": 37.2
+  },
+  {
+   "word": "Oh",
+   "start": 38.7,
+   "end": 39.54
+  },
+  {
+   "word": "my",
+   "start": 39.54,
+   "end": 40.24
+  },
+  {
+   "word": "god.",
+   "start": 40.24,
+   "end": 40.48
+  },
+  {
+   "word": "Knew",
+   "start": 43.46,
+   "end": 43.72
+  },
+  {
+   "word": "you'd",
+   "start": 43.72,
+   "end": 44.12
+  },
+  {
+   "word": "be",
+   "start": 44.12,
+   "end": 44.3
+  },
+  {
+   "word": "bastard",
+   "start": 44.3,
+   "end": 44.84
+  },
+  {
+   "word": "out.",
+   "start": 44.84,
+   "end": 45.46
+  },
+  {
+   "word": "This",
+   "start": 46.46,
+   "end": 46.74
+  },
+  {
+   "word": "one's",
+   "start": 46.74,
+   "end": 47.34
+  },
+  {
+   "word": "on",
+   "start": 47.34,
+   "end": 47.66
+  },
+  {
+   "word": "me.",
+   "start": 47.66,
+   "end": 48.02
+  },
+  {
+   "word": "No!",
+   "start": 48.5,
+   "end": 50.44
+  },
+  {
+   "word": "No!",
+   "start": 50.44,
+   "end": 50.88
+  },
+  {
+   "word": "No!",
+   "start": 50.88,
+   "end": 51.14
+  },
+  {
+   "word": "Uh,",
+   "start": 54.84,
+   "end": 55.32
+  },
+  {
+   "word": "Rita?",
+   "start": 55.32,
+   "end": 55.9
+  },
+  {
+   "word": "Rita!",
+   "start": 56.64,
+   "end": 57.02
+  },
+  {
+   "word": "What",
+   "start": 57.08,
+   "end": 57.34
+  },
+  {
+   "word": "the",
+   "start": 57.34,
+   "end": 57.54
+  },
+  {
+   "word": "f***?",
+   "start": 57.54,
+   "end": 58.08
+  },
+  {
+   "word": "What's",
+   "start": 58,
+   "end": 59.66
+  },
+  {
+   "word": "happening?",
+   "start": 59.66,
+   "end": 60.28
+  }
+ ]
+}
