@@ -1436,7 +1436,11 @@
  },
  {
   "folder": "gta6_219_compoundloot",
-  "at": "2026-12-16 11:00"
+  "at": "2026-12-16 11:00",
+  "ig_fails": 1,
+  "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "ig_retry_at": "2026-12-16 16:33 UTC",
+  "fb": "https://www.facebook.com/reel/2068852300738092/"
  },
  {
   "folder": "gta6_222_heliinstant",
