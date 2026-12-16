@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_Dg-6Qnvx4tB.mp4",
+ "prep": {"game": "0,400,720,880", "cam": "0,0,720,400", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 50.0,
+ "trim_reason": "85 s walkthrough; keep the map, loot reveal and approach, cut the repeated step-by-step tail",
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg-6Qnvx4tB/", "clip_no": 219,
+ "hook": "Best *compound* loot: gold SCAR + truck",
+ "punches": [9.4, 40.2],
+ "title": "Best Enemy Compound Loot: FREE Gold SCAR + Legendary Truck in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "GOLD *SCAR*", "t": 8.0}
+}
