@@ -1445,9 +1445,8 @@
   "folder": "gta6_222_heliinstant",
   "at": "2026-12-16 12:00",
   "fb": "https://www.facebook.com/reel/967722579610488/",
-  "ig_fails": 2,
-  "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "ig_retry_at": "2026-12-16 20:04 UTC"
+  "url": "https://www.instagram.com/reel/DhBhyf3svM8/",
+  "posted": "2026-12-16 21:03 UTC"
  },
  {
   "folder": "gta6_224_timeskip",
@@ -1458,7 +1457,8 @@
  },
  {
   "folder": "gta6_225_lootrespawn",
-  "at": "2026-12-16 16:00"
+  "at": "2026-12-16 16:00",
+  "fb": "https://www.facebook.com/reel/1195596812957869/"
  },
  {
   "folder": "gta6_223_poopflee",
