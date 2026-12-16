@@ -1,6 +1,6 @@
 {"src_asset": "ig_Dg_8IqSCOuF.mp4", "prep": {"game": "0,600,720,680", "cam": "0,0,720,500", "clean": [], "hide": ["60,500,600,150@0-9"]},
- "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 59.4,
- "trim_reason": "over the 60 s limit: cut the extra tip after 'Let's go' about returning the car to the shop",
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 58.5,
+ "trim_reason": "over the 60 s limit: cut the extra tip after the register step about returning the car to the shop",
  "streamer": "nixstahh", "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/Dg_8IqSCOuF/", "clip_no": 221,
  "hook": "How to *steal any* mod shop car in GTA 6", "punches": [37.7, 54.1],
