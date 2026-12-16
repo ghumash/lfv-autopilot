@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_Dg_wW8XB2mT.mp4",
+ "prep": {
+  "game": "0,470,720,810",
+  "cam": "0,0,720,360",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 42.6,
+ "streamer": "itshipe_",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg_wW8XB2mT/",
+ "clip_no": 224,
+ "hook": "How to *skip time* in GTA 6 without a safehouse",
+ "punches": [
+  19.0,
+  37.0
+ ],
+ "title": "How to Skip Time in GTA 6 Without a Safehouse ⏩",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*SKIP* TIME",
+  "t": 22.0
+ }
+}

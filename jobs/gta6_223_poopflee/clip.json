@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_Dg_2YmOCv2S.mp4",
+ "prep": {
+  "game": "0,600,720,680",
+  "cam": "0,0,720,500",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 61.7,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg_2YmOCv2S/",
+ "clip_no": 223,
+ "hook": "Everyone *flees* from poop in GTA 6",
+ "punches": [
+  11.0,
+  22.0,
+  51.0
+ ],
+ "title": "Poop Empties EVERY Store in GTA 6 💩",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*POOP* ROBBERY",
+  "t": 33.0
+ }
+}
