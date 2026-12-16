@@ -1,0 +1,716 @@
+{
+ "start": 0.0,
+ "end": 42.08,
+ "words": [
+  {
+   "word": "Guys",
+   "start": 0,
+   "end": 0.18
+  },
+  {
+   "word": "do",
+   "start": 0.18,
+   "end": 0.42
+  },
+  {
+   "word": "you",
+   "start": 0.42,
+   "end": 0.54
+  },
+  {
+   "word": "want",
+   "start": 0.54,
+   "end": 0.68
+  },
+  {
+   "word": "your",
+   "start": 0.68,
+   "end": 0.82
+  },
+  {
+   "word": "snap",
+   "start": 0.82,
+   "end": 1.16
+  },
+  {
+   "word": "gun",
+   "start": 1.16,
+   "end": 1.34
+  },
+  {
+   "word": "speed",
+   "start": 1.34,
+   "end": 1.68
+  },
+  {
+   "word": "to",
+   "start": 1.68,
+   "end": 1.88
+  },
+  {
+   "word": "go",
+   "start": 1.88,
+   "end": 1.9
+  },
+  {
+   "word": "from",
+   "start": 1.9,
+   "end": 2.1
+  },
+  {
+   "word": "this",
+   "start": 2.1,
+   "end": 2.48
+  },
+  {
+   "word": "to",
+   "start": 2.48,
+   "end": 4.7
+  },
+  {
+   "word": "this",
+   "start": 4.7,
+   "end": 5.22
+  },
+  {
+   "word": "and",
+   "start": 5.22,
+   "end": 7
+  },
+  {
+   "word": "have",
+   "start": 7,
+   "end": 7.12
+  },
+  {
+   "word": "your",
+   "start": 7.12,
+   "end": 7.28
+  },
+  {
+   "word": "cross",
+   "start": 7.28,
+   "end": 7.5
+  },
+  {
+   "word": "arrow",
+   "start": 7.5,
+   "end": 7.78
+  },
+  {
+   "word": "go",
+   "start": 7.26,
+   "end": 7.94
+  },
+  {
+   "word": "from",
+   "start": 7.94,
+   "end": 8.14
+  },
+  {
+   "word": "this",
+   "start": 8.14,
+   "end": 8.64
+  },
+  {
+   "word": "to",
+   "start": 8.64,
+   "end": 10.04
+  },
+  {
+   "word": "this",
+   "start": 10.04,
+   "end": 10.42
+  },
+  {
+   "word": "where",
+   "start": 10.42,
+   "end": 10.6
+  },
+  {
+   "word": "you",
+   "start": 10.6,
+   "end": 10.72
+  },
+  {
+   "word": "will",
+   "start": 10.72,
+   "end": 10.84
+  },
+  {
+   "word": "never",
+   "start": 10.84,
+   "end": 11.02
+  },
+  {
+   "word": "miss",
+   "start": 11.02,
+   "end": 11.28
+  },
+  {
+   "word": "again.",
+   "start": 11.28,
+   "end": 11.84
+  },
+  {
+   "word": "Then",
+   "start": 13.6,
+   "end": 13.84
+  },
+  {
+   "word": "you",
+   "start": 13.84,
+   "end": 13.92
+  },
+  {
+   "word": "have",
+   "start": 13.92,
+   "end": 14.04
+  },
+  {
+   "word": "to",
+   "start": 14.04,
+   "end": 14.18
+  },
+  {
+   "word": "change",
+   "start": 14.18,
+   "end": 14.44
+  },
+  {
+   "word": "to",
+   "start": 14.44,
+   "end": 14.6
+  },
+  {
+   "word": "these",
+   "start": 14.6,
+   "end": 14.8
+  },
+  {
+   "word": "settings.",
+   "start": 14.8,
+   "end": 15.5
+  },
+  {
+   "word": "So",
+   "start": 14.96,
+   "end": 15.56
+  },
+  {
+   "word": "first",
+   "start": 15.56,
+   "end": 15.82
+  },
+  {
+   "word": "for",
+   "start": 15.82,
+   "end": 15.96
+  },
+  {
+   "word": "the",
+   "start": 15.96,
+   "end": 16.06
+  },
+  {
+   "word": "snap",
+   "start": 16.06,
+   "end": 16.32
+  },
+  {
+   "word": "gun",
+   "start": 16.32,
+   "end": 16.54
+  },
+  {
+   "word": "speed",
+   "start": 16.54,
+   "end": 16.88
+  },
+  {
+   "word": "you",
+   "start": 16.88,
+   "end": 17.1
+  },
+  {
+   "word": "have",
+   "start": 17.1,
+   "end": 17.24
+  },
+  {
+   "word": "to",
+   "start": 17.24,
+   "end": 17.4
+  },
+  {
+   "word": "come",
+   "start": 17.4,
+   "end": 17.52
+  },
+  {
+   "word": "to",
+   "start": 17.52,
+   "end": 17.7
+  },
+  {
+   "word": "settings,",
+   "start": 17.7,
+   "end": 18.5
+  },
+  {
+   "word": "come",
+   "start": 18.5,
+   "end": 18.52
+  },
+  {
+   "word": "to",
+   "start": 18.52,
+   "end": 18.66
+  },
+  {
+   "word": "gameplay",
+   "start": 18.66,
+   "end": 19.16
+  },
+  {
+   "word": "and",
+   "start": 19.16,
+   "end": 19.58
+  },
+  {
+   "word": "then",
+   "start": 19.58,
+   "end": 19.68
+  },
+  {
+   "word": "come",
+   "start": 19.14,
+   "end": 19.88
+  },
+  {
+   "word": "to",
+   "start": 19.88,
+   "end": 20.04
+  },
+  {
+   "word": "accessibility",
+   "start": 20.04,
+   "end": 20.66
+  },
+  {
+   "word": "where",
+   "start": 20.66,
+   "end": 21.3
+  },
+  {
+   "word": "you're",
+   "start": 21.3,
+   "end": 21.46
+  },
+  {
+   "word": "gonna",
+   "start": 21.46,
+   "end": 21.52
+  },
+  {
+   "word": "find",
+   "start": 21.52,
+   "end": 21.84
+  },
+  {
+   "word": "tap",
+   "start": 21.84,
+   "end": 22.16
+  },
+  {
+   "word": "assist.",
+   "start": 22.16,
+   "end": 22.72
+  },
+  {
+   "word": "You",
+   "start": 22.44,
+   "end": 22.82
+  },
+  {
+   "word": "go",
+   "start": 22.82,
+   "end": 22.94
+  },
+  {
+   "word": "from",
+   "start": 22.94,
+   "end": 23.16
+  },
+  {
+   "word": "1",
+   "start": 23.16,
+   "end": 23.48
+  },
+  {
+   "word": "to",
+   "start": 23.48,
+   "end": 24.1
+  },
+  {
+   "word": "5",
+   "start": 24.1,
+   "end": 24.38
+  },
+  {
+   "word": "and",
+   "start": 24.38,
+   "end": 24.96
+  },
+  {
+   "word": "hold",
+   "start": 24.96,
+   "end": 25.18
+  },
+  {
+   "word": "assist",
+   "start": 25.18,
+   "end": 25.56
+  },
+  {
+   "word": "go",
+   "start": 25.56,
+   "end": 25.82
+  },
+  {
+   "word": "from",
+   "start": 25.82,
+   "end": 26.06
+  },
+  {
+   "word": "1",
+   "start": 26.06,
+   "end": 26.28
+  },
+  {
+   "word": "to",
+   "start": 26.28,
+   "end": 26.56
+  },
+  {
+   "word": "4.",
+   "start": 26.56,
+   "end": 27.08
+  },
+  {
+   "word": "reticle",
+   "start": 27.24,
+   "end": 27.66
+  },
+  {
+   "word": "shape",
+   "start": 27.66,
+   "end": 27.9
+  },
+  {
+   "word": "you",
+   "start": 27.9,
+   "end": 28
+  },
+  {
+   "word": "have",
+   "start": 28,
+   "end": 28.08
+  },
+  {
+   "word": "to",
+   "start": 28.08,
+   "end": 28.22
+  },
+  {
+   "word": "go",
+   "start": 28.22,
+   "end": 28.34
+  },
+  {
+   "word": "to",
+   "start": 28.34,
+   "end": 28.54
+  },
+  {
+   "word": "UI",
+   "start": 28.54,
+   "end": 28.9
+  },
+  {
+   "word": "and",
+   "start": 28.9,
+   "end": 29.3
+  },
+  {
+   "word": "you're",
+   "start": 29.3,
+   "end": 29.46
+  },
+  {
+   "word": "gonna",
+   "start": 29.46,
+   "end": 29.54
+  },
+  {
+   "word": "go",
+   "start": 29.54,
+   "end": 29.72
+  },
+  {
+   "word": "down",
+   "start": 29.72,
+   "end": 30
+  },
+  {
+   "word": "to",
+   "start": 30,
+   "end": 30.18
+  },
+  {
+   "word": "reticle",
+   "start": 30.18,
+   "end": 30.6
+  },
+  {
+   "word": "shape",
+   "start": 30.6,
+   "end": 30.86
+  },
+  {
+   "word": "right",
+   "start": 30.36,
+   "end": 31.14
+  },
+  {
+   "word": "here",
+   "start": 31.14,
+   "end": 31.28
+  },
+  {
+   "word": "you're",
+   "start": 31.28,
+   "end": 31.54
+  },
+  {
+   "word": "gonna",
+   "start": 31.54,
+   "end": 31.64
+  },
+  {
+   "word": "see",
+   "start": 31.64,
+   "end": 31.86
+  },
+  {
+   "word": "it's",
+   "start": 31.86,
+   "end": 32.18
+  },
+  {
+   "word": "gonna",
+   "start": 32.18,
+   "end": 32.26
+  },
+  {
+   "word": "be",
+   "start": 32.26,
+   "end": 32.44
+  },
+  {
+   "word": "on",
+   "start": 32.44,
+   "end": 32.56
+  },
+  {
+   "word": "complex,",
+   "start": 32.56,
+   "end": 33.5
+  },
+  {
+   "word": "change",
+   "start": 33.5,
+   "end": 33.52
+  },
+  {
+   "word": "it",
+   "start": 33.52,
+   "end": 33.68
+  },
+  {
+   "word": "to",
+   "start": 33.68,
+   "end": 33.88
+  },
+  {
+   "word": "3",
+   "start": 33.88,
+   "end": 34.16
+  },
+  {
+   "word": "and",
+   "start": 34.16,
+   "end": 34.52
+  },
+  {
+   "word": "you're",
+   "start": 34.52,
+   "end": 34.68
+  },
+  {
+   "word": "gonna",
+   "start": 34.12,
+   "end": 34.76
+  },
+  {
+   "word": "get",
+   "start": 34.76,
+   "end": 34.94
+  },
+  {
+   "word": "the",
+   "start": 34.94,
+   "end": 35.14
+  },
+  {
+   "word": "dot",
+   "start": 35.14,
+   "end": 35.4
+  },
+  {
+   "word": "and",
+   "start": 35.4,
+   "end": 35.76
+  },
+  {
+   "word": "now",
+   "start": 35.76,
+   "end": 35.86
+  },
+  {
+   "word": "you",
+   "start": 35.86,
+   "end": 36.02
+  },
+  {
+   "word": "will",
+   "start": 36.02,
+   "end": 36.2
+  },
+  {
+   "word": "have",
+   "start": 36.2,
+   "end": 36.34
+  },
+  {
+   "word": "the",
+   "start": 36.34,
+   "end": 36.52
+  },
+  {
+   "word": "fastest",
+   "start": 36.52,
+   "end": 36.86
+  },
+  {
+   "word": "lock",
+   "start": 36.86,
+   "end": 37.14
+  },
+  {
+   "word": "speed",
+   "start": 37.14,
+   "end": 37.48
+  },
+  {
+   "word": "and",
+   "start": 37.48,
+   "end": 37.88
+  },
+  {
+   "word": "the",
+   "start": 37.88,
+   "end": 38
+  },
+  {
+   "word": "best",
+   "start": 38,
+   "end": 38.22
+  },
+  {
+   "word": "reticle",
+   "start": 37.72,
+   "end": 38.7
+  },
+  {
+   "word": "shape",
+   "start": 38.7,
+   "end": 39.04
+  },
+  {
+   "word": "for",
+   "start": 39.04,
+   "end": 39.26
+  },
+  {
+   "word": "your",
+   "start": 39.26,
+   "end": 39.38
+  },
+  {
+   "word": "aiming.",
+   "start": 39.38,
+   "end": 40.16
+  },
+  {
+   "word": "So",
+   "start": 40.16,
+   "end": 40.22
+  },
+  {
+   "word": "like",
+   "start": 40.22,
+   "end": 40.34
+  },
+  {
+   "word": "a",
+   "start": 40.34,
+   "end": 40.52
+  },
+  {
+   "word": "follow",
+   "start": 40.52,
+   "end": 40.72
+  },
+  {
+   "word": "to",
+   "start": 40.72,
+   "end": 40.86
+  },
+  {
+   "word": "see",
+   "start": 40.86,
+   "end": 41.04
+  },
+  {
+   "word": "more",
+   "start": 41.04,
+   "end": 41.2
+  },
+  {
+   "word": "videos",
+   "start": 41.2,
+   "end": 41.46
+  },
+  {
+   "word": "like",
+   "start": 41.46,
+   "end": 41.68
+  },
+  {
+   "word": "this",
+   "start": 41.68,
+   "end": 41.92
+  }
+ ]
+}
