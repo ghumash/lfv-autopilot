@@ -1,0 +1,911 @@
+{
+ "start": 0.0,
+ "end": 48.647,
+ "words": [
+  {
+   "word": "Guys",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "word": "do",
+   "start": 0.16,
+   "end": 0.4
+  },
+  {
+   "word": "you",
+   "start": 0.4,
+   "end": 0.44
+  },
+  {
+   "word": "know",
+   "start": 0.44,
+   "end": 0.54
+  },
+  {
+   "word": "we",
+   "start": 0.54,
+   "end": 0.66
+  },
+  {
+   "word": "found",
+   "start": 0.66,
+   "end": 0.82
+  },
+  {
+   "word": "a",
+   "start": 0.82,
+   "end": 0.98
+  },
+  {
+   "word": "way",
+   "start": 0.98,
+   "end": 1.04
+  },
+  {
+   "word": "how",
+   "start": 1.04,
+   "end": 1.2
+  },
+  {
+   "word": "to",
+   "start": 1.2,
+   "end": 1.34
+  },
+  {
+   "word": "instantly",
+   "start": 1.34,
+   "end": 1.82
+  },
+  {
+   "word": "start",
+   "start": 1.82,
+   "end": 2.24
+  },
+  {
+   "word": "the",
+   "start": 2.24,
+   "end": 2.4
+  },
+  {
+   "word": "helicopter's",
+   "start": 2.4,
+   "end": 3.06
+  },
+  {
+   "word": "engines",
+   "start": 3.06,
+   "end": 3.56
+  },
+  {
+   "word": "in",
+   "start": 3.56,
+   "end": 3.8
+  },
+  {
+   "word": "GTA",
+   "start": 3.8,
+   "end": 4.08
+  },
+  {
+   "word": "6.",
+   "start": 4.08,
+   "end": 4.74
+  },
+  {
+   "word": "And",
+   "start": 4.84,
+   "end": 5.08
+  },
+  {
+   "word": "if",
+   "start": 5.08,
+   "end": 5.22
+  },
+  {
+   "word": "you're",
+   "start": 5.22,
+   "end": 5.36
+  },
+  {
+   "word": "somebody",
+   "start": 5.36,
+   "end": 5.64
+  },
+  {
+   "word": "who",
+   "start": 5.64,
+   "end": 5.9
+  },
+  {
+   "word": "flies",
+   "start": 5.9,
+   "end": 6.18
+  },
+  {
+   "word": "a",
+   "start": 6.18,
+   "end": 6.34
+  },
+  {
+   "word": "lot",
+   "start": 6.34,
+   "end": 6.42
+  },
+  {
+   "word": "of",
+   "start": 6.42,
+   "end": 6.54
+  },
+  {
+   "word": "helicopters",
+   "start": 6.54,
+   "end": 7.16
+  },
+  {
+   "word": "in",
+   "start": 7.16,
+   "end": 7.36
+  },
+  {
+   "word": "GTA",
+   "start": 7.36,
+   "end": 7.66
+  },
+  {
+   "word": "6,",
+   "start": 7.66,
+   "end": 8.22
+  },
+  {
+   "word": "you",
+   "start": 8.22,
+   "end": 8.46
+  },
+  {
+   "word": "know",
+   "start": 8.46,
+   "end": 8.56
+  },
+  {
+   "word": "about",
+   "start": 8.56,
+   "end": 8.84
+  },
+  {
+   "word": "this",
+   "start": 8.84,
+   "end": 9.1
+  },
+  {
+   "word": "thing",
+   "start": 8.56,
+   "end": 9.44
+  },
+  {
+   "word": "with",
+   "start": 9.44,
+   "end": 9.62
+  },
+  {
+   "word": "the",
+   "start": 9.62,
+   "end": 9.72
+  },
+  {
+   "word": "helicopters",
+   "start": 9.72,
+   "end": 10.3
+  },
+  {
+   "word": "taking",
+   "start": 10.3,
+   "end": 10.7
+  },
+  {
+   "word": "forever",
+   "start": 10.7,
+   "end": 11.36
+  },
+  {
+   "word": "to",
+   "start": 11.36,
+   "end": 11.64
+  },
+  {
+   "word": "start",
+   "start": 11.64,
+   "end": 12.06
+  },
+  {
+   "word": "up",
+   "start": 12.06,
+   "end": 12.32
+  },
+  {
+   "word": "and",
+   "start": 12.32,
+   "end": 12.5
+  },
+  {
+   "word": "fly",
+   "start": 12.5,
+   "end": 12.7
+  },
+  {
+   "word": "away.",
+   "start": 12.7,
+   "end": 13.24
+  },
+  {
+   "word": "As",
+   "start": 13.46,
+   "end": 13.7
+  },
+  {
+   "word": "you",
+   "start": 13.7,
+   "end": 13.78
+  },
+  {
+   "word": "see",
+   "start": 13.78,
+   "end": 13.92
+  },
+  {
+   "word": "me",
+   "start": 13.92,
+   "end": 14.08
+  },
+  {
+   "word": "now,",
+   "start": 14.08,
+   "end": 14.48
+  },
+  {
+   "word": "I'm",
+   "start": 14.48,
+   "end": 14.88
+  },
+  {
+   "word": "gonna",
+   "start": 14.88,
+   "end": 14.92
+  },
+  {
+   "word": "start",
+   "start": 14.92,
+   "end": 15.22
+  },
+  {
+   "word": "it",
+   "start": 15.22,
+   "end": 15.34
+  },
+  {
+   "word": "up,",
+   "start": 15.34,
+   "end": 15.74
+  },
+  {
+   "word": "I'm",
+   "start": 15.74,
+   "end": 16.1
+  },
+  {
+   "word": "still",
+   "start": 16.1,
+   "end": 16.26
+  },
+  {
+   "word": "not",
+   "start": 16.26,
+   "end": 16.5
+  },
+  {
+   "word": "up.",
+   "start": 16.5,
+   "end": 17
+  },
+  {
+   "word": "And",
+   "start": 18.38,
+   "end": 18.94
+  },
+  {
+   "word": "now",
+   "start": 18.94,
+   "end": 19.06
+  },
+  {
+   "word": "we're",
+   "start": 19.06,
+   "end": 19.26
+  },
+  {
+   "word": "flying",
+   "start": 19.26,
+   "end": 19.46
+  },
+  {
+   "word": "away.",
+   "start": 19.46,
+   "end": 20.3
+  },
+  {
+   "word": "It",
+   "start": 19.38,
+   "end": 20.12
+  },
+  {
+   "word": "takes",
+   "start": 20.12,
+   "end": 20.42
+  },
+  {
+   "word": "forever.",
+   "start": 20.42,
+   "end": 21.06
+  },
+  {
+   "word": "But",
+   "start": 20.38,
+   "end": 21.28
+  },
+  {
+   "word": "we",
+   "start": 21.28,
+   "end": 21.4
+  },
+  {
+   "word": "found",
+   "start": 21.4,
+   "end": 21.68
+  },
+  {
+   "word": "a",
+   "start": 21.68,
+   "end": 21.84
+  },
+  {
+   "word": "way",
+   "start": 21.84,
+   "end": 21.94
+  },
+  {
+   "word": "how",
+   "start": 21.94,
+   "end": 22.1
+  },
+  {
+   "word": "to",
+   "start": 22.1,
+   "end": 22.2
+  },
+  {
+   "word": "instant",
+   "start": 22.2,
+   "end": 22.48
+  },
+  {
+   "word": "start",
+   "start": 22.48,
+   "end": 22.86
+  },
+  {
+   "word": "it",
+   "start": 22.86,
+   "end": 23.1
+  },
+  {
+   "word": "so",
+   "start": 23.1,
+   "end": 23.3
+  },
+  {
+   "word": "I'm",
+   "start": 23.3,
+   "end": 23.42
+  },
+  {
+   "word": "gonna",
+   "start": 23.42,
+   "end": 23.5
+  },
+  {
+   "word": "show",
+   "start": 23.5,
+   "end": 23.68
+  },
+  {
+   "word": "you",
+   "start": 23.68,
+   "end": 23.84
+  },
+  {
+   "word": "how.",
+   "start": 23.84,
+   "end": 24.18
+  },
+  {
+   "word": "So",
+   "start": 23.84,
+   "end": 24.48
+  },
+  {
+   "word": "now",
+   "start": 24.48,
+   "end": 24.66
+  },
+  {
+   "word": "we're",
+   "start": 24.66,
+   "end": 25
+  },
+  {
+   "word": "gonna",
+   "start": 25,
+   "end": 25.04
+  },
+  {
+   "word": "do",
+   "start": 25.04,
+   "end": 25.24
+  },
+  {
+   "word": "the",
+   "start": 25.24,
+   "end": 25.38
+  },
+  {
+   "word": "same",
+   "start": 25.38,
+   "end": 25.62
+  },
+  {
+   "word": "thing,",
+   "start": 25.62,
+   "end": 26.06
+  },
+  {
+   "word": "just",
+   "start": 26.06,
+   "end": 26.2
+  },
+  {
+   "word": "jump",
+   "start": 26.2,
+   "end": 26.46
+  },
+  {
+   "word": "into",
+   "start": 26.46,
+   "end": 26.72
+  },
+  {
+   "word": "the",
+   "start": 26.72,
+   "end": 26.86
+  },
+  {
+   "word": "helicopter,",
+   "start": 26.86,
+   "end": 27.58
+  },
+  {
+   "word": "like",
+   "start": 27.58,
+   "end": 27.92
+  },
+  {
+   "word": "that,",
+   "start": 27.92,
+   "end": 28.38
+  },
+  {
+   "word": "wait",
+   "start": 28.38,
+   "end": 28.56
+  },
+  {
+   "word": "till",
+   "start": 28.56,
+   "end": 28.7
+  },
+  {
+   "word": "you",
+   "start": 28.64,
+   "end": 28.82
+  },
+  {
+   "word": "see",
+   "start": 28.82,
+   "end": 28.96
+  },
+  {
+   "word": "how",
+   "start": 28.96,
+   "end": 29.06
+  },
+  {
+   "word": "to",
+   "start": 29.06,
+   "end": 29.1
+  },
+  {
+   "word": "close",
+   "start": 29.1,
+   "end": 29.3
+  },
+  {
+   "word": "the",
+   "start": 29.3,
+   "end": 29.5
+  },
+  {
+   "word": "door",
+   "start": 29.5,
+   "end": 29.7
+  },
+  {
+   "word": "hold",
+   "start": 29.7,
+   "end": 30.36
+  },
+  {
+   "word": "the",
+   "start": 30.36,
+   "end": 30.5
+  },
+  {
+   "word": "left",
+   "start": 30.5,
+   "end": 30.72
+  },
+  {
+   "word": "e-pad",
+   "start": 30.72,
+   "end": 31.14
+  },
+  {
+   "word": "go",
+   "start": 31.14,
+   "end": 32.3
+  },
+  {
+   "word": "up",
+   "start": 32.3,
+   "end": 32.58
+  },
+  {
+   "word": "then",
+   "start": 32.58,
+   "end": 33.44
+  },
+  {
+   "word": "you",
+   "start": 33.44,
+   "end": 33.6
+  },
+  {
+   "word": "go",
+   "start": 33.6,
+   "end": 33.7
+  },
+  {
+   "word": "to",
+   "start": 33.7,
+   "end": 33.86
+  },
+  {
+   "word": "left",
+   "start": 33.86,
+   "end": 34.06
+  },
+  {
+   "word": "and",
+   "start": 34.06,
+   "end": 34.3
+  },
+  {
+   "word": "start",
+   "start": 34.3,
+   "end": 34.62
+  },
+  {
+   "word": "now",
+   "start": 34.62,
+   "end": 35.42
+  },
+  {
+   "word": "you're",
+   "start": 35.42,
+   "end": 35.6
+  },
+  {
+   "word": "up",
+   "start": 35.6,
+   "end": 35.78
+  },
+  {
+   "word": "now",
+   "start": 36.62,
+   "end": 36.74
+  },
+  {
+   "word": "you",
+   "start": 36.74,
+   "end": 36.84
+  },
+  {
+   "word": "don't",
+   "start": 36.84,
+   "end": 37
+  },
+  {
+   "word": "need",
+   "start": 37,
+   "end": 37.16
+  },
+  {
+   "word": "to",
+   "start": 37.16,
+   "end": 37.32
+  },
+  {
+   "word": "wait",
+   "start": 37.32,
+   "end": 37.48
+  },
+  {
+   "word": "for",
+   "start": 37.48,
+   "end": 37.6
+  },
+  {
+   "word": "the",
+   "start": 37.6,
+   "end": 37.7
+  },
+  {
+   "word": "whole",
+   "start": 37.7,
+   "end": 37.86
+  },
+  {
+   "word": "build",
+   "start": 37.86,
+   "end": 38.16
+  },
+  {
+   "word": "up",
+   "start": 38.16,
+   "end": 38.38
+  },
+  {
+   "word": "now",
+   "start": 38.38,
+   "end": 38.62
+  },
+  {
+   "word": "only",
+   "start": 38.62,
+   "end": 38.86
+  },
+  {
+   "word": "thing",
+   "start": 38.86,
+   "end": 39.02
+  },
+  {
+   "word": "you",
+   "start": 39.02,
+   "end": 39.16
+  },
+  {
+   "word": "need",
+   "start": 39.16,
+   "end": 39.32
+  },
+  {
+   "word": "to",
+   "start": 39.32,
+   "end": 39.48
+  },
+  {
+   "word": "do",
+   "start": 39.48,
+   "end": 39.6
+  },
+  {
+   "word": "is",
+   "start": 39.6,
+   "end": 39.74
+  },
+  {
+   "word": "go",
+   "start": 39.74,
+   "end": 39.88
+  },
+  {
+   "word": "into",
+   "start": 39.88,
+   "end": 40.04
+  },
+  {
+   "word": "the",
+   "start": 40.04,
+   "end": 40.2
+  },
+  {
+   "word": "helicopter",
+   "start": 39.58,
+   "end": 40.48
+  },
+  {
+   "word": "left",
+   "start": 40.48,
+   "end": 41.18
+  },
+  {
+   "word": "e-pad",
+   "start": 41.18,
+   "end": 41.58
+  },
+  {
+   "word": "go",
+   "start": 41.58,
+   "end": 41.84
+  },
+  {
+   "word": "start",
+   "start": 41.84,
+   "end": 42.08
+  },
+  {
+   "word": "the",
+   "start": 42.08,
+   "end": 42.26
+  },
+  {
+   "word": "engine",
+   "start": 42.26,
+   "end": 42.52
+  },
+  {
+   "word": "then",
+   "start": 42.52,
+   "end": 42.72
+  },
+  {
+   "word": "you",
+   "start": 42.72,
+   "end": 42.9
+  },
+  {
+   "word": "just",
+   "start": 42.9,
+   "end": 43.12
+  },
+  {
+   "word": "can",
+   "start": 43.12,
+   "end": 43.22
+  },
+  {
+   "word": "fly",
+   "start": 43.22,
+   "end": 43.46
+  },
+  {
+   "word": "away",
+   "start": 43.46,
+   "end": 43.72
+  },
+  {
+   "word": "directly",
+   "start": 43.72,
+   "end": 44.22
+  },
+  {
+   "word": "you",
+   "start": 44.22,
+   "end": 44.7
+  },
+  {
+   "word": "don't",
+   "start": 44.7,
+   "end": 44.82
+  },
+  {
+   "word": "need",
+   "start": 44.82,
+   "end": 44.98
+  },
+  {
+   "word": "to",
+   "start": 44.78,
+   "end": 45.16
+  },
+  {
+   "word": "wait",
+   "start": 45.16,
+   "end": 45.36
+  },
+  {
+   "word": "for",
+   "start": 45.36,
+   "end": 45.52
+  },
+  {
+   "word": "the",
+   "start": 45.52,
+   "end": 45.64
+  },
+  {
+   "word": "whole",
+   "start": 45.64,
+   "end": 45.76
+  },
+  {
+   "word": "build",
+   "start": 45.76,
+   "end": 46.06
+  },
+  {
+   "word": "up",
+   "start": 46.06,
+   "end": 46.26
+  },
+  {
+   "word": "so",
+   "start": 46.26,
+   "end": 46.6
+  },
+  {
+   "word": "like",
+   "start": 46.6,
+   "end": 46.76
+  },
+  {
+   "word": "and",
+   "start": 46.76,
+   "end": 46.92
+  },
+  {
+   "word": "follow",
+   "start": 46.92,
+   "end": 47.08
+  },
+  {
+   "word": "to",
+   "start": 47.08,
+   "end": 47.26
+  },
+  {
+   "word": "see",
+   "start": 47.26,
+   "end": 47.4
+  },
+  {
+   "word": "more",
+   "start": 47.4,
+   "end": 47.56
+  },
+  {
+   "word": "videos",
+   "start": 47.56,
+   "end": 47.84
+  },
+  {
+   "word": "like",
+   "start": 47.84,
+   "end": 48.08
+  },
+  {
+   "word": "this",
+   "start": 48.08,
+   "end": 48.36
+  }
+ ]
+}
