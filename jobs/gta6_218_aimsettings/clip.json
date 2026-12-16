@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dg_FJGnxSxG.mp4",
+ "prep": {"game": "0,400,720,880", "cam": "120,0,500,345", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 42.2,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg_FJGnxSxG/", "clip_no": 218,
+ "hook": "Change these *settings* and never miss",
+ "punches": [10.6, 22.7, 35.6],
+ "title": "Change THESE Settings NOW in GTA 6 🔥", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "NEVER *MISS*", "t": 33.0}
+}
