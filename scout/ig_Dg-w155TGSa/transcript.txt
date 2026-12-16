@@ -1,0 +1,10 @@
+[1.6] Sir, leave the area now!
+[3.6] This is for authorized personnel only!
+[8.4] I'm not going to say this again!
+[10.2] Leave now!
+[22.3] Hey, restricted area!
+[23.9] You need to leave right now!
+[25.7] That's enough!
+[26.6] Out!
+[27.3] Right now!
+[32.6] Leave now or I will treat you as a threat!
