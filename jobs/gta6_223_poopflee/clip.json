@@ -8,7 +8,7 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 61.7,
+ "end": 57.0,
  "streamer": "nixstahh",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/Dg_2YmOCv2S/",
@@ -19,13 +19,14 @@
   22.0,
   51.0
  ],
- "title": "Poop Empties EVERY Store in GTA 6 💩",
+ "title": "Poop Empties EVERY Store in GTA 6 \ud83d\udca9",
  "mute_music": "keep_sfx",
  "tighten": false,
  "game_center_x": 960,
  "word_fixes": {},
  "cover": {
   "text": "*POOP* ROBBERY",
-  "t": 33.0
- }
+  "t": 8.5
+ },
+ "trim_reason": "outro tip after payoff (hooking up the spreader) pushes length over 60 s"
 }
