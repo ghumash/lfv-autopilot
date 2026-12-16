@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_Dg_70antxKe.mp4",
+ "prep": {
+  "game": "0,490,720,790",
+  "cam": "0,0,720,400",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 53.4,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dg_70antxKe/",
+ "clip_no": 225,
+ "hook": "Infinite *free guns* and cash in GTA 6",
+ "punches": [
+  9.8,
+  31.0,
+  43.5
+ ],
+ "title": "Infinite FREE Guns + Cash Truck Glitch in GTA 6 🔫",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "FREE *GUNS*",
+  "t": 9.8
+ }
+}
