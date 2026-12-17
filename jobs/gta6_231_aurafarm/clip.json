@@ -11,7 +11,7 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 39.6,
+ "end": 36.95,
  "streamer": "1chr1zz",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DhCvs0AR9ZI/",
@@ -20,7 +20,7 @@
  "punches": [
   9.0,
   18.5,
-  36.0
+  30.0
  ],
  "title": "Jason Won't Stop AURA FARMING While Lucia Drowns \ud83d\ude02",
  "mute_music": "keep_sfx",
@@ -31,5 +31,6 @@
   "text": "JASON *AURA* FARMING",
   "t": 26.0,
   "face": "right"
- }
+ },
+ "trim_reason": "source Reel ends mid-word ('sea.' clipped); end after the last full sentence 'Come on man.'"
 }
