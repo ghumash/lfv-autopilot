@@ -4101,9 +4101,10 @@
   "url": "https://www.instagram.com/reel/DhBjjvWvsx3/"
  },
  "ig_DhBjJW6ThhN": {
-  "status": "skip: GTA 5 footage (Mount Chiliad physics test), not GTA 6, 1.0x usual",
-  "found": "2026-12-17T04:04:14+00:00",
-  "url": "https://www.instagram.com/reel/DhBjJW6ThhN/"
+  "status": "new",
+  "found": "2026-12-17T14:03:59+00:00",
+  "url": "https://www.instagram.com/reel/DhBjJW6ThhN/",
+  "again": true
  },
  "ig_DhB5xfARWtM": {
   "status": "taken: gta6_228_secretbank (stock 2<10 fill, practical secret, trimmed to 64.5 s)",
@@ -4129,5 +4130,10 @@
   "status": "taken: gta6_229_cursedtown (rejected at render: too dark, check errors)",
   "found": "2026-12-17T12:04:32+00:00",
   "url": "https://www.instagram.com/reel/DhCbBNIC6hU/"
+ },
+ "ig_DhCigxTCnYQ": {
+  "status": "new",
+  "found": "2026-12-17T14:03:59+00:00",
+  "url": "https://www.instagram.com/reel/DhCigxTCnYQ/"
  }
 }
