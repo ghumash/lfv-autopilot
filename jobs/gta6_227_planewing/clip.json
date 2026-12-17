@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_DhBjjvWvsx3.mp4",
+ "prep": {"game": "0,545,720,735", "cam": "90,0,540,405", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 27.4,
+ "streamer": "Formula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhBjjvWvsx3/",
+ "clip_no": 227,
+ "hook": "Formula rode a *plane wing* out of Vice City",
+ "punches": [4.2, 15.2, 25.7],
+ "title": "Formula Rode a Plane WING Out of Vice City in GTA 6 😱",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "PLANE *WING*", "t": 16.0}
+}
