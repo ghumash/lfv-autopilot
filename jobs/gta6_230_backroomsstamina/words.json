@@ -1,0 +1,556 @@
+{
+ "start": 0.0,
+ "end": 60.28,
+ "words": [
+  {
+   "word": "What",
+   "start": 0,
+   "end": 0.34
+  },
+  {
+   "word": "is",
+   "start": 0.34,
+   "end": 0.82
+  },
+  {
+   "word": "this?",
+   "start": 0.82,
+   "end": 1.32
+  },
+  {
+   "word": "Oh,",
+   "start": 1.7,
+   "end": 1.84
+  },
+  {
+   "word": "it's",
+   "start": 1.84,
+   "end": 2
+  },
+  {
+   "word": "like",
+   "start": 2,
+   "end": 2.12
+  },
+  {
+   "word": "only",
+   "start": 2.12,
+   "end": 2.38
+  },
+  {
+   "word": "up.",
+   "start": 2.38,
+   "end": 2.98
+  },
+  {
+   "word": "Let's",
+   "start": 3.38,
+   "end": 3.82
+  },
+  {
+   "word": "go.",
+   "start": 3.82,
+   "end": 4.22
+  },
+  {
+   "word": "Come",
+   "start": 4.44,
+   "end": 4.52
+  },
+  {
+   "word": "on,",
+   "start": 4.52,
+   "end": 4.78
+  },
+  {
+   "word": "Jason.",
+   "start": 4.78,
+   "end": 5.08
+  },
+  {
+   "word": "We",
+   "start": 5.14,
+   "end": 5.3
+  },
+  {
+   "word": "gotta",
+   "start": 5.3,
+   "end": 5.36
+  },
+  {
+   "word": "make",
+   "start": 5.36,
+   "end": 5.56
+  },
+  {
+   "word": "it",
+   "start": 5.56,
+   "end": 5.62
+  },
+  {
+   "word": "to",
+   "start": 5.62,
+   "end": 5.76
+  },
+  {
+   "word": "the",
+   "start": 5.76,
+   "end": 5.82
+  },
+  {
+   "word": "top.",
+   "start": 5.82,
+   "end": 6.1
+  },
+  {
+   "word": "Nice.",
+   "start": 6.98,
+   "end": 7.3
+  },
+  {
+   "word": "Nice.",
+   "start": 10.06,
+   "end": 10.6
+  },
+  {
+   "word": "What",
+   "start": 10.98,
+   "end": 11.2
+  },
+  {
+   "word": "is",
+   "start": 11.2,
+   "end": 11.58
+  },
+  {
+   "word": "this?",
+   "start": 11.58,
+   "end": 11.9
+  },
+  {
+   "word": "We",
+   "start": 13.5,
+   "end": 13.68
+  },
+  {
+   "word": "made",
+   "start": 13.68,
+   "end": 13.9
+  },
+  {
+   "word": "it.",
+   "start": 13.9,
+   "end": 14.12
+  },
+  {
+   "word": "Oh,",
+   "start": 14.2,
+   "end": 14.34
+  },
+  {
+   "word": "exit.",
+   "start": 14.34,
+   "end": 14.72
+  },
+  {
+   "word": "Exit.",
+   "start": 15.44,
+   "end": 15.74
+  },
+  {
+   "word": "Where",
+   "start": 18.96,
+   "end": 19.1
+  },
+  {
+   "word": "we",
+   "start": 19.1,
+   "end": 19.22
+  },
+  {
+   "word": "started?",
+   "start": 19.22,
+   "end": 19.94
+  },
+  {
+   "word": "Oh",
+   "start": 20.1,
+   "end": 20.3
+  },
+  {
+   "word": "my",
+   "start": 20.3,
+   "end": 20.5
+  },
+  {
+   "word": "gosh.",
+   "start": 20.5,
+   "end": 21.06
+  },
+  {
+   "word": "Why",
+   "start": 21.06,
+   "end": 21.22
+  },
+  {
+   "word": "is",
+   "start": 21.22,
+   "end": 21.3
+  },
+  {
+   "word": "it",
+   "start": 21.3,
+   "end": 21.4
+  },
+  {
+   "word": "upside",
+   "start": 21.4,
+   "end": 21.64
+  },
+  {
+   "word": "down",
+   "start": 21.64,
+   "end": 21.96
+  },
+  {
+   "word": "now?",
+   "start": 21.96,
+   "end": 22.28
+  },
+  {
+   "word": "Why",
+   "start": 22.44,
+   "end": 22.64
+  },
+  {
+   "word": "is",
+   "start": 22.64,
+   "end": 22.74
+  },
+  {
+   "word": "there",
+   "start": 22.74,
+   "end": 22.8
+  },
+  {
+   "word": "no",
+   "start": 22.8,
+   "end": 22.96
+  },
+  {
+   "word": "exit?",
+   "start": 22.96,
+   "end": 23.72
+  },
+  {
+   "word": "Don't",
+   "start": 26.7,
+   "end": 26.98
+  },
+  {
+   "word": "tell",
+   "start": 26.98,
+   "end": 27.14
+  },
+  {
+   "word": "me",
+   "start": 27.14,
+   "end": 27.24
+  },
+  {
+   "word": "this",
+   "start": 27.24,
+   "end": 27.4
+  },
+  {
+   "word": "is",
+   "start": 27.4,
+   "end": 27.54
+  },
+  {
+   "word": "right",
+   "start": 27.54,
+   "end": 27.7
+  },
+  {
+   "word": "where",
+   "start": 27.7,
+   "end": 27.84
+  },
+  {
+   "word": "we",
+   "start": 27.84,
+   "end": 27.96
+  },
+  {
+   "word": "started,",
+   "start": 27.96,
+   "end": 28.42
+  },
+  {
+   "word": "bro.",
+   "start": 28.42,
+   "end": 28.68
+  },
+  {
+   "word": "Bro!",
+   "start": 30.68,
+   "end": 31.28
+  },
+  {
+   "word": "What?",
+   "start": 30.66,
+   "end": 32.48
+  },
+  {
+   "word": "It",
+   "start": 32.48,
+   "end": 33.48
+  },
+  {
+   "word": "doesn't",
+   "start": 33.48,
+   "end": 33.5
+  },
+  {
+   "word": "end.",
+   "start": 33.5,
+   "end": 33.52
+  },
+  {
+   "word": "Hey,",
+   "start": 34.7,
+   "end": 34.86
+  },
+  {
+   "word": "I",
+   "start": 34.86,
+   "end": 34.98
+  },
+  {
+   "word": "have",
+   "start": 34.98,
+   "end": 35.12
+  },
+  {
+   "word": "to",
+   "start": 35.12,
+   "end": 35.14
+  },
+  {
+   "word": "go",
+   "start": 35.14,
+   "end": 35.28
+  },
+  {
+   "word": "in",
+   "start": 35.28,
+   "end": 35.36
+  },
+  {
+   "word": "the",
+   "start": 35.36,
+   "end": 35.48
+  },
+  {
+   "word": "fire?",
+   "start": 35.48,
+   "end": 36.02
+  },
+  {
+   "word": "Oh,",
+   "start": 37.04,
+   "end": 38.04
+  },
+  {
+   "word": "whoa!",
+   "start": 38.04,
+   "end": 39.46
+  },
+  {
+   "word": "Whoa!",
+   "start": 39.94,
+   "end": 41.02
+  },
+  {
+   "word": "What?",
+   "start": 46.1,
+   "end": 46.48
+  },
+  {
+   "word": "Out",
+   "start": 45.98,
+   "end": 47.24
+  },
+  {
+   "word": "of",
+   "start": 47.24,
+   "end": 47.34
+  },
+  {
+   "word": "body.",
+   "start": 47.34,
+   "end": 48.48
+  },
+  {
+   "word": "Hold",
+   "start": 47.5,
+   "end": 48.92
+  },
+  {
+   "word": "on.",
+   "start": 48.92,
+   "end": 49.4
+  },
+  {
+   "word": "Don't",
+   "start": 48.72,
+   "end": 49.82
+  },
+  {
+   "word": "look",
+   "start": 49.82,
+   "end": 49.94
+  },
+  {
+   "word": "at",
+   "start": 49.94,
+   "end": 50.12
+  },
+  {
+   "word": "me.",
+   "start": 50.12,
+   "end": 50.32
+  },
+  {
+   "word": "Don't",
+   "start": 49.5,
+   "end": 50.44
+  },
+  {
+   "word": "look",
+   "start": 50.44,
+   "end": 50.56
+  },
+  {
+   "word": "at",
+   "start": 50.56,
+   "end": 50.68
+  },
+  {
+   "word": "me.",
+   "start": 50.68,
+   "end": 50.96
+  },
+  {
+   "word": "Oh",
+   "start": 50.5,
+   "end": 51.64
+  },
+  {
+   "word": "my",
+   "start": 51.64,
+   "end": 51.8
+  },
+  {
+   "word": "god!",
+   "start": 51.8,
+   "end": 52.38
+  },
+  {
+   "word": "Max",
+   "start": 56.4,
+   "end": 56.64
+  },
+  {
+   "word": "stamina",
+   "start": 56.64,
+   "end": 57.1
+  },
+  {
+   "word": "increased.",
+   "start": 57.1,
+   "end": 57.48
+  },
+  {
+   "word": "I'm",
+   "start": 57,
+   "end": 57.1
+  },
+  {
+   "word": "going",
+   "start": 57.1,
+   "end": 57.16
+  },
+  {
+   "word": "to",
+   "start": 57.16,
+   "end": 57.22
+  },
+  {
+   "word": "increase.",
+   "start": 57.22,
+   "end": 57.98
+  },
+  {
+   "word": "If",
+   "start": 57.92,
+   "end": 58
+  },
+  {
+   "word": "you",
+   "start": 58,
+   "end": 58.04
+  },
+  {
+   "word": "want",
+   "start": 58.04,
+   "end": 58.1
+  },
+  {
+   "word": "to",
+   "start": 58.1,
+   "end": 58.22
+  },
+  {
+   "word": "find",
+   "start": 58.22,
+   "end": 58.46
+  },
+  {
+   "word": "this,",
+   "start": 58.46,
+   "end": 58.72
+  },
+  {
+   "word": "go",
+   "start": 58.72,
+   "end": 58.8
+  },
+  {
+   "word": "right",
+   "start": 58.8,
+   "end": 59
+  },
+  {
+   "word": "here",
+   "start": 59,
+   "end": 59.22
+  },
+  {
+   "word": "in",
+   "start": 59.22,
+   "end": 59.36
+  },
+  {
+   "word": "Lake",
+   "start": 59.36,
+   "end": 59.56
+  },
+  {
+   "word": "Talalocombe.",
+   "start": 59.56,
+   "end": 60.74
+  }
+ ]
+}
