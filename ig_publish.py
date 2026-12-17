@@ -96,6 +96,16 @@ def cover_path(folder: str, yt: bool = False) -> Path | None:
     return p if p.exists() else None
 
 
+def cover_url(folder: str) -> str | None:
+    """Ссылка на обложку для Instagram (cover_url, важнее thumb_offset): в облаке - файл <папка>.jpg в публичном релизе.
+    Кадр по thumb_offset Instagram иногда берёт на 0,1-0,3 с раньше, мимо обложки в конце клипа: 8 из 207 Reels
+    8-16.12 вышли с кадром из видео (2026-12-18). Локально ссылки нет - остаётся только thumb_offset."""
+    repo, release = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("LFV_RELEASE")
+    if not (repo and release and cover_path(folder)):
+        return None
+    return f"https://github.com/{repo}/releases/download/{release}/{folder}.jpg"
+
+
 def fb_thumbnail(video_id: str, folder: str, page: str):
     """Своя обложка у Reels страницы Facebook (POST /{video}/thumbnails)."""
     cover = cover_path(folder)
@@ -136,12 +146,14 @@ def upload(folder: str, dry: bool, no_publish: bool = False) -> str:
     # кадр обложки - всегда по файлу, который уходит в Instagram: длина копии для соцсетей отличается от clip.mp4,
     # и старое thumb_ms из очереди промахивалось мимо обложки (Тигран 2026-11-23: «зачем вышел ролик без обложки»)
     thumb = cover_offset(clip)
-    print(json.dumps({"file": str(clip), "caption": cap, "thumb_offset_ms": thumb}, ensure_ascii=False, indent=1))
+    cover = cover_url(folder)
+    print(json.dumps({"file": str(clip), "caption": cap, "thumb_offset_ms": thumb, "cover_url": cover},
+                     ensure_ascii=False, indent=1))
     if dry:
         return ""
     for attempt in range(3):          # Instagram иногда отвечает ProcessingFailedError (bear, frog) - новый контейнер
         c = call("POST", f"{IG_USER}/media", media_type="REELS", upload_type="resumable", caption=cap,
-                 share_to_feed="true", thumb_offset=str(thumb))
+                 share_to_feed="true", thumb_offset=str(thumb), **({"cover_url": cover} if cover else {}))
         cid, uri = c["id"], c["uri"]
         req = urllib.request.Request(uri, data=clip.read_bytes(), method="POST", headers={
             "Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(clip.stat().st_size)})
