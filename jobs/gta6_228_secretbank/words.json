@@ -1,0 +1,1166 @@
+{
+ "start": 0.0,
+ "end": 64.5,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0.02,
+   "end": 0.46
+  },
+  {
+   "word": "do",
+   "start": 0.46,
+   "end": 0.5
+  },
+  {
+   "word": "you",
+   "start": 0.5,
+   "end": 0.56
+  },
+  {
+   "word": "know",
+   "start": 0.56,
+   "end": 0.64
+  },
+  {
+   "word": "you",
+   "start": 0.64,
+   "end": 0.8
+  },
+  {
+   "word": "can",
+   "start": 0.8,
+   "end": 0.92
+  },
+  {
+   "word": "glitch",
+   "start": 0.92,
+   "end": 1.16
+  },
+  {
+   "word": "yourself",
+   "start": 1.16,
+   "end": 1.54
+  },
+  {
+   "word": "inside",
+   "start": 1.54,
+   "end": 2
+  },
+  {
+   "word": "of",
+   "start": 2,
+   "end": 2.22
+  },
+  {
+   "word": "the",
+   "start": 2.22,
+   "end": 2.4
+  },
+  {
+   "word": "Sin",
+   "start": 2.4,
+   "end": 2.56
+  },
+  {
+   "word": "Frontera",
+   "start": 2.56,
+   "end": 3.04
+  },
+  {
+   "word": "National",
+   "start": 3.04,
+   "end": 3.42
+  },
+  {
+   "word": "Bank",
+   "start": 3.42,
+   "end": 3.84
+  },
+  {
+   "word": "from",
+   "start": 3.84,
+   "end": 4.04
+  },
+  {
+   "word": "chapter",
+   "start": 4.04,
+   "end": 4.28
+  },
+  {
+   "word": "3",
+   "start": 4.28,
+   "end": 4.64
+  },
+  {
+   "word": "and",
+   "start": 4.72,
+   "end": 4.82
+  },
+  {
+   "word": "grab",
+   "start": 4.82,
+   "end": 5.02
+  },
+  {
+   "word": "yourself",
+   "start": 5.02,
+   "end": 5.38
+  },
+  {
+   "word": "50k",
+   "start": 5.38,
+   "end": 6
+  },
+  {
+   "word": "worth",
+   "start": 6,
+   "end": 6.26
+  },
+  {
+   "word": "of",
+   "start": 6.26,
+   "end": 6.48
+  },
+  {
+   "word": "cash",
+   "start": 6.48,
+   "end": 6.76
+  },
+  {
+   "word": "inside",
+   "start": 6.76,
+   "end": 7.16
+  },
+  {
+   "word": "there.",
+   "start": 7.16,
+   "end": 7.5
+  },
+  {
+   "word": "And",
+   "start": 7.66,
+   "end": 7.8
+  },
+  {
+   "word": "I'm",
+   "start": 7.8,
+   "end": 7.9
+  },
+  {
+   "word": "gonna",
+   "start": 7.9,
+   "end": 7.96
+  },
+  {
+   "word": "show",
+   "start": 7.96,
+   "end": 8.14
+  },
+  {
+   "word": "you",
+   "start": 8.14,
+   "end": 8.2
+  },
+  {
+   "word": "exactly",
+   "start": 8.2,
+   "end": 8.48
+  },
+  {
+   "word": "how",
+   "start": 8.48,
+   "end": 8.74
+  },
+  {
+   "word": "to",
+   "start": 8.74,
+   "end": 8.92
+  },
+  {
+   "word": "do",
+   "start": 8.92,
+   "end": 9.08
+  },
+  {
+   "word": "that.",
+   "start": 9.08,
+   "end": 9.42
+  },
+  {
+   "word": "And",
+   "start": 9.42,
+   "end": 9.58
+  },
+  {
+   "word": "the",
+   "start": 9.58,
+   "end": 9.62
+  },
+  {
+   "word": "location",
+   "start": 9.62,
+   "end": 9.92
+  },
+  {
+   "word": "will",
+   "start": 9.92,
+   "end": 10.14
+  },
+  {
+   "word": "be",
+   "start": 10.14,
+   "end": 10.24
+  },
+  {
+   "word": "right",
+   "start": 10.24,
+   "end": 10.5
+  },
+  {
+   "word": "here",
+   "start": 10.5,
+   "end": 10.62
+  },
+  {
+   "word": "inside",
+   "start": 10.62,
+   "end": 10.94
+  },
+  {
+   "word": "of",
+   "start": 10.94,
+   "end": 11.16
+  },
+  {
+   "word": "Vice",
+   "start": 11.16,
+   "end": 11.38
+  },
+  {
+   "word": "City,",
+   "start": 11.38,
+   "end": 11.88
+  },
+  {
+   "word": "right",
+   "start": 11.88,
+   "end": 12.14
+  },
+  {
+   "word": "here",
+   "start": 12.14,
+   "end": 12.42
+  },
+  {
+   "word": "in",
+   "start": 12.42,
+   "end": 12.6
+  },
+  {
+   "word": "this",
+   "start": 12.6,
+   "end": 12.8
+  },
+  {
+   "word": "location.",
+   "start": 12.8,
+   "end": 13.3
+  },
+  {
+   "word": "So",
+   "start": 13.5,
+   "end": 13.68
+  },
+  {
+   "word": "first",
+   "start": 13.68,
+   "end": 13.84
+  },
+  {
+   "word": "you",
+   "start": 13.84,
+   "end": 13.98
+  },
+  {
+   "word": "have",
+   "start": 13.98,
+   "end": 14.1
+  },
+  {
+   "word": "to",
+   "start": 14.1,
+   "end": 14.24
+  },
+  {
+   "word": "have",
+   "start": 14.24,
+   "end": 14.36
+  },
+  {
+   "word": "a",
+   "start": 14.36,
+   "end": 14.48
+  },
+  {
+   "word": "truck",
+   "start": 14.48,
+   "end": 14.72
+  },
+  {
+   "word": "like",
+   "start": 14.72,
+   "end": 14.98
+  },
+  {
+   "word": "this",
+   "start": 14.98,
+   "end": 15.38
+  },
+  {
+   "word": "to",
+   "start": 15.38,
+   "end": 15.68
+  },
+  {
+   "word": "back",
+   "start": 15.68,
+   "end": 15.9
+  },
+  {
+   "word": "up",
+   "start": 15.9,
+   "end": 16.06
+  },
+  {
+   "word": "to",
+   "start": 16.06,
+   "end": 16.22
+  },
+  {
+   "word": "the",
+   "start": 16.22,
+   "end": 16.32
+  },
+  {
+   "word": "door.",
+   "start": 16.32,
+   "end": 16.74
+  },
+  {
+   "word": "And",
+   "start": 16.94,
+   "end": 17.06
+  },
+  {
+   "word": "what",
+   "start": 17.06,
+   "end": 17.18
+  },
+  {
+   "word": "you're",
+   "start": 17.18,
+   "end": 17.44
+  },
+  {
+   "word": "gonna",
+   "start": 17.44,
+   "end": 17.46
+  },
+  {
+   "word": "do",
+   "start": 17.46,
+   "end": 17.72
+  },
+  {
+   "word": "is",
+   "start": 17.72,
+   "end": 17.92
+  },
+  {
+   "word": "try",
+   "start": 17.92,
+   "end": 18.12
+  },
+  {
+   "word": "to",
+   "start": 18.12,
+   "end": 18.28
+  },
+  {
+   "word": "make",
+   "start": 18.28,
+   "end": 18.5
+  },
+  {
+   "word": "one",
+   "start": 18.5,
+   "end": 18.82
+  },
+  {
+   "word": "inch",
+   "start": 18.82,
+   "end": 19.26
+  },
+  {
+   "word": "between",
+   "start": 19.26,
+   "end": 19.54
+  },
+  {
+   "word": "the",
+   "start": 19.54,
+   "end": 19.8
+  },
+  {
+   "word": "car",
+   "start": 19.8,
+   "end": 20.18
+  },
+  {
+   "word": "and",
+   "start": 20.18,
+   "end": 20.58
+  },
+  {
+   "word": "the",
+   "start": 20.58,
+   "end": 20.74
+  },
+  {
+   "word": "door,",
+   "start": 20.74,
+   "end": 21.18
+  },
+  {
+   "word": "like",
+   "start": 21.18,
+   "end": 21.66
+  },
+  {
+   "word": "this.",
+   "start": 21.66,
+   "end": 22.32
+  },
+  {
+   "word": "And",
+   "start": 22.46,
+   "end": 22.6
+  },
+  {
+   "word": "then",
+   "start": 22.6,
+   "end": 22.72
+  },
+  {
+   "word": "get",
+   "start": 22.72,
+   "end": 22.9
+  },
+  {
+   "word": "off",
+   "start": 22.9,
+   "end": 23.14
+  },
+  {
+   "word": "the",
+   "start": 23.14,
+   "end": 23.28
+  },
+  {
+   "word": "car",
+   "start": 23.28,
+   "end": 23.52
+  },
+  {
+   "word": "with",
+   "start": 23.52,
+   "end": 23.68
+  },
+  {
+   "word": "Jason,",
+   "start": 23.68,
+   "end": 24.24
+  },
+  {
+   "word": "jump",
+   "start": 24.24,
+   "end": 24.46
+  },
+  {
+   "word": "up",
+   "start": 24.46,
+   "end": 24.64
+  },
+  {
+   "word": "over",
+   "start": 24.64,
+   "end": 24.86
+  },
+  {
+   "word": "here",
+   "start": 24.86,
+   "end": 25.12
+  },
+  {
+   "word": "and",
+   "start": 25.12,
+   "end": 25.3
+  },
+  {
+   "word": "try",
+   "start": 25.3,
+   "end": 25.46
+  },
+  {
+   "word": "to",
+   "start": 25.46,
+   "end": 25.6
+  },
+  {
+   "word": "fit",
+   "start": 25.6,
+   "end": 25.78
+  },
+  {
+   "word": "yourself",
+   "start": 25.78,
+   "end": 25.98
+  },
+  {
+   "word": "between",
+   "start": 25.98,
+   "end": 26.38
+  },
+  {
+   "word": "the",
+   "start": 26.38,
+   "end": 26.64
+  },
+  {
+   "word": "door",
+   "start": 26.64,
+   "end": 26.82
+  },
+  {
+   "word": "and",
+   "start": 26.82,
+   "end": 27.02
+  },
+  {
+   "word": "the",
+   "start": 27.02,
+   "end": 27.12
+  },
+  {
+   "word": "truck.",
+   "start": 27.12,
+   "end": 27.42
+  },
+  {
+   "word": "and",
+   "start": 29.12,
+   "end": 29.18
+  },
+  {
+   "word": "now",
+   "start": 29.18,
+   "end": 29.3
+  },
+  {
+   "word": "we're",
+   "start": 29.3,
+   "end": 29.48
+  },
+  {
+   "word": "gonna",
+   "start": 29.48,
+   "end": 29.54
+  },
+  {
+   "word": "be",
+   "start": 29.54,
+   "end": 29.7
+  },
+  {
+   "word": "between",
+   "start": 29.7,
+   "end": 30
+  },
+  {
+   "word": "the",
+   "start": 30,
+   "end": 30.16
+  },
+  {
+   "word": "car",
+   "start": 30.16,
+   "end": 30.48
+  },
+  {
+   "word": "and",
+   "start": 30.48,
+   "end": 30.66
+  },
+  {
+   "word": "the",
+   "start": 30.66,
+   "end": 30.78
+  },
+  {
+   "word": "door",
+   "start": 30.78,
+   "end": 31.08
+  },
+  {
+   "word": "but",
+   "start": 31.08,
+   "end": 31.36
+  },
+  {
+   "word": "we",
+   "start": 31.36,
+   "end": 31.52
+  },
+  {
+   "word": "have",
+   "start": 31.52,
+   "end": 31.6
+  },
+  {
+   "word": "to",
+   "start": 31.6,
+   "end": 31.74
+  },
+  {
+   "word": "make",
+   "start": 31.74,
+   "end": 31.88
+  },
+  {
+   "word": "ourselves",
+   "start": 31.88,
+   "end": 32.14
+  },
+  {
+   "word": "to",
+   "start": 32.14,
+   "end": 32.36
+  },
+  {
+   "word": "go",
+   "start": 32.36,
+   "end": 32.46
+  },
+  {
+   "word": "through",
+   "start": 32.46,
+   "end": 32.68
+  },
+  {
+   "word": "the",
+   "start": 32.2,
+   "end": 32.88
+  },
+  {
+   "word": "door",
+   "start": 32.88,
+   "end": 33.16
+  },
+  {
+   "word": "we",
+   "start": 33.16,
+   "end": 33.48
+  },
+  {
+   "word": "have",
+   "start": 33.48,
+   "end": 33.58
+  },
+  {
+   "word": "to",
+   "start": 33.58,
+   "end": 33.7
+  },
+  {
+   "word": "crouch",
+   "start": 33.7,
+   "end": 34.06
+  },
+  {
+   "word": "open",
+   "start": 34.06,
+   "end": 34.44
+  },
+  {
+   "word": "the",
+   "start": 34.44,
+   "end": 34.6
+  },
+  {
+   "word": "trunk",
+   "start": 34.6,
+   "end": 34.9
+  },
+  {
+   "word": "and",
+   "start": 34.9,
+   "end": 35.32
+  },
+  {
+   "word": "switch",
+   "start": 35.32,
+   "end": 35.52
+  },
+  {
+   "word": "to",
+   "start": 35.52,
+   "end": 35.7
+  },
+  {
+   "word": "lucia",
+   "start": 35.7,
+   "end": 35.92
+  },
+  {
+   "word": "but",
+   "start": 35.92,
+   "end": 36.18
+  },
+  {
+   "word": "make",
+   "start": 36.18,
+   "end": 36.36
+  },
+  {
+   "word": "sure",
+   "start": 36.36,
+   "end": 36.5
+  },
+  {
+   "word": "that",
+   "start": 36.5,
+   "end": 36.66
+  },
+  {
+   "word": "lucia",
+   "start": 36.66,
+   "end": 36.9
+  },
+  {
+   "word": "is",
+   "start": 36.9,
+   "end": 37.12
+  },
+  {
+   "word": "outside",
+   "start": 36.66,
+   "end": 37.5
+  },
+  {
+   "word": "of",
+   "start": 37.5,
+   "end": 37.74
+  },
+  {
+   "word": "the",
+   "start": 37.74,
+   "end": 37.86
+  },
+  {
+   "word": "building",
+   "start": 37.86,
+   "end": 38.18
+  },
+  {
+   "word": "okay",
+   "start": 38.18,
+   "end": 38.48
+  },
+  {
+   "word": "if",
+   "start": 38.48,
+   "end": 38.7
+  },
+  {
+   "word": "she's",
+   "start": 38.7,
+   "end": 39.06
+  },
+  {
+   "word": "not",
+   "start": 39.06,
+   "end": 39.38
+  },
+  {
+   "word": "the",
+   "start": 39.38,
+   "end": 39.68
+  },
+  {
+   "word": "glitch",
+   "start": 39.68,
+   "end": 39.92
+  },
+  {
+   "word": "ain't",
+   "start": 39.92,
+   "end": 40.06
+  },
+  {
+   "word": "gonna",
+   "start": 40.06,
+   "end": 40.24
+  },
+  {
+   "word": "work",
+   "start": 40.24,
+   "end": 40.52
+  },
+  {
+   "word": "so",
+   "start": 40.52,
+   "end": 40.76
+  },
+  {
+   "word": "now",
+   "start": 40.76,
+   "end": 40.88
+  },
+  {
+   "word": "we're",
+   "start": 40.88,
+   "end": 41.22
+  },
+  {
+   "word": "gonna",
+   "start": 41.22,
+   "end": 41.3
+  },
+  {
+   "word": "crouch",
+   "start": 40.86,
+   "end": 42.02
+  },
+  {
+   "word": "open",
+   "start": 42.02,
+   "end": 42.7
+  },
+  {
+   "word": "the",
+   "start": 42.7,
+   "end": 42.84
+  },
+  {
+   "word": "trunk",
+   "start": 42.84,
+   "end": 43.24
+  },
+  {
+   "word": "like",
+   "start": 43.24,
+   "end": 44.1
+  },
+  {
+   "word": "that",
+   "start": 44.1,
+   "end": 44.46
+  },
+  {
+   "word": "and",
+   "start": 44.46,
+   "end": 44.92
+  },
+  {
+   "word": "switch",
+   "start": 44.92,
+   "end": 45.16
+  },
+  {
+   "word": "to",
+   "start": 45.16,
+   "end": 45.32
+  },
+  {
+   "word": "lucia",
+   "start": 45.32,
+   "end": 45.54
+  },
+  {
+   "word": "now",
+   "start": 45.54,
+   "end": 45.84
+  },
+  {
+   "word": "and",
+   "start": 45.84,
+   "end": 47.44
+  },
+  {
+   "word": "you're",
+   "start": 47.44,
+   "end": 47.52
+  },
+  {
+   "word": "gonna",
+   "start": 47.52,
+   "end": 47.6
+  },
+  {
+   "word": "see",
+   "start": 47.6,
+   "end": 47.76
+  },
+  {
+   "word": "lucia",
+   "start": 47.76,
+   "end": 47.98
+  },
+  {
+   "word": "is",
+   "start": 47.98,
+   "end": 48.18
+  },
+  {
+   "word": "gonna",
+   "start": 48.18,
+   "end": 48.24
+  },
+  {
+   "word": "be",
+   "start": 47.84,
+   "end": 48.4
+  },
+  {
+   "word": "really",
+   "start": 48.4,
+   "end": 48.66
+  },
+  {
+   "word": "close",
+   "start": 48.66,
+   "end": 48.96
+  },
+  {
+   "word": "to",
+   "start": 48.96,
+   "end": 49.2
+  },
+  {
+   "word": "me",
+   "start": 49.2,
+   "end": 49.38
+  },
+  {
+   "word": "and",
+   "start": 49.38,
+   "end": 49.72
+  },
+  {
+   "word": "switch",
+   "start": 49.72,
+   "end": 49.96
+  },
+  {
+   "word": "back",
+   "start": 49.96,
+   "end": 50.2
+  },
+  {
+   "word": "to",
+   "start": 50.2,
+   "end": 50.36
+  },
+  {
+   "word": "jason",
+   "start": 50.36,
+   "end": 50.6
+  },
+  {
+   "word": "and",
+   "start": 50.6,
+   "end": 52.6
+  },
+  {
+   "word": "that's",
+   "start": 52.6,
+   "end": 52.9
+  },
+  {
+   "word": "gonna",
+   "start": 52.9,
+   "end": 52.98
+  },
+  {
+   "word": "trigger",
+   "start": 52.98,
+   "end": 53.24
+  },
+  {
+   "word": "us",
+   "start": 53.24,
+   "end": 53.44
+  },
+  {
+   "word": "to",
+   "start": 53.44,
+   "end": 53.58
+  },
+  {
+   "word": "go",
+   "start": 53.58,
+   "end": 53.74
+  },
+  {
+   "word": "inside",
+   "start": 53.74,
+   "end": 54.08
+  },
+  {
+   "word": "of",
+   "start": 54.08,
+   "end": 54.3
+  },
+  {
+   "word": "the",
+   "start": 54.3,
+   "end": 54.42
+  },
+  {
+   "word": "bank",
+   "start": 54.42,
+   "end": 54.7
+  },
+  {
+   "word": "And",
+   "start": 58.66,
+   "end": 58.74
+  },
+  {
+   "word": "now",
+   "start": 58.74,
+   "end": 58.86
+  },
+  {
+   "word": "we're",
+   "start": 58.86,
+   "end": 58.98
+  },
+  {
+   "word": "inside",
+   "start": 58.98,
+   "end": 59.16
+  },
+  {
+   "word": "of",
+   "start": 59.16,
+   "end": 59.36
+  },
+  {
+   "word": "the",
+   "start": 59.36,
+   "end": 59.5
+  },
+  {
+   "word": "bank.",
+   "start": 59.5,
+   "end": 59.86
+  },
+  {
+   "word": "And",
+   "start": 59.7,
+   "end": 59.94
+  },
+  {
+   "word": "now",
+   "start": 59.94,
+   "end": 60.04
+  },
+  {
+   "word": "you",
+   "start": 60.04,
+   "end": 60.16
+  },
+  {
+   "word": "have",
+   "start": 60.16,
+   "end": 60.3
+  },
+  {
+   "word": "the",
+   "start": 60.3,
+   "end": 60.46
+  },
+  {
+   "word": "entire",
+   "start": 60.46,
+   "end": 61.02
+  },
+  {
+   "word": "Sin",
+   "start": 61.02,
+   "end": 61.32
+  },
+  {
+   "word": "Frontera",
+   "start": 61.32,
+   "end": 61.86
+  },
+  {
+   "word": "National",
+   "start": 61.86,
+   "end": 62.28
+  },
+  {
+   "word": "Bank",
+   "start": 62.28,
+   "end": 62.66
+  },
+  {
+   "word": "to",
+   "start": 62.66,
+   "end": 62.84
+  },
+  {
+   "word": "rob",
+   "start": 62.84,
+   "end": 63.12
+  },
+  {
+   "word": "for",
+   "start": 63.12,
+   "end": 63.34
+  },
+  {
+   "word": "yourself",
+   "start": 63.34,
+   "end": 63.72
+  },
+  {
+   "word": "and",
+   "start": 63.72,
+   "end": 64.04
+  },
+  {
+   "word": "to",
+   "start": 64.04,
+   "end": 64.2
+  },
+  {
+   "word": "get",
+   "start": 64.2,
+   "end": 64.32
+  },
+  {
+   "word": "to",
+   "start": 64.32,
+   "end": 64.5
+  },
+  {
+   "word": "the",
+   "start": 64.5,
+   "end": 64.56
+  }
+ ]
+}
