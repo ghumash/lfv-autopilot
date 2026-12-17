@@ -1502,14 +1502,15 @@
  {
   "folder": "gta6_228_secretbank",
   "at": "2026-12-17 12:00",
-  "ig_fails": 1,
+  "ig_fails": 2,
   "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
-  "ig_retry_at": "2026-12-17 17:33 UTC",
-  "fb": "https://www.facebook.com/reel/1176304608382117/"
+  "fb": "https://www.facebook.com/reel/1176304608382117/",
+  "ig_retry_at": "2026-12-17 20:04 UTC"
  },
  {
   "folder": "gta6_211_rainbow",
-  "at": "2026-12-17 14:00"
+  "at": "2026-12-17 14:00",
+  "fb": "https://www.facebook.com/reel/1583585980455381/"
  },
  {
   "folder": "gta6_231_aurafarm",
