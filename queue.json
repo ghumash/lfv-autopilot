@@ -1464,7 +1464,11 @@
  },
  {
   "folder": "gta6_223_poopflee",
-  "at": "2026-12-16 19:00"
+  "at": "2026-12-16 19:00",
+  "ig_fails": 1,
+  "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "ig_retry_at": "2026-12-17 00:33 UTC",
+  "fb": "https://www.facebook.com/reel/29175174318819724/"
  },
  {
   "folder": "gta6_221_modshopcar",
