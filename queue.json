@@ -1472,10 +1472,10 @@
  {
   "folder": "gta6_221_modshopcar",
   "at": "2026-12-16 22:00",
-  "ig_fails": 5,
+  "ig_fails": 6,
   "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "fb": "https://www.facebook.com/reel/2138601700101321/",
-  "ig_retry_at": "2026-12-17 20:04 UTC"
+  "ig_retry_at": "2026-12-18 08:58 UTC"
  },
  {
   "folder": "gta6_220_bearfight",
