@@ -1501,7 +1501,11 @@
  },
  {
   "folder": "gta6_228_secretbank",
-  "at": "2026-12-17 12:00"
+  "at": "2026-12-17 12:00",
+  "ig_fails": 1,
+  "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "ig_retry_at": "2026-12-17 17:33 UTC",
+  "fb": "https://www.facebook.com/reel/1176304608382117/"
  },
  {
   "folder": "gta6_211_rainbow",
