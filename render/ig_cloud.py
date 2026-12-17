@@ -45,6 +45,15 @@ def queue() -> list:
     return json.loads(f.read_text(encoding="utf-8")) if f.exists() else []
 
 
+def merge_item(cloud: dict, mine: dict | None) -> dict:
+    """Строка очереди при гонке с облаком: моя правка важнее, но что облако выложило (url, fb, posted)
+    и его счётчики сбоев (ig_*, fb_*) не теряем."""
+    if mine is None:
+        return cloud
+    state = {k: v for k, v in cloud.items() if k in ("url", "fb", "posted") or k.startswith(("ig_", "fb_"))}
+    return {**mine, **state}
+
+
 def save(q: list, message: str):
     q.sort(key=lambda i: i["at"])
     (CLONE / "queue.json").write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -66,8 +75,7 @@ def save(q: list, message: str):
                 run("git", "reset", "-q", "--hard", "origin/main", cwd=CLONE)
                 fresh = json.loads((CLONE / "queue.json").read_text(encoding="utf-8"))
                 mine = {i["folder"]: i for i in q}
-                merged = [mine.pop(i["folder"], i) if not (i.get("url") or i.get("fb")) else {**mine.pop(i["folder"], {}), **i}
-                          for i in fresh] + list(mine.values())
+                merged = [merge_item(i, mine.pop(i["folder"], None)) for i in fresh] + list(mine.values())
                 merged.sort(key=lambda i: i["at"])
                 (CLONE / "queue.json").write_text(json.dumps(merged, ensure_ascii=False, indent=1), encoding="utf-8")
                 run("git", "add", "-A", cwd=CLONE)

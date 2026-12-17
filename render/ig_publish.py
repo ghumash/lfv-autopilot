@@ -4,6 +4,9 @@
   python ig_publish.py check                       # токен и аккаунт
   python ig_publish.py up <папка клипа> [--dry]   # выложить clip.mp4 сейчас, подпись из Документы/instagram/<папка>.txt
   python ig_publish.py queue                       # очередь queue.json: выкладывает то, у чего наступило время (ET)
+Сбой ролика (ProcessingFailedError и т.п.) не держит очередь: ролик откладывается с паузой 0.5-12 ч (`ig_retry_at`),
+после MAX_FAILS сбоев - в сторону (`ig_skipped`, Доктор сообщит); вернуть в очередь - убрать `ig_skipped` и `ig_fails`.
+Общий сбой (токен, лимит запросов Meta, сеть) ролику не засчитывается. Для Facebook то же с приставкой `fb_`.
 Instagram API не умеет откладывать публикацию - время держит очередь; `queue` запускает облако (GitHub Actions,
 ghumash/lfv-autopilot), локально не запускать - будут дубли. Файл грузится напрямую (resumable upload на rupload.facebook.com), без публичной ссылки.
 Токен - бессрочный токен системного пользователя «LFV Publisher Bot» (бизнес-портфолио Tigran Ghumashyan):
@@ -12,6 +15,7 @@ ghumash/lfv-autopilot), локально не запускать - будут д
 import argparse
 import json
 import os
+import re
 import struct
 import subprocess
 import sys
@@ -19,7 +23,7 @@ import time
 import uuid
 import urllib.parse
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -206,25 +210,50 @@ def fb_upload(folder: str) -> str:
     return link
 
 
-def run_queue():
-    """Каждый запуск - не больше одного Reels на площадку (Instagram, Facebook), только то, чему пришло время."""
+MAX_FAILS = 8                                        # ~2 суток попыток с растущей паузой, дальше ролик - в сторону
+# не вина ролика: токен (190), лимиты запросов Meta (4, 17, 32, 613, 80001/80002), HTTP 429, нет токена
+GLOBAL_ERR = re.compile(r'"code":\s*(?:190|4|17|32|613|80001|80002)\b|:\s429\s|нет токена')
+UTC_FMT = "%Y-%m-%d %H:%M UTC"
+
+
+def backoff(fails: int) -> timedelta:
+    """Пауза перед повтором ролика: 30 мин, 1 ч, 2 ч ... не больше 12 ч."""
+    return timedelta(minutes=min(30 * 2 ** (fails - 1), 12 * 60))
+
+
+def run_queue(now: datetime | None = None):
+    """Каждый запуск - не больше одной попытки на площадку (Instagram, Facebook), только то, чему пришло время.
+    Сбой ролика не держит очередь: он откладывается (backoff), безнадёжный - в сторону, следующий идёт своим ходом."""
     q = json.loads(QUEUE.read_text(encoding="utf-8"))
-    now = datetime.now(timezone.utc)
-    failed = False
-    for key, post in (("url", upload), ("fb", fb_upload)):
+    now = now or datetime.now(timezone.utc)
+    for key, pre, post in (("url", "ig", upload), ("fb", "fb", fb_upload)):
         for item in q:
             at = datetime.strptime(item["at"], "%Y-%m-%d %H:%M").replace(tzinfo=ET)
-            if item.get(key) or at > now:
+            retry = item.get(f"{pre}_retry_at")
+            if item.get(key) or item.get(f"{pre}_skipped") or at > now or \
+                    (retry and datetime.strptime(retry, UTC_FMT).replace(tzinfo=timezone.utc) > now):
                 continue
             try:                                         # сбой одной площадки не останавливает другую
+                item[key] = post(item["folder"], False) if key == "url" else post(item["folder"])
                 if key == "url":
-                    item["url"] = upload(item["folder"], False)
-                    item["posted"] = now.strftime("%Y-%m-%d %H:%M UTC")
+                    item["posted"] = now.strftime(UTC_FMT)
+                for k in ("fails", "retry_at", "error"):
+                    item.pop(f"{pre}_{k}", None)
+            except (SystemExit, Exception) as e:  # noqa: BLE001 - разбор ниже
+                msg = str(e)[:300]
+                net = isinstance(e, urllib.error.URLError) and not isinstance(e, urllib.error.HTTPError)
+                if net or GLOBAL_ERR.search(msg):
+                    print(f"  {pre} {item['folder']}: общий сбой, ролику не засчитан ({msg[:150]}) - повторю в следующий раз")
                 else:
-                    item["fb"] = fb_upload(item["folder"])
-            except (SystemExit, Exception) as e:  # noqa: BLE001 - повторит следующий запуск
-                print(f"  {key} {item['folder']}: не вышло ({str(e)[:150]}) - повторю в следующий раз")
-                failed = True
+                    n = item[f"{pre}_fails"] = item.get(f"{pre}_fails", 0) + 1
+                    item[f"{pre}_error"] = msg[:200]
+                    item.pop(f"{pre}_retry_at", None)
+                    if n >= MAX_FAILS:
+                        item[f"{pre}_skipped"] = now.strftime(UTC_FMT)
+                        print(f"  {pre} {item['folder']}: {n} сбоев подряд - убираю в сторону ({msg[:150]})")
+                    else:
+                        item[f"{pre}_retry_at"] = (now + backoff(n)).strftime(UTC_FMT)
+                        print(f"  {pre} {item['folder']}: сбой {n}/{MAX_FAILS} ({msg[:150]}) - повтор после {item[f'{pre}_retry_at']}")
             QUEUE.write_text(json.dumps(q, ensure_ascii=False, indent=1), encoding="utf-8")
             break
 

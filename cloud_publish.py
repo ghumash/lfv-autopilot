@@ -116,13 +116,15 @@ COVER_FIX = datetime(2026, 12, 11, 5, tzinfo=timezone.utc)   # старые бе
 
 
 def covers_due() -> list[Path]:
-    """Выложенные на YouTube без обложки (нет thumb.txt), сначала самые свежие загрузки."""
+    """Выложенные на YouTube без обложки (нет thumb.txt), по времени выхода: сначала уже вышедшие (их видят зрители).
+    Было «свежие первыми» - на лимите ~8 обложек в сутки новые каждый день съедали лимит, и 4 вышедших ролика
+    (15-16.12) остались с кадром YouTube (2026-12-18)."""
     due = []
     for pj in (REPO / "jobs").glob("*/published.json"):
         j = json.loads(pj.read_text(encoding="utf-8"))
         if j.get("youtube") and not (pj.parent / "thumb.txt").exists():
-            due.append((j.get("uploaded") or "", pj.parent))
-    return [d for _, d in sorted(due, key=lambda x: x[0], reverse=True)]
+            due.append((j.get("at_et") or j.get("uploaded") or "", pj.parent))
+    return [d for _, d in sorted(due, key=lambda x: x[0])]
 
 
 def covers(yt) -> None:
