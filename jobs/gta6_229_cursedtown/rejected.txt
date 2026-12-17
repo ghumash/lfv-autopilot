@@ -1,0 +1,1 @@
+2026-12-17 rejected: check.json ok=false, 7 black-screen errors (footage too dark to pass), too long 52 s; cannot be fixed with <=2 cuts
