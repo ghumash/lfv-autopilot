@@ -3712,7 +3712,7 @@
   "url": "https://www.instagram.com/reel/Dg6SbAGhGQT/"
  },
  "ig_Dg6Xe0fiDrC": {
-  "status": "error",
+  "status": "skip: ffmpeg error on scout, no frames/transcript to judge",
   "found": "2026-12-14T10:03:48+00:00",
   "url": "https://www.instagram.com/reel/Dg6Xe0fiDrC/"
  },
@@ -4137,7 +4137,7 @@
   "url": "https://www.instagram.com/reel/DhCigxTCnYQ/"
  },
  "ig_DhCvs0AR9ZI": {
-  "status": "new",
+  "status": "taken: gta6_231_aurafarm",
   "found": "2026-12-17T16:04:29+00:00",
   "url": "https://www.instagram.com/reel/DhCvs0AR9ZI/"
  }

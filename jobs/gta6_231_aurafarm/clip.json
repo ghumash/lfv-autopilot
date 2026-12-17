@@ -1,0 +1,25 @@
+{
+ "src_asset": "ig_DhCvs0AR9ZI.mp4",
+ "prep": {
+  "game": "0,435,720,845",
+  "cam": "0,0,720,430",
+  "clean": [],
+  "hide": ["60,455,600,110@0-9"]
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 39.4,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhCvs0AR9ZI/",
+ "clip_no": 231,
+ "hook": "Lucia is drowning, Jason is *aura farming*",
+ "punches": [9.0, 18.5, 36.0],
+ "title": "Jason Won't Stop AURA FARMING While Lucia Drowns \ud83d\ude02",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "JASON *AURA* FARMING", "t": 19.0}
+}
