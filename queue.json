@@ -1494,10 +1494,10 @@
  {
   "folder": "gta6_226_carbonskyline",
   "at": "2026-12-17 11:00",
-  "ig_fails": 3,
+  "ig_fails": 4,
   "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
   "fb": "https://www.facebook.com/reel/2375498936633003/",
-  "ig_retry_at": "2026-12-17 20:03 UTC"
+  "ig_retry_at": "2026-12-18 00:03 UTC"
  },
  {
   "folder": "gta6_228_secretbank",
