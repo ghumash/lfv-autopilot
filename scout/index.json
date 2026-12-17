@@ -1928,7 +1928,7 @@
   "again": true
  },
  "ig_DgdaxDko5QY": {
-  "status": "skip: weak (0.06x, small views), plain stunt",
+  "status": "skip: weak (0.06x, small views), plain stunt [12-17: also no webcam]",
   "found": "2026-12-03T04:04:11+00:00",
   "url": "https://www.instagram.com/reel/DgdaxDko5QY/"
  },
@@ -3898,7 +3898,7 @@
   "url": "https://www.instagram.com/reel/Dg9VPf_CjlG/"
  },
  "ig_Dg9ab1PoRHQ": {
-  "status": "skip: rocket re-judged 2026-12-16 from frames: fan-edit \"how gen z dresses Jason\" - no streamer webcam, no find, night scene is a couple kissing on a balcony (never-list doubt)",
+  "status": "skip: rocket re-judged 2026-12-17 from frames: fan-edit outfit showcase, no streamer webcam, kiss scene at 11-12 s (never-list doubt), no find",
   "found": "2026-12-16T08:03:43+00:00",
   "url": "https://www.instagram.com/reel/Dg9ab1PoRHQ/",
   "again": true
@@ -3994,7 +3994,7 @@
   "url": "https://www.instagram.com/reel/Dg_8IqSCOuF/"
  },
  "ig_Dg_XpwcJELk": {
-  "status": "skip: rocket re-judged 2026-12-17 from frames: 178 s bank-heist getaway guide, same find as gta6_96_bankrobbery / gta6_104_hardbank / gta6_158_jewelryheist (duplicate), 100+ s tutorial",
+  "status": "skip: rocket re-judged 2026-12-17 again: 178 s getaway guide, same find as gta6_96_bankrobbery (duplicate)",
   "found": "2026-12-17T06:03:47+00:00",
   "url": "https://www.instagram.com/reel/Dg_XpwcJELk/",
   "again": true
@@ -4126,7 +4126,7 @@
   "url": "https://kick.com/war7illa/clips/clip_01M9Y2K14AHNR7GP76Y8WHK11E"
  },
  "ig_DhCbBNIC6hU": {
-  "status": "new",
+  "status": "taken: gta6_229_cursedtown",
   "found": "2026-12-17T12:04:32+00:00",
   "url": "https://www.instagram.com/reel/DhCbBNIC6hU/"
  }
