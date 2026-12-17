@@ -1,0 +1,21 @@
+{
+ "src_asset": "ig_DhBYyh7RlLB.mp4",
+ "prep": {"game": "0,395,720,885", "cam": "100,0,520,395", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 89.9,
+ "trim_reason": "cut the creator's follow/like outro (not part of the find)",
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhBYyh7RlLB/",
+ "clip_no": 226,
+ "hook": "How to get a FULL *CARBON FIBER* Skyline",
+ "punches": [8.0, 64.0, 85.0],
+ "title": "How to Get a FULL Carbon Fiber Nissan Skyline in GTA 6 🔥",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "CARBON *SKYLINE*", "t": 8.0}
+}
