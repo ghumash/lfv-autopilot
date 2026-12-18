@@ -1553,10 +1553,14 @@
  {
   "folder": "gta6_235_safehouse",
   "at": "2026-12-18 11:00",
-  "fb": "https://www.facebook.com/reel/1204439802540651/"
+  "fb": "https://www.facebook.com/reel/1204439802540651/",
+  "ig_fails": 1,
+  "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "ig_retry_at": "2026-12-18 18:33 UTC"
  },
  {
   "folder": "gta6_237_lootspots",
-  "at": "2026-12-18 13:00"
+  "at": "2026-12-18 13:00",
+  "fb": "https://www.facebook.com/reel/1495271372738072/"
  }
 ]
