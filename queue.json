@@ -1536,7 +1536,11 @@
  },
  {
   "folder": "gta6_232_moneyglitch2",
-  "at": "2026-12-18 09:00"
+  "at": "2026-12-18 09:00",
+  "ig_fails": 1,
+  "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "ig_retry_at": "2026-12-18 14:34 UTC",
+  "fb": "https://www.facebook.com/reel/929064303565846/"
  },
  {
   "folder": "gta6_236_tankprison",
