@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DhETJQkBO-e.mp4",
+ "prep": {
+  "game": "0,500,720,780",
+  "cam": "0,0,720,370",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 35.1,
+ "streamer": "itshipe_",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhETJQkBO-e/",
+ "clip_no": 234,
+ "hook": "GTA 6 *glitched* mid chase on his screen",
+ "punches": [
+  7.0,
+  17.0,
+  27.0
+ ],
+ "title": "Weird GLITCH Boxes Cover His GTA 6 Screen 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*DEV* BUILD?",
+  "t": 9.0
+ }
+}

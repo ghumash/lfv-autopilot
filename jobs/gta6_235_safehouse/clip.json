@@ -1,0 +1,32 @@
+{
+ "src_asset": "ig_DhETF8iBkIp.mp4",
+ "prep": {
+  "game": "0,440,720,840",
+  "cam": "0,0,720,350",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 48.4,
+ "streamer": "itshipe_",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhETF8iBkIp/",
+ "clip_no": 235,
+ "hook": "Jason's *old safehouse* after chapter 1",
+ "punches": [
+  15.0,
+  24.0,
+  43.0
+ ],
+ "title": "Jason's DESTROYED Safehouse After Chapter 1 in GTA 6 😳",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*SAFEHOUSE* RUINED",
+  "t": 14.0
+ },
+ "trim_reason": "69 s source; cut right after the cash payoff 'Nice little COVID stimmy.'"
+}

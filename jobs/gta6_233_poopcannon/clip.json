@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DhEWUgMvWj4.mp4",
+ "prep": {
+  "game": "0,520,720,760",
+  "cam": "0,0,720,445",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 12.2,
+ "streamer": "akaformula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhEWUgMvWj4/",
+ "clip_no": 233,
+ "hook": "Formula drove a *poop cannon* in GTA 6",
+ "punches": [
+  2.3,
+  6.2,
+  8.4
+ ],
+ "title": "Formula Sprays a POOP Cannon on a GTA 6 Beach 💩",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*POOP* CANNON",
+  "t": 5.0
+ }
+}

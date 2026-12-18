@@ -1,0 +1,32 @@
+{
+ "src_asset": "ig_DhETIYDBW2f.mp4",
+ "prep": {
+  "game": "0,440,720,840",
+  "cam": "0,0,720,350",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 58.0,
+ "streamer": "itshipe_",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhETIYDBW2f/",
+ "clip_no": 236,
+ "hook": "He drove a *tank* into a GTA 6 prison",
+ "punches": [
+  10.0,
+  36.0,
+  50.0
+ ],
+ "title": "Breaking Into a GTA 6 PRISON With a Tank 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "*TANK* VS PRISON",
+  "t": 22.0
+ },
+ "trim_reason": "72 s source; cut after the last full sentence about Lucia's cell mix-up ('She's way too messy.')"
+}
