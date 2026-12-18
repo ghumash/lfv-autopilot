@@ -45,5 +45,4 @@ jobs:
           git add analytics; [ -d health ] && git add health; [ -f thumbs_done.json ] && git add thumbs_done.json || true
           git diff --cached --quiet && exit 0
           git commit -m "analytics $(date -u +%F)"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
-          exit 1
+          bash git_save.sh

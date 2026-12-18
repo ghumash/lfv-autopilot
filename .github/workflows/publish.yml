@@ -52,5 +52,4 @@ jobs:
           git add queue.json captions videos.json jobs; [ -f thumbs_done.json ] && git add thumbs_done.json; [ -d health ] && git add health
           git diff --cached --quiet && exit 0
           git commit -m "publish: clips and covers"
-          for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
-          exit 1
+          bash git_save.sh
