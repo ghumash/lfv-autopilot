@@ -1,0 +1,416 @@
+{
+ "start": 0.0,
+ "end": 42.6,
+ "words": [
+  {
+   "word": "Don't",
+   "start": 0,
+   "end": 0.68
+  },
+  {
+   "word": "get",
+   "start": 0.68,
+   "end": 0.86
+  },
+  {
+   "word": "back",
+   "start": 0.86,
+   "end": 1.1
+  },
+  {
+   "word": "to",
+   "start": 1.1,
+   "end": 1.28
+  },
+  {
+   "word": "me",
+   "start": 1.28,
+   "end": 1.44
+  },
+  {
+   "word": "girl!",
+   "start": 1.44,
+   "end": 2.1
+  },
+  {
+   "word": "Oh",
+   "start": 3.5,
+   "end": 3.76
+  },
+  {
+   "word": "no.",
+   "start": 3.76,
+   "end": 4.02
+  },
+  {
+   "word": "Oh",
+   "start": 4.02,
+   "end": 4.56
+  },
+  {
+   "word": "no.",
+   "start": 4.56,
+   "end": 4.96
+  },
+  {
+   "word": "Oh",
+   "start": 4.96,
+   "end": 5.5
+  },
+  {
+   "word": "no.",
+   "start": 5.5,
+   "end": 5.98
+  },
+  {
+   "word": "What",
+   "start": 6.9,
+   "end": 7.16
+  },
+  {
+   "word": "are",
+   "start": 7.16,
+   "end": 7.28
+  },
+  {
+   "word": "you",
+   "start": 7.28,
+   "end": 7.34
+  },
+  {
+   "word": "doing?",
+   "start": 7.34,
+   "end": 7.62
+  },
+  {
+   "word": "Big",
+   "start": 7.48,
+   "end": 8.38
+  },
+  {
+   "word": "shit!",
+   "start": 8.38,
+   "end": 8.72
+  },
+  {
+   "word": "What",
+   "start": 8.72,
+   "end": 9.22
+  },
+  {
+   "word": "the",
+   "start": 9.22,
+   "end": 9.38
+  },
+  {
+   "word": "fuck",
+   "start": 9.38,
+   "end": 9.4
+  },
+  {
+   "word": "you",
+   "start": 9.4,
+   "end": 9.42
+  },
+  {
+   "word": "doing?",
+   "start": 9.42,
+   "end": 9.92
+  },
+  {
+   "word": "Hey,",
+   "start": 11.7,
+   "end": 12.06
+  },
+  {
+   "word": "that",
+   "start": 12.06,
+   "end": 12.14
+  },
+  {
+   "word": "was",
+   "start": 12.14,
+   "end": 12.42
+  },
+  {
+   "word": "badass.",
+   "start": 12.42,
+   "end": 12.98
+  },
+  {
+   "word": "That",
+   "start": 13.96,
+   "end": 14.14
+  },
+  {
+   "word": "was",
+   "start": 14.14,
+   "end": 14.28
+  },
+  {
+   "word": "badass.",
+   "start": 14.28,
+   "end": 14.96
+  },
+  {
+   "word": "That",
+   "start": 16.3,
+   "end": 16.48
+  },
+  {
+   "word": "was",
+   "start": 16.48,
+   "end": 16.64
+  },
+  {
+   "word": "badass.",
+   "start": 16.64,
+   "end": 17.24
+  },
+  {
+   "word": "That",
+   "start": 17.2,
+   "end": 17.72
+  },
+  {
+   "word": "hurts.",
+   "start": 17.72,
+   "end": 18.12
+  },
+  {
+   "word": "Yeah,",
+   "start": 17.8,
+   "end": 18.92
+  },
+  {
+   "word": "and",
+   "start": 18.92,
+   "end": 19.2
+  },
+  {
+   "word": "I",
+   "start": 19.2,
+   "end": 19.3
+  },
+  {
+   "word": "just",
+   "start": 19.3,
+   "end": 19.54
+  },
+  {
+   "word": "love",
+   "start": 19.54,
+   "end": 19.7
+  },
+  {
+   "word": "getting",
+   "start": 19.7,
+   "end": 19.98
+  },
+  {
+   "word": "body",
+   "start": 19.98,
+   "end": 20.32
+  },
+  {
+   "word": "slammed.",
+   "start": 20.32,
+   "end": 20.92
+  },
+  {
+   "word": "Wait,",
+   "start": 21.98,
+   "end": 22.28
+  },
+  {
+   "word": "somebody",
+   "start": 22.28,
+   "end": 22.5
+  },
+  {
+   "word": "said",
+   "start": 22.5,
+   "end": 22.74
+  },
+  {
+   "word": "I",
+   "start": 22.74,
+   "end": 22.88
+  },
+  {
+   "word": "just",
+   "start": 22.88,
+   "end": 23.02
+  },
+  {
+   "word": "murdered",
+   "start": 23.02,
+   "end": 23.5
+  },
+  {
+   "word": "an",
+   "start": 23.5,
+   "end": 23.72
+  },
+  {
+   "word": "innocent",
+   "start": 23.72,
+   "end": 24.18
+  },
+  {
+   "word": "nurse?",
+   "start": 24.18,
+   "end": 24.82
+  },
+  {
+   "word": "What?",
+   "start": 24.5,
+   "end": 25.68
+  },
+  {
+   "word": "Did",
+   "start": 25.68,
+   "end": 25.82
+  },
+  {
+   "word": "I?",
+   "start": 25.82,
+   "end": 26.18
+  },
+  {
+   "word": "I",
+   "start": 28.78,
+   "end": 28.84
+  },
+  {
+   "word": "think",
+   "start": 28.84,
+   "end": 29
+  },
+  {
+   "word": "that",
+   "start": 29,
+   "end": 29.2
+  },
+  {
+   "word": "thing's",
+   "start": 29.2,
+   "end": 29.6
+  },
+  {
+   "word": "fucked.",
+   "start": 29.6,
+   "end": 30.2
+  },
+  {
+   "word": "Oh,",
+   "start": 30.44,
+   "end": 30.74
+  },
+  {
+   "word": "we",
+   "start": 30.74,
+   "end": 30.86
+  },
+  {
+   "word": "can't",
+   "start": 30.86,
+   "end": 31.06
+  },
+  {
+   "word": "stay",
+   "start": 31.06,
+   "end": 31.28
+  },
+  {
+   "word": "here,",
+   "start": 31.28,
+   "end": 31.72
+  },
+  {
+   "word": "so...",
+   "start": 31.72,
+   "end": 32.02
+  },
+  {
+   "word": "Come",
+   "start": 31.86,
+   "end": 32.6
+  },
+  {
+   "word": "on.",
+   "start": 32.6,
+   "end": 32.98
+  },
+  {
+   "word": "Dammit,",
+   "start": 36.22,
+   "end": 36.72
+  },
+  {
+   "word": "you",
+   "start": 36.72,
+   "end": 36.9
+  },
+  {
+   "word": "are",
+   "start": 36.9,
+   "end": 37.04
+  },
+  {
+   "word": "not",
+   "start": 37.04,
+   "end": 37.32
+  },
+  {
+   "word": "making",
+   "start": 37.32,
+   "end": 37.56
+  },
+  {
+   "word": "any",
+   "start": 37.56,
+   "end": 37.86
+  },
+  {
+   "word": "fucking",
+   "start": 37.86,
+   "end": 38.2
+  },
+  {
+   "word": "fight.",
+   "start": 38.2,
+   "end": 38.56
+  },
+  {
+   "word": "Now",
+   "start": 38.94,
+   "end": 39.22
+  },
+  {
+   "word": "this",
+   "start": 39.22,
+   "end": 39.74
+  },
+  {
+   "word": "is",
+   "start": 39.74,
+   "end": 40.56
+  },
+  {
+   "word": "some",
+   "start": 40.56,
+   "end": 40.76
+  },
+  {
+   "word": "high-powered",
+   "start": 40.76,
+   "end": 41.54
+  },
+  {
+   "word": "weaponry!",
+   "start": 41.54,
+   "end": 43.08
+  }
+ ]
+}
