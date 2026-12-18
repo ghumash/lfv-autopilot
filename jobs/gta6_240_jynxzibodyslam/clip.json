@@ -1,0 +1,10 @@
+{
+ "src_asset": "tc_1758280803.mp4", "cam": [1490, 640, 420, 315],
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 42.6,
+ "streamer": "Jynxzi", "platform": "twitch",
+ "source_url": "https://www.twitch.tv/jynxzi/clip/SillySullenBeeBatChest-0V4mIYIbAFGqzyzL", "clip_no": 240,
+ "hook": "Jynxzi gets *body slammed* in GTA 6",
+ "punches": [11.7, 17.5, 41.0], "cuts": [],
+ "title": "Jynxzi Gets BODY SLAMMED in a GTA 6 Hospital 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "BODY *SLAMMED*", "t": 18.0}
+}
