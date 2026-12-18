@@ -1,0 +1,22 @@
+{
+ "src_asset": "ig_DhD7Tg3RtWe.mp4",
+ "prep": {"game": "0,440,720,840", "cam": "130,20,560,420", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 74.6,
+ "cuts": [[8.3, 16.7], [29.0, 37.4]],
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhD7Tg3RtWe/",
+ "clip_no": 232,
+ "hook": "*Money glitch* with no partner in GTA 6",
+ "punches": [64.0, 73.5],
+ "title": "NEW Money Duplication Glitch in GTA 6 - No Partner Needed 💵",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "MONEY *GLITCH*", "t": 55.0},
+ "trim_reason": "source Reel ends mid-word on a like-and-follow CTA; cut after the last full sentence, plus dead map/menu time removed"
+}
