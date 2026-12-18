@@ -1,0 +1,21 @@
+{
+ "src_asset": "ig_DhE-g_ex2Sr.mp4",
+ "prep": {"game": "0,420,720,780", "cam": "0,0,720,300", "clean": [], "hide": ["60,490,600,90@0-41.5"]},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 41.5,
+ "streamer": "stractgaming",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhE-g_ex2Sr/",
+ "clip_no": 238,
+ "hook": "Wiping a *gang hideout* with zero alarms",
+ "punches": [12.6, 24.7, 38.5],
+ "title": "Silent Sniper Wipes a GANG Hideout in GTA 6 🎯",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "ZERO *ALARMS*", "t": 25.0},
+ "trim_reason": "135 s source; first stealth takedowns only, the rest is repeated clearing"
+}
