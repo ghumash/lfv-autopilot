@@ -1,0 +1,321 @@
+{
+ "start": 0.0,
+ "end": 36.5,
+ "words": [
+  {
+   "word": "is",
+   "start": 0.04,
+   "end": 0.32
+  },
+  {
+   "word": "i'm",
+   "start": 0.32,
+   "end": 1.18
+  },
+  {
+   "word": "able",
+   "start": 1.18,
+   "end": 1.3
+  },
+  {
+   "word": "to",
+   "start": 1.3,
+   "end": 1.46
+  },
+  {
+   "word": "take",
+   "start": 1.46,
+   "end": 1.62
+  },
+  {
+   "word": "both",
+   "start": 1.62,
+   "end": 1.9
+  },
+  {
+   "word": "of",
+   "start": 1.9,
+   "end": 2.1
+  },
+  {
+   "word": "them",
+   "start": 2.1,
+   "end": 2.14
+  },
+  {
+   "word": "out",
+   "start": 2.14,
+   "end": 2.36
+  },
+  {
+   "word": "with",
+   "start": 2.36,
+   "end": 2.76
+  },
+  {
+   "word": "one",
+   "start": 2.76,
+   "end": 3.04
+  },
+  {
+   "word": "sniper",
+   "start": 3.04,
+   "end": 3.38
+  },
+  {
+   "word": "shot",
+   "start": 3.38,
+   "end": 3.7
+  },
+  {
+   "word": "so",
+   "start": 3.7,
+   "end": 4.46
+  },
+  {
+   "word": "let's",
+   "start": 4.46,
+   "end": 5.1
+  },
+  {
+   "word": "do",
+   "start": 5.1,
+   "end": 5.3
+  },
+  {
+   "word": "it",
+   "start": 5.3,
+   "end": 5.44
+  },
+  {
+   "word": "both",
+   "start": 7.74,
+   "end": 7.96
+  },
+  {
+   "word": "dead",
+   "start": 7.96,
+   "end": 8.2
+  },
+  {
+   "word": "okay",
+   "start": 11.08,
+   "end": 11.38
+  },
+  {
+   "word": "take",
+   "start": 11.38,
+   "end": 12.26
+  },
+  {
+   "word": "both",
+   "start": 12.26,
+   "end": 12.5
+  },
+  {
+   "word": "those",
+   "start": 12.5,
+   "end": 12.72
+  },
+  {
+   "word": "guys",
+   "start": 12.72,
+   "end": 12.92
+  },
+  {
+   "word": "out",
+   "start": 12.92,
+   "end": 13.2
+  },
+  {
+   "word": "oh",
+   "start": 13.2,
+   "end": 14.44
+  },
+  {
+   "word": "there's",
+   "start": 14.44,
+   "end": 14.64
+  },
+  {
+   "word": "three",
+   "start": 14.64,
+   "end": 14.84
+  },
+  {
+   "word": "here",
+   "start": 14.84,
+   "end": 15.06
+  },
+  {
+   "word": "all",
+   "start": 22.1,
+   "end": 22.3
+  },
+  {
+   "word": "three",
+   "start": 22.3,
+   "end": 22.48
+  },
+  {
+   "word": "dead",
+   "start": 22.48,
+   "end": 22.76
+  },
+  {
+   "word": "it's",
+   "start": 22.76,
+   "end": 23.6
+  },
+  {
+   "word": "a",
+   "start": 23.6,
+   "end": 23.7
+  },
+  {
+   "word": "secret",
+   "start": 23.7,
+   "end": 23.96
+  },
+  {
+   "word": "it's",
+   "start": 23.96,
+   "end": 24.5
+  },
+  {
+   "word": "a",
+   "start": 24.5,
+   "end": 24.62
+  },
+  {
+   "word": "secret",
+   "start": 24.62,
+   "end": 24.88
+  },
+  {
+   "word": "service",
+   "start": 24.88,
+   "end": 25.34
+  },
+  {
+   "word": "base",
+   "start": 25.34,
+   "end": 25.64
+  },
+  {
+   "word": "Nice.",
+   "start": 27.08,
+   "end": 27.1
+  },
+  {
+   "word": "Okay,",
+   "start": 27.06,
+   "end": 27.6
+  },
+  {
+   "word": "we",
+   "start": 27.6,
+   "end": 27.7
+  },
+  {
+   "word": "can",
+   "start": 27.7,
+   "end": 27.8
+  },
+  {
+   "word": "take",
+   "start": 27.8,
+   "end": 27.94
+  },
+  {
+   "word": "both",
+   "start": 27.94,
+   "end": 28.2
+  },
+  {
+   "word": "these",
+   "start": 28.2,
+   "end": 28.36
+  },
+  {
+   "word": "guys",
+   "start": 28.36,
+   "end": 28.54
+  },
+  {
+   "word": "out",
+   "start": 28.54,
+   "end": 28.76
+  },
+  {
+   "word": "with",
+   "start": 28.76,
+   "end": 28.92
+  },
+  {
+   "word": "one",
+   "start": 28.92,
+   "end": 29.08
+  },
+  {
+   "word": "bullet",
+   "start": 29.08,
+   "end": 29.32
+  },
+  {
+   "word": "here,",
+   "start": 29.32,
+   "end": 29.84
+  },
+  {
+   "word": "and",
+   "start": 29.84,
+   "end": 30.42
+  },
+  {
+   "word": "then",
+   "start": 30.42,
+   "end": 30.52
+  },
+  {
+   "word": "we're",
+   "start": 30.52,
+   "end": 30.62
+  },
+  {
+   "word": "gonna",
+   "start": 30.62,
+   "end": 30.72
+  },
+  {
+   "word": "have",
+   "start": 30.72,
+   "end": 30.82
+  },
+  {
+   "word": "to",
+   "start": 30.38,
+   "end": 30.94
+  },
+  {
+   "word": "kill",
+   "start": 30.94,
+   "end": 31.02
+  },
+  {
+   "word": "the",
+   "start": 31.02,
+   "end": 31.14
+  },
+  {
+   "word": "other",
+   "start": 31.14,
+   "end": 31.34
+  },
+  {
+   "word": "guy.",
+   "start": 31.34,
+   "end": 35.06
+  }
+ ]
+}
