@@ -1,0 +1,481 @@
+{
+ "start": 0.0,
+ "end": 41.5,
+ "words": [
+  {
+   "word": "All",
+   "start": 0.4,
+   "end": 0.5
+  },
+  {
+   "word": "right",
+   "start": 0.5,
+   "end": 0.62
+  },
+  {
+   "word": "for",
+   "start": 0.62,
+   "end": 0.8
+  },
+  {
+   "word": "the",
+   "start": 0.8,
+   "end": 0.94
+  },
+  {
+   "word": "next",
+   "start": 0.94,
+   "end": 1.16
+  },
+  {
+   "word": "gang",
+   "start": 1.16,
+   "end": 1.42
+  },
+  {
+   "word": "hideouts",
+   "start": 1.42,
+   "end": 1.88
+  },
+  {
+   "word": "we",
+   "start": 1.88,
+   "end": 2.52
+  },
+  {
+   "word": "have",
+   "start": 2.52,
+   "end": 2.64
+  },
+  {
+   "word": "arrived",
+   "start": 2.64,
+   "end": 2.98
+  },
+  {
+   "word": "ladies",
+   "start": 2.98,
+   "end": 3.28
+  },
+  {
+   "word": "and",
+   "start": 3.28,
+   "end": 3.48
+  },
+  {
+   "word": "gentlemen.",
+   "start": 3.48,
+   "end": 3.98
+  },
+  {
+   "word": "I've",
+   "start": 3.98,
+   "end": 4.46
+  },
+  {
+   "word": "never",
+   "start": 4.46,
+   "end": 4.6
+  },
+  {
+   "word": "done",
+   "start": 4.6,
+   "end": 4.8
+  },
+  {
+   "word": "this",
+   "start": 4.8,
+   "end": 5.02
+  },
+  {
+   "word": "one",
+   "start": 5.02,
+   "end": 5.2
+  },
+  {
+   "word": "That's",
+   "start": 4.74,
+   "end": 5.78
+  },
+  {
+   "word": "gonna",
+   "start": 5.78,
+   "end": 5.88
+  },
+  {
+   "word": "be",
+   "start": 5.88,
+   "end": 5.98
+  },
+  {
+   "word": "my",
+   "start": 5.98,
+   "end": 6.12
+  },
+  {
+   "word": "first",
+   "start": 6.12,
+   "end": 6.38
+  },
+  {
+   "word": "time",
+   "start": 6.38,
+   "end": 6.62
+  },
+  {
+   "word": "at",
+   "start": 6.62,
+   "end": 6.8
+  },
+  {
+   "word": "it.",
+   "start": 6.8,
+   "end": 7.32
+  },
+  {
+   "word": "Let's",
+   "start": 7.32,
+   "end": 7.42
+  },
+  {
+   "word": "see",
+   "start": 7.42,
+   "end": 7.52
+  },
+  {
+   "word": "what",
+   "start": 7.52,
+   "end": 7.6
+  },
+  {
+   "word": "we",
+   "start": 7.6,
+   "end": 7.7
+  },
+  {
+   "word": "can",
+   "start": 7.7,
+   "end": 7.82
+  },
+  {
+   "word": "do",
+   "start": 7.82,
+   "end": 7.96
+  },
+  {
+   "word": "first",
+   "start": 7.96,
+   "end": 8.38
+  },
+  {
+   "word": "shot",
+   "start": 8.38,
+   "end": 8.66
+  },
+  {
+   "word": "gonna",
+   "start": 8.66,
+   "end": 9.14
+  },
+  {
+   "word": "be",
+   "start": 9.14,
+   "end": 9.28
+  },
+  {
+   "word": "this",
+   "start": 9.28,
+   "end": 9.46
+  },
+  {
+   "word": "guy",
+   "start": 9.46,
+   "end": 9.68
+  },
+  {
+   "word": "That",
+   "start": 12.64,
+   "end": 12.86
+  },
+  {
+   "word": "truck",
+   "start": 12.86,
+   "end": 13.08
+  },
+  {
+   "word": "just",
+   "start": 13.08,
+   "end": 13.26
+  },
+  {
+   "word": "pulled",
+   "start": 13.26,
+   "end": 13.48
+  },
+  {
+   "word": "up",
+   "start": 13.48,
+   "end": 13.64
+  },
+  {
+   "word": "as",
+   "start": 13.64,
+   "end": 13.8
+  },
+  {
+   "word": "well",
+   "start": 13.8,
+   "end": 13.98
+  },
+  {
+   "word": "two",
+   "start": 13.98,
+   "end": 14.54
+  },
+  {
+   "word": "trucks",
+   "start": 14.54,
+   "end": 14.9
+  },
+  {
+   "word": "and",
+   "start": 14.9,
+   "end": 15.92
+  },
+  {
+   "word": "they're",
+   "start": 15.92,
+   "end": 16.06
+  },
+  {
+   "word": "going",
+   "start": 16.06,
+   "end": 16.24
+  },
+  {
+   "word": "in",
+   "start": 16.24,
+   "end": 16.5
+  },
+  {
+   "word": "she's",
+   "start": 16.5,
+   "end": 17.88
+  },
+  {
+   "word": "hopping",
+   "start": 17.88,
+   "end": 18.06
+  },
+  {
+   "word": "out",
+   "start": 18.06,
+   "end": 18.32
+  },
+  {
+   "word": "Four",
+   "start": 21.92,
+   "end": 22.16
+  },
+  {
+   "word": "kills",
+   "start": 22.16,
+   "end": 22.6
+  },
+  {
+   "word": "two",
+   "start": 22.6,
+   "end": 23.24
+  },
+  {
+   "word": "bullets",
+   "start": 23.24,
+   "end": 23.58
+  },
+  {
+   "word": "so",
+   "start": 23.58,
+   "end": 24.28
+  },
+  {
+   "word": "now",
+   "start": 24.28,
+   "end": 24.4
+  },
+  {
+   "word": "they're",
+   "start": 24.4,
+   "end": 24.62
+  },
+  {
+   "word": "gonna",
+   "start": 24.62,
+   "end": 24.68
+  },
+  {
+   "word": "be",
+   "start": 24.68,
+   "end": 24.86
+  },
+  {
+   "word": "tweaking",
+   "start": 24.86,
+   "end": 25.12
+  },
+  {
+   "word": "out",
+   "start": 25.12,
+   "end": 25.34
+  },
+  {
+   "word": "because",
+   "start": 25.34,
+   "end": 25.66
+  },
+  {
+   "word": "everybody",
+   "start": 25.66,
+   "end": 25.98
+  },
+  {
+   "word": "just",
+   "start": 25.98,
+   "end": 26.24
+  },
+  {
+   "word": "died",
+   "start": 26.24,
+   "end": 26.48
+  },
+  {
+   "word": "over",
+   "start": 26.48,
+   "end": 26.64
+  },
+  {
+   "word": "there.",
+   "start": 26.64,
+   "end": 27.02
+  },
+  {
+   "word": "Hey,",
+   "start": 27.02,
+   "end": 27.8
+  },
+  {
+   "word": "buddy",
+   "start": 27.8,
+   "end": 27.9
+  },
+  {
+   "word": "Good",
+   "start": 29.06,
+   "end": 29.24
+  },
+  {
+   "word": "night.",
+   "start": 29.24,
+   "end": 29.44
+  },
+  {
+   "word": "There's",
+   "start": 29.78,
+   "end": 30.02
+  },
+  {
+   "word": "a",
+   "start": 30.02,
+   "end": 30.52
+  },
+  {
+   "word": "lot",
+   "start": 30.52,
+   "end": 30.84
+  },
+  {
+   "word": "here,",
+   "start": 30.84,
+   "end": 31.14
+  },
+  {
+   "word": "actually.",
+   "start": 31.14,
+   "end": 31.4
+  },
+  {
+   "word": "There's",
+   "start": 31.5,
+   "end": 31.74
+  },
+  {
+   "word": "five",
+   "start": 31.74,
+   "end": 32.1
+  },
+  {
+   "word": "that",
+   "start": 32.1,
+   "end": 32.32
+  },
+  {
+   "word": "I",
+   "start": 32.32,
+   "end": 32.42
+  },
+  {
+   "word": "see.",
+   "start": 32.42,
+   "end": 32.8
+  },
+  {
+   "word": "Let's",
+   "start": 33.16,
+   "end": 33.36
+  },
+  {
+   "word": "knock",
+   "start": 33.36,
+   "end": 33.48
+  },
+  {
+   "word": "out",
+   "start": 33.48,
+   "end": 33.62
+  },
+  {
+   "word": "this",
+   "start": 33.62,
+   "end": 33.9
+  },
+  {
+   "word": "guy.",
+   "start": 33.9,
+   "end": 34.2
+  },
+  {
+   "word": "That",
+   "start": 38.08,
+   "end": 38.22
+  },
+  {
+   "word": "shouldn't",
+   "start": 38.22,
+   "end": 38.58
+  },
+  {
+   "word": "alert",
+   "start": 38.58,
+   "end": 38.9
+  },
+  {
+   "word": "anybody.",
+   "start": 38.9,
+   "end": 39.28
+  },
+  {
+   "word": "Okay.",
+   "start": 41.36,
+   "end": 41.98
+  }
+ ]
+}

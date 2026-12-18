@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/runner/work/lfv-autopilot/lfv-autopilot/render/make_clip.py", line 598, in <module>
+    main(sys.argv[1])
+  File "/home/runner/work/lfv-autopilot/lfv-autopilot/render/make_clip.py", line 511, in main
+    cfg, words = build_edit(cfg, words, teaser, segs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/lfv-autopilot/lfv-autopilot/render/make_clip.py", line 465, in build_edit
+    "punches": [remap(p) for p in cfg.get("punches", [])],
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'int' object is not iterable
