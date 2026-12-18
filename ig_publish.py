@@ -8,7 +8,7 @@
 после MAX_FAILS сбоев - в сторону (`ig_skipped`, Доктор сообщит); вернуть в очередь - убрать `ig_skipped` и `ig_fails`.
 Общий сбой (токен, лимит запросов Meta, сеть) ролику не засчитывается. Для Facebook то же с приставкой `fb_`.
 Instagram API не умеет откладывать публикацию - время держит очередь; `queue` запускает облако (GitHub Actions,
-ghumash/lfv-autopilot), локально не запускать - будут дубли. Файл грузится напрямую (resumable upload на rupload.facebook.com), без публичной ссылки.
+ghumash/lfv-autopilot), локально не запускать - будут дубли. Файл грузится напрямую (resumable upload на rupload.facebook.com); третья попытка - по публичной ссылке на релиз.
 Токен - бессрочный токен системного пользователя «LFV Publisher Bot» (бизнес-портфолио Tigran Ghumashyan):
 переменная LFV_IG_TOKEN или файл ~/.config/lfv/ig_token.txt (вне git; копия - в Доступы.md).
 """
@@ -100,10 +100,13 @@ def cover_url(folder: str) -> str | None:
     """Ссылка на обложку для Instagram (cover_url, важнее thumb_offset): в облаке - файл <папка>.jpg в публичном релизе.
     Кадр по thumb_offset Instagram иногда берёт на 0,1-0,3 с раньше, мимо обложки в конце клипа: 8 из 207 Reels
     8-16.12 вышли с кадром из видео (2026-12-18). Локально ссылки нет - остаётся только thumb_offset."""
+    return release_url(f"{folder}.jpg") if cover_path(folder) else None
+
+
+def release_url(name: str) -> str | None:
+    """Публичная ссылка на файл в релизе облачного репозитория (локально - None)."""
     repo, release = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("LFV_RELEASE")
-    if not (repo and release and cover_path(folder)):
-        return None
-    return f"https://github.com/{repo}/releases/download/{release}/{folder}.jpg"
+    return f"https://github.com/{repo}/releases/download/{release}/{name}" if repo and release else None
 
 
 def fb_thumbnail(video_id: str, folder: str, page: str):
@@ -151,10 +154,19 @@ def upload(folder: str, dry: bool, no_publish: bool = False) -> str:
                      ensure_ascii=False, indent=1))
     if dry:
         return ""
+    video_url = release_url(f"{folder}.mp4")
     for attempt in range(3):          # Instagram иногда отвечает ProcessingFailedError (bear, frog) - новый контейнер
-        c = call("POST", f"{IG_USER}/media", media_type="REELS", upload_type="resumable", caption=cap,
-                 share_to_feed="true", thumb_offset=str(thumb), **({"cover_url": cover} if cover else {}))
-        cid, uri = c["id"], c["uri"]
+        # последняя попытка - по публичной ссылке, Instagram качает сам: 2026-12-18 длинные ролики (48-60 с, 36-45 МБ)
+        # прямой загрузкой получали ProcessingFailedError раз за разом, короткие проходили
+        by_url = attempt == 2 and video_url
+        c = call("POST", f"{IG_USER}/media", media_type="REELS", caption=cap, share_to_feed="true",
+                 thumb_offset=str(thumb), **({"video_url": video_url} if by_url else {"upload_type": "resumable"}),
+                 **({"cover_url": cover} if cover else {}))
+        cid = c["id"]
+        if by_url:
+            print("  загрузка по ссылке:", video_url)
+            break
+        uri = c["uri"]
         req = urllib.request.Request(uri, data=clip.read_bytes(), method="POST", headers={
             "Authorization": f"OAuth {token()}", "offset": "0", "file_size": str(clip.stat().st_size)})
         try:
