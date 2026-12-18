@@ -1545,11 +1545,15 @@
  {
   "folder": "gta6_236_tankprison",
   "at": "2026-12-18 10:00",
-  "fb": "https://www.facebook.com/reel/2776067242809885/"
+  "fb": "https://www.facebook.com/reel/2776067242809885/",
+  "ig_fails": 1,
+  "ig_error": "загрузка файла: 400 {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+  "ig_retry_at": "2026-12-18 16:34 UTC"
  },
  {
   "folder": "gta6_235_safehouse",
-  "at": "2026-12-18 11:00"
+  "at": "2026-12-18 11:00",
+  "fb": "https://www.facebook.com/reel/1204439802540651/"
  },
  {
   "folder": "gta6_237_lootspots",
