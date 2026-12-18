@@ -1,0 +1,21 @@
+{
+ "src_asset": "ig_DhEuqphIVgZ.mp4",
+ "prep": {"game": "0,490,720,790", "cam": "0,0,720,350", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 47.2,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhEuqphIVgZ/",
+ "clip_no": 237,
+ "hook": "Free *cash and Rolex* in GTA 6",
+ "punches": [10.0, 19.0, 43.0],
+ "title": "Hidden LOOT Spots With a Free Rolex in GTA 6 💰",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "FREE *ROLEX*", "t": 42.0},
+ "trim_reason": "70 s source; first two loot spots only, cut after the collectible card, the rest is a third repetitive walk"
+}
