@@ -1,6 +1,6 @@
 {
  "src_asset": "ig_DhE-syRR3tG.mp4",
- "prep": {"game": "0,420,720,780", "cam": "0,0,720,300", "clean": [], "hide": ["60,490,600,90@0-36.5"]},
+ "prep": {"game": "0,420,720,780", "cam": "0,0,720,275", "clean": [], "hide": ["60,490,600,90@0-36.5"]},
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
@@ -10,12 +10,12 @@
  "source_url": "https://www.instagram.com/reel/DhE-syRR3tG/",
  "clip_no": 239,
  "hook": "One sniper shot, *two guards* down in GTA 6",
- "punches": 0,
+ "punches": [3.4, 12.9, 31.2],
  "title": "One Shot Kills Two Guards at a Secret Service Base in GTA 6 🎯",
  "mute_music": "keep_sfx",
  "tighten": false,
  "game_center_x": 960,
  "word_fixes": {},
- "cover": {"text": "ONE *BULLET*", "t": [3.4, 12.9, 31.2]},
+ "cover": {"text": "ONE *BULLET*", "t": 5.0},
  "trim_reason": "146 s source; opening sniper sequence only, the rest is a repetitive walk to the helicopter"
 }
