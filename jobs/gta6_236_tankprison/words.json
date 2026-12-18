@@ -1,0 +1,1011 @@
+{
+ "start": 0.0,
+ "end": 58.0,
+ "words": [
+  {
+   "word": "all",
+   "start": 0.18,
+   "end": 0.32
+  },
+  {
+   "word": "right",
+   "start": 0.32,
+   "end": 0.34
+  },
+  {
+   "word": "we're",
+   "start": 0.34,
+   "end": 0.48
+  },
+  {
+   "word": "about",
+   "start": 0.48,
+   "end": 0.6
+  },
+  {
+   "word": "to",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "word": "break",
+   "start": 0.72,
+   "end": 0.94
+  },
+  {
+   "word": "into",
+   "start": 0.94,
+   "end": 1.18
+  },
+  {
+   "word": "the",
+   "start": 1.18,
+   "end": 1.34
+  },
+  {
+   "word": "prison",
+   "start": 1.34,
+   "end": 1.64
+  },
+  {
+   "word": "with",
+   "start": 1.64,
+   "end": 1.92
+  },
+  {
+   "word": "a",
+   "start": 1.92,
+   "end": 2.08
+  },
+  {
+   "word": "tank",
+   "start": 2.08,
+   "end": 2.46
+  },
+  {
+   "word": "so",
+   "start": 2.46,
+   "end": 2.92
+  },
+  {
+   "word": "apparently",
+   "start": 2.92,
+   "end": 3.2
+  },
+  {
+   "word": "this",
+   "start": 3.2,
+   "end": 3.5
+  },
+  {
+   "word": "tank",
+   "start": 3.5,
+   "end": 3.7
+  },
+  {
+   "word": "has",
+   "start": 3.7,
+   "end": 3.9
+  },
+  {
+   "word": "special",
+   "start": 3.9,
+   "end": 4.26
+  },
+  {
+   "word": "powers",
+   "start": 3.84,
+   "end": 4.72
+  },
+  {
+   "word": "and",
+   "start": 4.72,
+   "end": 4.98
+  },
+  {
+   "word": "allows",
+   "start": 4.98,
+   "end": 5.22
+  },
+  {
+   "word": "you",
+   "start": 5.22,
+   "end": 5.38
+  },
+  {
+   "word": "to",
+   "start": 5.38,
+   "end": 5.5
+  },
+  {
+   "word": "go",
+   "start": 5.5,
+   "end": 5.62
+  },
+  {
+   "word": "into",
+   "start": 5.62,
+   "end": 5.78
+  },
+  {
+   "word": "prisons",
+   "start": 5.78,
+   "end": 6.22
+  },
+  {
+   "word": "military",
+   "start": 6.22,
+   "end": 6.6
+  },
+  {
+   "word": "bases",
+   "start": 6.6,
+   "end": 7.18
+  },
+  {
+   "word": "literally",
+   "start": 7.18,
+   "end": 7.48
+  },
+  {
+   "word": "anywhere",
+   "start": 7.48,
+   "end": 7.88
+  },
+  {
+   "word": "you",
+   "start": 7.88,
+   "end": 8.1
+  },
+  {
+   "word": "want",
+   "start": 8.1,
+   "end": 8.24
+  },
+  {
+   "word": "to",
+   "start": 8.24,
+   "end": 8.32
+  },
+  {
+   "word": "go",
+   "start": 8.32,
+   "end": 8.5
+  },
+  {
+   "word": "yeah",
+   "start": 8.5,
+   "end": 9
+  },
+  {
+   "word": "just",
+   "start": 9,
+   "end": 9.48
+  },
+  {
+   "word": "a",
+   "start": 9.34,
+   "end": 9.7
+  },
+  {
+   "word": "big",
+   "start": 9.7,
+   "end": 9.84
+  },
+  {
+   "word": "press",
+   "start": 9.84,
+   "end": 10.22
+  },
+  {
+   "word": "rolling",
+   "start": 10.22,
+   "end": 10.62
+  },
+  {
+   "word": "in",
+   "start": 10.62,
+   "end": 10.98
+  },
+  {
+   "word": "wait",
+   "start": 10.98,
+   "end": 11.24
+  },
+  {
+   "word": "are",
+   "start": 11.24,
+   "end": 11.42
+  },
+  {
+   "word": "they",
+   "start": 11.42,
+   "end": 11.52
+  },
+  {
+   "word": "actually",
+   "start": 11.52,
+   "end": 11.74
+  },
+  {
+   "word": "getting",
+   "start": 11.74,
+   "end": 11.94
+  },
+  {
+   "word": "in",
+   "start": 11.94,
+   "end": 12.1
+  },
+  {
+   "word": "the",
+   "start": 12.1,
+   "end": 12.14
+  },
+  {
+   "word": "car",
+   "start": 12.14,
+   "end": 12.42
+  },
+  {
+   "word": "wait",
+   "start": 12.42,
+   "end": 13.54
+  },
+  {
+   "word": "what",
+   "start": 13.54,
+   "end": 13.7
+  },
+  {
+   "word": "are",
+   "start": 13.7,
+   "end": 13.76
+  },
+  {
+   "word": "they",
+   "start": 13.76,
+   "end": 13.82
+  },
+  {
+   "word": "doing",
+   "start": 13.82,
+   "end": 14.04
+  },
+  {
+   "word": "okay",
+   "start": 14.04,
+   "end": 14.3
+  },
+  {
+   "word": "they",
+   "start": 13.9,
+   "end": 14.48
+  },
+  {
+   "word": "just",
+   "start": 14.48,
+   "end": 14.62
+  },
+  {
+   "word": "the",
+   "start": 14.62,
+   "end": 14.98
+  },
+  {
+   "word": "cops",
+   "start": 14.98,
+   "end": 15.22
+  },
+  {
+   "word": "are",
+   "start": 15.22,
+   "end": 15.42
+  },
+  {
+   "word": "driving",
+   "start": 15.42,
+   "end": 15.56
+  },
+  {
+   "word": "away",
+   "start": 15.56,
+   "end": 15.94
+  },
+  {
+   "word": "oh",
+   "start": 15.94,
+   "end": 16.44
+  },
+  {
+   "word": "they",
+   "start": 16.44,
+   "end": 16.62
+  },
+  {
+   "word": "opened",
+   "start": 16.62,
+   "end": 16.9
+  },
+  {
+   "word": "the",
+   "start": 16.9,
+   "end": 17.02
+  },
+  {
+   "word": "gate",
+   "start": 17.02,
+   "end": 17.26
+  },
+  {
+   "word": "for",
+   "start": 17.26,
+   "end": 17.48
+  },
+  {
+   "word": "us",
+   "start": 17.48,
+   "end": 17.78
+  },
+  {
+   "word": "okay",
+   "start": 17.78,
+   "end": 18.36
+  },
+  {
+   "word": "i",
+   "start": 18.36,
+   "end": 18.5
+  },
+  {
+   "word": "think",
+   "start": 18.5,
+   "end": 18.56
+  },
+  {
+   "word": "we",
+   "start": 18.56,
+   "end": 18.66
+  },
+  {
+   "word": "just",
+   "start": 18.66,
+   "end": 18.8
+  },
+  {
+   "word": "got",
+   "start": 18.8,
+   "end": 18.96
+  },
+  {
+   "word": "to",
+   "start": 18.96,
+   "end": 19
+  },
+  {
+   "word": "follow",
+   "start": 19,
+   "end": 19.2
+  },
+  {
+   "word": "this",
+   "start": 18.7,
+   "end": 19.38
+  },
+  {
+   "word": "truck",
+   "start": 19.38,
+   "end": 19.6
+  },
+  {
+   "word": "guy",
+   "start": 19.6,
+   "end": 19.92
+  },
+  {
+   "word": "are",
+   "start": 19.92,
+   "end": 20.36
+  },
+  {
+   "word": "we",
+   "start": 20.36,
+   "end": 20.44
+  },
+  {
+   "word": "straight",
+   "start": 20.44,
+   "end": 20.76
+  },
+  {
+   "word": "are",
+   "start": 20.76,
+   "end": 21
+  },
+  {
+   "word": "we",
+   "start": 21,
+   "end": 21.14
+  },
+  {
+   "word": "straight",
+   "start": 21.14,
+   "end": 21.4
+  },
+  {
+   "word": "okay",
+   "start": 21.4,
+   "end": 22.88
+  },
+  {
+   "word": "they're",
+   "start": 22.88,
+   "end": 23.18
+  },
+  {
+   "word": "letting",
+   "start": 23.18,
+   "end": 23.4
+  },
+  {
+   "word": "us",
+   "start": 23.4,
+   "end": 23.6
+  },
+  {
+   "word": "in",
+   "start": 23.6,
+   "end": 23.96
+  },
+  {
+   "word": "yo",
+   "start": 23.96,
+   "end": 24.46
+  },
+  {
+   "word": "why",
+   "start": 24.46,
+   "end": 24.64
+  },
+  {
+   "word": "are",
+   "start": 24.64,
+   "end": 24.74
+  },
+  {
+   "word": "they",
+   "start": 24.74,
+   "end": 24.76
+  },
+  {
+   "word": "getting",
+   "start": 24.76,
+   "end": 24.88
+  },
+  {
+   "word": "sus",
+   "start": 24.94,
+   "end": 25.24
+  },
+  {
+   "word": "y'all",
+   "start": 25.24,
+   "end": 26.16
+  },
+  {
+   "word": "don't",
+   "start": 26.16,
+   "end": 26.3
+  },
+  {
+   "word": "respect",
+   "start": 26.3,
+   "end": 26.56
+  },
+  {
+   "word": "the",
+   "start": 26.56,
+   "end": 26.74
+  },
+  {
+   "word": "president",
+   "start": 26.74,
+   "end": 26.96
+  },
+  {
+   "word": "dude",
+   "start": 26.96,
+   "end": 27.22
+  },
+  {
+   "word": "how",
+   "start": 27.22,
+   "end": 27.44
+  },
+  {
+   "word": "do",
+   "start": 27.44,
+   "end": 27.54
+  },
+  {
+   "word": "we",
+   "start": 27.54,
+   "end": 27.66
+  },
+  {
+   "word": "have",
+   "start": 27.66,
+   "end": 27.76
+  },
+  {
+   "word": "a",
+   "start": 27.76,
+   "end": 27.86
+  },
+  {
+   "word": "four",
+   "start": 27.86,
+   "end": 28.06
+  },
+  {
+   "word": "star",
+   "start": 28.06,
+   "end": 28.36
+  },
+  {
+   "word": "yo",
+   "start": 28.36,
+   "end": 28.96
+  },
+  {
+   "word": "we",
+   "start": 28.96,
+   "end": 29.1
+  },
+  {
+   "word": "good",
+   "start": 29.1,
+   "end": 29.32
+  },
+  {
+   "word": "we",
+   "start": 29.32,
+   "end": 30.52
+  },
+  {
+   "word": "good",
+   "start": 30.52,
+   "end": 30.72
+  },
+  {
+   "word": "or",
+   "start": 30.72,
+   "end": 30.9
+  },
+  {
+   "word": "what",
+   "start": 30.9,
+   "end": 31.12
+  },
+  {
+   "word": "why",
+   "start": 30.78,
+   "end": 31.46
+  },
+  {
+   "word": "are",
+   "start": 31.46,
+   "end": 31.58
+  },
+  {
+   "word": "they",
+   "start": 31.58,
+   "end": 31.62
+  },
+  {
+   "word": "closing",
+   "start": 31.62,
+   "end": 31.82
+  },
+  {
+   "word": "the",
+   "start": 31.82,
+   "end": 32.04
+  },
+  {
+   "word": "gate",
+   "start": 32.04,
+   "end": 32.28
+  },
+  {
+   "word": "yo",
+   "start": 32.28,
+   "end": 33.32
+  },
+  {
+   "word": "ball",
+   "start": 33.32,
+   "end": 33.54
+  },
+  {
+   "word": "head",
+   "start": 33.54,
+   "end": 33.76
+  },
+  {
+   "word": "what",
+   "start": 33.76,
+   "end": 33.96
+  },
+  {
+   "word": "you",
+   "start": 33.96,
+   "end": 34.06
+  },
+  {
+   "word": "need",
+   "start": 34.06,
+   "end": 34.22
+  },
+  {
+   "word": "bro",
+   "start": 34.22,
+   "end": 34.44
+  },
+  {
+   "word": "oh",
+   "start": 34.44,
+   "end": 35.96
+  },
+  {
+   "word": "hell",
+   "start": 35.96,
+   "end": 36.26
+  },
+  {
+   "word": "yo",
+   "start": 36.26,
+   "end": 36.68
+  },
+  {
+   "word": "nah",
+   "start": 36.68,
+   "end": 37.24
+  },
+  {
+   "word": "nah",
+   "start": 37.24,
+   "end": 37.38
+  },
+  {
+   "word": "get",
+   "start": 37.38,
+   "end": 37.64
+  },
+  {
+   "word": "the",
+   "start": 37.64,
+   "end": 37.82
+  },
+  {
+   "word": "fuck",
+   "start": 37.82,
+   "end": 37.98
+  },
+  {
+   "word": "out",
+   "start": 37.98,
+   "end": 38.2
+  },
+  {
+   "word": "my",
+   "start": 37.72,
+   "end": 38.34
+  },
+  {
+   "word": "tank",
+   "start": 38.34,
+   "end": 38.64
+  },
+  {
+   "word": "bro",
+   "start": 38.64,
+   "end": 38.84
+  },
+  {
+   "word": "i",
+   "start": 38.84,
+   "end": 39.12
+  },
+  {
+   "word": "bet",
+   "start": 39.12,
+   "end": 39.36
+  },
+  {
+   "word": "y'all",
+   "start": 39.36,
+   "end": 39.6
+  },
+  {
+   "word": "want",
+   "start": 39.6,
+   "end": 39.78
+  },
+  {
+   "word": "the",
+   "start": 39.78,
+   "end": 39.88
+  },
+  {
+   "word": "smoke",
+   "start": 39.88,
+   "end": 40.26
+  },
+  {
+   "word": "where's",
+   "start": 40.26,
+   "end": 40.96
+  },
+  {
+   "word": "lucia",
+   "start": 40.96,
+   "end": 41.28
+  },
+  {
+   "word": "babe",
+   "start": 41.28,
+   "end": 42.22
+  },
+  {
+   "word": "i'm",
+   "start": 42.22,
+   "end": 42.48
+  },
+  {
+   "word": "coming",
+   "start": 42.48,
+   "end": 42.82
+  },
+  {
+   "word": "where",
+   "start": 42.82,
+   "end": 43.4
+  },
+  {
+   "word": "you",
+   "start": 43.4,
+   "end": 43.5
+  },
+  {
+   "word": "at",
+   "start": 43.5,
+   "end": 43.8
+  },
+  {
+   "word": "don't",
+   "start": 43.8,
+   "end": 44.04
+  },
+  {
+   "word": "run",
+   "start": 44.04,
+   "end": 44.28
+  },
+  {
+   "word": "wait",
+   "start": 43.92,
+   "end": 44.82
+  },
+  {
+   "word": "is",
+   "start": 44.82,
+   "end": 44.94
+  },
+  {
+   "word": "that",
+   "start": 44.94,
+   "end": 45.02
+  },
+  {
+   "word": "lucia",
+   "start": 45.02,
+   "end": 45.24
+  },
+  {
+   "word": "right",
+   "start": 45.24,
+   "end": 45.46
+  },
+  {
+   "word": "there",
+   "start": 45.46,
+   "end": 45.68
+  },
+  {
+   "word": "wait",
+   "start": 45.68,
+   "end": 47.32
+  },
+  {
+   "word": "is",
+   "start": 47.32,
+   "end": 47.5
+  },
+  {
+   "word": "that",
+   "start": 47.5,
+   "end": 47.6
+  },
+  {
+   "word": "is",
+   "start": 47.6,
+   "end": 47.74
+  },
+  {
+   "word": "that",
+   "start": 47.74,
+   "end": 47.9
+  },
+  {
+   "word": "lucia",
+   "start": 47.9,
+   "end": 48.24
+  },
+  {
+   "word": "wait",
+   "start": 48.24,
+   "end": 48.94
+  },
+  {
+   "word": "sweetheart",
+   "start": 48.94,
+   "end": 49.28
+  },
+  {
+   "word": "sweetheart",
+   "start": 49.28,
+   "end": 49.56
+  },
+  {
+   "word": "hold",
+   "start": 49.56,
+   "end": 50.3
+  },
+  {
+   "word": "on",
+   "start": 50.3,
+   "end": 50.42
+  },
+  {
+   "word": "they're",
+   "start": 50.16,
+   "end": 50.66
+  },
+  {
+   "word": "shooting",
+   "start": 50.66,
+   "end": 50.9
+  },
+  {
+   "word": "her",
+   "start": 50.9,
+   "end": 51.04
+  },
+  {
+   "word": "they're",
+   "start": 51.04,
+   "end": 51.2
+  },
+  {
+   "word": "shooting",
+   "start": 51.2,
+   "end": 51.38
+  },
+  {
+   "word": "her",
+   "start": 51.38,
+   "end": 51.56
+  },
+  {
+   "word": "babe",
+   "start": 51.56,
+   "end": 51.88
+  },
+  {
+   "word": "hold",
+   "start": 51.88,
+   "end": 52.12
+  },
+  {
+   "word": "on",
+   "start": 52.12,
+   "end": 52.3
+  },
+  {
+   "word": "i",
+   "start": 52.3,
+   "end": 52.62
+  },
+  {
+   "word": "just",
+   "start": 52.62,
+   "end": 52.82
+  },
+  {
+   "word": "get",
+   "start": 52.82,
+   "end": 52.98
+  },
+  {
+   "word": "in",
+   "start": 52.98,
+   "end": 53.1
+  },
+  {
+   "word": "the",
+   "start": 53.1,
+   "end": 53.14
+  },
+  {
+   "word": "tank",
+   "start": 53.14,
+   "end": 53.34
+  },
+  {
+   "word": "okay",
+   "start": 55.14,
+   "end": 55.22
+  },
+  {
+   "word": "that's",
+   "start": 55.22,
+   "end": 55.54
+  },
+  {
+   "word": "definitely",
+   "start": 55.54,
+   "end": 55.76
+  },
+  {
+   "word": "not",
+   "start": 55.76,
+   "end": 55.96
+  },
+  {
+   "word": "Lucia",
+   "start": 55.96,
+   "end": 56.22
+  },
+  {
+   "word": "she's",
+   "start": 55.76,
+   "end": 56.62
+  },
+  {
+   "word": "way",
+   "start": 56.62,
+   "end": 56.82
+  },
+  {
+   "word": "too",
+   "start": 56.82,
+   "end": 56.98
+  },
+  {
+   "word": "messy",
+   "start": 56.98,
+   "end": 57.3
+  },
+  {
+   "word": "okay",
+   "start": 57.3,
+   "end": 57.8
+  },
+  {
+   "word": "this",
+   "start": 57.8,
+   "end": 58
+  }
+ ]
+}

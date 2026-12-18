@@ -1,0 +1,726 @@
+{
+ "start": 0.0,
+ "end": 48.4,
+ "words": [
+  {
+   "word": "Yo,",
+   "start": 0.1,
+   "end": 0.6
+  },
+  {
+   "word": "this",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "word": "place",
+   "start": 0.72,
+   "end": 1.04
+  },
+  {
+   "word": "looks",
+   "start": 1.04,
+   "end": 1.38
+  },
+  {
+   "word": "so",
+   "start": 1.38,
+   "end": 1.7
+  },
+  {
+   "word": "bad.",
+   "start": 1.7,
+   "end": 2.52
+  },
+  {
+   "word": "What",
+   "start": 2.64,
+   "end": 2.8
+  },
+  {
+   "word": "the",
+   "start": 2.8,
+   "end": 2.98
+  },
+  {
+   "word": "hell",
+   "start": 2.98,
+   "end": 3.14
+  },
+  {
+   "word": "happened",
+   "start": 3.14,
+   "end": 3.58
+  },
+  {
+   "word": "here?",
+   "start": 3.58,
+   "end": 3.98
+  },
+  {
+   "word": "They",
+   "start": 4.54,
+   "end": 4.66
+  },
+  {
+   "word": "still",
+   "start": 4.66,
+   "end": 4.9
+  },
+  {
+   "word": "have",
+   "start": 4.9,
+   "end": 5.04
+  },
+  {
+   "word": "the",
+   "start": 5.04,
+   "end": 5.16
+  },
+  {
+   "word": "police",
+   "start": 5.16,
+   "end": 5.46
+  },
+  {
+   "word": "crime",
+   "start": 5.46,
+   "end": 5.88
+  },
+  {
+   "word": "scene",
+   "start": 5.88,
+   "end": 6.18
+  },
+  {
+   "word": "tape",
+   "start": 6.18,
+   "end": 6.5
+  },
+  {
+   "word": "here",
+   "start": 6.5,
+   "end": 6.74
+  },
+  {
+   "word": "too.",
+   "start": 6.74,
+   "end": 7.04
+  },
+  {
+   "word": "Wait,",
+   "start": 7.44,
+   "end": 7.62
+  },
+  {
+   "word": "is",
+   "start": 7.62,
+   "end": 7.72
+  },
+  {
+   "word": "there",
+   "start": 7.72,
+   "end": 7.84
+  },
+  {
+   "word": "cops",
+   "start": 7.84,
+   "end": 8.14
+  },
+  {
+   "word": "still",
+   "start": 8.14,
+   "end": 8.38
+  },
+  {
+   "word": "here?",
+   "start": 8.38,
+   "end": 8.56
+  },
+  {
+   "word": "Damn,",
+   "start": 9.08,
+   "end": 9.42
+  },
+  {
+   "word": "this",
+   "start": 9.42,
+   "end": 9.86
+  },
+  {
+   "word": "place",
+   "start": 9.86,
+   "end": 10.06
+  },
+  {
+   "word": "is",
+   "start": 10.06,
+   "end": 10.34
+  },
+  {
+   "word": "destroyed.",
+   "start": 10.34,
+   "end": 10.88
+  },
+  {
+   "word": "Wait,",
+   "start": 11.98,
+   "end": 12.32
+  },
+  {
+   "word": "what",
+   "start": 12.32,
+   "end": 12.48
+  },
+  {
+   "word": "about",
+   "start": 12.48,
+   "end": 12.62
+  },
+  {
+   "word": "inside?",
+   "start": 12.62,
+   "end": 12.94
+  },
+  {
+   "word": "This",
+   "start": 13.36,
+   "end": 13.54
+  },
+  {
+   "word": "looks",
+   "start": 13.54,
+   "end": 13.74
+  },
+  {
+   "word": "so",
+   "start": 13.74,
+   "end": 14.02
+  },
+  {
+   "word": "horrible.",
+   "start": 14.02,
+   "end": 14.6
+  },
+  {
+   "word": "Wait,",
+   "start": 15.02,
+   "end": 15.18
+  },
+  {
+   "word": "wait,",
+   "start": 15.18,
+   "end": 15.38
+  },
+  {
+   "word": "oh,",
+   "start": 15.38,
+   "end": 15.56
+  },
+  {
+   "word": "we",
+   "start": 15.56,
+   "end": 15.68
+  },
+  {
+   "word": "can",
+   "start": 15.68,
+   "end": 15.78
+  },
+  {
+   "word": "still",
+   "start": 15.78,
+   "end": 15.92
+  },
+  {
+   "word": "access",
+   "start": 15.92,
+   "end": 16.24
+  },
+  {
+   "word": "this",
+   "start": 16.24,
+   "end": 16.54
+  },
+  {
+   "word": "stash?",
+   "start": 16.54,
+   "end": 16.9
+  },
+  {
+   "word": "Wait,",
+   "start": 17.6,
+   "end": 17.76
+  },
+  {
+   "word": "hold",
+   "start": 17.76,
+   "end": 17.88
+  },
+  {
+   "word": "on,",
+   "start": 17.88,
+   "end": 18.06
+  },
+  {
+   "word": "is",
+   "start": 18.06,
+   "end": 18.16
+  },
+  {
+   "word": "my",
+   "start": 18.16,
+   "end": 18.3
+  },
+  {
+   "word": "cash",
+   "start": 18.3,
+   "end": 18.54
+  },
+  {
+   "word": "still",
+   "start": 18.54,
+   "end": 18.76
+  },
+  {
+   "word": "there",
+   "start": 18.76,
+   "end": 18.9
+  },
+  {
+   "word": "from",
+   "start": 18.9,
+   "end": 19.06
+  },
+  {
+   "word": "chapter",
+   "start": 19.06,
+   "end": 19.3
+  },
+  {
+   "word": "one?",
+   "start": 19.3,
+   "end": 19.64
+  },
+  {
+   "word": "Wait,",
+   "start": 19.9,
+   "end": 20.12
+  },
+  {
+   "word": "there's",
+   "start": 20.12,
+   "end": 20.3
+  },
+  {
+   "word": "photos",
+   "start": 20.3,
+   "end": 20.56
+  },
+  {
+   "word": "in",
+   "start": 20.56,
+   "end": 20.74
+  },
+  {
+   "word": "here.",
+   "start": 20.74,
+   "end": 20.96
+  },
+  {
+   "word": "Wait,",
+   "start": 20.94,
+   "end": 21.16
+  },
+  {
+   "word": "what",
+   "start": 21.16,
+   "end": 21.28
+  },
+  {
+   "word": "are",
+   "start": 21.28,
+   "end": 21.36
+  },
+  {
+   "word": "these",
+   "start": 21.36,
+   "end": 21.48
+  },
+  {
+   "word": "photos",
+   "start": 21.48,
+   "end": 21.7
+  },
+  {
+   "word": "about?",
+   "start": 21.7,
+   "end": 21.94
+  },
+  {
+   "word": "Is",
+   "start": 23,
+   "end": 23.18
+  },
+  {
+   "word": "that",
+   "start": 23.18,
+   "end": 23.24
+  },
+  {
+   "word": "Mandy?",
+   "start": 23.24,
+   "end": 23.56
+  },
+  {
+   "word": "Yo,",
+   "start": 24.36,
+   "end": 24.66
+  },
+  {
+   "word": "is",
+   "start": 24.66,
+   "end": 24.76
+  },
+  {
+   "word": "that",
+   "start": 24.76,
+   "end": 24.9
+  },
+  {
+   "word": "Jason",
+   "start": 24.9,
+   "end": 25.22
+  },
+  {
+   "word": "from",
+   "start": 25.22,
+   "end": 25.52
+  },
+  {
+   "word": "the",
+   "start": 25.52,
+   "end": 25.68
+  },
+  {
+   "word": "army?",
+   "start": 25.68,
+   "end": 26.04
+  },
+  {
+   "word": "Yo,",
+   "start": 27.34,
+   "end": 27.92
+  },
+  {
+   "word": "this",
+   "start": 27.92,
+   "end": 28.04
+  },
+  {
+   "word": "is",
+   "start": 28.04,
+   "end": 28.16
+  },
+  {
+   "word": "like",
+   "start": 28.16,
+   "end": 28.3
+  },
+  {
+   "word": "some",
+   "start": 28.3,
+   "end": 28.44
+  },
+  {
+   "word": "Navy",
+   "start": 28.44,
+   "end": 28.78
+  },
+  {
+   "word": "SEAL",
+   "start": 28.78,
+   "end": 29.08
+  },
+  {
+   "word": "type",
+   "start": 29.08,
+   "end": 29.36
+  },
+  {
+   "word": "shit.",
+   "start": 29.36,
+   "end": 29.96
+  },
+  {
+   "word": "Yo!",
+   "start": 30.18,
+   "end": 31.2
+  },
+  {
+   "word": "Bro,",
+   "start": 31.58,
+   "end": 31.84
+  },
+  {
+   "word": "they",
+   "start": 31.84,
+   "end": 31.94
+  },
+  {
+   "word": "look",
+   "start": 31.94,
+   "end": 32.04
+  },
+  {
+   "word": "like",
+   "start": 32.04,
+   "end": 32.2
+  },
+  {
+   "word": "they're",
+   "start": 32.2,
+   "end": 32.4
+  },
+  {
+   "word": "in",
+   "start": 32.4,
+   "end": 32.46
+  },
+  {
+   "word": "Iraq",
+   "start": 32.46,
+   "end": 32.78
+  },
+  {
+   "word": "or",
+   "start": 32.78,
+   "end": 33.06
+  },
+  {
+   "word": "some",
+   "start": 33.06,
+   "end": 33.28
+  },
+  {
+   "word": "shit.",
+   "start": 33.28,
+   "end": 33.66
+  },
+  {
+   "word": "Oh",
+   "start": 33.98,
+   "end": 34.2
+  },
+  {
+   "word": "wait,",
+   "start": 34.2,
+   "end": 34.38
+  },
+  {
+   "word": "is",
+   "start": 34.38,
+   "end": 34.46
+  },
+  {
+   "word": "that",
+   "start": 34.46,
+   "end": 34.58
+  },
+  {
+   "word": "my",
+   "start": 34.58,
+   "end": 34.72
+  },
+  {
+   "word": "cash?",
+   "start": 34.72,
+   "end": 35.26
+  },
+  {
+   "word": "Rainy",
+   "start": 34.8,
+   "end": 35.92
+  },
+  {
+   "word": "day",
+   "start": 35.92,
+   "end": 36.1
+  },
+  {
+   "word": "fund.",
+   "start": 36.1,
+   "end": 36.68
+  },
+  {
+   "word": "I",
+   "start": 36.4,
+   "end": 37.58
+  },
+  {
+   "word": "found",
+   "start": 37.58,
+   "end": 37.78
+  },
+  {
+   "word": "my",
+   "start": 37.78,
+   "end": 37.98
+  },
+  {
+   "word": "cash!",
+   "start": 37.98,
+   "end": 38.54
+  },
+  {
+   "word": "Wait,",
+   "start": 38.34,
+   "end": 38.92
+  },
+  {
+   "word": "how",
+   "start": 38.92,
+   "end": 38.96
+  },
+  {
+   "word": "much",
+   "start": 38.96,
+   "end": 39.12
+  },
+  {
+   "word": "is",
+   "start": 39.12,
+   "end": 39.24
+  },
+  {
+   "word": "in",
+   "start": 39.24,
+   "end": 39.36
+  },
+  {
+   "word": "here?",
+   "start": 39.36,
+   "end": 39.7
+  },
+  {
+   "word": "Bro,",
+   "start": 40.04,
+   "end": 40.3
+  },
+  {
+   "word": "is",
+   "start": 40.3,
+   "end": 40.4
+  },
+  {
+   "word": "it",
+   "start": 40.4,
+   "end": 40.42
+  },
+  {
+   "word": "just",
+   "start": 40.42,
+   "end": 40.62
+  },
+  {
+   "word": "a",
+   "start": 40.62,
+   "end": 40.74
+  },
+  {
+   "word": "20?",
+   "start": 40.74,
+   "end": 41.3
+  },
+  {
+   "word": "How",
+   "start": 41.4,
+   "end": 41.74
+  },
+  {
+   "word": "do",
+   "start": 41.74,
+   "end": 41.84
+  },
+  {
+   "word": "I",
+   "start": 41.84,
+   "end": 42.16
+  },
+  {
+   "word": "see",
+   "start": 42.16,
+   "end": 42.3
+  },
+  {
+   "word": "how",
+   "start": 42.3,
+   "end": 42.44
+  },
+  {
+   "word": "much",
+   "start": 42.44,
+   "end": 42.58
+  },
+  {
+   "word": "is",
+   "start": 42.58,
+   "end": 42.7
+  },
+  {
+   "word": "in",
+   "start": 42.7,
+   "end": 42.8
+  },
+  {
+   "word": "here?",
+   "start": 42.8,
+   "end": 42.98
+  },
+  {
+   "word": "5,000?!",
+   "start": 43,
+   "end": 44.22
+  },
+  {
+   "word": "Yo!",
+   "start": 43.9,
+   "end": 45.5
+  },
+  {
+   "word": "I'll",
+   "start": 45.1,
+   "end": 46.08
+  },
+  {
+   "word": "take",
+   "start": 46.08,
+   "end": 46.34
+  },
+  {
+   "word": "that!",
+   "start": 46.34,
+   "end": 46.86
+  },
+  {
+   "word": "Nice",
+   "start": 46.3,
+   "end": 47.26
+  },
+  {
+   "word": "little",
+   "start": 47.26,
+   "end": 47.44
+  },
+  {
+   "word": "COVID",
+   "start": 47.44,
+   "end": 47.84
+  },
+  {
+   "word": "stimmy.",
+   "start": 47.84,
+   "end": 48.4
+  }
+ ]
+}
