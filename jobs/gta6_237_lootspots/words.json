@@ -1,0 +1,871 @@
+{
+ "start": 0.0,
+ "end": 47.2,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0.02,
+   "end": 0.42
+  },
+  {
+   "word": "the",
+   "start": 0.42,
+   "end": 0.5
+  },
+  {
+   "word": "UNO",
+   "start": 0.5,
+   "end": 0.6
+  },
+  {
+   "word": "GTA",
+   "start": 0.6,
+   "end": 1
+  },
+  {
+   "word": "6,",
+   "start": 1,
+   "end": 1.46
+  },
+  {
+   "word": "if",
+   "start": 1.46,
+   "end": 1.54
+  },
+  {
+   "word": "you",
+   "start": 1.54,
+   "end": 1.66
+  },
+  {
+   "word": "come",
+   "start": 1.66,
+   "end": 1.78
+  },
+  {
+   "word": "to",
+   "start": 1.78,
+   "end": 1.94
+  },
+  {
+   "word": "this",
+   "start": 1.94,
+   "end": 2.12
+  },
+  {
+   "word": "location",
+   "start": 2.12,
+   "end": 2.48
+  },
+  {
+   "word": "right",
+   "start": 2.48,
+   "end": 2.78
+  },
+  {
+   "word": "here",
+   "start": 2.78,
+   "end": 3.08
+  },
+  {
+   "word": "close",
+   "start": 3.08,
+   "end": 3.34
+  },
+  {
+   "word": "to",
+   "start": 3.34,
+   "end": 3.54
+  },
+  {
+   "word": "Hamlet,",
+   "start": 3.54,
+   "end": 4.02
+  },
+  {
+   "word": "you",
+   "start": 4.08,
+   "end": 4.26
+  },
+  {
+   "word": "can",
+   "start": 4.26,
+   "end": 4.4
+  },
+  {
+   "word": "find",
+   "start": 4.4,
+   "end": 4.8
+  },
+  {
+   "word": "two",
+   "start": 4.8,
+   "end": 5.14
+  },
+  {
+   "word": "yellow",
+   "start": 5.14,
+   "end": 5.54
+  },
+  {
+   "word": "scoop",
+   "start": 5.54,
+   "end": 5.84
+  },
+  {
+   "word": "containers",
+   "start": 5.84,
+   "end": 6.38
+  },
+  {
+   "word": "right",
+   "start": 6.38,
+   "end": 6.7
+  },
+  {
+   "word": "beside",
+   "start": 6.7,
+   "end": 7.12
+  },
+  {
+   "word": "each",
+   "start": 7.12,
+   "end": 7.4
+  },
+  {
+   "word": "other.",
+   "start": 7.4,
+   "end": 7.8
+  },
+  {
+   "word": "And",
+   "start": 7.82,
+   "end": 7.98
+  },
+  {
+   "word": "if",
+   "start": 7.98,
+   "end": 8.08
+  },
+  {
+   "word": "you",
+   "start": 8.08,
+   "end": 8.2
+  },
+  {
+   "word": "break",
+   "start": 8.2,
+   "end": 8.44
+  },
+  {
+   "word": "into",
+   "start": 8.44,
+   "end": 8.64
+  },
+  {
+   "word": "the",
+   "start": 8.64,
+   "end": 8.84
+  },
+  {
+   "word": "one",
+   "start": 8.84,
+   "end": 9.02
+  },
+  {
+   "word": "to",
+   "start": 9.02,
+   "end": 9.18
+  },
+  {
+   "word": "the",
+   "start": 9.18,
+   "end": 9.3
+  },
+  {
+   "word": "right,",
+   "start": 9.3,
+   "end": 9.84
+  },
+  {
+   "word": "you",
+   "start": 9.84,
+   "end": 10.06
+  },
+  {
+   "word": "can",
+   "start": 10.06,
+   "end": 10.22
+  },
+  {
+   "word": "find",
+   "start": 10.22,
+   "end": 10.6
+  },
+  {
+   "word": "yourself",
+   "start": 10.6,
+   "end": 11.12
+  },
+  {
+   "word": "some",
+   "start": 11.12,
+   "end": 11.54
+  },
+  {
+   "word": "cash",
+   "start": 11.54,
+   "end": 11.9
+  },
+  {
+   "word": "and",
+   "start": 11.9,
+   "end": 12.12
+  },
+  {
+   "word": "yayo",
+   "start": 12.12,
+   "end": 12.56
+  },
+  {
+   "word": "up",
+   "start": 12.56,
+   "end": 12.8
+  },
+  {
+   "word": "to",
+   "start": 12.8,
+   "end": 12.98
+  },
+  {
+   "word": "5k.",
+   "start": 12.98,
+   "end": 13.7
+  },
+  {
+   "word": "And",
+   "start": 13.74,
+   "end": 13.92
+  },
+  {
+   "word": "the",
+   "start": 13.92,
+   "end": 14.04
+  },
+  {
+   "word": "other",
+   "start": 14.04,
+   "end": 14.14
+  },
+  {
+   "word": "one",
+   "start": 14.14,
+   "end": 14.42
+  },
+  {
+   "word": "to",
+   "start": 14.42,
+   "end": 14.58
+  },
+  {
+   "word": "the",
+   "start": 14.58,
+   "end": 14.66
+  },
+  {
+   "word": "left,",
+   "start": 14.66,
+   "end": 15.12
+  },
+  {
+   "word": "you're",
+   "start": 15.12,
+   "end": 15.74
+  },
+  {
+   "word": "gonna",
+   "start": 15.74,
+   "end": 15.76
+  },
+  {
+   "word": "find",
+   "start": 15.76,
+   "end": 16.18
+  },
+  {
+   "word": "yourself",
+   "start": 16.18,
+   "end": 16.52
+  },
+  {
+   "word": "a",
+   "start": 16.52,
+   "end": 16.8
+  },
+  {
+   "word": "crate",
+   "start": 16.8,
+   "end": 17.14
+  },
+  {
+   "word": "that",
+   "start": 17.14,
+   "end": 17.38
+  },
+  {
+   "word": "you",
+   "start": 17.38,
+   "end": 17.52
+  },
+  {
+   "word": "can",
+   "start": 17.52,
+   "end": 17.64
+  },
+  {
+   "word": "break",
+   "start": 17.64,
+   "end": 17.9
+  },
+  {
+   "word": "in,",
+   "start": 17.9,
+   "end": 18.34
+  },
+  {
+   "word": "and",
+   "start": 18.34,
+   "end": 18.56
+  },
+  {
+   "word": "you",
+   "start": 18.56,
+   "end": 18.62
+  },
+  {
+   "word": "can",
+   "start": 18.62,
+   "end": 18.72
+  },
+  {
+   "word": "find",
+   "start": 18.72,
+   "end": 18.96
+  },
+  {
+   "word": "yourself",
+   "start": 18.96,
+   "end": 19.28
+  },
+  {
+   "word": "some",
+   "start": 19.28,
+   "end": 19.52
+  },
+  {
+   "word": "jewelry.",
+   "start": 19.52,
+   "end": 19.84
+  },
+  {
+   "word": "So",
+   "start": 20.16,
+   "end": 20.28
+  },
+  {
+   "word": "basically",
+   "start": 20.28,
+   "end": 20.52
+  },
+  {
+   "word": "you",
+   "start": 20.52,
+   "end": 20.76
+  },
+  {
+   "word": "can",
+   "start": 20.76,
+   "end": 20.88
+  },
+  {
+   "word": "find",
+   "start": 20.88,
+   "end": 21.16
+  },
+  {
+   "word": "up",
+   "start": 21.16,
+   "end": 21.32
+  },
+  {
+   "word": "to",
+   "start": 21.32,
+   "end": 21.44
+  },
+  {
+   "word": "10",
+   "start": 21.44,
+   "end": 21.72
+  },
+  {
+   "word": "to",
+   "start": 21.72,
+   "end": 21.82
+  },
+  {
+   "word": "50k",
+   "start": 21.82,
+   "end": 22.4
+  },
+  {
+   "word": "right",
+   "start": 22.4,
+   "end": 22.68
+  },
+  {
+   "word": "here.",
+   "start": 22.68,
+   "end": 23.04
+  },
+  {
+   "word": "And",
+   "start": 23.1,
+   "end": 23.28
+  },
+  {
+   "word": "if",
+   "start": 23.28,
+   "end": 23.38
+  },
+  {
+   "word": "you",
+   "start": 23.38,
+   "end": 23.52
+  },
+  {
+   "word": "come",
+   "start": 23.52,
+   "end": 23.66
+  },
+  {
+   "word": "to",
+   "start": 23.66,
+   "end": 23.8
+  },
+  {
+   "word": "this",
+   "start": 23.8,
+   "end": 23.96
+  },
+  {
+   "word": "location",
+   "start": 23.96,
+   "end": 24.3
+  },
+  {
+   "word": "right",
+   "start": 24.3,
+   "end": 24.66
+  },
+  {
+   "word": "here,",
+   "start": 24.66,
+   "end": 24.94
+  },
+  {
+   "word": "right",
+   "start": 24.94,
+   "end": 25.04
+  },
+  {
+   "word": "beside",
+   "start": 25.04,
+   "end": 25.36
+  },
+  {
+   "word": "the",
+   "start": 25.36,
+   "end": 25.54
+  },
+  {
+   "word": "airport,",
+   "start": 25.54,
+   "end": 26.16
+  },
+  {
+   "word": "and",
+   "start": 26.18,
+   "end": 26.4
+  },
+  {
+   "word": "you",
+   "start": 26.4,
+   "end": 26.48
+  },
+  {
+   "word": "will",
+   "start": 26.48,
+   "end": 26.58
+  },
+  {
+   "word": "come",
+   "start": 26.58,
+   "end": 26.7
+  },
+  {
+   "word": "across",
+   "start": 26.7,
+   "end": 26.98
+  },
+  {
+   "word": "the",
+   "start": 26.98,
+   "end": 27.18
+  },
+  {
+   "word": "dispark",
+   "start": 27.18,
+   "end": 27.62
+  },
+  {
+   "word": "apartments.",
+   "start": 27.62,
+   "end": 28.12
+  },
+  {
+   "word": "So",
+   "start": 28.28,
+   "end": 28.48
+  },
+  {
+   "word": "if",
+   "start": 28.48,
+   "end": 28.62
+  },
+  {
+   "word": "we",
+   "start": 28.62,
+   "end": 28.76
+  },
+  {
+   "word": "go",
+   "start": 28.76,
+   "end": 28.9
+  },
+  {
+   "word": "up",
+   "start": 28.9,
+   "end": 29.1
+  },
+  {
+   "word": "to",
+   "start": 29.1,
+   "end": 29.28
+  },
+  {
+   "word": "the",
+   "start": 29.28,
+   "end": 29.42
+  },
+  {
+   "word": "third",
+   "start": 29.42,
+   "end": 29.62
+  },
+  {
+   "word": "floor,",
+   "start": 29.62,
+   "end": 30.3
+  },
+  {
+   "word": "you",
+   "start": 30.3,
+   "end": 30.4
+  },
+  {
+   "word": "will",
+   "start": 30.4,
+   "end": 30.5
+  },
+  {
+   "word": "come",
+   "start": 30.5,
+   "end": 30.72
+  },
+  {
+   "word": "across",
+   "start": 30.72,
+   "end": 31
+  },
+  {
+   "word": "to",
+   "start": 31,
+   "end": 31.2
+  },
+  {
+   "word": "this",
+   "start": 31.2,
+   "end": 31.34
+  },
+  {
+   "word": "apartment",
+   "start": 31.34,
+   "end": 31.8
+  },
+  {
+   "word": "right",
+   "start": 31.8,
+   "end": 32.16
+  },
+  {
+   "word": "here",
+   "start": 32.16,
+   "end": 32.44
+  },
+  {
+   "word": "where",
+   "start": 32.44,
+   "end": 32.64
+  },
+  {
+   "word": "you",
+   "start": 32.64,
+   "end": 32.74
+  },
+  {
+   "word": "can",
+   "start": 32.74,
+   "end": 32.88
+  },
+  {
+   "word": "go",
+   "start": 32.88,
+   "end": 33.04
+  },
+  {
+   "word": "in",
+   "start": 33.04,
+   "end": 33.32
+  },
+  {
+   "word": "and",
+   "start": 33.32,
+   "end": 33.56
+  },
+  {
+   "word": "use",
+   "start": 33.56,
+   "end": 33.7
+  },
+  {
+   "word": "your",
+   "start": 33.7,
+   "end": 33.84
+  },
+  {
+   "word": "snap",
+   "start": 33.84,
+   "end": 34.16
+  },
+  {
+   "word": "gun.",
+   "start": 34.16,
+   "end": 34.48
+  },
+  {
+   "word": "And",
+   "start": 35.68,
+   "end": 35.78
+  },
+  {
+   "word": "you",
+   "start": 35.78,
+   "end": 35.86
+  },
+  {
+   "word": "open",
+   "start": 35.86,
+   "end": 36.16
+  },
+  {
+   "word": "it",
+   "start": 36.16,
+   "end": 36.3
+  },
+  {
+   "word": "up,",
+   "start": 36.3,
+   "end": 36.86
+  },
+  {
+   "word": "just",
+   "start": 36.86,
+   "end": 36.96
+  },
+  {
+   "word": "walk",
+   "start": 36.96,
+   "end": 37.22
+  },
+  {
+   "word": "into",
+   "start": 37.22,
+   "end": 37.5
+  },
+  {
+   "word": "this",
+   "start": 37.5,
+   "end": 37.78
+  },
+  {
+   "word": "room",
+   "start": 37.78,
+   "end": 38
+  },
+  {
+   "word": "right",
+   "start": 38,
+   "end": 38.3
+  },
+  {
+   "word": "here",
+   "start": 38.3,
+   "end": 38.64
+  },
+  {
+   "word": "and",
+   "start": 38.64,
+   "end": 38.9
+  },
+  {
+   "word": "you",
+   "start": 38.9,
+   "end": 39.04
+  },
+  {
+   "word": "will",
+   "start": 39.04,
+   "end": 39.2
+  },
+  {
+   "word": "find",
+   "start": 39.2,
+   "end": 39.46
+  },
+  {
+   "word": "this",
+   "start": 39.46,
+   "end": 39.7
+  },
+  {
+   "word": "watch",
+   "start": 39.7,
+   "end": 39.98
+  },
+  {
+   "word": "right",
+   "start": 39.98,
+   "end": 40.2
+  },
+  {
+   "word": "here.",
+   "start": 40.2,
+   "end": 40.68
+  },
+  {
+   "word": "And",
+   "start": 41.82,
+   "end": 41.96
+  },
+  {
+   "word": "you",
+   "start": 41.96,
+   "end": 42.06
+  },
+  {
+   "word": "will",
+   "start": 42.06,
+   "end": 42.22
+  },
+  {
+   "word": "get",
+   "start": 42.22,
+   "end": 42.34
+  },
+  {
+   "word": "yourself",
+   "start": 42.34,
+   "end": 42.6
+  },
+  {
+   "word": "this",
+   "start": 42.6,
+   "end": 42.88
+  },
+  {
+   "word": "beautiful",
+   "start": 42.88,
+   "end": 43.22
+  },
+  {
+   "word": "Rolex",
+   "start": 43.22,
+   "end": 43.6
+  },
+  {
+   "word": "Submariner",
+   "start": 43.6,
+   "end": 44.26
+  },
+  {
+   "word": "to",
+   "start": 44.26,
+   "end": 44.5
+  },
+  {
+   "word": "Lucia",
+   "start": 44.5,
+   "end": 44.76
+  },
+  {
+   "word": "and",
+   "start": 44.76,
+   "end": 45.26
+  },
+  {
+   "word": "even",
+   "start": 45.26,
+   "end": 45.46
+  },
+  {
+   "word": "a",
+   "start": 45.46,
+   "end": 45.64
+  },
+  {
+   "word": "collectible",
+   "start": 45.64,
+   "end": 46.22
+  },
+  {
+   "word": "card",
+   "start": 46.22,
+   "end": 46.46
+  },
+  {
+   "word": "in",
+   "start": 46.46,
+   "end": 46.64
+  },
+  {
+   "word": "this",
+   "start": 46.64,
+   "end": 46.8
+  },
+  {
+   "word": "kitchen.",
+   "start": 46.8,
+   "end": 47.68
+  }
+ ]
+}
