@@ -1,0 +1,8 @@
+{"out": "clip.mp4", "src": "src.mp4", "platform": "instagram", "clip_no": 243, "mute_music": "keep_sfx", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "src_asset": "ig_DhGuzX2uu2X.mp4",
+ "prep": {"game": "0,435,720,845", "cam": "0,0,720,430", "clean": [], "hide": ["0,430,720,85@0-8"]},
+ "start": 0.0, "end": 51.0, "trim_reason": "cut subscribe/like outro overlay and CTA after the payoff",
+ "streamer": "1chr1zz", "source_url": "https://www.instagram.com/reel/DhGuzX2uu2X/",
+ "hook": "GTA 4's *ship* is hidden in GTA 6",
+ "punches": [19.5, 28.7], "title": "GTA 4's Ship Is Hidden in GTA 6 - Remaster Teased? 🚢",
+ "cover": {"text": "GTA 4 *SHIP*", "t": 20.0}}
