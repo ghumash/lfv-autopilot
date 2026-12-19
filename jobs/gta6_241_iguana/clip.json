@@ -1,0 +1,20 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "clip_no": 241,
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "src_asset": "ig_DgUIRG0h9If.mp4",
+ "prep": {"game": "0,324,576,700", "cam": "130,20,340,255", "clean": []},
+ "start": 0.0,
+ "end": 21.2,
+ "streamer": "its_egg24",
+ "source_url": "https://www.instagram.com/reel/DgUIRG0h9If/",
+ "hook": "In GTA 6 you can *carry an iguana* around Florida",
+ "punches": [5.7, 12.4, 19.7],
+ "title": "Carrying an IGUANA Around GTA 6 Florida 🦎",
+ "cover": {"text": "GTA 6 *IGUANA*", "t": 6.0}
+}
