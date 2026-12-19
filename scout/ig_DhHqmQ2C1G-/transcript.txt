@@ -1,0 +1,33 @@
+[0.0] So apparently you could call the cops on any gang hideout, which
+[2.7] will make all the guards run away and let you loot with
+[4.9] no problem.
+[5.6] All we're going to want to do is make an explosion happen
+[7.8] outside of the gang's base.
+[9.6] Let's do an explosion.
+[11.1] Cops should get called because of that explosion.
+[15.5] Okay, now the cops are coming.
+[16.6] And now if you did everything right, cops will investigate the gang
+[19.5] and make them all run away.
+[20.6] They're all leaving.
+[21.3] You can see all the cops are outside the front of the
+[23.2] base.
+[23.5] Now let's just go in through the back.
+[24.9] As soon as you walk into the base, every guard's going to
+[26.6] try to leave and they're going to completely ignore you.
+[30.9] No way this works!
+[31.5] Yo!
+[33.5] So now I can just loot everything?
+[35.7] Look at that, empty.
+[36.8] You're able to loot freely now.
+[38.0] This works at pretty much any base that is big enough to
+[41.1] do this.
+[42.0] Loot everything right now.
+[43.3] Loot this up.
+[46.7] Just like that, we are gone.
+[47.5] We are gone.
+[48.5] Alright bro, now you can just leave like nothing ever happened.
+[50.5] And what you wanna do, a dark blue circle when the cops
+[54.1] get called, needs to be right inside the base, but not enough
+[57.1] to go inside the main building.
+[58.0] building.
+[58.4] The cops will never go inside that area.
