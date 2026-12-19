@@ -44,6 +44,10 @@ ROCKET = 500_000                    # Reels «взлетел»: столько �
 YOUNG_H = 6                         # Reels моложе - рано судить по скорости
 CLIP_FRESH = timedelta(days=2)
 BLOCKED = {"ishowspeed", "adinross", "xqc"}    # страйки клип-каналам (Документы/Источники.md)
+TWITCH_GQL = "https://gql.twitch.tv/gql"
+TWITCH_CLIENT = "kimne78kx3ncx6brgo4mv6wki5h1ko"   # публичный Client-ID сайта twitch.tv, не наш ключ
+TWITCH_TOP = ('query{game(name:"Grand Theft Auto VI"){clips(first:20,criteria:{period:LAST_DAY,sort:VIEWS_DESC})'
+              '{edges{node{id url title viewCount durationSeconds createdAt broadcaster{login displayName}}}}}}')
 GTA6 = re.compile(r"grand theft auto vi\b|gta ?(vi|6)\b", re.I)
 FONT = ImageFont.truetype(str(HERE / "fonts" / "LuckiestGuy-Regular.ttf"), 28)
 
@@ -193,6 +197,30 @@ def ig_candidates(handles: list[str], seen: dict, known: set[str], priority: lis
 
 
 # ---------- клипы зрителей (Kick, Twitch) ----------
+def twitch_top(seen: dict, known: set[str], post=None) -> list[dict]:
+    """Самые просматриваемые клипы категории GTA VI на Twitch за сутки - от любых стримеров. 2026-12-19: 4 стримера из
+    sources.json почти перестали давать новые клипы, запас LFV упал до 1 (у ViceFinder 2026-12-18 то же с эфирами)."""
+    def gql(query: str) -> dict:
+        req = urllib.request.Request(TWITCH_GQL, data=json.dumps({"query": query}).encode(),
+                                     headers={"Client-ID": TWITCH_CLIENT, "Content-Type": "application/json"})
+        return json.load(urllib.request.urlopen(req, timeout=30))
+    now = datetime.now(timezone.utc)
+    edges = ((post or gql)(TWITCH_TOP).get("data") or {}).get("game") or {}
+    out = []
+    for e in (edges.get("clips") or {}).get("edges", []):
+        x = e["node"]
+        cid, ch = f"tc_{x['id']}", (x.get("broadcaster") or {}).get("login") or ""
+        ts = datetime.fromisoformat(x["createdAt"].replace("Z", "+00:00"))
+        if (cid in seen or x["url"] in known or ch.lower() in BLOCKED or (x.get("durationSeconds") or 0) < 8
+                or now - ts > CLIP_FRESH):
+            continue
+        out.append({"id": cid, "kind": "clip", "platform": "twitch",
+                    "streamer": (x.get("broadcaster") or {}).get("displayName") or ch, "title": x.get("title"),
+                    "views": x.get("viewCount") or 0, "duration_s": x.get("durationSeconds"), "url": x["url"],
+                    "dl": x["url"], "posted": x["createdAt"]})
+    return out
+
+
 def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
     now = datetime.now(timezone.utc)
     out = []
@@ -216,6 +244,10 @@ def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
             out.append({"id": cid, "kind": "clip", "platform": "kick", "streamer": x["channel"]["username"],
                         "title": x.get("title"), "views": x.get("views") or 0, "duration_s": x.get("duration"),
                         "url": url, "dl": x["video_url"], "posted": x["created_at"]})
+    try:
+        out += [c for c in twitch_top(seen, known) if not any(o["id"] == c["id"] for o in out)]
+    except Exception as e:  # noqa: BLE001
+        print(f"twitch категория GTA VI: {e}")
     for ch in src.get("twitch", []):
         r = subprocess.run(["yt-dlp", "--flat-playlist", "-J", "--playlist-end", "6",
                             f"https://www.twitch.tv/{ch}/clips?filter=clips&range=24hr"], capture_output=True, text=True,
@@ -225,7 +257,7 @@ def clip_candidates(src: dict, seen: dict, known: set[str]) -> list[dict]:
             continue
         for e in json.loads(r.stdout).get("entries", []):
             cid = f"tc_{e['id']}"
-            if cid in seen or e.get("url") in known or (e.get("duration") or 0) < 8:
+            if cid in seen or e.get("url") in known or (e.get("duration") or 0) < 8 or any(o["id"] == cid for o in out):
                 continue
             j = subprocess.run(["yt-dlp", "-J", "--skip-download", e["url"]], capture_output=True, text=True, timeout=120)
             if j.returncode:
