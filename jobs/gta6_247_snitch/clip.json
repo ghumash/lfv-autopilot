@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_DhHqmQ2C1G-.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "0,0,720,490", "clean": [], "hide": ["130,510,460,90@0-51"]},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 50.3,
+ "trim_reason": "60 s source; cut the leftover explanation after the last full sentence 'leave like nothing ever happened.'",
+ "streamer": "nixstahh", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhHqmQ2C1G-/", "clip_no": 247,
+ "hook": "Rob any *gang base* with the police",
+ "punches": [9.6, 31.0, 47.0],
+ "title": "Rob ANY Gang Base With the Police in GTA 6 🚨", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "COPS *CLEAR* GANGS", "t": 33.0}
+}
