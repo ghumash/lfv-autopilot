@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DhHZ2QthmAP.mp4",
+ "prep": {"game": "0,440,720,840", "cam": "0,0,720,350", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 54.0,
+ "streamer": "itshipe_", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhHZ2QthmAP/", "clip_no": 244,
+ "hook": "Can you free *Lucia* from prison?",
+ "punches": [19.0, 36.0, 51.5],
+ "title": "Can You Free LUCIA From Prison in GTA 6? 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FREE *LUCIA*?", "t": 12.0}
+}

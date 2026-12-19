@@ -1,0 +1,13 @@
+{
+ "src_asset": "ig_DhHAHOcCPuE.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "100,0,520,330", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 58.6,
+ "trim_reason": "77 s source; cut the GTA 6 comparison outro and ask-for-follow talk, ending after the paramedics fight",
+ "cuts": [[21.0, 27.0], [36.0, 41.0]],
+ "streamer": "eyszo", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhHAHOcCPuE/", "clip_no": 245,
+ "hook": "GTA 5 *hospitals* feel fake after GTA 6",
+ "punches": [14.0, 33.0, 52.5],
+ "title": "GTA 5 Hospitals Feel SO FAKE After GTA 6 😂", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "PARAMEDICS *FIGHT*", "t": 38.0, "face": "left"}
+}

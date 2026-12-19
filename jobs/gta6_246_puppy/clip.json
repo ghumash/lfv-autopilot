@@ -1,0 +1,13 @@
+{
+ "src_asset": "ig_DhHIJ5wuZln.mp4",
+ "prep": {"game": "0,440,720,840", "cam": "0,0,720,420", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 26.3, "end": 82.9,
+ "trim_reason": "85 s guide; skip the map intro and talk, start at the back door of the building",
+ "cuts": [[37.4, 41.6], [67.5, 72.4]],
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhHIJ5wuZln/", "clip_no": 246,
+ "hook": "Hidden *puppy rescue* and safe in GTA 6",
+ "punches": [18.0, 30.0, 42.0],
+ "title": "Secret PUPPY Rescue + Safe Loot in GTA 6 🐶", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "SECRET *SAFE*", "t": 33.0}
+}
