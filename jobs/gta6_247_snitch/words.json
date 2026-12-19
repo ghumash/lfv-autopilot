@@ -1,0 +1,931 @@
+{
+ "start": 0.0,
+ "end": 50.3,
+ "words": [
+  {
+   "word": "So",
+   "start": 0,
+   "end": 0.12
+  },
+  {
+   "word": "apparently",
+   "start": 0.12,
+   "end": 0.44
+  },
+  {
+   "word": "you",
+   "start": 0.44,
+   "end": 0.6
+  },
+  {
+   "word": "could",
+   "start": 0.6,
+   "end": 0.66
+  },
+  {
+   "word": "call",
+   "start": 0.66,
+   "end": 0.82
+  },
+  {
+   "word": "the",
+   "start": 0.82,
+   "end": 0.96
+  },
+  {
+   "word": "cops",
+   "start": 0.96,
+   "end": 1.2
+  },
+  {
+   "word": "on",
+   "start": 1.2,
+   "end": 1.38
+  },
+  {
+   "word": "any",
+   "start": 1.38,
+   "end": 1.7
+  },
+  {
+   "word": "gang",
+   "start": 1.7,
+   "end": 2.04
+  },
+  {
+   "word": "hideout,",
+   "start": 2.04,
+   "end": 2.64
+  },
+  {
+   "word": "which",
+   "start": 2.64,
+   "end": 2.74
+  },
+  {
+   "word": "will",
+   "start": 2.74,
+   "end": 2.84
+  },
+  {
+   "word": "make",
+   "start": 2.84,
+   "end": 2.98
+  },
+  {
+   "word": "all",
+   "start": 2.98,
+   "end": 3.22
+  },
+  {
+   "word": "the",
+   "start": 3.22,
+   "end": 3.36
+  },
+  {
+   "word": "guards",
+   "start": 3.36,
+   "end": 3.54
+  },
+  {
+   "word": "run",
+   "start": 3.54,
+   "end": 3.76
+  },
+  {
+   "word": "away",
+   "start": 3.76,
+   "end": 3.96
+  },
+  {
+   "word": "and",
+   "start": 3.96,
+   "end": 4.24
+  },
+  {
+   "word": "let",
+   "start": 4.24,
+   "end": 4.36
+  },
+  {
+   "word": "you",
+   "start": 4.36,
+   "end": 4.5
+  },
+  {
+   "word": "loot",
+   "start": 4.5,
+   "end": 4.7
+  },
+  {
+   "word": "with",
+   "start": 4.7,
+   "end": 4.88
+  },
+  {
+   "word": "no",
+   "start": 4.88,
+   "end": 5.04
+  },
+  {
+   "word": "problem.",
+   "start": 5.04,
+   "end": 5.52
+  },
+  {
+   "word": "All",
+   "start": 5.56,
+   "end": 5.7
+  },
+  {
+   "word": "we're",
+   "start": 5.7,
+   "end": 5.88
+  },
+  {
+   "word": "going",
+   "start": 5.88,
+   "end": 5.9
+  },
+  {
+   "word": "to",
+   "start": 5.9,
+   "end": 5.96
+  },
+  {
+   "word": "want",
+   "start": 5.96,
+   "end": 6.1
+  },
+  {
+   "word": "to",
+   "start": 6.1,
+   "end": 6.24
+  },
+  {
+   "word": "do",
+   "start": 6.24,
+   "end": 6.44
+  },
+  {
+   "word": "is",
+   "start": 6.44,
+   "end": 6.68
+  },
+  {
+   "word": "make",
+   "start": 6.68,
+   "end": 6.88
+  },
+  {
+   "word": "an",
+   "start": 6.88,
+   "end": 7
+  },
+  {
+   "word": "explosion",
+   "start": 7,
+   "end": 7.38
+  },
+  {
+   "word": "happen",
+   "start": 7.38,
+   "end": 7.8
+  },
+  {
+   "word": "outside",
+   "start": 7.8,
+   "end": 8.42
+  },
+  {
+   "word": "of",
+   "start": 8.42,
+   "end": 8.76
+  },
+  {
+   "word": "the",
+   "start": 8.76,
+   "end": 8.86
+  },
+  {
+   "word": "gang's",
+   "start": 8.86,
+   "end": 9.16
+  },
+  {
+   "word": "base.",
+   "start": 9.16,
+   "end": 9.64
+  },
+  {
+   "word": "Let's",
+   "start": 9.62,
+   "end": 9.84
+  },
+  {
+   "word": "do",
+   "start": 9.84,
+   "end": 10.62
+  },
+  {
+   "word": "an",
+   "start": 10.62,
+   "end": 10.74
+  },
+  {
+   "word": "explosion.",
+   "start": 10.74,
+   "end": 11.12
+  },
+  {
+   "word": "Cops",
+   "start": 11.12,
+   "end": 11.76
+  },
+  {
+   "word": "should",
+   "start": 11.76,
+   "end": 12
+  },
+  {
+   "word": "get",
+   "start": 12,
+   "end": 12.18
+  },
+  {
+   "word": "called",
+   "start": 12.18,
+   "end": 12.42
+  },
+  {
+   "word": "because",
+   "start": 12.42,
+   "end": 12.66
+  },
+  {
+   "word": "of",
+   "start": 12.66,
+   "end": 12.72
+  },
+  {
+   "word": "that",
+   "start": 12.72,
+   "end": 12.84
+  },
+  {
+   "word": "explosion.",
+   "start": 12.84,
+   "end": 13.34
+  },
+  {
+   "word": "Okay,",
+   "start": 15.48,
+   "end": 15.74
+  },
+  {
+   "word": "now",
+   "start": 15.74,
+   "end": 15.86
+  },
+  {
+   "word": "the",
+   "start": 15.86,
+   "end": 16
+  },
+  {
+   "word": "cops",
+   "start": 16,
+   "end": 16.22
+  },
+  {
+   "word": "are",
+   "start": 16.22,
+   "end": 16.38
+  },
+  {
+   "word": "coming.",
+   "start": 16.38,
+   "end": 16.64
+  },
+  {
+   "word": "And",
+   "start": 16.64,
+   "end": 16.86
+  },
+  {
+   "word": "now",
+   "start": 16.86,
+   "end": 16.98
+  },
+  {
+   "word": "if",
+   "start": 16.98,
+   "end": 17.08
+  },
+  {
+   "word": "you",
+   "start": 17.08,
+   "end": 17.16
+  },
+  {
+   "word": "did",
+   "start": 17.16,
+   "end": 17.3
+  },
+  {
+   "word": "everything",
+   "start": 17.3,
+   "end": 17.6
+  },
+  {
+   "word": "right,",
+   "start": 17.6,
+   "end": 18.16
+  },
+  {
+   "word": "cops",
+   "start": 18.16,
+   "end": 18.4
+  },
+  {
+   "word": "will",
+   "start": 18.4,
+   "end": 18.6
+  },
+  {
+   "word": "investigate",
+   "start": 18.6,
+   "end": 18.98
+  },
+  {
+   "word": "the",
+   "start": 18.98,
+   "end": 19.3
+  },
+  {
+   "word": "gang",
+   "start": 19.3,
+   "end": 19.5
+  },
+  {
+   "word": "and",
+   "start": 19.5,
+   "end": 19.66
+  },
+  {
+   "word": "make",
+   "start": 19.66,
+   "end": 19.8
+  },
+  {
+   "word": "them",
+   "start": 19.8,
+   "end": 19.92
+  },
+  {
+   "word": "all",
+   "start": 19.92,
+   "end": 20.16
+  },
+  {
+   "word": "run",
+   "start": 20.16,
+   "end": 20.3
+  },
+  {
+   "word": "away.",
+   "start": 20.3,
+   "end": 21.02
+  },
+  {
+   "word": "They're",
+   "start": 20.58,
+   "end": 20.82
+  },
+  {
+   "word": "all",
+   "start": 20.82,
+   "end": 20.86
+  },
+  {
+   "word": "leaving.",
+   "start": 20.86,
+   "end": 21.26
+  },
+  {
+   "word": "You",
+   "start": 21.26,
+   "end": 21.36
+  },
+  {
+   "word": "can",
+   "start": 21.36,
+   "end": 21.5
+  },
+  {
+   "word": "see",
+   "start": 21.5,
+   "end": 21.58
+  },
+  {
+   "word": "all",
+   "start": 21.58,
+   "end": 21.76
+  },
+  {
+   "word": "the",
+   "start": 21.76,
+   "end": 21.9
+  },
+  {
+   "word": "cops",
+   "start": 21.9,
+   "end": 22.14
+  },
+  {
+   "word": "are",
+   "start": 22.14,
+   "end": 22.28
+  },
+  {
+   "word": "outside",
+   "start": 22.28,
+   "end": 22.5
+  },
+  {
+   "word": "the",
+   "start": 22.5,
+   "end": 22.74
+  },
+  {
+   "word": "front",
+   "start": 22.74,
+   "end": 22.94
+  },
+  {
+   "word": "of",
+   "start": 22.94,
+   "end": 23.1
+  },
+  {
+   "word": "the",
+   "start": 23.1,
+   "end": 23.22
+  },
+  {
+   "word": "base.",
+   "start": 23.22,
+   "end": 23.56
+  },
+  {
+   "word": "Now",
+   "start": 23.52,
+   "end": 23.7
+  },
+  {
+   "word": "let's",
+   "start": 23.7,
+   "end": 23.86
+  },
+  {
+   "word": "just",
+   "start": 23.86,
+   "end": 24.02
+  },
+  {
+   "word": "go",
+   "start": 24.02,
+   "end": 24.16
+  },
+  {
+   "word": "in",
+   "start": 24.16,
+   "end": 24.3
+  },
+  {
+   "word": "through",
+   "start": 24.3,
+   "end": 24.42
+  },
+  {
+   "word": "the",
+   "start": 24.42,
+   "end": 24.54
+  },
+  {
+   "word": "back.",
+   "start": 24.54,
+   "end": 24.92
+  },
+  {
+   "word": "As",
+   "start": 24.92,
+   "end": 24.98
+  },
+  {
+   "word": "soon",
+   "start": 24.98,
+   "end": 25.02
+  },
+  {
+   "word": "as",
+   "start": 25.02,
+   "end": 25.08
+  },
+  {
+   "word": "you",
+   "start": 25.08,
+   "end": 25.2
+  },
+  {
+   "word": "walk",
+   "start": 25.2,
+   "end": 25.4
+  },
+  {
+   "word": "into",
+   "start": 25.4,
+   "end": 25.56
+  },
+  {
+   "word": "the",
+   "start": 25.56,
+   "end": 25.74
+  },
+  {
+   "word": "base,",
+   "start": 25.74,
+   "end": 26.04
+  },
+  {
+   "word": "every",
+   "start": 26.04,
+   "end": 26.16
+  },
+  {
+   "word": "guard's",
+   "start": 26.16,
+   "end": 26.48
+  },
+  {
+   "word": "going",
+   "start": 26.48,
+   "end": 26.58
+  },
+  {
+   "word": "to",
+   "start": 26.58,
+   "end": 26.6
+  },
+  {
+   "word": "try",
+   "start": 26.6,
+   "end": 26.76
+  },
+  {
+   "word": "to",
+   "start": 26.76,
+   "end": 26.88
+  },
+  {
+   "word": "leave",
+   "start": 26.88,
+   "end": 27.04
+  },
+  {
+   "word": "and",
+   "start": 27.04,
+   "end": 27.16
+  },
+  {
+   "word": "they're",
+   "start": 27.16,
+   "end": 27.28
+  },
+  {
+   "word": "going",
+   "start": 27.28,
+   "end": 27.36
+  },
+  {
+   "word": "to",
+   "start": 27.36,
+   "end": 27.4
+  },
+  {
+   "word": "completely",
+   "start": 27.4,
+   "end": 27.72
+  },
+  {
+   "word": "ignore",
+   "start": 27.72,
+   "end": 28.02
+  },
+  {
+   "word": "you.",
+   "start": 28.02,
+   "end": 28.32
+  },
+  {
+   "word": "No",
+   "start": 30.92,
+   "end": 31.1
+  },
+  {
+   "word": "way",
+   "start": 31.1,
+   "end": 31.46
+  },
+  {
+   "word": "this",
+   "start": 31.46,
+   "end": 31.7
+  },
+  {
+   "word": "works!",
+   "start": 31.7,
+   "end": 32.26
+  },
+  {
+   "word": "Yo!",
+   "start": 31.5,
+   "end": 33.48
+  },
+  {
+   "word": "So",
+   "start": 33.48,
+   "end": 34.26
+  },
+  {
+   "word": "now",
+   "start": 34.26,
+   "end": 34.4
+  },
+  {
+   "word": "I",
+   "start": 34.4,
+   "end": 34.54
+  },
+  {
+   "word": "can",
+   "start": 34.54,
+   "end": 34.64
+  },
+  {
+   "word": "just",
+   "start": 34.64,
+   "end": 34.86
+  },
+  {
+   "word": "loot",
+   "start": 34.86,
+   "end": 35.18
+  },
+  {
+   "word": "everything?",
+   "start": 35.18,
+   "end": 35.48
+  },
+  {
+   "word": "Look",
+   "start": 35.72,
+   "end": 35.86
+  },
+  {
+   "word": "at",
+   "start": 35.86,
+   "end": 35.94
+  },
+  {
+   "word": "that,",
+   "start": 35.94,
+   "end": 36.2
+  },
+  {
+   "word": "empty.",
+   "start": 36.2,
+   "end": 36.64
+  },
+  {
+   "word": "You're",
+   "start": 36.86,
+   "end": 37.28
+  },
+  {
+   "word": "able",
+   "start": 37.28,
+   "end": 37.36
+  },
+  {
+   "word": "to",
+   "start": 37.36,
+   "end": 37.5
+  },
+  {
+   "word": "loot",
+   "start": 37.5,
+   "end": 37.6
+  },
+  {
+   "word": "freely",
+   "start": 37.6,
+   "end": 37.9
+  },
+  {
+   "word": "now.",
+   "start": 37.9,
+   "end": 38.2
+  },
+  {
+   "word": "This",
+   "start": 38,
+   "end": 38.46
+  },
+  {
+   "word": "works",
+   "start": 38.46,
+   "end": 38.72
+  },
+  {
+   "word": "at",
+   "start": 38.72,
+   "end": 38.9
+  },
+  {
+   "word": "pretty",
+   "start": 38.9,
+   "end": 39.06
+  },
+  {
+   "word": "much",
+   "start": 39.06,
+   "end": 39.24
+  },
+  {
+   "word": "any",
+   "start": 39.24,
+   "end": 39.52
+  },
+  {
+   "word": "base",
+   "start": 39.52,
+   "end": 39.9
+  },
+  {
+   "word": "that",
+   "start": 39.9,
+   "end": 40.16
+  },
+  {
+   "word": "is",
+   "start": 40.16,
+   "end": 40.42
+  },
+  {
+   "word": "big",
+   "start": 40.42,
+   "end": 40.78
+  },
+  {
+   "word": "enough",
+   "start": 40.78,
+   "end": 40.98
+  },
+  {
+   "word": "to",
+   "start": 40.98,
+   "end": 41.12
+  },
+  {
+   "word": "do",
+   "start": 41.12,
+   "end": 41.24
+  },
+  {
+   "word": "this.",
+   "start": 41.24,
+   "end": 41.48
+  },
+  {
+   "word": "Loot",
+   "start": 41.98,
+   "end": 42.26
+  },
+  {
+   "word": "everything",
+   "start": 42.26,
+   "end": 42.52
+  },
+  {
+   "word": "right",
+   "start": 42.52,
+   "end": 42.78
+  },
+  {
+   "word": "now.",
+   "start": 42.78,
+   "end": 43.38
+  },
+  {
+   "word": "Loot",
+   "start": 42.5,
+   "end": 43.56
+  },
+  {
+   "word": "this",
+   "start": 43.56,
+   "end": 43.82
+  },
+  {
+   "word": "up.",
+   "start": 43.82,
+   "end": 44.26
+  },
+  {
+   "word": "Just",
+   "start": 46.68,
+   "end": 46.92
+  },
+  {
+   "word": "like",
+   "start": 46.92,
+   "end": 47.16
+  },
+  {
+   "word": "that,",
+   "start": 47.16,
+   "end": 47.54
+  },
+  {
+   "word": "we",
+   "start": 47.54,
+   "end": 47.66
+  },
+  {
+   "word": "are",
+   "start": 47.66,
+   "end": 47.86
+  },
+  {
+   "word": "gone.",
+   "start": 47.86,
+   "end": 48.48
+  },
+  {
+   "word": "We",
+   "start": 47.5,
+   "end": 48.68
+  },
+  {
+   "word": "are",
+   "start": 48.68,
+   "end": 48.84
+  },
+  {
+   "word": "gone.",
+   "start": 48.84,
+   "end": 49.32
+  },
+  {
+   "word": "Alright",
+   "start": 48.52,
+   "end": 49.6
+  },
+  {
+   "word": "bro,",
+   "start": 49.6,
+   "end": 49.92
+  },
+  {
+   "word": "now",
+   "start": 49.92,
+   "end": 50.02
+  },
+  {
+   "word": "you",
+   "start": 50.02,
+   "end": 50.12
+  },
+  {
+   "word": "can",
+   "start": 50.12,
+   "end": 50.22
+  },
+  {
+   "word": "just",
+   "start": 50.22,
+   "end": 50.5
+  },
+  {
+   "word": "do",
+   "start": 50.5,
+   "end": 50.74
+  },
+  {
+   "word": "this.",
+   "start": 50.74,
+   "end": 50.78
+  }
+ ]
+}
