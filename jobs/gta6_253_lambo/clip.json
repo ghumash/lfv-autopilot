@@ -1,0 +1,38 @@
+{
+ "src_asset": "ig_DhMpqFaCiwE.mp4",
+ "prep": {
+  "game": "0,570,720,710",
+  "cam": "120,60,480,340",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 57.9,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhMpqFaCiwE/",
+ "clip_no": 253,
+ "hook": "How to steal the *1 of 1* Lambo",
+ "punches": [
+  24.5,
+  33.9,
+  53.5
+ ],
+ "title": "How to STEAL the 1 of 1 Lambo in GTA 6 🏎️",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "FREE *LAMBO*",
+  "t": 48.0
+ },
+ "trim_reason": "68 s source; cut the paint-spray register outro, ending after the car is stolen; map screen cut as dead time",
+ "cuts": [
+  [
+   9.6,
+   13.2
+  ]
+ ]
+}

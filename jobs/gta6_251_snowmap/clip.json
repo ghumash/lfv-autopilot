@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DhJd3byRmib.mp4",
+ "prep": {
+  "game": "0,530,720,750",
+  "cam": "100,0,520,330",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 12.2,
+ "streamer": "Formula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhJd3byRmib/",
+ "clip_no": 251,
+ "hook": "The *whole map* is covered in snow in GTA 6",
+ "punches": [
+  5.0,
+  8.8
+ ],
+ "title": "The WHOLE GTA 6 Map Is Covered in SNOW ❄️",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "SNOW *EVERYWHERE*",
+  "t": 7.5
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DhMc9uaChMK.mp4",
+ "prep": {
+  "game": "0,500,720,780",
+  "cam": "100,30,520,330",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 38.3,
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhMc9uaChMK/",
+ "clip_no": 254,
+ "hook": "A GTA 5 *supercar* climbs a snow mountain",
+ "punches": [
+  14.6,
+  23.9
+ ],
+ "title": "GTA 5 Supercars vs a SNOW Mountain 😂",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "SNOW *CLIMB*",
+  "t": 19.0
+ },
+ "trim_reason": "62 s source; cut the second GTA 5 off-road comparison and ask-for-comments outro, ending after the snow mountain run"
+}

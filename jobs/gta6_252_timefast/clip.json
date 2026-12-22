@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DhOrVSjvLGb.mp4",
+ "prep": {
+  "game": "0,530,720,750",
+  "cam": "100,0,520,330",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 13.1,
+ "streamer": "Formula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhOrVSjvLGb/",
+ "clip_no": 252,
+ "hook": "Time is *speeding up* in GTA 6",
+ "punches": [
+  8.2,
+  11.6
+ ],
+ "title": "Time Suddenly SPEEDS UP in GTA 6 😳",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "TIME *WARP*",
+  "t": 10.5
+ }
+}
