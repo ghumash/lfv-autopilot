@@ -46,3 +46,16 @@ jobs:
           git commit -m "health: $WF failed"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
           exit 1
+      - name: wake doctor
+        env:
+          FIRE_TOKEN: ${{ secrets.DOCTOR_FIRE_TOKEN }}
+          WF: ${{ github.event.workflow_run.name }}
+          REPO: ${{ github.repository }}
+        run: |
+          # Сбой - будим облачного Доктора (trig_01KpD1sGKgwd9tvETZbfV1Pr) сразу, а не ждём утра; не чаще раза в 3 ч (Тигран 2026-12-22, лимиты Claude)
+          [ -n "$FIRE_TOKEN" ] || { echo "нет DOCTOR_FIRE_TOKEN - Доктор разберёт в 07:20 Ереван"; exit 0; }
+          recent=$(python3 -c "import pathlib, datetime as d; now = d.datetime.now(d.timezone.utc); print(sum(1 for p in pathlib.Path('health').glob('*/*.md') if (now - d.datetime.strptime(p.name[:15], '%Y-%m-%d_%H%M').replace(tzinfo=d.timezone.utc)).total_seconds() < 10800))" 2>/dev/null || echo 0)
+          [ "${recent:-0}" -le 1 ] || { echo "Доктора уже будили за последние 3 ч"; exit 0; }
+          curl -sS -f -X POST "https://api.anthropic.com/v1/claude_code/routines/trig_01KpD1sGKgwd9tvETZbfV1Pr/fire" \
+            -H "Authorization: Bearer $FIRE_TOKEN" -H "anthropic-version: 2026-10-21" -H "Content-Type: application/json" \
+            -d "{\"text\": \"health.yml: $WF failed in $REPO\"}" || echo "::warning::Доктор не разбужен - разберёт в 07:20 Ереван"

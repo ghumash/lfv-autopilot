@@ -1,9 +1,13 @@
 # Автопоиск находок (исходник - pipeline/cloud/scout.yml в репозитории Claude). Скрипт - render/scout.py.
-# Каждые 2 часа (будильник tick.txt, чётные часы UTC): Reels авторов из scout/sources.json; в 04/10/16/22 UTC ещё клипы зрителей
-# и эфиры (полный запуск). -> scout/<id>/ (кадры, расшифровка, сетка координат). Отбирает и монтирует облачный Claude
-# (LFV scout, в :35 нечётных часов). Тигран 2026-11-25: находки - в тот же вечер, раньше других каналов.
+# Каждые 2 часа (своё расписание, чётные часы UTC; с 2026-12-22 облачного будильника tick.txt нет): Reels авторов из scout/sources.json;
+# в 04/10/16/22 UTC ещё клипы зрителей и эфиры (полный запуск). -> scout/<id>/ (кадры, расшифровка, сетка координат).
+# Отбирает и монтирует облачный Claude (LFV scout): с 2026-12-22 его будит этот сценарий, только когда есть работа (новые находки,
+# несмотренный монтаж, запас < 3 в полный запуск) - секрет LFV_EDITOR_FIRE_TOKEN; без секрета - по своему расписанию.
+# Тигран 2026-11-25: находки - в тот же вечер, раньше других каналов.
 name: scout
 on:
+  schedule:
+    - cron: "5 0-22/2 * * *"      # чётные часы UTC в :05
   workflow_dispatch:
   push:
     branches: [main]
@@ -27,7 +31,7 @@ jobs:
           h=$(date -u +%H); go=0; full=0
           [ $((10#$h % 2)) -eq 0 ] && go=1
           case "$h" in 04|10|16|22) full=1;; esac
-          [ "${{ github.event_name }}" != "push" ] && go=1 && full=1
+          [ "${{ github.event_name }}" = "workflow_dispatch" ] && go=1 && full=1
           echo "$COMMITS" | grep -q 'scout/sources.json' && go=1 && full=1
           echo "go=$go" >> $GITHUB_OUTPUT; echo "full=$full" >> $GITHUB_OUTPUT
       - uses: actions/checkout@v5
@@ -58,3 +62,35 @@ jobs:
           git commit -m "scout: new finds"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && exit 0; sleep 5; done
           exit 1
+      - name: wake editor
+        if: steps.gate.outputs.go != '0'
+        env:
+          FIRE_TOKEN: ${{ secrets.LFV_EDITOR_FIRE_TOKEN }}
+          FULL: ${{ steps.gate.outputs.full }}
+        run: |
+          # Облачный редактор (trig_019sVGZMm8BQpmsUX5giy1eV) - только когда есть работа: лимиты Claude (Тигран 2026-12-22)
+          [ -n "$FIRE_TOKEN" ] || { echo "нет LFV_EDITOR_FIRE_TOKEN - редактор работает по своему расписанию"; exit 0; }
+          git pull -q || true
+          git fetch -q --shallow-since="$(date -u -d '-3 hours' +%FT%TZ)" origin main || true
+          last=$(git log -1 --author=lfv-scout-claude --format=%ct origin/main 2>/dev/null || true)
+          if [ -n "$last" ] && [ $(( $(date +%s) - last )) -lt 5400 ]; then echo "редактор работал меньше 1,5 ч назад - не будим"; exit 0; fi
+          why=$(python3 - <<'PY'
+          import json, os, pathlib
+          idx = json.loads(pathlib.Path("scout/index.json").read_text(encoding="utf-8"))
+          new = sum(1 for v in idx.values() if v.get("status") == "new")
+          jobs = [d for d in pathlib.Path("jobs").iterdir() if d.is_dir()]
+          stock = sum(1 for d in jobs if (d / "approved.txt").exists() and not (d / "published.json").exists())
+          undecided = sum(1 for d in jobs if (d / "clip.json").exists()
+                          and not any((d / f).exists() for f in ("approved.txt", "rejected.txt", "published.json")))
+          r = []
+          if new: r.append(f"new finds {new}")
+          if undecided: r.append(f"undecided jobs {undecided}")
+          if stock < 3 and os.environ.get("FULL") == "1": r.append(f"stock {stock} < 3")
+          print(", ".join(r))
+          PY
+          )
+          [ -n "$why" ] || { echo "работы нет - редактор не нужен"; exit 0; }
+          echo "будим редактора: $why"
+          curl -sS -f -X POST "https://api.anthropic.com/v1/claude_code/routines/trig_019sVGZMm8BQpmsUX5giy1eV/fire" \
+            -H "Authorization: Bearer $FIRE_TOKEN" -H "anthropic-version: 2026-10-21" -H "Content-Type: application/json" \
+            -d "{\"text\": \"Woken by scout.yml: $why\"}" || echo "::warning::редактор не разбужен (следующий запуск поиска повторит)"
