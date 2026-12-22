@@ -1,0 +1,156 @@
+{
+ "start": 0.0,
+ "end": 13.0,
+ "words": [
+  {
+   "word": "Dude,",
+   "start": 0,
+   "end": 0.44
+  },
+  {
+   "word": "what",
+   "start": 0.44,
+   "end": 0.54
+  },
+  {
+   "word": "is",
+   "start": 0.54,
+   "end": 0.7
+  },
+  {
+   "word": "happening",
+   "start": 0.7,
+   "end": 1
+  },
+  {
+   "word": "to",
+   "start": 1,
+   "end": 1.24
+  },
+  {
+   "word": "my",
+   "start": 1.24,
+   "end": 1.42
+  },
+  {
+   "word": "game?",
+   "start": 1.42,
+   "end": 2.14
+  },
+  {
+   "word": "The",
+   "start": 3.38,
+   "end": 3.54
+  },
+  {
+   "word": "clouds",
+   "start": 3.54,
+   "end": 3.9
+  },
+  {
+   "word": "are",
+   "start": 3.9,
+   "end": 4.14
+  },
+  {
+   "word": "moving",
+   "start": 4.14,
+   "end": 4.38
+  },
+  {
+   "word": "so",
+   "start": 4.38,
+   "end": 4.76
+  },
+  {
+   "word": "fast.",
+   "start": 4.76,
+   "end": 5.5
+  },
+  {
+   "word": "What?",
+   "start": 6.94,
+   "end": 7.2
+  },
+  {
+   "word": "Wait,",
+   "start": 8.24,
+   "end": 8.54
+  },
+  {
+   "word": "I",
+   "start": 8.54,
+   "end": 9.08
+  },
+  {
+   "word": "think",
+   "start": 9.08,
+   "end": 9.3
+  },
+  {
+   "word": "the",
+   "start": 9.3,
+   "end": 9.46
+  },
+  {
+   "word": "time",
+   "start": 9.46,
+   "end": 9.78
+  },
+  {
+   "word": "is",
+   "start": 9.78,
+   "end": 9.94
+  },
+  {
+   "word": "actually",
+   "start": 9.94,
+   "end": 10.26
+  },
+  {
+   "word": "moving",
+   "start": 10.26,
+   "end": 10.58
+  },
+  {
+   "word": "faster.",
+   "start": 10.58,
+   "end": 11.26
+  },
+  {
+   "word": "Look",
+   "start": 11.6,
+   "end": 11.76
+  },
+  {
+   "word": "at",
+   "start": 11.76,
+   "end": 11.84
+  },
+  {
+   "word": "the",
+   "start": 11.84,
+   "end": 11.92
+  },
+  {
+   "word": "clock",
+   "start": 11.92,
+   "end": 12.12
+  },
+  {
+   "word": "on",
+   "start": 12.12,
+   "end": 12.26
+  },
+  {
+   "word": "my",
+   "start": 12.26,
+   "end": 12.38
+  },
+  {
+   "word": "phone.",
+   "start": 12.38,
+   "end": 12.92
+  }
+ ]
+}
