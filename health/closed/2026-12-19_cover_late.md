@@ -4,3 +4,7 @@
 - gta6_234_glitchbuild
 
 Причины: нет файла обложки в релизе clips, лимит обложек YouTube, видео не обработалось. Смотреть лог publish.yml.
+
+## Решение
+
+Тип а (разовое). Обложки встали в следующих запусках publish (видео в thumbs_done.json: wIIvzbW0lbA, zs-cjuYDNXM, hoD8jqHRHAU). Код не менял. Доктор 2026-12-22.
