@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DhKAWaPiRQZ.mp4",
+ "prep": {
+  "game": "0,575,720,705",
+  "cam": "100,40,420,310",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 61.7,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhKAWaPiRQZ/",
+ "clip_no": 256,
+ "hook": "Rob the *cartel bank* again",
+ "punches": [
+  23.0,
+  40.0,
+  54.9
+ ],
+ "title": "How to Rob the Cartel Bank AGAIN in GTA 6 🏦",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "ROB THE *BANK* AGAIN",
+  "t": 26.0
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DhQsF6jRSSS.mp4",
+ "prep": {
+  "game": "0,440,720,840",
+  "cam": "130,20,420,300",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 91.8,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhQsF6jRSSS/",
+ "clip_no": 258,
+ "hook": "How to steal the *1 of 1* Pegassi",
+ "punches": [
+  19.1,
+  45.0,
+  73.7
+ ],
+ "title": "How to STEAL the 1 of 1 Pegassi Infernus in GTA 6 🔥",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "STEAL THE *1 OF 1*",
+  "t": 47.0
+ }
+}

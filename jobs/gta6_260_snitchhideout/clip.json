@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DhMhaJ4ucOZ.mp4",
+ "prep": {
+  "game": "0,560,720,720",
+  "cam": "100,0,440,300",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 98.1,
+ "streamer": "stractgaming",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhMhaJ4ucOZ/",
+ "clip_no": 260,
+ "hook": "I *snitched* on a gang hideout in GTA 6",
+ "punches": [
+  2.8,
+  32.4,
+  45.0
+ ],
+ "title": "He Snitched on a Gang Hideout in GTA 6 😂",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "SNITCHED ON *THE GANG*",
+  "t": 37.0
+ }
+}

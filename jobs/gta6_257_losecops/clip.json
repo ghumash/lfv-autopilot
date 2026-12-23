@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DhPVbaxBvYT.mp4",
+ "prep": {
+  "game": "0,460,720,820",
+  "cam": "120,0,560,380",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 59.1,
+ "streamer": "itshipe_",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhPVbaxBvYT/",
+ "clip_no": 257,
+ "hook": "The best way to *lose the cops* after a bank heist",
+ "punches": [
+  8.0,
+  16.9,
+  50.1
+ ],
+ "title": "Best Way to LOSE the Cops After a Bank Heist in GTA 6 🚔",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "LOSE THE *COPS*",
+  "t": 25.0
+ }
+}

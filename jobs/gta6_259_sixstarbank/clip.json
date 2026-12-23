@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DhPVfBlBYBB.mp4",
+ "prep": {
+  "game": "0,460,720,820",
+  "cam": "120,0,560,380",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 104.1,
+ "streamer": "itshipe_",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhPVfBlBYBB/",
+ "clip_no": 259,
+ "hook": "Robbing a bank with *6 stars*",
+ "punches": [
+  6.9,
+  46.0,
+  89.1
+ ],
+ "title": "Can You Rob a Bank With 6 STARS in GTA 6? 🚨",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "ROB A BANK *6 STARS*",
+  "t": 48.0
+ }
+}
