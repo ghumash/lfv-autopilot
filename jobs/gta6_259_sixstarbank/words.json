@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 104.0,
+ "end": 99.1,
  "words": [
   {
    "word": "I'm",
@@ -1623,28 +1623,33 @@
    "end": 87.86
   },
   {
-   "word": "Not",
-   "start": 89.28,
-   "end": 89.62
+   "word": "Uhhh",
+   "start": 89.26,
+   "end": 89.42
+  },
+  {
+   "word": "not",
+   "start": 89.42,
+   "end": 89.88
   },
   {
    "word": "the",
-   "start": 89.62,
-   "end": 90.06
+   "start": 89.88,
+   "end": 90.1
   },
   {
    "word": "best",
-   "start": 90.06,
-   "end": 90.7
+   "start": 90.1,
+   "end": 90.68
   },
   {
-   "word": "landing,",
-   "start": 90.7,
-   "end": 91.28
+   "word": "landing",
+   "start": 90.68,
+   "end": 91.12
   },
   {
    "word": "but",
-   "start": 91.28,
+   "start": 91.12,
    "end": 91.34
   },
   {
@@ -1653,88 +1658,78 @@
    "end": 91.54
   },
   {
-   "word": "down.",
+   "word": "down",
    "start": 91.54,
-   "end": 92.18
+   "end": 91.7
   },
   {
-   "word": "We're",
-   "start": 91.4,
-   "end": 91.98
+   "word": "we're",
+   "start": 91.7,
+   "end": 91.94
   },
   {
    "word": "here.",
-   "start": 91.98,
-   "end": 92.4
+   "start": 91.94,
+   "end": 92.46
   },
   {
    "word": "Is",
-   "start": 92.5,
+   "start": 92.42,
    "end": 92.64
   },
   {
    "word": "this",
    "start": 92.64,
-   "end": 92.7
+   "end": 92.72
   },
   {
    "word": "actually",
-   "start": 92.7,
+   "start": 92.72,
    "end": 93
   },
   {
-   "word": "going",
+   "word": "gonna",
    "start": 93,
    "end": 93.14
   },
   {
-   "word": "to",
-   "start": 93.14,
-   "end": 93.16
-  },
-  {
    "word": "work?",
-   "start": 93.16,
-   "end": 93.42
+   "start": 93.14,
+   "end": 93.68
   },
   {
    "word": "The",
-   "start": 95.66,
-   "end": 95.8
+   "start": 95.54,
+   "end": 95.84
   },
   {
    "word": "stars",
-   "start": 95.8,
-   "end": 96.12
+   "start": 95.84,
+   "end": 96.14
   },
   {
    "word": "are",
-   "start": 96.12,
-   "end": 96.3
+   "start": 96.14,
+   "end": 96.34
   },
   {
-   "word": "red.",
-   "start": 96.3,
-   "end": 96.7
+   "word": "red!",
+   "start": 96.34,
+   "end": 96.78
   },
   {
    "word": "Yeah,",
-   "start": 96.94,
-   "end": 97.46
+   "start": 96.24,
+   "end": 97.52
   },
   {
    "word": "I'm",
-   "start": 97.46,
+   "start": 97.52,
    "end": 97.6
   },
   {
-   "word": "going",
+   "word": "gonna",
    "start": 97.6,
-   "end": 97.68
-  },
-  {
-   "word": "to",
-   "start": 97.68,
    "end": 97.72
   },
   {
@@ -1745,92 +1740,22 @@
   {
    "word": "me",
    "start": 97.84,
-   "end": 97.98
+   "end": 98
   },
   {
    "word": "a",
-   "start": 97.98,
+   "start": 98,
    "end": 98.22
   },
   {
-   "word": "cig,",
+   "word": "cig",
    "start": 98.22,
-   "end": 98.56
+   "end": 98.42
   },
   {
    "word": "boy.",
-   "start": 98.56,
-   "end": 98.8
-  },
-  {
-   "word": "Oh,",
-   "start": 99.2,
-   "end": 99.44
-  },
-  {
-   "word": "that's",
-   "start": 99.44,
-   "end": 99.62
-  },
-  {
-   "word": "a",
-   "start": 99.62,
-   "end": 99.72
-  },
-  {
-   "word": "well-deserved",
-   "start": 99.72,
-   "end": 100.24
-  },
-  {
-   "word": "cig.",
-   "start": 100.24,
-   "end": 100.68
-  },
-  {
-   "word": "Oh,",
-   "start": 101.5,
-   "end": 101.84
-  },
-  {
-   "word": "yeah.",
-   "start": 101.84,
-   "end": 102
-  },
-  {
-   "word": "And",
-   "start": 102.14,
-   "end": 102.34
-  },
-  {
-   "word": "my",
-   "start": 102.34,
-   "end": 102.44
-  },
-  {
-   "word": "girl's",
-   "start": 102.44,
-   "end": 102.88
-  },
-  {
-   "word": "here.",
-   "start": 102.88,
-   "end": 103.04
-  },
-  {
-   "word": "What's",
-   "start": 103.08,
-   "end": 103.34
-  },
-  {
-   "word": "up,",
-   "start": 103.34,
-   "end": 103.6
-  },
-  {
-   "word": "babe?",
-   "start": 103.6,
-   "end": 103.8
+   "start": 98.42,
+   "end": 99.58
   }
  ]
 }

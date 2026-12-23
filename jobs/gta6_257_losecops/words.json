@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 59.0,
+ "end": 57.15,
  "words": [
   {
    "word": "This",
@@ -540,16 +540,16 @@
   {
    "word": "this",
    "start": 31.02,
-   "end": 31.12
+   "end": 31.14
   },
   {
    "word": "guy's",
-   "start": 31.12,
-   "end": 31.42
+   "start": 31.14,
+   "end": 31.44
   },
   {
    "word": "still",
-   "start": 31.42,
+   "start": 31.44,
    "end": 31.64
   },
   {
@@ -564,7 +564,7 @@
   },
   {
    "word": "God",
-   "start": 32.32,
+   "start": 32.36,
    "end": 32.68
   },
   {
@@ -590,7 +590,7 @@
   {
    "word": "time.",
    "start": 33.76,
-   "end": 34.12
+   "end": 34.14
   },
   {
    "word": "Let's",
@@ -613,7 +613,7 @@
    "end": 34.68
   },
   {
-   "word": "Beals",
+   "word": "Bills",
    "start": 34.68,
    "end": 34.82
   },
@@ -625,11 +625,11 @@
   {
    "word": "quick.",
    "start": 35.06,
-   "end": 35.8
+   "end": 35.58
   },
   {
    "word": "Yeah,",
-   "start": 36.76,
+   "start": 36.74,
    "end": 36.98
   },
   {
@@ -645,12 +645,12 @@
   {
    "word": "it,",
    "start": 37.34,
-   "end": 37.56
+   "end": 37.58
   },
   {
    "word": "Karen.",
-   "start": 37.56,
-   "end": 37.9
+   "start": 37.58,
+   "end": 37.86
   },
   {
    "word": "All",
@@ -680,11 +680,11 @@
   {
    "word": "you",
    "start": 38.88,
-   "end": 39.02
+   "end": 39.04
   },
   {
    "word": "have",
-   "start": 39.02,
+   "start": 39.04,
    "end": 39.16
   },
   {
@@ -735,11 +735,11 @@
   {
    "word": "outside,",
    "start": 41.28,
-   "end": 41.96
+   "end": 42
   },
   {
    "word": "change",
-   "start": 41.54,
+   "start": 41.52,
    "end": 42.34
   },
   {
@@ -764,7 +764,7 @@
   },
   {
    "word": "the",
-   "start": 43.32,
+   "start": 43.3,
    "end": 43.96
   },
   {
@@ -805,11 +805,11 @@
   {
    "word": "now.",
    "start": 45.3,
-   "end": 45.7
+   "end": 45.68
   },
   {
    "word": "No",
-   "start": 45.32,
+   "start": 45.3,
    "end": 46
   },
   {
@@ -834,32 +834,32 @@
   },
   {
    "word": "And",
-   "start": 47.2,
-   "end": 47.82
+   "start": 47.18,
+   "end": 47.8
   },
   {
    "word": "we're",
-   "start": 47.82,
+   "start": 47.8,
    "end": 47.9
   },
   {
    "word": "just",
    "start": 47.9,
-   "end": 48.04
+   "end": 48.02
   },
   {
    "word": "gonna",
-   "start": 48.04,
+   "start": 48.02,
    "end": 48.12
   },
   {
    "word": "walk",
    "start": 48.12,
-   "end": 48.38
+   "end": 48.36
   },
   {
    "word": "by",
-   "start": 48.38,
+   "start": 48.36,
    "end": 48.54
   },
   {
@@ -874,7 +874,7 @@
   },
   {
    "word": "to",
-   "start": 48.56,
+   "start": 48.54,
    "end": 49.14
   },
   {
@@ -905,31 +905,31 @@
   {
    "word": "works.",
    "start": 49.94,
-   "end": 50.46
+   "end": 50.44
   },
   {
    "word": "Yo,",
-   "start": 50.14,
-   "end": 50.88
+   "start": 50.12,
+   "end": 50.92
   },
   {
    "word": "what's",
-   "start": 50.88,
+   "start": 50.92,
    "end": 51.08
   },
   {
    "word": "up",
    "start": 51.08,
-   "end": 51.24
+   "end": 51.22
   },
   {
    "word": "officers?",
-   "start": 51.24,
-   "end": 51.98
+   "start": 51.22,
+   "end": 52
   },
   {
    "word": "Yeah,",
-   "start": 51.34,
+   "start": 51.32,
    "end": 52.3
   },
   {
@@ -965,11 +965,11 @@
   {
    "word": "white",
    "start": 53.48,
-   "end": 53.86
+   "end": 53.88
   },
   {
    "word": "male",
-   "start": 53.86,
+   "start": 53.88,
    "end": 54.16
   },
   {
@@ -1014,48 +1014,23 @@
   },
   {
    "word": "like",
-   "start": 55.76,
+   "start": 55.82,
    "end": 56.34
   },
   {
    "word": "robbing",
    "start": 56.34,
-   "end": 56.66
+   "end": 56.64
   },
   {
    "word": "the",
-   "start": 56.66,
+   "start": 56.64,
    "end": 56.78
   },
   {
    "word": "bank.",
    "start": 56.78,
-   "end": 57.26
-  },
-  {
-   "word": "Yeah,",
-   "start": 57.26,
-   "end": 58.16
-  },
-  {
-   "word": "y'all",
-   "start": 58.16,
-   "end": 58.28
-  },
-  {
-   "word": "go",
-   "start": 58.28,
-   "end": 58.42
-  },
-  {
-   "word": "get",
-   "start": 58.42,
-   "end": 58.66
-  },
-  {
-   "word": "him.",
-   "start": 58.66,
-   "end": 59.22
+   "end": 57.58
   }
  ]
 }

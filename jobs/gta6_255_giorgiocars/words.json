@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 69.127,
+ "end": 63.2,
  "words": [
   {
    "word": "So",
@@ -1160,11 +1160,11 @@
   {
    "word": "and",
    "start": 55.28,
-   "end": 55.46
+   "end": 55.44
   },
   {
    "word": "he",
-   "start": 55.46,
+   "start": 55.44,
    "end": 55.54
   },
   {
@@ -1175,11 +1175,11 @@
   {
    "word": "be",
    "start": 55.82,
-   "end": 56
+   "end": 55.98
   },
   {
    "word": "able",
-   "start": 56,
+   "start": 55.98,
    "end": 56.18
   },
   {
@@ -1208,98 +1208,98 @@
    "end": 57.28
   },
   {
-   "word": "here.",
+   "word": "here",
    "start": 57.28,
-   "end": 57.6
+   "end": 57.48
   },
   {
-   "word": "Oh",
-   "start": 57.54,
-   "end": 57.72
+   "word": "oh",
+   "start": 57.48,
+   "end": 57.7
   },
   {
    "word": "my",
-   "start": 57.72,
-   "end": 57.84
+   "start": 57.7,
+   "end": 57.86
   },
   {
-   "word": "God,",
-   "start": 57.84,
-   "end": 58.08
+   "word": "god",
+   "start": 57.86,
+   "end": 58.04
   },
   {
    "word": "he",
-   "start": 58.08,
-   "end": 58.18
+   "start": 58.04,
+   "end": 58.2
   },
   {
    "word": "actually",
-   "start": 58.18,
-   "end": 58.44
+   "start": 58.2,
+   "end": 58.4
   },
   {
    "word": "brought",
-   "start": 58.44,
+   "start": 58.4,
    "end": 58.72
   },
   {
-   "word": "it.",
+   "word": "it",
    "start": 58.72,
-   "end": 58.88
+   "end": 58.84
   },
   {
-   "word": "Now",
+   "word": "now",
    "start": 58.84,
-   "end": 58.98
+   "end": 58.96
   },
   {
    "word": "you",
-   "start": 58.98,
-   "end": 59.06
+   "start": 58.96,
+   "end": 59.08
   },
   {
-   "word": "can",
-   "start": 59.06,
-   "end": 59.18
+   "word": "could",
+   "start": 59.08,
+   "end": 59.2
   },
   {
    "word": "just",
-   "start": 59.18,
-   "end": 59.32
+   "start": 59.2,
+   "end": 59.36
   },
   {
    "word": "take",
-   "start": 59.32,
-   "end": 59.6
+   "start": 58.86,
+   "end": 59.62
   },
   {
    "word": "a",
-   "start": 59.6,
-   "end": 59.76
+   "start": 59.62,
+   "end": 59.78
   },
   {
    "word": "tough",
-   "start": 59.76,
-   "end": 59.9
+   "start": 59.78,
+   "end": 59.92
   },
   {
    "word": "paint",
-   "start": 59.9,
-   "end": 60.18
+   "start": 59.92,
+   "end": 60.16
   },
   {
-   "word": "spray.",
-   "start": 60.18,
-   "end": 60.74
+   "word": "spray",
+   "start": 60.16,
+   "end": 60.52
   },
   {
-   "word": "Now",
-   "start": 60.6,
-   "end": 60.8
+   "word": "now",
+   "start": 60.52,
+   "end": 60.78
   },
   {
    "word": "you",
-   "start": 60.8,
+   "start": 60.78,
    "end": 60.88
   },
   {
@@ -1318,169 +1318,34 @@
    "end": 61.4
   },
   {
-   "word": "Inferno",
+   "word": "furnace",
    "start": 61.4,
-   "end": 61.62
+   "end": 61.64
   },
   {
-   "word": "for $34,000.",
-   "start": 61.62,
-   "end": 63.02
+   "word": "for",
+   "start": 61.64,
+   "end": 61.88
   },
   {
-   "word": "Now",
-   "start": 63.24,
-   "end": 63.38
+   "word": "thirty",
+   "start": 61.88,
+   "end": 62.04
   },
   {
-   "word": "we",
-   "start": 63.38,
-   "end": 63.52
+   "word": "four",
+   "start": 62.04,
+   "end": 62.36
   },
   {
-   "word": "just",
-   "start": 63.52,
-   "end": 63.6
+   "word": "thousand",
+   "start": 62.36,
+   "end": 62.64
   },
   {
-   "word": "got",
-   "start": 63.6,
-   "end": 63.68
-  },
-  {
-   "word": "to",
-   "start": 63.68,
-   "end": 63.7
-  },
-  {
-   "word": "do",
-   "start": 63.7,
-   "end": 63.84
-  },
-  {
-   "word": "the",
-   "start": 63.84,
-   "end": 64
-  },
-  {
-   "word": "same",
-   "start": 64,
-   "end": 64.2
-  },
-  {
-   "word": "thing",
-   "start": 64.2,
-   "end": 64.36
-  },
-  {
-   "word": "with",
-   "start": 64.36,
-   "end": 64.5
-  },
-  {
-   "word": "the",
-   "start": 64.5,
-   "end": 64.66
-  },
-  {
-   "word": "Zorusso.",
-   "start": 64.66,
-   "end": 65.16
-  },
-  {
-   "word": "Now",
-   "start": 65.16,
-   "end": 65.28
-  },
-  {
-   "word": "we're",
-   "start": 65.28,
-   "end": 65.46
-  },
-  {
-   "word": "going",
-   "start": 65.46,
-   "end": 65.48
-  },
-  {
-   "word": "to",
-   "start": 65.48,
-   "end": 65.5
-  },
-  {
-   "word": "leave",
-   "start": 65.5,
-   "end": 65.64
-  },
-  {
-   "word": "Jason",
-   "start": 65.64,
-   "end": 65.9
-  },
-  {
-   "word": "inside.",
-   "start": 65.9,
-   "end": 66.46
-  },
-  {
-   "word": "And",
-   "start": 66.62,
-   "end": 66.8
-  },
-  {
-   "word": "now",
-   "start": 66.8,
-   "end": 66.94
-  },
-  {
-   "word": "Jason",
-   "start": 66.94,
-   "end": 67.22
-  },
-  {
-   "word": "will",
-   "start": 67.22,
-   "end": 67.42
-  },
-  {
-   "word": "be",
-   "start": 67.42,
-   "end": 67.56
-  },
-  {
-   "word": "the",
-   "start": 67.56,
-   "end": 67.72
-  },
-  {
-   "word": "Zorusso.",
-   "start": 67.72,
-   "end": 68.2
-  },
-  {
-   "word": "You",
-   "start": 68.1,
-   "end": 68.22
-  },
-  {
-   "word": "can",
-   "start": 68.22,
-   "end": 68.32
-  },
-  {
-   "word": "register",
-   "start": 68.32,
-   "end": 68.68
-  },
-  {
-   "word": "it",
-   "start": 68.68,
-   "end": 68.88
-  },
-  {
-   "word": "too.",
-   "start": 68.88,
-   "end": 69.08
+   "word": "dollars",
+   "start": 62.64,
+   "end": 63.04
   }
  ]
 }
