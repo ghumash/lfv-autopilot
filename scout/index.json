@@ -4358,9 +4358,10 @@
   "url": "https://www.instagram.com/reel/DhOrVSjvLGb/"
  },
  "ig_DhKAWaPiRQZ": {
-  "status": "skip: duplicate of gta6_228_secretbank (same truck-squeeze Sin Frontera bank glitch)",
-  "found": "2026-12-22T06:04:03+00:00",
-  "url": "https://www.instagram.com/reel/DhKAWaPiRQZ/"
+  "status": "new",
+  "found": "2026-12-23T02:11:15+00:00",
+  "url": "https://www.instagram.com/reel/DhKAWaPiRQZ/",
+  "again": true
  },
  "ig_DhMpqFaCiwE": {
   "status": "taken: gta6_253_lambo (stock fill, trimmed)",
@@ -4371,5 +4372,30 @@
   "status": "skip: 166 s mid-heist tutorial, starts mid-guide, 0.0x view of 3x usual; no strong payoff",
   "found": "2026-12-22T06:04:03+00:00",
   "url": "https://www.instagram.com/reel/DhMhrkBO2yb/"
+ },
+ "ig_DhPY6Mcia-9": {
+  "status": "new",
+  "found": "2026-12-23T02:11:15+00:00",
+  "url": "https://www.instagram.com/reel/DhPY6Mcia-9/"
+ },
+ "ig_DhPVbaxBvYT": {
+  "status": "new",
+  "found": "2026-12-23T02:11:15+00:00",
+  "url": "https://www.instagram.com/reel/DhPVbaxBvYT/"
+ },
+ "ig_DhPVfBlBYBB": {
+  "status": "new",
+  "found": "2026-12-23T02:11:15+00:00",
+  "url": "https://www.instagram.com/reel/DhPVfBlBYBB/"
+ },
+ "ig_DhQsF6jRSSS": {
+  "status": "new",
+  "found": "2026-12-23T02:11:15+00:00",
+  "url": "https://www.instagram.com/reel/DhQsF6jRSSS/"
+ },
+ "ig_DhMhaJ4ucOZ": {
+  "status": "new",
+  "found": "2026-12-23T02:11:15+00:00",
+  "url": "https://www.instagram.com/reel/DhMhaJ4ucOZ/"
  }
 }
