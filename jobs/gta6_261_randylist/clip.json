@@ -1,20 +1,38 @@
 {
  "src_asset": "ig_DhSBD9DiQXb.mp4",
- "prep": {"game": "0,560,720,720", "cam": "110,60,440,330", "clean": []},
+ "prep": {
+  "game": "0,560,720,720",
+  "cam": "110,60,440,330",
+  "clean": []
+ },
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 64.6,
+ "end": 60.6,
  "streamer": "nixstahh",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DhSBD9DiQXb/",
  "clip_no": 261,
  "hook": "Finish *Randy's list* fast in GTA 6",
- "punches": [3.5, 49.3, 55.1],
- "title": "How to Finish RANDY'S LIST Fast + Free Tempesta in GTA 6 🏎️",
+ "punches": [
+  3.5,
+  49.3,
+  55.1
+ ],
+ "title": "How to Finish RANDY'S LIST Fast + Free Tempesta in GTA 6 \ud83c\udfce\ufe0f",
  "mute_music": "keep_sfx",
  "tighten": false,
  "game_center_x": 960,
  "word_fixes": {},
- "cover": {"text": "FREE *TEMPESTA*", "t": 4.5}
+ "cover": {
+  "text": "FREE *TEMPESTA*",
+  "t": 4.5
+ },
+ "cuts": [
+  [
+   43.55,
+   45.65
+  ]
+ ],
+ "trim_reason": "source 64.6 s is over the 60 s limit; cut a redundant sentence over a sky shot and the dealership-address tail, ending on the Tempesta payoff"
 }
