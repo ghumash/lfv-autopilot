@@ -8,7 +8,7 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 59.1,
+ "end": 57.15,
  "streamer": "itshipe_",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DhPVbaxBvYT/",
@@ -27,5 +27,6 @@
  "cover": {
   "text": "LOSE THE *COPS*",
   "t": 25.0
- }
+ },
+ "trim_reason": "source file cuts off the last word 'him' mid-syllable; end on the complete phrase 'robbing the bank'"
 }

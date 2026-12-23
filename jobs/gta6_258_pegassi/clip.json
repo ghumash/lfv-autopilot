@@ -8,15 +8,15 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 91.8,
+ "end": 85.5,
  "streamer": "1chr1zz",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DhQsF6jRSSS/",
  "clip_no": 258,
  "hook": "How to steal the *1 of 1* Pegassi",
  "punches": [
-  19.1,
   45.0,
+  66.2,
   73.7
  ],
  "title": "How to STEAL the 1 of 1 Pegassi Infernus in GTA 6 🔥",
@@ -26,6 +26,13 @@
  "word_fixes": {},
  "cover": {
   "text": "STEAL THE *1 OF 1*",
-  "t": 47.0
- }
+  "t": 50.0
+ },
+ "cuts": [
+  [
+   7.7,
+   34.5
+  ]
+ ],
+ "trim_reason": "92 s source, over the 60 s limit; cut location talk and forklift grab, keep the steal/register steps"
 }

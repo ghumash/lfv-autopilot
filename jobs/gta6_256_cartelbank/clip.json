@@ -8,7 +8,7 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 61.7,
+ "end": 58.4,
  "streamer": "nixstahh",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DhKAWaPiRQZ/",
@@ -27,5 +27,6 @@
  "cover": {
   "text": "ROB THE *BANK* AGAIN",
   "t": 26.0
- }
+ },
+ "trim_reason": "61.7 s source, over the 60 s limit; drop the closing map-location line, end on 'drive away'"
 }

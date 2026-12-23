@@ -8,7 +8,7 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 98.1,
+ "end": 98.0,
  "streamer": "stractgaming",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DhMhaJ4ucOZ/",
@@ -26,6 +26,17 @@
  "word_fixes": {},
  "cover": {
   "text": "SNITCHED ON *THE GANG*",
-  "t": 37.0
- }
+  "t": 25.0
+ },
+ "cuts": [
+  [
+   4.6,
+   16.9
+  ],
+  [
+   61.0,
+   89.1
+  ]
+ ],
+ "trim_reason": "98 s source, over the 60 s limit; cut the throwing/running setup and the second cop-kill, keep the hideout raid and payoff"
 }

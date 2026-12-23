@@ -8,7 +8,7 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 104.1,
+ "end": 99.1,
  "streamer": "itshipe_",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DhPVfBlBYBB/",
@@ -26,6 +26,17 @@
  "word_fixes": {},
  "cover": {
   "text": "ROB A BANK *6 STARS*",
-  "t": 48.0
- }
+  "t": 30.0
+ },
+ "cuts": [
+  [
+   13.0,
+   45.2
+  ],
+  [
+   74.6,
+   83.1
+  ]
+ ],
+ "trim_reason": "104 s source, over the 60 s limit; cut mid-heist cop chaos and plane flight middle, keep rob, escape, landing, stars lost"
 }

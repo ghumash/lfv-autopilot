@@ -8,7 +8,7 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 69.2,
+ "end": 63.2,
  "streamer": "nixstahh",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DhPY6Mcia-9/",
@@ -26,6 +26,17 @@
  "word_fixes": {},
  "cover": {
   "text": "STEAL ALL *GIORGIO'S* CARS",
-  "t": 42.0
- }
+  "t": 36.0
+ },
+ "cuts": [
+  [
+   13.5,
+   16.3
+  ],
+  [
+   21.5,
+   24.8
+  ]
+ ],
+ "trim_reason": "69 s source, over the 60 s limit; cut a parachute tip and a short dead walk, ending after the register line"
 }
