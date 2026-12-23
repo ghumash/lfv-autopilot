@@ -25,7 +25,7 @@
  "game_center_x": 960,
  "word_fixes": {},
  "cover": {
-  "text": "ROB THE *BANK* AGAIN",
+  "text": "ROB THE *BANK*",
   "t": 26.0
  },
  "trim_reason": "61.7 s source, over the 60 s limit; drop the closing map-location line, end on 'drive away'"
