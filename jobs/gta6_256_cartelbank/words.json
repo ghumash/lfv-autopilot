@@ -1,0 +1,1271 @@
+{
+ "start": 0.0,
+ "end": 61.64,
+ "words": [
+  {
+   "word": "So",
+   "start": 0,
+   "end": 0.14
+  },
+  {
+   "word": "apparently",
+   "start": 0.14,
+   "end": 0.38
+  },
+  {
+   "word": "you",
+   "start": 0.38,
+   "end": 0.52
+  },
+  {
+   "word": "could",
+   "start": 0.52,
+   "end": 0.62
+  },
+  {
+   "word": "go",
+   "start": 0.62,
+   "end": 0.78
+  },
+  {
+   "word": "inside",
+   "start": 0.78,
+   "end": 1.08
+  },
+  {
+   "word": "and",
+   "start": 1.08,
+   "end": 1.24
+  },
+  {
+   "word": "rob",
+   "start": 1.24,
+   "end": 1.48
+  },
+  {
+   "word": "the",
+   "start": 1.48,
+   "end": 1.66
+  },
+  {
+   "word": "scene",
+   "start": 1.66,
+   "end": 1.88
+  },
+  {
+   "word": "from",
+   "start": 1.88,
+   "end": 2.1
+  },
+  {
+   "word": "Terra",
+   "start": 2.1,
+   "end": 2.32
+  },
+  {
+   "word": "Bank",
+   "start": 2.32,
+   "end": 2.76
+  },
+  {
+   "word": "even",
+   "start": 2.76,
+   "end": 3.14
+  },
+  {
+   "word": "after",
+   "start": 3.14,
+   "end": 3.76
+  },
+  {
+   "word": "the",
+   "start": 3.76,
+   "end": 4.18
+  },
+  {
+   "word": "Chapter",
+   "start": 4.18,
+   "end": 4.36
+  },
+  {
+   "word": "3",
+   "start": 4.36,
+   "end": 4.66
+  },
+  {
+   "word": "heist.",
+   "start": 4.66,
+   "end": 5.16
+  },
+  {
+   "word": "Now",
+   "start": 5.14,
+   "end": 5.3
+  },
+  {
+   "word": "first",
+   "start": 5.3,
+   "end": 5.6
+  },
+  {
+   "word": "you",
+   "start": 5.6,
+   "end": 5.82
+  },
+  {
+   "word": "want",
+   "start": 5.82,
+   "end": 5.94
+  },
+  {
+   "word": "to",
+   "start": 5.94,
+   "end": 6.02
+  },
+  {
+   "word": "get",
+   "start": 6.02,
+   "end": 6.12
+  },
+  {
+   "word": "a",
+   "start": 6.12,
+   "end": 6.26
+  },
+  {
+   "word": "truck",
+   "start": 6.26,
+   "end": 6.48
+  },
+  {
+   "word": "without",
+   "start": 6.48,
+   "end": 6.74
+  },
+  {
+   "word": "a",
+   "start": 6.74,
+   "end": 6.96
+  },
+  {
+   "word": "tow",
+   "start": 6.96,
+   "end": 7.22
+  },
+  {
+   "word": "hook",
+   "start": 7.22,
+   "end": 7.48
+  },
+  {
+   "word": "and",
+   "start": 7.48,
+   "end": 7.72
+  },
+  {
+   "word": "you",
+   "start": 7.72,
+   "end": 7.82
+  },
+  {
+   "word": "want",
+   "start": 7.82,
+   "end": 7.94
+  },
+  {
+   "word": "to",
+   "start": 7.94,
+   "end": 8.04
+  },
+  {
+   "word": "line",
+   "start": 8.04,
+   "end": 8.3
+  },
+  {
+   "word": "it",
+   "start": 8.3,
+   "end": 8.5
+  },
+  {
+   "word": "up",
+   "start": 8.5,
+   "end": 8.64
+  },
+  {
+   "word": "like",
+   "start": 8.64,
+   "end": 8.88
+  },
+  {
+   "word": "this",
+   "start": 8.88,
+   "end": 9.32
+  },
+  {
+   "word": "just",
+   "start": 9.32,
+   "end": 9.66
+  },
+  {
+   "word": "enough",
+   "start": 9.66,
+   "end": 10.06
+  },
+  {
+   "word": "so",
+   "start": 10.06,
+   "end": 10.3
+  },
+  {
+   "word": "that",
+   "start": 10.3,
+   "end": 10.4
+  },
+  {
+   "word": "you",
+   "start": 10.4,
+   "end": 10.48
+  },
+  {
+   "word": "have",
+   "start": 10.48,
+   "end": 10.6
+  },
+  {
+   "word": "a",
+   "start": 10.6,
+   "end": 10.72
+  },
+  {
+   "word": "little",
+   "start": 10.72,
+   "end": 11.08
+  },
+  {
+   "word": "bit",
+   "start": 11.08,
+   "end": 11.26
+  },
+  {
+   "word": "of",
+   "start": 11.26,
+   "end": 11.4
+  },
+  {
+   "word": "space",
+   "start": 11.4,
+   "end": 11.7
+  },
+  {
+   "word": "to",
+   "start": 11.7,
+   "end": 11.96
+  },
+  {
+   "word": "walk",
+   "start": 11.96,
+   "end": 12.16
+  },
+  {
+   "word": "behind",
+   "start": 12.16,
+   "end": 12.42
+  },
+  {
+   "word": "the",
+   "start": 12.42,
+   "end": 12.58
+  },
+  {
+   "word": "truck.",
+   "start": 12.58,
+   "end": 12.92
+  },
+  {
+   "word": "Okay",
+   "start": 13,
+   "end": 13.14
+  },
+  {
+   "word": "and",
+   "start": 13.14,
+   "end": 13.32
+  },
+  {
+   "word": "then",
+   "start": 13.32,
+   "end": 13.42
+  },
+  {
+   "word": "you",
+   "start": 13.42,
+   "end": 13.56
+  },
+  {
+   "word": "want",
+   "start": 13.56,
+   "end": 13.7
+  },
+  {
+   "word": "to",
+   "start": 13.7,
+   "end": 13.78
+  },
+  {
+   "word": "squeeze",
+   "start": 13.78,
+   "end": 14.14
+  },
+  {
+   "word": "in",
+   "start": 14.14,
+   "end": 14.48
+  },
+  {
+   "word": "between",
+   "start": 14.48,
+   "end": 14.74
+  },
+  {
+   "word": "the",
+   "start": 14.74,
+   "end": 15.3
+  },
+  {
+   "word": "truck.",
+   "start": 15.3,
+   "end": 16.06
+  },
+  {
+   "word": "You",
+   "start": 15.84,
+   "end": 15.98
+  },
+  {
+   "word": "want",
+   "start": 15.98,
+   "end": 16.04
+  },
+  {
+   "word": "to",
+   "start": 16.04,
+   "end": 16.06
+  },
+  {
+   "word": "open",
+   "start": 16.06,
+   "end": 16.26
+  },
+  {
+   "word": "up",
+   "start": 16.26,
+   "end": 16.38
+  },
+  {
+   "word": "the",
+   "start": 16.38,
+   "end": 16.54
+  },
+  {
+   "word": "tailgate",
+   "start": 16.54,
+   "end": 16.94
+  },
+  {
+   "word": "and",
+   "start": 16.94,
+   "end": 17.26
+  },
+  {
+   "word": "your",
+   "start": 17.26,
+   "end": 17.46
+  },
+  {
+   "word": "character",
+   "start": 17.46,
+   "end": 17.74
+  },
+  {
+   "word": "will",
+   "start": 17.74,
+   "end": 17.94
+  },
+  {
+   "word": "be",
+   "start": 17.94,
+   "end": 18.08
+  },
+  {
+   "word": "inside",
+   "start": 18.08,
+   "end": 18.54
+  },
+  {
+   "word": "of",
+   "start": 18.54,
+   "end": 18.78
+  },
+  {
+   "word": "it",
+   "start": 18.78,
+   "end": 18.84
+  },
+  {
+   "word": "like",
+   "start": 18.84,
+   "end": 19.04
+  },
+  {
+   "word": "this",
+   "start": 19.04,
+   "end": 19.42
+  },
+  {
+   "word": "glitch.",
+   "start": 19.42,
+   "end": 20.16
+  },
+  {
+   "word": "You",
+   "start": 19.8,
+   "end": 19.9
+  },
+  {
+   "word": "just",
+   "start": 19.9,
+   "end": 20.02
+  },
+  {
+   "word": "want",
+   "start": 20.02,
+   "end": 20.12
+  },
+  {
+   "word": "to",
+   "start": 20.12,
+   "end": 20.2
+  },
+  {
+   "word": "swap",
+   "start": 20.2,
+   "end": 20.4
+  },
+  {
+   "word": "characters",
+   "start": 20.4,
+   "end": 20.82
+  },
+  {
+   "word": "and",
+   "start": 20.82,
+   "end": 21.52
+  },
+  {
+   "word": "as",
+   "start": 21.52,
+   "end": 21.66
+  },
+  {
+   "word": "you",
+   "start": 21.66,
+   "end": 21.76
+  },
+  {
+   "word": "can",
+   "start": 21.76,
+   "end": 21.9
+  },
+  {
+   "word": "see",
+   "start": 21.9,
+   "end": 22.26
+  },
+  {
+   "word": "it",
+   "start": 22.26,
+   "end": 22.98
+  },
+  {
+   "word": "instantly",
+   "start": 22.98,
+   "end": 23.44
+  },
+  {
+   "word": "pushed",
+   "start": 23.44,
+   "end": 23.82
+  },
+  {
+   "word": "Lucia",
+   "start": 23.82,
+   "end": 24.14
+  },
+  {
+   "word": "inside",
+   "start": 24.14,
+   "end": 24.74
+  },
+  {
+   "word": "of",
+   "start": 24.74,
+   "end": 25.14
+  },
+  {
+   "word": "the",
+   "start": 25.14,
+   "end": 25.24
+  },
+  {
+   "word": "bank",
+   "start": 25.24,
+   "end": 25.52
+  },
+  {
+   "word": "bro.",
+   "start": 25.52,
+   "end": 25.84
+  },
+  {
+   "word": "It",
+   "start": 25.76,
+   "end": 25.88
+  },
+  {
+   "word": "actually",
+   "start": 25.88,
+   "end": 26.18
+  },
+  {
+   "word": "worked.",
+   "start": 26.18,
+   "end": 26.6
+  },
+  {
+   "word": "Let's",
+   "start": 26.68,
+   "end": 26.82
+  },
+  {
+   "word": "see",
+   "start": 26.82,
+   "end": 26.9
+  },
+  {
+   "word": "how",
+   "start": 26.9,
+   "end": 27
+  },
+  {
+   "word": "much",
+   "start": 27,
+   "end": 27.14
+  },
+  {
+   "word": "money",
+   "start": 27.14,
+   "end": 27.38
+  },
+  {
+   "word": "we",
+   "start": 27.38,
+   "end": 27.6
+  },
+  {
+   "word": "could",
+   "start": 27.6,
+   "end": 27.72
+  },
+  {
+   "word": "make",
+   "start": 27.72,
+   "end": 27.88
+  },
+  {
+   "word": "though.",
+   "start": 27.88,
+   "end": 28.42
+  },
+  {
+   "word": "You",
+   "start": 27.6,
+   "end": 28.24
+  },
+  {
+   "word": "think",
+   "start": 28.24,
+   "end": 28.32
+  },
+  {
+   "word": "we",
+   "start": 28.32,
+   "end": 28.44
+  },
+  {
+   "word": "could",
+   "start": 28.44,
+   "end": 28.58
+  },
+  {
+   "word": "go",
+   "start": 28.58,
+   "end": 28.7
+  },
+  {
+   "word": "to",
+   "start": 28.7,
+   "end": 28.82
+  },
+  {
+   "word": "the",
+   "start": 28.82,
+   "end": 28.94
+  },
+  {
+   "word": "vault?",
+   "start": 28.94,
+   "end": 29.3
+  },
+  {
+   "word": "This",
+   "start": 29.26,
+   "end": 29.52
+  },
+  {
+   "word": "wasn't",
+   "start": 29.52,
+   "end": 29.76
+  },
+  {
+   "word": "even",
+   "start": 29.76,
+   "end": 29.94
+  },
+  {
+   "word": "a",
+   "start": 29.94,
+   "end": 30.08
+  },
+  {
+   "word": "place",
+   "start": 30.08,
+   "end": 30.28
+  },
+  {
+   "word": "you",
+   "start": 30.28,
+   "end": 30.46
+  },
+  {
+   "word": "could",
+   "start": 30.46,
+   "end": 30.6
+  },
+  {
+   "word": "go",
+   "start": 30.6,
+   "end": 30.72
+  },
+  {
+   "word": "to",
+   "start": 30.72,
+   "end": 30.94
+  },
+  {
+   "word": "during",
+   "start": 30.94,
+   "end": 31.18
+  },
+  {
+   "word": "the",
+   "start": 31.18,
+   "end": 31.4
+  },
+  {
+   "word": "campaign.",
+   "start": 31.4,
+   "end": 32.36
+  },
+  {
+   "word": "$10,000",
+   "start": 32.36,
+   "end": 33.04
+  },
+  {
+   "word": "in",
+   "start": 33.04,
+   "end": 33.5
+  },
+  {
+   "word": "one",
+   "start": 33.5,
+   "end": 33.7
+  },
+  {
+   "word": "safe?",
+   "start": 33.7,
+   "end": 34.32
+  },
+  {
+   "word": "More",
+   "start": 34.2,
+   "end": 34.38
+  },
+  {
+   "word": "money.",
+   "start": 34.38,
+   "end": 34.76
+  },
+  {
+   "word": "Another",
+   "start": 34.88,
+   "end": 35.18
+  },
+  {
+   "word": "safe,",
+   "start": 35.18,
+   "end": 35.8
+  },
+  {
+   "word": "guys.",
+   "start": 35.8,
+   "end": 35.96
+  },
+  {
+   "word": "Yo,",
+   "start": 36.3,
+   "end": 37
+  },
+  {
+   "word": "dude,",
+   "start": 37,
+   "end": 37.14
+  },
+  {
+   "word": "we're",
+   "start": 37.14,
+   "end": 37.28
+  },
+  {
+   "word": "already",
+   "start": 37.28,
+   "end": 37.46
+  },
+  {
+   "word": "at $19,000.",
+   "start": 37.46,
+   "end": 38.54
+  },
+  {
+   "word": "Oh",
+   "start": 39.04,
+   "end": 39.2
+  },
+  {
+   "word": "my",
+   "start": 39.2,
+   "end": 39.4
+  },
+  {
+   "word": "gosh.",
+   "start": 39.4,
+   "end": 39.92
+  },
+  {
+   "word": "This",
+   "start": 39.96,
+   "end": 40.14
+  },
+  {
+   "word": "is",
+   "start": 40.14,
+   "end": 40.18
+  },
+  {
+   "word": "the",
+   "start": 40.18,
+   "end": 40.3
+  },
+  {
+   "word": "fourth",
+   "start": 40.3,
+   "end": 40.58
+  },
+  {
+   "word": "safe",
+   "start": 40.58,
+   "end": 40.86
+  },
+  {
+   "word": "in",
+   "start": 40.86,
+   "end": 41
+  },
+  {
+   "word": "here,",
+   "start": 41,
+   "end": 41.2
+  },
+  {
+   "word": "bro.",
+   "start": 41.2,
+   "end": 41.4
+  },
+  {
+   "word": "Wait,",
+   "start": 41.36,
+   "end": 41.5
+  },
+  {
+   "word": "can",
+   "start": 41.5,
+   "end": 41.72
+  },
+  {
+   "word": "we",
+   "start": 41.72,
+   "end": 41.84
+  },
+  {
+   "word": "take",
+   "start": 41.84,
+   "end": 42.1
+  },
+  {
+   "word": "the",
+   "start": 42.1,
+   "end": 42.26
+  },
+  {
+   "word": "elevator",
+   "start": 42.26,
+   "end": 42.52
+  },
+  {
+   "word": "down",
+   "start": 42.52,
+   "end": 42.88
+  },
+  {
+   "word": "to",
+   "start": 42.88,
+   "end": 43
+  },
+  {
+   "word": "the",
+   "start": 43,
+   "end": 43.06
+  },
+  {
+   "word": "vault?",
+   "start": 43.06,
+   "end": 43.28
+  },
+  {
+   "word": "No.",
+   "start": 44.42,
+   "end": 44.62
+  },
+  {
+   "word": "And",
+   "start": 45.24,
+   "end": 45.4
+  },
+  {
+   "word": "we",
+   "start": 45.4,
+   "end": 45.52
+  },
+  {
+   "word": "got",
+   "start": 45.52,
+   "end": 45.66
+  },
+  {
+   "word": "to",
+   "start": 45.66,
+   "end": 45.72
+  },
+  {
+   "word": "figure",
+   "start": 45.72,
+   "end": 45.92
+  },
+  {
+   "word": "out",
+   "start": 45.92,
+   "end": 46.02
+  },
+  {
+   "word": "how",
+   "start": 46.02,
+   "end": 46.12
+  },
+  {
+   "word": "to",
+   "start": 46.12,
+   "end": 46.22
+  },
+  {
+   "word": "get",
+   "start": 46.22,
+   "end": 46.32
+  },
+  {
+   "word": "inside",
+   "start": 46.32,
+   "end": 46.6
+  },
+  {
+   "word": "the",
+   "start": 46.6,
+   "end": 46.76
+  },
+  {
+   "word": "vault,",
+   "start": 46.76,
+   "end": 47.1
+  },
+  {
+   "word": "guys.",
+   "start": 47.1,
+   "end": 47.32
+  },
+  {
+   "word": "And",
+   "start": 47.5,
+   "end": 47.64
+  },
+  {
+   "word": "now",
+   "start": 47.64,
+   "end": 47.78
+  },
+  {
+   "word": "once",
+   "start": 47.78,
+   "end": 48.04
+  },
+  {
+   "word": "you",
+   "start": 48.04,
+   "end": 48.2
+  },
+  {
+   "word": "want",
+   "start": 48.2,
+   "end": 48.32
+  },
+  {
+   "word": "to",
+   "start": 48.32,
+   "end": 48.44
+  },
+  {
+   "word": "leave,",
+   "start": 48.44,
+   "end": 49.06
+  },
+  {
+   "word": "all",
+   "start": 49.06,
+   "end": 49.2
+  },
+  {
+   "word": "you",
+   "start": 49.2,
+   "end": 49.28
+  },
+  {
+   "word": "got",
+   "start": 49.28,
+   "end": 49.4
+  },
+  {
+   "word": "to",
+   "start": 49.4,
+   "end": 49.46
+  },
+  {
+   "word": "do",
+   "start": 49.46,
+   "end": 49.6
+  },
+  {
+   "word": "is",
+   "start": 49.6,
+   "end": 49.72
+  },
+  {
+   "word": "split",
+   "start": 49.72,
+   "end": 50.02
+  },
+  {
+   "word": "up.",
+   "start": 50.02,
+   "end": 50.44
+  },
+  {
+   "word": "And",
+   "start": 50.36,
+   "end": 50.5
+  },
+  {
+   "word": "then",
+   "start": 50.5,
+   "end": 50.6
+  },
+  {
+   "word": "you",
+   "start": 50.6,
+   "end": 50.72
+  },
+  {
+   "word": "just",
+   "start": 50.72,
+   "end": 50.88
+  },
+  {
+   "word": "want",
+   "start": 50.88,
+   "end": 50.98
+  },
+  {
+   "word": "to",
+   "start": 50.98,
+   "end": 51.1
+  },
+  {
+   "word": "regroup",
+   "start": 51.1,
+   "end": 51.46
+  },
+  {
+   "word": "with",
+   "start": 51.46,
+   "end": 51.68
+  },
+  {
+   "word": "Jason",
+   "start": 51.68,
+   "end": 51.9
+  },
+  {
+   "word": "and",
+   "start": 51.9,
+   "end": 52.34
+  },
+  {
+   "word": "just",
+   "start": 52.34,
+   "end": 52.58
+  },
+  {
+   "word": "swap",
+   "start": 52.58,
+   "end": 52.8
+  },
+  {
+   "word": "over",
+   "start": 52.8,
+   "end": 53.02
+  },
+  {
+   "word": "to",
+   "start": 53.02,
+   "end": 53.22
+  },
+  {
+   "word": "him.",
+   "start": 53.22,
+   "end": 53.34
+  },
+  {
+   "word": "And",
+   "start": 53.48,
+   "end": 53.66
+  },
+  {
+   "word": "he",
+   "start": 53.66,
+   "end": 53.76
+  },
+  {
+   "word": "will",
+   "start": 53.76,
+   "end": 53.88
+  },
+  {
+   "word": "be",
+   "start": 53.88,
+   "end": 53.98
+  },
+  {
+   "word": "outside",
+   "start": 53.98,
+   "end": 54.36
+  },
+  {
+   "word": "of",
+   "start": 54.36,
+   "end": 54.56
+  },
+  {
+   "word": "the",
+   "start": 54.56,
+   "end": 54.62
+  },
+  {
+   "word": "bank.",
+   "start": 54.62,
+   "end": 55.26
+  },
+  {
+   "word": "And",
+   "start": 54.92,
+   "end": 55.06
+  },
+  {
+   "word": "just",
+   "start": 55.06,
+   "end": 55.24
+  },
+  {
+   "word": "leave",
+   "start": 55.24,
+   "end": 55.52
+  },
+  {
+   "word": "Lucia",
+   "start": 55.52,
+   "end": 55.78
+  },
+  {
+   "word": "inside",
+   "start": 55.78,
+   "end": 56.18
+  },
+  {
+   "word": "of",
+   "start": 56.18,
+   "end": 56.38
+  },
+  {
+   "word": "the",
+   "start": 56.38,
+   "end": 56.42
+  },
+  {
+   "word": "bank",
+   "start": 56.42,
+   "end": 56.64
+  },
+  {
+   "word": "by",
+   "start": 56.64,
+   "end": 56.84
+  },
+  {
+   "word": "herself,",
+   "start": 56.84,
+   "end": 57.24
+  },
+  {
+   "word": "drive",
+   "start": 57.24,
+   "end": 57.64
+  },
+  {
+   "word": "away.",
+   "start": 57.64,
+   "end": 57.9
+  },
+  {
+   "word": "This",
+   "start": 58.26,
+   "end": 58.4
+  },
+  {
+   "word": "is",
+   "start": 58.4,
+   "end": 58.6
+  },
+  {
+   "word": "where",
+   "start": 58.6,
+   "end": 58.74
+  },
+  {
+   "word": "the",
+   "start": 58.74,
+   "end": 58.88
+  },
+  {
+   "word": "bank",
+   "start": 58.88,
+   "end": 59.18
+  },
+  {
+   "word": "is",
+   "start": 59.18,
+   "end": 59.44
+  },
+  {
+   "word": "and",
+   "start": 59.44,
+   "end": 59.58
+  },
+  {
+   "word": "it's",
+   "start": 59.58,
+   "end": 59.74
+  },
+  {
+   "word": "gonna",
+   "start": 59.74,
+   "end": 59.78
+  },
+  {
+   "word": "be",
+   "start": 59.78,
+   "end": 59.94
+  },
+  {
+   "word": "right",
+   "start": 59.94,
+   "end": 60.26
+  },
+  {
+   "word": "here",
+   "start": 60.26,
+   "end": 60.48
+  },
+  {
+   "word": "in",
+   "start": 60.48,
+   "end": 60.62
+  },
+  {
+   "word": "the",
+   "start": 60.62,
+   "end": 60.7
+  },
+  {
+   "word": "middle",
+   "start": 60.7,
+   "end": 60.84
+  },
+  {
+   "word": "to",
+   "start": 60.84,
+   "end": 61.04
+  },
+  {
+   "word": "Cuesta",
+   "start": 61.04,
+   "end": 61.4
+  }
+ ]
+}
