@@ -1,0 +1,1361 @@
+{
+ "start": 0.0,
+ "end": 74.2,
+ "words": [
+  {
+   "word": "You",
+   "start": 0,
+   "end": 0.16
+  },
+  {
+   "word": "can",
+   "start": 0.16,
+   "end": 0.32
+  },
+  {
+   "word": "actually",
+   "start": 0.32,
+   "end": 0.56
+  },
+  {
+   "word": "steal",
+   "start": 0.56,
+   "end": 1
+  },
+  {
+   "word": "Draquan's",
+   "start": 1,
+   "end": 1.6
+  },
+  {
+   "word": "101",
+   "start": 1.6,
+   "end": 2.02
+  },
+  {
+   "word": "wide",
+   "start": 2.02,
+   "end": 2.58
+  },
+  {
+   "word": "body",
+   "start": 2.58,
+   "end": 2.86
+  },
+  {
+   "word": "dubsta,",
+   "start": 2.86,
+   "end": 3.4
+  },
+  {
+   "word": "and",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "word": "this",
+   "start": 3.68,
+   "end": 3.86
+  },
+  {
+   "word": "car",
+   "start": 3.86,
+   "end": 4.08
+  },
+  {
+   "word": "is",
+   "start": 4.08,
+   "end": 4.26
+  },
+  {
+   "word": "impossible",
+   "start": 4.26,
+   "end": 4.62
+  },
+  {
+   "word": "to",
+   "start": 4.62,
+   "end": 5.02
+  },
+  {
+   "word": "get",
+   "start": 5.02,
+   "end": 5.16
+  },
+  {
+   "word": "yourself",
+   "start": 5.16,
+   "end": 5.44
+  },
+  {
+   "word": "unless",
+   "start": 5.44,
+   "end": 5.78
+  },
+  {
+   "word": "you",
+   "start": 5.78,
+   "end": 5.98
+  },
+  {
+   "word": "do",
+   "start": 5.98,
+   "end": 6.1
+  },
+  {
+   "word": "this.",
+   "start": 6.1,
+   "end": 6.36
+  },
+  {
+   "word": "So",
+   "start": 6.42,
+   "end": 6.62
+  },
+  {
+   "word": "first",
+   "start": 6.62,
+   "end": 6.86
+  },
+  {
+   "word": "you",
+   "start": 6.86,
+   "end": 7
+  },
+  {
+   "word": "need",
+   "start": 7,
+   "end": 7.14
+  },
+  {
+   "word": "Billy's",
+   "start": 7.14,
+   "end": 7.58
+  },
+  {
+   "word": "Mallrats",
+   "start": 7.58,
+   "end": 7.96
+  },
+  {
+   "word": "mission,",
+   "start": 7.96,
+   "end": 8.52
+  },
+  {
+   "word": "and",
+   "start": 8.5,
+   "end": 8.64
+  },
+  {
+   "word": "you'll",
+   "start": 8.64,
+   "end": 8.74
+  },
+  {
+   "word": "know",
+   "start": 8.74,
+   "end": 8.86
+  },
+  {
+   "word": "you",
+   "start": 8.86,
+   "end": 9.04
+  },
+  {
+   "word": "got",
+   "start": 9.04,
+   "end": 9.2
+  },
+  {
+   "word": "it",
+   "start": 9.2,
+   "end": 9.32
+  },
+  {
+   "word": "when",
+   "start": 9.32,
+   "end": 9.46
+  },
+  {
+   "word": "he",
+   "start": 9.46,
+   "end": 9.58
+  },
+  {
+   "word": "texts",
+   "start": 9.58,
+   "end": 9.86
+  },
+  {
+   "word": "you",
+   "start": 9.86,
+   "end": 10.02
+  },
+  {
+   "word": "to",
+   "start": 10.02,
+   "end": 10.18
+  },
+  {
+   "word": "go",
+   "start": 10.18,
+   "end": 10.3
+  },
+  {
+   "word": "to",
+   "start": 10.3,
+   "end": 10.42
+  },
+  {
+   "word": "the",
+   "start": 10.42,
+   "end": 10.54
+  },
+  {
+   "word": "Ocala",
+   "start": 10.54,
+   "end": 10.96
+  },
+  {
+   "word": "parking",
+   "start": 10.96,
+   "end": 11.38
+  },
+  {
+   "word": "lot.",
+   "start": 11.38,
+   "end": 11.74
+  },
+  {
+   "word": "Now",
+   "start": 11.68,
+   "end": 11.82
+  },
+  {
+   "word": "to",
+   "start": 11.82,
+   "end": 11.92
+  },
+  {
+   "word": "trigger",
+   "start": 11.92,
+   "end": 12.16
+  },
+  {
+   "word": "this",
+   "start": 12.16,
+   "end": 12.3
+  },
+  {
+   "word": "mission,",
+   "start": 12.3,
+   "end": 12.68
+  },
+  {
+   "word": "you",
+   "start": 12.68,
+   "end": 12.7
+  },
+  {
+   "word": "need",
+   "start": 12.7,
+   "end": 12.84
+  },
+  {
+   "word": "to",
+   "start": 12.84,
+   "end": 12.96
+  },
+  {
+   "word": "meet",
+   "start": 12.96,
+   "end": 13.22
+  },
+  {
+   "word": "Raul's",
+   "start": 13.22,
+   "end": 13.62
+  },
+  {
+   "word": "crew",
+   "start": 13.62,
+   "end": 13.88
+  },
+  {
+   "word": "in",
+   "start": 13.88,
+   "end": 14.16
+  },
+  {
+   "word": "chapter",
+   "start": 14.16,
+   "end": 14.42
+  },
+  {
+   "word": "three,",
+   "start": 14.42,
+   "end": 14.98
+  },
+  {
+   "word": "and",
+   "start": 14.9,
+   "end": 15.08
+  },
+  {
+   "word": "also",
+   "start": 15.08,
+   "end": 15.3
+  },
+  {
+   "word": "do",
+   "start": 15.3,
+   "end": 15.58
+  },
+  {
+   "word": "Randy's",
+   "start": 15.58,
+   "end": 15.92
+  },
+  {
+   "word": "missions",
+   "start": 15.92,
+   "end": 16.18
+  },
+  {
+   "word": "until",
+   "start": 16.18,
+   "end": 16.48
+  },
+  {
+   "word": "you",
+   "start": 16.48,
+   "end": 16.6
+  },
+  {
+   "word": "unlock",
+   "start": 16.6,
+   "end": 16.8
+  },
+  {
+   "word": "the",
+   "start": 16.8,
+   "end": 16.98
+  },
+  {
+   "word": "key",
+   "start": 16.98,
+   "end": 17.14
+  },
+  {
+   "word": "cloner.",
+   "start": 17.14,
+   "end": 17.5
+  },
+  {
+   "word": "Next",
+   "start": 17.5,
+   "end": 17.7
+  },
+  {
+   "word": "you",
+   "start": 17.7,
+   "end": 17.82
+  },
+  {
+   "word": "need",
+   "start": 17.82,
+   "end": 17.94
+  },
+  {
+   "word": "to",
+   "start": 17.94,
+   "end": 18.02
+  },
+  {
+   "word": "go",
+   "start": 18.02,
+   "end": 18.12
+  },
+  {
+   "word": "to",
+   "start": 18.12,
+   "end": 18.22
+  },
+  {
+   "word": "the",
+   "start": 18.22,
+   "end": 18.36
+  },
+  {
+   "word": "real",
+   "start": 18.36,
+   "end": 18.56
+  },
+  {
+   "word": "estate",
+   "start": 18.56,
+   "end": 18.8
+  },
+  {
+   "word": "app,",
+   "start": 18.8,
+   "end": 19.22
+  },
+  {
+   "word": "and",
+   "start": 19.1,
+   "end": 19.24
+  },
+  {
+   "word": "make",
+   "start": 19.24,
+   "end": 19.5
+  },
+  {
+   "word": "sure",
+   "start": 19.5,
+   "end": 19.66
+  },
+  {
+   "word": "you",
+   "start": 19.66,
+   "end": 19.82
+  },
+  {
+   "word": "have",
+   "start": 19.82,
+   "end": 19.98
+  },
+  {
+   "word": "bought",
+   "start": 19.98,
+   "end": 20.3
+  },
+  {
+   "word": "the",
+   "start": 20.3,
+   "end": 20.5
+  },
+  {
+   "word": "Atlantic",
+   "start": 20.5,
+   "end": 21.02
+  },
+  {
+   "word": "Court",
+   "start": 21.02,
+   "end": 21.36
+  },
+  {
+   "word": "Garage.",
+   "start": 21.36,
+   "end": 21.96
+  },
+  {
+   "word": "And",
+   "start": 22.02,
+   "end": 22.24
+  },
+  {
+   "word": "now",
+   "start": 22.24,
+   "end": 22.4
+  },
+  {
+   "word": "here",
+   "start": 22.4,
+   "end": 22.8
+  },
+  {
+   "word": "is",
+   "start": 22.8,
+   "end": 22.9
+  },
+  {
+   "word": "the",
+   "start": 22.9,
+   "end": 23
+  },
+  {
+   "word": "mission",
+   "start": 23,
+   "end": 23.2
+  },
+  {
+   "word": "on",
+   "start": 23.2,
+   "end": 23.36
+  },
+  {
+   "word": "the",
+   "start": 23.36,
+   "end": 23.46
+  },
+  {
+   "word": "map.",
+   "start": 23.46,
+   "end": 23.68
+  },
+  {
+   "word": "Now",
+   "start": 23.8,
+   "end": 23.96
+  },
+  {
+   "word": "just",
+   "start": 23.96,
+   "end": 24.12
+  },
+  {
+   "word": "complete",
+   "start": 24.12,
+   "end": 24.56
+  },
+  {
+   "word": "the",
+   "start": 24.56,
+   "end": 24.7
+  },
+  {
+   "word": "robbery",
+   "start": 24.7,
+   "end": 24.98
+  },
+  {
+   "word": "as",
+   "start": 24.98,
+   "end": 25.32
+  },
+  {
+   "word": "normal.",
+   "start": 25.32,
+   "end": 25.72
+  },
+  {
+   "word": "And",
+   "start": 25.9,
+   "end": 26.08
+  },
+  {
+   "word": "during",
+   "start": 26.08,
+   "end": 26.24
+  },
+  {
+   "word": "this",
+   "start": 26.24,
+   "end": 26.44
+  },
+  {
+   "word": "escape",
+   "start": 26.44,
+   "end": 26.74
+  },
+  {
+   "word": "is",
+   "start": 26.74,
+   "end": 26.94
+  },
+  {
+   "word": "the",
+   "start": 26.94,
+   "end": 27.08
+  },
+  {
+   "word": "one",
+   "start": 27.08,
+   "end": 27.38
+  },
+  {
+   "word": "and",
+   "start": 27.38,
+   "end": 27.52
+  },
+  {
+   "word": "only",
+   "start": 27.52,
+   "end": 27.7
+  },
+  {
+   "word": "time",
+   "start": 27.7,
+   "end": 28.16
+  },
+  {
+   "word": "that",
+   "start": 28.16,
+   "end": 28.38
+  },
+  {
+   "word": "this",
+   "start": 28.38,
+   "end": 28.58
+  },
+  {
+   "word": "car",
+   "start": 28.58,
+   "end": 28.76
+  },
+  {
+   "word": "will",
+   "start": 28.76,
+   "end": 28.84
+  },
+  {
+   "word": "ever",
+   "start": 28.84,
+   "end": 29.06
+  },
+  {
+   "word": "spawn.",
+   "start": 29.06,
+   "end": 29.78
+  },
+  {
+   "word": "in",
+   "start": 29.52,
+   "end": 30.06
+  },
+  {
+   "word": "GT6.",
+   "start": 30.06,
+   "end": 31.04
+  },
+  {
+   "word": "Right",
+   "start": 31.04,
+   "end": 31.1
+  },
+  {
+   "word": "when",
+   "start": 31.1,
+   "end": 31.26
+  },
+  {
+   "word": "you",
+   "start": 31.26,
+   "end": 31.38
+  },
+  {
+   "word": "jump",
+   "start": 31.38,
+   "end": 31.56
+  },
+  {
+   "word": "this",
+   "start": 31.56,
+   "end": 31.76
+  },
+  {
+   "word": "ramp,",
+   "start": 31.76,
+   "end": 32.2
+  },
+  {
+   "word": "you're",
+   "start": 32.2,
+   "end": 33.04
+  },
+  {
+   "word": "going",
+   "start": 33.04,
+   "end": 33.12
+  },
+  {
+   "word": "to",
+   "start": 33.12,
+   "end": 33.24
+  },
+  {
+   "word": "see",
+   "start": 33.24,
+   "end": 33.36
+  },
+  {
+   "word": "the",
+   "start": 33.36,
+   "end": 33.5
+  },
+  {
+   "word": "wide",
+   "start": 33.5,
+   "end": 33.7
+  },
+  {
+   "word": "body",
+   "start": 33.7,
+   "end": 33.94
+  },
+  {
+   "word": "G-Wagon",
+   "start": 33.94,
+   "end": 34.28
+  },
+  {
+   "word": "right",
+   "start": 34.28,
+   "end": 34.58
+  },
+  {
+   "word": "here",
+   "start": 34.58,
+   "end": 34.76
+  },
+  {
+   "word": "on",
+   "start": 34.76,
+   "end": 34.86
+  },
+  {
+   "word": "the",
+   "start": 34.86,
+   "end": 34.9
+  },
+  {
+   "word": "right.",
+   "start": 34.9,
+   "end": 35.22
+  },
+  {
+   "word": "Oh",
+   "start": 34.56,
+   "end": 35.4
+  },
+  {
+   "word": "my",
+   "start": 35.4,
+   "end": 35.46
+  },
+  {
+   "word": "gosh,",
+   "start": 35.46,
+   "end": 35.78
+  },
+  {
+   "word": "we",
+   "start": 35.78,
+   "end": 35.8
+  },
+  {
+   "word": "need",
+   "start": 35.8,
+   "end": 36.12
+  },
+  {
+   "word": "to",
+   "start": 36.12,
+   "end": 36.32
+  },
+  {
+   "word": "steal",
+   "start": 36.32,
+   "end": 36.44
+  },
+  {
+   "word": "it.",
+   "start": 36.44,
+   "end": 36.88
+  },
+  {
+   "word": "So",
+   "start": 36.88,
+   "end": 37.36
+  },
+  {
+   "word": "now",
+   "start": 37.36,
+   "end": 37.44
+  },
+  {
+   "word": "you",
+   "start": 37.44,
+   "end": 37.6
+  },
+  {
+   "word": "just",
+   "start": 37.6,
+   "end": 37.78
+  },
+  {
+   "word": "want",
+   "start": 37.78,
+   "end": 37.94
+  },
+  {
+   "word": "to",
+   "start": 37.94,
+   "end": 38.08
+  },
+  {
+   "word": "shoot",
+   "start": 38.08,
+   "end": 39
+  },
+  {
+   "word": "the",
+   "start": 39,
+   "end": 39.3
+  },
+  {
+   "word": "dude",
+   "start": 39.3,
+   "end": 39.44
+  },
+  {
+   "word": "driving",
+   "start": 39.44,
+   "end": 39.8
+  },
+  {
+   "word": "it.",
+   "start": 39.8,
+   "end": 40.18
+  },
+  {
+   "word": "And",
+   "start": 42.12,
+   "end": 42.32
+  },
+  {
+   "word": "now",
+   "start": 42.32,
+   "end": 42.42
+  },
+  {
+   "word": "first",
+   "start": 42.42,
+   "end": 42.86
+  },
+  {
+   "word": "we",
+   "start": 42.86,
+   "end": 43.1
+  },
+  {
+   "word": "want",
+   "start": 43.1,
+   "end": 43.24
+  },
+  {
+   "word": "to",
+   "start": 43.24,
+   "end": 43.36
+  },
+  {
+   "word": "lose",
+   "start": 43.36,
+   "end": 43.5
+  },
+  {
+   "word": "the",
+   "start": 43.5,
+   "end": 43.68
+  },
+  {
+   "word": "cops.",
+   "start": 43.68,
+   "end": 44.16
+  },
+  {
+   "word": "And",
+   "start": 44.16,
+   "end": 44.42
+  },
+  {
+   "word": "now",
+   "start": 44.42,
+   "end": 44.52
+  },
+  {
+   "word": "once",
+   "start": 44.52,
+   "end": 44.7
+  },
+  {
+   "word": "you",
+   "start": 44.7,
+   "end": 44.86
+  },
+  {
+   "word": "lose",
+   "start": 44.86,
+   "end": 44.98
+  },
+  {
+   "word": "the",
+   "start": 44.98,
+   "end": 45.16
+  },
+  {
+   "word": "cops,",
+   "start": 45.16,
+   "end": 45.58
+  },
+  {
+   "word": "you",
+   "start": 45.58,
+   "end": 45.6
+  },
+  {
+   "word": "want",
+   "start": 45.6,
+   "end": 45.7
+  },
+  {
+   "word": "to",
+   "start": 45.7,
+   "end": 45.78
+  },
+  {
+   "word": "open",
+   "start": 45.78,
+   "end": 45.94
+  },
+  {
+   "word": "up",
+   "start": 45.94,
+   "end": 46.1
+  },
+  {
+   "word": "your",
+   "start": 46.1,
+   "end": 46.2
+  },
+  {
+   "word": "map,",
+   "start": 46.2,
+   "end": 46.56
+  },
+  {
+   "word": "go",
+   "start": 46.56,
+   "end": 46.62
+  },
+  {
+   "word": "to",
+   "start": 46.62,
+   "end": 46.74
+  },
+  {
+   "word": "garages",
+   "start": 46.16,
+   "end": 47.2
+  },
+  {
+   "word": "and",
+   "start": 47.2,
+   "end": 47.54
+  },
+  {
+   "word": "just",
+   "start": 47.54,
+   "end": 47.68
+  },
+  {
+   "word": "mark",
+   "start": 47.68,
+   "end": 47.92
+  },
+  {
+   "word": "the",
+   "start": 47.92,
+   "end": 48.08
+  },
+  {
+   "word": "Atlantic",
+   "start": 48.08,
+   "end": 48.6
+  },
+  {
+   "word": "Court",
+   "start": 48.6,
+   "end": 48.98
+  },
+  {
+   "word": "garage.",
+   "start": 48.98,
+   "end": 49.62
+  },
+  {
+   "word": "Now",
+   "start": 49.62,
+   "end": 49.74
+  },
+  {
+   "word": "just",
+   "start": 49.74,
+   "end": 49.88
+  },
+  {
+   "word": "park",
+   "start": 49.88,
+   "end": 50.12
+  },
+  {
+   "word": "Draquan's",
+   "start": 50.12,
+   "end": 50.64
+  },
+  {
+   "word": "G-Wagon",
+   "start": 50.64,
+   "end": 51
+  },
+  {
+   "word": "in",
+   "start": 51,
+   "end": 51.24
+  },
+  {
+   "word": "your",
+   "start": 51.24,
+   "end": 51.38
+  },
+  {
+   "word": "garage,",
+   "start": 51.38,
+   "end": 51.62
+  },
+  {
+   "word": "just",
+   "start": 51.62,
+   "end": 52.12
+  },
+  {
+   "word": "like",
+   "start": 52.12,
+   "end": 52.32
+  },
+  {
+   "word": "this.",
+   "start": 52.32,
+   "end": 52.76
+  },
+  {
+   "word": "And",
+   "start": 52.02,
+   "end": 52.88
+  },
+  {
+   "word": "now",
+   "start": 52.88,
+   "end": 53
+  },
+  {
+   "word": "you",
+   "start": 53,
+   "end": 53.12
+  },
+  {
+   "word": "just",
+   "start": 53.12,
+   "end": 53.26
+  },
+  {
+   "word": "want",
+   "start": 53.26,
+   "end": 53.4
+  },
+  {
+   "word": "to",
+   "start": 53.4,
+   "end": 53.5
+  },
+  {
+   "word": "finish",
+   "start": 53.5,
+   "end": 53.7
+  },
+  {
+   "word": "the",
+   "start": 53.7,
+   "end": 53.92
+  },
+  {
+   "word": "mission",
+   "start": 53.92,
+   "end": 54.18
+  },
+  {
+   "word": "like",
+   "start": 54.18,
+   "end": 54.54
+  },
+  {
+   "word": "normal.",
+   "start": 54.54,
+   "end": 55.08
+  },
+  {
+   "word": "Now",
+   "start": 55.08,
+   "end": 55.18
+  },
+  {
+   "word": "just",
+   "start": 55.18,
+   "end": 55.32
+  },
+  {
+   "word": "take",
+   "start": 55.32,
+   "end": 55.48
+  },
+  {
+   "word": "a",
+   "start": 55.48,
+   "end": 55.58
+  },
+  {
+   "word": "ride",
+   "start": 55.58,
+   "end": 55.76
+  },
+  {
+   "word": "me",
+   "start": 55.76,
+   "end": 55.92
+  },
+  {
+   "word": "back",
+   "start": 55.92,
+   "end": 56.06
+  },
+  {
+   "word": "to",
+   "start": 56.06,
+   "end": 56.26
+  },
+  {
+   "word": "the",
+   "start": 56.26,
+   "end": 56.34
+  },
+  {
+   "word": "garage.",
+   "start": 56.34,
+   "end": 56.94
+  },
+  {
+   "word": "Now",
+   "start": 56.6,
+   "end": 57.06
+  },
+  {
+   "word": "if",
+   "start": 57.06,
+   "end": 57.22
+  },
+  {
+   "word": "we",
+   "start": 57.22,
+   "end": 57.3
+  },
+  {
+   "word": "did",
+   "start": 57.3,
+   "end": 57.44
+  },
+  {
+   "word": "everything",
+   "start": 57.44,
+   "end": 57.76
+  },
+  {
+   "word": "right,",
+   "start": 57.76,
+   "end": 58.36
+  },
+  {
+   "word": "Draekwon's",
+   "start": 58.12,
+   "end": 58.94
+  },
+  {
+   "word": "101",
+   "start": 58.94,
+   "end": 59.5
+  },
+  {
+   "word": "Dubsta",
+   "start": 59.5,
+   "end": 60.04
+  },
+  {
+   "word": "should",
+   "start": 60.04,
+   "end": 60.34
+  },
+  {
+   "word": "be",
+   "start": 60.34,
+   "end": 60.5
+  },
+  {
+   "word": "inside",
+   "start": 60.5,
+   "end": 60.94
+  },
+  {
+   "word": "our",
+   "start": 60.94,
+   "end": 61.1
+  },
+  {
+   "word": "garage.",
+   "start": 61.1,
+   "end": 61.86
+  },
+  {
+   "word": "No",
+   "start": 62.5,
+   "end": 62.86
+  },
+  {
+   "word": "way,",
+   "start": 62.86,
+   "end": 64.02
+  },
+  {
+   "word": "oh",
+   "start": 64.02,
+   "end": 64.16
+  },
+  {
+   "word": "my",
+   "start": 64.16,
+   "end": 64.4
+  },
+  {
+   "word": "God,",
+   "start": 64.4,
+   "end": 64.9
+  },
+  {
+   "word": "look.",
+   "start": 64.9,
+   "end": 65.3
+  },
+  {
+   "word": "All",
+   "start": 64.88,
+   "end": 65.54
+  },
+  {
+   "word": "right,",
+   "start": 65.54,
+   "end": 65.7
+  },
+  {
+   "word": "now",
+   "start": 65.7,
+   "end": 65.74
+  },
+  {
+   "word": "we",
+   "start": 65.74,
+   "end": 65.9
+  },
+  {
+   "word": "just",
+   "start": 65.9,
+   "end": 66.06
+  },
+  {
+   "word": "gotta",
+   "start": 66.06,
+   "end": 66.16
+  },
+  {
+   "word": "take",
+   "start": 66.16,
+   "end": 66.48
+  },
+  {
+   "word": "it",
+   "start": 66.48,
+   "end": 66.62
+  },
+  {
+   "word": "to",
+   "start": 66.62,
+   "end": 66.8
+  },
+  {
+   "word": "a",
+   "start": 66.8,
+   "end": 66.96
+  },
+  {
+   "word": "pain",
+   "start": 66.96,
+   "end": 67.2
+  },
+  {
+   "word": "spray",
+   "start": 67.2,
+   "end": 67.54
+  },
+  {
+   "word": "and",
+   "start": 67.36,
+   "end": 67.92
+  },
+  {
+   "word": "register",
+   "start": 67.92,
+   "end": 68.6
+  },
+  {
+   "word": "it.",
+   "start": 68.6,
+   "end": 68.94
+  },
+  {
+   "word": "Draekwon's",
+   "start": 68.32,
+   "end": 69.5
+  },
+  {
+   "word": "Wide",
+   "start": 69.5,
+   "end": 69.92
+  },
+  {
+   "word": "Body",
+   "start": 69.92,
+   "end": 70.28
+  },
+  {
+   "word": "G-Wagon",
+   "start": 70.28,
+   "end": 71.04
+  },
+  {
+   "word": "for $20,000",
+   "start": 71.04,
+   "end": 72.36
+  },
+  {
+   "word": "and",
+   "start": 72.28,
+   "end": 72.88
+  },
+  {
+   "word": "it's",
+   "start": 72.88,
+   "end": 73.08
+  },
+  {
+   "word": "officially",
+   "start": 73.08,
+   "end": 73.52
+  },
+  {
+   "word": "ours.",
+   "start": 73.52,
+   "end": 74.08
+  }
+ ]
+}
