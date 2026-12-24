@@ -1,0 +1,31 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "start": 0.0,
+ "src_asset": "ig_DhTOrpWoPIJ.mp4",
+ "prep": {
+  "game": "0,480,720,800",
+  "cam": "120,0,520,400",
+  "clean": []
+ },
+ "end": 59.9,
+ "streamer": "1chr1zz",
+ "source_url": "https://www.instagram.com/reel/DhTOrpWoPIJ/",
+ "clip_no": 263,
+ "hook": "A hidden *McLaren* garage in GTA 6",
+ "punches": [
+  12.5,
+  33.0,
+  55.5
+ ],
+ "title": "Hidden FREE McLaren Garage + 2 More Secrets in GTA 6 🔥",
+ "cover": {
+  "text": "HIDDEN *MCLAREN*",
+  "t": 12.5
+ }
+}

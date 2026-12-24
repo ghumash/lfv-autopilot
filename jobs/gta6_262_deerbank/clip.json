@@ -1,0 +1,31 @@
+{
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "platform": "instagram",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "start": 0.0,
+ "src_asset": "ig_DhMOxlhBYi0.mp4",
+ "prep": {
+  "game": "0,430,720,850",
+  "cam": "150,0,420,330",
+  "clean": []
+ },
+ "end": 57.4,
+ "streamer": "itshipe_",
+ "source_url": "https://www.instagram.com/reel/DhMOxlhBYi0/",
+ "clip_no": 262,
+ "hook": "Drop a *deer* in the bank and everyone runs",
+ "punches": [
+  8.0,
+  13.0,
+  47.0
+ ],
+ "title": "Drop a DEER in a Bank and Everyone RUNS in GTA 6 🦌",
+ "cover": {
+  "text": "*DEER* BANK HEIST",
+  "t": 8.0
+ }
+}
