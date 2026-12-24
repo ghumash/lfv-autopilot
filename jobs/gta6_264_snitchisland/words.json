@@ -1,0 +1,781 @@
+{
+ "start": 0.0,
+ "end": 47.3,
+ "words": [
+  {
+   "word": "I",
+   "start": 0.18,
+   "end": 0.28
+  },
+  {
+   "word": "don't",
+   "start": 0.28,
+   "end": 0.44
+  },
+  {
+   "word": "think",
+   "start": 0.44,
+   "end": 0.58
+  },
+  {
+   "word": "Rockstar",
+   "start": 0.58,
+   "end": 1.04
+  },
+  {
+   "word": "intended",
+   "start": 1.04,
+   "end": 1.5
+  },
+  {
+   "word": "for",
+   "start": 1.5,
+   "end": 1.92
+  },
+  {
+   "word": "this",
+   "start": 1.92,
+   "end": 2.06
+  },
+  {
+   "word": "to",
+   "start": 2.06,
+   "end": 2.22
+  },
+  {
+   "word": "be",
+   "start": 2.22,
+   "end": 2.4
+  },
+  {
+   "word": "in",
+   "start": 2.4,
+   "end": 2.64
+  },
+  {
+   "word": "the",
+   "start": 2.64,
+   "end": 2.76
+  },
+  {
+   "word": "game",
+   "start": 2.76,
+   "end": 3
+  },
+  {
+   "word": "bro.",
+   "start": 3,
+   "end": 3.3
+  },
+  {
+   "word": "Throw",
+   "start": 3.3,
+   "end": 3.52
+  },
+  {
+   "word": "one",
+   "start": 3.52,
+   "end": 3.68
+  },
+  {
+   "word": "right",
+   "start": 3.68,
+   "end": 3.96
+  },
+  {
+   "word": "on",
+   "start": 3.96,
+   "end": 4.26
+  },
+  {
+   "word": "the",
+   "start": 4.26,
+   "end": 4.44
+  },
+  {
+   "word": "fence.",
+   "start": 4.44,
+   "end": 4.92
+  },
+  {
+   "word": "I",
+   "start": 5.24,
+   "end": 5.3
+  },
+  {
+   "word": "want",
+   "start": 5.3,
+   "end": 5.42
+  },
+  {
+   "word": "to",
+   "start": 5.42,
+   "end": 5.52
+  },
+  {
+   "word": "throw",
+   "start": 5.52,
+   "end": 5.66
+  },
+  {
+   "word": "a",
+   "start": 5.66,
+   "end": 5.8
+  },
+  {
+   "word": "sticky",
+   "start": 5.8,
+   "end": 6.02
+  },
+  {
+   "word": "bomb",
+   "start": 6.02,
+   "end": 6.34
+  },
+  {
+   "word": "all",
+   "start": 6.34,
+   "end": 7.16
+  },
+  {
+   "word": "the",
+   "start": 7.16,
+   "end": 7.4
+  },
+  {
+   "word": "way",
+   "start": 7.4,
+   "end": 7.58
+  },
+  {
+   "word": "in",
+   "start": 7.58,
+   "end": 8.68
+  },
+  {
+   "word": "there",
+   "start": 8.68,
+   "end": 9.02
+  },
+  {
+   "word": "where",
+   "start": 9.02,
+   "end": 9.38
+  },
+  {
+   "word": "the",
+   "start": 9.38,
+   "end": 9.5
+  },
+  {
+   "word": "people",
+   "start": 9.5,
+   "end": 9.7
+  },
+  {
+   "word": "are.",
+   "start": 9.7,
+   "end": 9.96
+  },
+  {
+   "word": "Holy",
+   "start": 14.34,
+   "end": 14.52
+  },
+  {
+   "word": "shit.",
+   "start": 14.52,
+   "end": 15
+  },
+  {
+   "word": "Okay,",
+   "start": 15,
+   "end": 15.1
+  },
+  {
+   "word": "now",
+   "start": 15.1,
+   "end": 15.22
+  },
+  {
+   "word": "they're",
+   "start": 15.22,
+   "end": 15.38
+  },
+  {
+   "word": "all",
+   "start": 15.38,
+   "end": 15.52
+  },
+  {
+   "word": "running",
+   "start": 15.52,
+   "end": 15.7
+  },
+  {
+   "word": "around.",
+   "start": 15.7,
+   "end": 16.18
+  },
+  {
+   "word": "Alright,",
+   "start": 16.14,
+   "end": 16.36
+  },
+  {
+   "word": "cops",
+   "start": 16.36,
+   "end": 16.68
+  },
+  {
+   "word": "have",
+   "start": 16.68,
+   "end": 16.84
+  },
+  {
+   "word": "been",
+   "start": 16.84,
+   "end": 16.92
+  },
+  {
+   "word": "called.",
+   "start": 16.92,
+   "end": 17.4
+  },
+  {
+   "word": "I",
+   "start": 17.4,
+   "end": 17.46
+  },
+  {
+   "word": "can",
+   "start": 17.46,
+   "end": 17.54
+  },
+  {
+   "word": "hear",
+   "start": 17.54,
+   "end": 17.66
+  },
+  {
+   "word": "the",
+   "start": 17.66,
+   "end": 17.8
+  },
+  {
+   "word": "cops.",
+   "start": 17.8,
+   "end": 18.32
+  },
+  {
+   "word": "They're",
+   "start": 18.32,
+   "end": 18.34
+  },
+  {
+   "word": "rolling",
+   "start": 18.34,
+   "end": 18.54
+  },
+  {
+   "word": "in.",
+   "start": 18.54,
+   "end": 18.82
+  },
+  {
+   "word": "You",
+   "start": 18.82,
+   "end": 18.9
+  },
+  {
+   "word": "see",
+   "start": 18.9,
+   "end": 19.1
+  },
+  {
+   "word": "them",
+   "start": 19.1,
+   "end": 19.18
+  },
+  {
+   "word": "right",
+   "start": 19.18,
+   "end": 19.38
+  },
+  {
+   "word": "there.",
+   "start": 19.38,
+   "end": 19.66
+  },
+  {
+   "word": "There's",
+   "start": 19.66,
+   "end": 19.88
+  },
+  {
+   "word": "one.",
+   "start": 19.88,
+   "end": 20.3
+  },
+  {
+   "word": "Prepare",
+   "start": 20.3,
+   "end": 20.74
+  },
+  {
+   "word": "to",
+   "start": 20.74,
+   "end": 20.96
+  },
+  {
+   "word": "breach.",
+   "start": 20.96,
+   "end": 21.24
+  },
+  {
+   "word": "It's",
+   "start": 21.24,
+   "end": 21.74
+  },
+  {
+   "word": "gonna",
+   "start": 21.74,
+   "end": 21.86
+  },
+  {
+   "word": "happen.",
+   "start": 21.86,
+   "end": 22.26
+  },
+  {
+   "word": "See?",
+   "start": 22.34,
+   "end": 22.5
+  },
+  {
+   "word": "She",
+   "start": 22.5,
+   "end": 23.02
+  },
+  {
+   "word": "said",
+   "start": 23.02,
+   "end": 23.18
+  },
+  {
+   "word": "police.",
+   "start": 23.18,
+   "end": 23.44
+  },
+  {
+   "word": "And",
+   "start": 24.12,
+   "end": 24.88
+  },
+  {
+   "word": "now",
+   "start": 24.88,
+   "end": 25
+  },
+  {
+   "word": "they're",
+   "start": 25,
+   "end": 25.18
+  },
+  {
+   "word": "running.",
+   "start": 25.18,
+   "end": 25.4
+  },
+  {
+   "word": "Now",
+   "start": 25.4,
+   "end": 26.32
+  },
+  {
+   "word": "they're",
+   "start": 26.32,
+   "end": 26.66
+  },
+  {
+   "word": "gonna",
+   "start": 26.66,
+   "end": 26.7
+  },
+  {
+   "word": "run.",
+   "start": 26.7,
+   "end": 27.04
+  },
+  {
+   "word": "Oh,",
+   "start": 27.2,
+   "end": 27.46
+  },
+  {
+   "word": "these",
+   "start": 27.46,
+   "end": 27.58
+  },
+  {
+   "word": "guys",
+   "start": 27.58,
+   "end": 27.82
+  },
+  {
+   "word": "are",
+   "start": 27.82,
+   "end": 27.98
+  },
+  {
+   "word": "all",
+   "start": 27.98,
+   "end": 28.06
+  },
+  {
+   "word": "starting",
+   "start": 28.06,
+   "end": 28.3
+  },
+  {
+   "word": "to",
+   "start": 28.3,
+   "end": 28.42
+  },
+  {
+   "word": "run.",
+   "start": 28.42,
+   "end": 28.7
+  },
+  {
+   "word": "Yep,",
+   "start": 28.64,
+   "end": 28.88
+  },
+  {
+   "word": "they're",
+   "start": 28.88,
+   "end": 28.96
+  },
+  {
+   "word": "all",
+   "start": 28.96,
+   "end": 29.1
+  },
+  {
+   "word": "pouring",
+   "start": 29.1,
+   "end": 29.36
+  },
+  {
+   "word": "out.",
+   "start": 29.36,
+   "end": 29.78
+  },
+  {
+   "word": "All",
+   "start": 29.72,
+   "end": 29.92
+  },
+  {
+   "word": "of",
+   "start": 29.92,
+   "end": 30.08
+  },
+  {
+   "word": "them.",
+   "start": 30.08,
+   "end": 30.2
+  },
+  {
+   "word": "They're",
+   "start": 30.58,
+   "end": 30.76
+  },
+  {
+   "word": "all",
+   "start": 30.76,
+   "end": 30.92
+  },
+  {
+   "word": "pouring",
+   "start": 30.92,
+   "end": 31.22
+  },
+  {
+   "word": "out",
+   "start": 31.22,
+   "end": 31.42
+  },
+  {
+   "word": "now.",
+   "start": 31.42,
+   "end": 31.68
+  },
+  {
+   "word": "Oh,",
+   "start": 32.7,
+   "end": 32.82
+  },
+  {
+   "word": "they're",
+   "start": 32.82,
+   "end": 32.96
+  },
+  {
+   "word": "gone.",
+   "start": 32.96,
+   "end": 33.36
+  },
+  {
+   "word": "They're",
+   "start": 33.8,
+   "end": 33.98
+  },
+  {
+   "word": "gone.",
+   "start": 33.98,
+   "end": 34.36
+  },
+  {
+   "word": "Wait,",
+   "start": 34.54,
+   "end": 34.72
+  },
+  {
+   "word": "there's",
+   "start": 34.72,
+   "end": 34.88
+  },
+  {
+   "word": "a",
+   "start": 34.88,
+   "end": 34.98
+  },
+  {
+   "word": "cop",
+   "start": 34.98,
+   "end": 35.08
+  },
+  {
+   "word": "right",
+   "start": 35.08,
+   "end": 35.26
+  },
+  {
+   "word": "there.",
+   "start": 35.26,
+   "end": 35.52
+  },
+  {
+   "word": "Where",
+   "start": 36.14,
+   "end": 36.3
+  },
+  {
+   "word": "did",
+   "start": 36.3,
+   "end": 36.36
+  },
+  {
+   "word": "that",
+   "start": 36.36,
+   "end": 36.52
+  },
+  {
+   "word": "guy",
+   "start": 36.52,
+   "end": 36.7
+  },
+  {
+   "word": "come",
+   "start": 36.7,
+   "end": 36.92
+  },
+  {
+   "word": "from?",
+   "start": 36.92,
+   "end": 37.18
+  },
+  {
+   "word": "And",
+   "start": 37.58,
+   "end": 37.74
+  },
+  {
+   "word": "how's",
+   "start": 37.74,
+   "end": 38.02
+  },
+  {
+   "word": "he",
+   "start": 38.02,
+   "end": 38.06
+  },
+  {
+   "word": "not",
+   "start": 38.06,
+   "end": 38.2
+  },
+  {
+   "word": "seeing",
+   "start": 38.2,
+   "end": 38.5
+  },
+  {
+   "word": "any",
+   "start": 38.5,
+   "end": 38.7
+  },
+  {
+   "word": "of",
+   "start": 38.7,
+   "end": 38.86
+  },
+  {
+   "word": "them,",
+   "start": 38.86,
+   "end": 38.96
+  },
+  {
+   "word": "bro?",
+   "start": 38.96,
+   "end": 39.08
+  },
+  {
+   "word": "What",
+   "start": 38.94,
+   "end": 39.38
+  },
+  {
+   "word": "is",
+   "start": 39.38,
+   "end": 39.58
+  },
+  {
+   "word": "going",
+   "start": 39.58,
+   "end": 39.88
+  },
+  {
+   "word": "on?",
+   "start": 39.88,
+   "end": 40.3
+  },
+  {
+   "word": "And",
+   "start": 40.5,
+   "end": 40.72
+  },
+  {
+   "word": "they're",
+   "start": 40.72,
+   "end": 40.84
+  },
+  {
+   "word": "all",
+   "start": 40.84,
+   "end": 40.96
+  },
+  {
+   "word": "stuck",
+   "start": 40.96,
+   "end": 41.18
+  },
+  {
+   "word": "on",
+   "start": 41.18,
+   "end": 41.36
+  },
+  {
+   "word": "the",
+   "start": 41.36,
+   "end": 41.46
+  },
+  {
+   "word": "outside",
+   "start": 41.46,
+   "end": 41.68
+  },
+  {
+   "word": "of",
+   "start": 41.68,
+   "end": 41.9
+  },
+  {
+   "word": "the",
+   "start": 41.9,
+   "end": 42.02
+  },
+  {
+   "word": "island.",
+   "start": 42.02,
+   "end": 42.72
+  },
+  {
+   "word": "They",
+   "start": 43.98,
+   "end": 44.14
+  },
+  {
+   "word": "have",
+   "start": 44.14,
+   "end": 44.3
+  },
+  {
+   "word": "nowhere",
+   "start": 44.3,
+   "end": 44.5
+  },
+  {
+   "word": "to",
+   "start": 44.5,
+   "end": 44.72
+  },
+  {
+   "word": "go,",
+   "start": 44.72,
+   "end": 45.04
+  },
+  {
+   "word": "bro.",
+   "start": 45.04,
+   "end": 45.28
+  },
+  {
+   "word": "Look",
+   "start": 44.66,
+   "end": 45.38
+  },
+  {
+   "word": "at",
+   "start": 45.38,
+   "end": 45.56
+  },
+  {
+   "word": "every",
+   "start": 45.56,
+   "end": 45.98
+  },
+  {
+   "word": "single",
+   "start": 45.98,
+   "end": 46.32
+  },
+  {
+   "word": "one",
+   "start": 46.32,
+   "end": 46.5
+  },
+  {
+   "word": "of",
+   "start": 46.5,
+   "end": 46.66
+  },
+  {
+   "word": "them.",
+   "start": 46.66,
+   "end": 47.78
+  }
+ ]
+}

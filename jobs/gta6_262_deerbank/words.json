@@ -1,0 +1,1111 @@
+{
+ "start": 0.0,
+ "end": 57.4,
+ "words": [
+  {
+   "word": "So",
+   "start": 0.02,
+   "end": 0.18
+  },
+  {
+   "word": "apparently",
+   "start": 0.18,
+   "end": 0.54
+  },
+  {
+   "word": "in",
+   "start": 0.54,
+   "end": 0.78
+  },
+  {
+   "word": "GTA",
+   "start": 0.78,
+   "end": 1.06
+  },
+  {
+   "word": "6,",
+   "start": 1.06,
+   "end": 1.6
+  },
+  {
+   "word": "if",
+   "start": 1.6,
+   "end": 1.66
+  },
+  {
+   "word": "you",
+   "start": 1.66,
+   "end": 1.7
+  },
+  {
+   "word": "drop",
+   "start": 1.7,
+   "end": 1.94
+  },
+  {
+   "word": "a",
+   "start": 1.94,
+   "end": 2.14
+  },
+  {
+   "word": "deer",
+   "start": 2.14,
+   "end": 2.28
+  },
+  {
+   "word": "into",
+   "start": 2.28,
+   "end": 2.5
+  },
+  {
+   "word": "the",
+   "start": 2.5,
+   "end": 2.64
+  },
+  {
+   "word": "bank,",
+   "start": 2.64,
+   "end": 3.1
+  },
+  {
+   "word": "everybody",
+   "start": 3.1,
+   "end": 3.4
+  },
+  {
+   "word": "leaves",
+   "start": 3.4,
+   "end": 3.84
+  },
+  {
+   "word": "the",
+   "start": 3.84,
+   "end": 4
+  },
+  {
+   "word": "bank",
+   "start": 4,
+   "end": 4.24
+  },
+  {
+   "word": "and",
+   "start": 4.24,
+   "end": 4.48
+  },
+  {
+   "word": "it",
+   "start": 4.48,
+   "end": 4.56
+  },
+  {
+   "word": "becomes",
+   "start": 4.56,
+   "end": 4.82
+  },
+  {
+   "word": "super",
+   "start": 4.82,
+   "end": 5.22
+  },
+  {
+   "word": "easy",
+   "start": 5.22,
+   "end": 5.54
+  },
+  {
+   "word": "to",
+   "start": 5.54,
+   "end": 5.72
+  },
+  {
+   "word": "rob",
+   "start": 5.72,
+   "end": 5.88
+  },
+  {
+   "word": "the",
+   "start": 5.88,
+   "end": 6.04
+  },
+  {
+   "word": "bank.",
+   "start": 6.04,
+   "end": 6.34
+  },
+  {
+   "word": "So",
+   "start": 6.28,
+   "end": 6.42
+  },
+  {
+   "word": "we're",
+   "start": 6.42,
+   "end": 6.52
+  },
+  {
+   "word": "going",
+   "start": 6.52,
+   "end": 6.6
+  },
+  {
+   "word": "to",
+   "start": 6.6,
+   "end": 6.62
+  },
+  {
+   "word": "test",
+   "start": 6.62,
+   "end": 6.84
+  },
+  {
+   "word": "this",
+   "start": 6.84,
+   "end": 7
+  },
+  {
+   "word": "out.",
+   "start": 7,
+   "end": 7.3
+  },
+  {
+   "word": "We're",
+   "start": 7.3,
+   "end": 7.36
+  },
+  {
+   "word": "going",
+   "start": 7.36,
+   "end": 7.44
+  },
+  {
+   "word": "to",
+   "start": 7.44,
+   "end": 7.48
+  },
+  {
+   "word": "drop",
+   "start": 7.48,
+   "end": 7.64
+  },
+  {
+   "word": "it",
+   "start": 7.64,
+   "end": 7.74
+  },
+  {
+   "word": "right",
+   "start": 7.74,
+   "end": 7.86
+  },
+  {
+   "word": "here.",
+   "start": 7.86,
+   "end": 8.02
+  },
+  {
+   "word": "Is",
+   "start": 8.02,
+   "end": 8.12
+  },
+  {
+   "word": "that",
+   "start": 8.12,
+   "end": 8.22
+  },
+  {
+   "word": "Valentina?",
+   "start": 8.22,
+   "end": 8.86
+  },
+  {
+   "word": "Alright,",
+   "start": 9.98,
+   "end": 10.2
+  },
+  {
+   "word": "this",
+   "start": 10.2,
+   "end": 10.38
+  },
+  {
+   "word": "is",
+   "start": 10.38,
+   "end": 10.46
+  },
+  {
+   "word": "a",
+   "start": 10.46,
+   "end": 10.56
+  },
+  {
+   "word": "robbery.",
+   "start": 10.56,
+   "end": 10.98
+  },
+  {
+   "word": "How",
+   "start": 10.98,
+   "end": 11.06
+  },
+  {
+   "word": "many",
+   "start": 11.06,
+   "end": 11.2
+  },
+  {
+   "word": "all",
+   "start": 11.2,
+   "end": 11.42
+  },
+  {
+   "word": "the",
+   "start": 11.42,
+   "end": 11.54
+  },
+  {
+   "word": "cash",
+   "start": 11.54,
+   "end": 11.82
+  },
+  {
+   "word": "y'all",
+   "start": 11.82,
+   "end": 12.02
+  },
+  {
+   "word": "got?",
+   "start": 12.02,
+   "end": 12.26
+  },
+  {
+   "word": "Okay,",
+   "start": 11.96,
+   "end": 12.64
+  },
+  {
+   "word": "the",
+   "start": 12.64,
+   "end": 12.76
+  },
+  {
+   "word": "NPCs",
+   "start": 12.76,
+   "end": 13.22
+  },
+  {
+   "word": "are",
+   "start": 13.22,
+   "end": 13.4
+  },
+  {
+   "word": "gone.",
+   "start": 13.4,
+   "end": 13.88
+  },
+  {
+   "word": "The",
+   "start": 13.88,
+   "end": 13.96
+  },
+  {
+   "word": "guards",
+   "start": 13.96,
+   "end": 14.26
+  },
+  {
+   "word": "are",
+   "start": 14.26,
+   "end": 14.42
+  },
+  {
+   "word": "still",
+   "start": 14.42,
+   "end": 14.52
+  },
+  {
+   "word": "here.",
+   "start": 14.52,
+   "end": 14.82
+  },
+  {
+   "word": "We'll",
+   "start": 14.82,
+   "end": 14.88
+  },
+  {
+   "word": "just",
+   "start": 14.88,
+   "end": 14.98
+  },
+  {
+   "word": "take",
+   "start": 14.98,
+   "end": 15.16
+  },
+  {
+   "word": "him",
+   "start": 15.16,
+   "end": 15.22
+  },
+  {
+   "word": "out",
+   "start": 15.22,
+   "end": 15.38
+  },
+  {
+   "word": "real",
+   "start": 15.38,
+   "end": 15.52
+  },
+  {
+   "word": "quick.",
+   "start": 15.52,
+   "end": 15.76
+  },
+  {
+   "word": "Give",
+   "start": 16.3,
+   "end": 16.48
+  },
+  {
+   "word": "me",
+   "start": 16.48,
+   "end": 16.52
+  },
+  {
+   "word": "them",
+   "start": 16.52,
+   "end": 16.66
+  },
+  {
+   "word": "knees.",
+   "start": 16.66,
+   "end": 16.92
+  },
+  {
+   "word": "Alright,",
+   "start": 17.9,
+   "end": 18.16
+  },
+  {
+   "word": "Rudolph",
+   "start": 18.16,
+   "end": 18.34
+  },
+  {
+   "word": "is",
+   "start": 18.34,
+   "end": 18.62
+  },
+  {
+   "word": "still",
+   "start": 18.62,
+   "end": 18.76
+  },
+  {
+   "word": "there",
+   "start": 18.76,
+   "end": 19
+  },
+  {
+   "word": "too.",
+   "start": 19,
+   "end": 19.46
+  },
+  {
+   "word": "Don't",
+   "start": 19.46,
+   "end": 19.6
+  },
+  {
+   "word": "worry.",
+   "start": 19.6,
+   "end": 19.82
+  },
+  {
+   "word": "We're",
+   "start": 19.82,
+   "end": 19.94
+  },
+  {
+   "word": "going",
+   "start": 19.94,
+   "end": 20
+  },
+  {
+   "word": "to",
+   "start": 20,
+   "end": 20.08
+  },
+  {
+   "word": "pick",
+   "start": 20.08,
+   "end": 20.24
+  },
+  {
+   "word": "up",
+   "start": 20.24,
+   "end": 20.38
+  },
+  {
+   "word": "Rudolph",
+   "start": 20.38,
+   "end": 20.54
+  },
+  {
+   "word": "before",
+   "start": 20.54,
+   "end": 20.86
+  },
+  {
+   "word": "we",
+   "start": 20.86,
+   "end": 21.04
+  },
+  {
+   "word": "leave.",
+   "start": 21.04,
+   "end": 21.2
+  },
+  {
+   "word": "We're",
+   "start": 21.2,
+   "end": 21.32
+  },
+  {
+   "word": "not",
+   "start": 21.32,
+   "end": 21.42
+  },
+  {
+   "word": "leaving",
+   "start": 21.42,
+   "end": 21.68
+  },
+  {
+   "word": "him",
+   "start": 21.68,
+   "end": 21.9
+  },
+  {
+   "word": "here.",
+   "start": 21.9,
+   "end": 22.22
+  },
+  {
+   "word": "Grab",
+   "start": 22.22,
+   "end": 22.42
+  },
+  {
+   "word": "the",
+   "start": 22.42,
+   "end": 22.6
+  },
+  {
+   "word": "Mark",
+   "start": 22.6,
+   "end": 22.82
+  },
+  {
+   "word": "Bills",
+   "start": 22.82,
+   "end": 23.04
+  },
+  {
+   "word": "over",
+   "start": 23.04,
+   "end": 23.3
+  },
+  {
+   "word": "here.",
+   "start": 23.3,
+   "end": 23.56
+  },
+  {
+   "word": "Okay,",
+   "start": 23.56,
+   "end": 23.82
+  },
+  {
+   "word": "God.",
+   "start": 23.82,
+   "end": 24.02
+  },
+  {
+   "word": "Oh,",
+   "start": 24.02,
+   "end": 24.38
+  },
+  {
+   "word": "God.",
+   "start": 24.38,
+   "end": 24.54
+  },
+  {
+   "word": "We're",
+   "start": 24.54,
+   "end": 24.66
+  },
+  {
+   "word": "getting",
+   "start": 24.66,
+   "end": 24.82
+  },
+  {
+   "word": "shot.",
+   "start": 24.82,
+   "end": 25.22
+  },
+  {
+   "word": "Alright,",
+   "start": 25.58,
+   "end": 25.72
+  },
+  {
+   "word": "give",
+   "start": 25.72,
+   "end": 25.84
+  },
+  {
+   "word": "me",
+   "start": 25.84,
+   "end": 25.9
+  },
+  {
+   "word": "that",
+   "start": 25.9,
+   "end": 26.08
+  },
+  {
+   "word": "knee.",
+   "start": 26.08,
+   "end": 26.32
+  },
+  {
+   "word": "Give",
+   "start": 26.32,
+   "end": 26.42
+  },
+  {
+   "word": "me",
+   "start": 26.42,
+   "end": 26.48
+  },
+  {
+   "word": "that",
+   "start": 26.48,
+   "end": 26.62
+  },
+  {
+   "word": "knee.",
+   "start": 26.62,
+   "end": 26.8
+  },
+  {
+   "word": "Okay,",
+   "start": 26.8,
+   "end": 27.08
+  },
+  {
+   "word": "never",
+   "start": 27.08,
+   "end": 27.2
+  },
+  {
+   "word": "mind.",
+   "start": 27.2,
+   "end": 27.38
+  },
+  {
+   "word": "Just",
+   "start": 27.38,
+   "end": 27.54
+  },
+  {
+   "word": "give",
+   "start": 27.54,
+   "end": 27.66
+  },
+  {
+   "word": "me",
+   "start": 27.66,
+   "end": 27.72
+  },
+  {
+   "word": "that",
+   "start": 27.72,
+   "end": 27.88
+  },
+  {
+   "word": "toe.",
+   "start": 27.88,
+   "end": 28.16
+  },
+  {
+   "word": "Is",
+   "start": 28.96,
+   "end": 29.04
+  },
+  {
+   "word": "there",
+   "start": 29.04,
+   "end": 29.2
+  },
+  {
+   "word": "a",
+   "start": 29.2,
+   "end": 29.4
+  },
+  {
+   "word": "guy",
+   "start": 29.4,
+   "end": 29.56
+  },
+  {
+   "word": "at",
+   "start": 29.56,
+   "end": 29.78
+  },
+  {
+   "word": "the",
+   "start": 29.78,
+   "end": 29.92
+  },
+  {
+   "word": "door",
+   "start": 29.92,
+   "end": 30.22
+  },
+  {
+   "word": "here?",
+   "start": 30.22,
+   "end": 30.72
+  },
+  {
+   "word": "Yo,",
+   "start": 31.04,
+   "end": 31.54
+  },
+  {
+   "word": "I'd",
+   "start": 31.54,
+   "end": 31.7
+  },
+  {
+   "word": "probably",
+   "start": 31.7,
+   "end": 31.9
+  },
+  {
+   "word": "back",
+   "start": 31.9,
+   "end": 32.2
+  },
+  {
+   "word": "off,",
+   "start": 32.2,
+   "end": 32.6
+  },
+  {
+   "word": "dude.",
+   "start": 32.6,
+   "end": 32.82
+  },
+  {
+   "word": "You",
+   "start": 33.58,
+   "end": 33.7
+  },
+  {
+   "word": "got",
+   "start": 33.7,
+   "end": 33.86
+  },
+  {
+   "word": "three,",
+   "start": 33.86,
+   "end": 34.42
+  },
+  {
+   "word": "two.",
+   "start": 34.42,
+   "end": 34.84
+  },
+  {
+   "word": "Yeah,",
+   "start": 35,
+   "end": 35.46
+  },
+  {
+   "word": "I'd",
+   "start": 35.46,
+   "end": 35.64
+  },
+  {
+   "word": "probably",
+   "start": 35.64,
+   "end": 35.82
+  },
+  {
+   "word": "back",
+   "start": 35.82,
+   "end": 36
+  },
+  {
+   "word": "off.",
+   "start": 36,
+   "end": 36.52
+  },
+  {
+   "word": "Oh,",
+   "start": 38.3,
+   "end": 38.48
+  },
+  {
+   "word": "wait.",
+   "start": 38.48,
+   "end": 38.66
+  },
+  {
+   "word": "Rudolph,",
+   "start": 38.28,
+   "end": 39.18
+  },
+  {
+   "word": "Rudolph.",
+   "start": 39.18,
+   "end": 39.28
+  },
+  {
+   "word": "I",
+   "start": 39.44,
+   "end": 39.54
+  },
+  {
+   "word": "can't",
+   "start": 39.54,
+   "end": 39.7
+  },
+  {
+   "word": "forget",
+   "start": 39.7,
+   "end": 39.9
+  },
+  {
+   "word": "about",
+   "start": 39.9,
+   "end": 40.12
+  },
+  {
+   "word": "Rudolph.",
+   "start": 40.12,
+   "end": 40.5
+  },
+  {
+   "word": "I'm",
+   "start": 40.44,
+   "end": 40.56
+  },
+  {
+   "word": "not",
+   "start": 40.56,
+   "end": 40.68
+  },
+  {
+   "word": "leaving",
+   "start": 40.68,
+   "end": 40.86
+  },
+  {
+   "word": "you",
+   "start": 40.86,
+   "end": 41.08
+  },
+  {
+   "word": "here,",
+   "start": 41.08,
+   "end": 41.3
+  },
+  {
+   "word": "bro.",
+   "start": 41.3,
+   "end": 41.48
+  },
+  {
+   "word": "Santa",
+   "start": 41.76,
+   "end": 42.04
+  },
+  {
+   "word": "told",
+   "start": 42.04,
+   "end": 42.28
+  },
+  {
+   "word": "me",
+   "start": 42.28,
+   "end": 42.46
+  },
+  {
+   "word": "he",
+   "start": 42.46,
+   "end": 42.64
+  },
+  {
+   "word": "needs",
+   "start": 42.64,
+   "end": 42.86
+  },
+  {
+   "word": "you",
+   "start": 42.86,
+   "end": 43
+  },
+  {
+   "word": "back.",
+   "start": 43,
+   "end": 43.44
+  },
+  {
+   "word": "Christmas",
+   "start": 43.44,
+   "end": 43.72
+  },
+  {
+   "word": "is",
+   "start": 43.72,
+   "end": 43.94
+  },
+  {
+   "word": "almost",
+   "start": 43.94,
+   "end": 44.1
+  },
+  {
+   "word": "here.",
+   "start": 44.1,
+   "end": 44.42
+  },
+  {
+   "word": "Come",
+   "start": 44.82,
+   "end": 44.96
+  },
+  {
+   "word": "on,",
+   "start": 44.96,
+   "end": 45.12
+  },
+  {
+   "word": "buddy.",
+   "start": 45.12,
+   "end": 45.24
+  },
+  {
+   "word": "Let's",
+   "start": 45.84,
+   "end": 46.06
+  },
+  {
+   "word": "do",
+   "start": 46.06,
+   "end": 46.2
+  },
+  {
+   "word": "this.",
+   "start": 46.2,
+   "end": 46.48
+  },
+  {
+   "word": "Oh,",
+   "start": 46.96,
+   "end": 47.16
+  },
+  {
+   "word": "there's",
+   "start": 47.16,
+   "end": 47.3
+  },
+  {
+   "word": "a",
+   "start": 47.3,
+   "end": 47.44
+  },
+  {
+   "word": "lot",
+   "start": 47.44,
+   "end": 47.48
+  },
+  {
+   "word": "of",
+   "start": 47.48,
+   "end": 47.58
+  },
+  {
+   "word": "cops",
+   "start": 47.58,
+   "end": 47.82
+  },
+  {
+   "word": "outside.",
+   "start": 47.82,
+   "end": 48.28
+  },
+  {
+   "word": "We",
+   "start": 49.82,
+   "end": 50.24
+  },
+  {
+   "word": "got",
+   "start": 50.24,
+   "end": 50.4
+  },
+  {
+   "word": "to",
+   "start": 50.4,
+   "end": 50.46
+  },
+  {
+   "word": "be",
+   "start": 50.46,
+   "end": 50.58
+  },
+  {
+   "word": "quick.",
+   "start": 50.58,
+   "end": 50.88
+  },
+  {
+   "word": "Come",
+   "start": 51.1,
+   "end": 51.22
+  },
+  {
+   "word": "on.",
+   "start": 51.22,
+   "end": 51.38
+  },
+  {
+   "word": "I've",
+   "start": 50.88,
+   "end": 51.52
+  },
+  {
+   "word": "got",
+   "start": 51.52,
+   "end": 51.62
+  },
+  {
+   "word": "you.",
+   "start": 51.62,
+   "end": 51.86
+  },
+  {
+   "word": "I'm",
+   "start": 51.52,
+   "end": 52.12
+  },
+  {
+   "word": "not",
+   "start": 52.12,
+   "end": 52.26
+  },
+  {
+   "word": "leaving",
+   "start": 52.26,
+   "end": 52.4
+  },
+  {
+   "word": "you",
+   "start": 52.4,
+   "end": 52.58
+  },
+  {
+   "word": "behind.",
+   "start": 52.58,
+   "end": 52.86
+  },
+  {
+   "word": "Let's",
+   "start": 53.18,
+   "end": 53.34
+  },
+  {
+   "word": "get",
+   "start": 53.34,
+   "end": 53.44
+  },
+  {
+   "word": "out",
+   "start": 53.44,
+   "end": 53.62
+  },
+  {
+   "word": "of",
+   "start": 53.62,
+   "end": 53.72
+  },
+  {
+   "word": "here.",
+   "start": 53.72,
+   "end": 53.92
+  },
+  {
+   "word": "And",
+   "start": 54.74,
+   "end": 54.88
+  },
+  {
+   "word": "that",
+   "start": 54.88,
+   "end": 55.02
+  },
+  {
+   "word": "is",
+   "start": 55.02,
+   "end": 55.22
+  },
+  {
+   "word": "how",
+   "start": 55.22,
+   "end": 55.32
+  },
+  {
+   "word": "you",
+   "start": 55.32,
+   "end": 55.46
+  },
+  {
+   "word": "rob",
+   "start": 55.46,
+   "end": 55.64
+  },
+  {
+   "word": "a",
+   "start": 55.64,
+   "end": 55.82
+  },
+  {
+   "word": "bank",
+   "start": 55.82,
+   "end": 56.12
+  },
+  {
+   "word": "with",
+   "start": 56.12,
+   "end": 56.6
+  },
+  {
+   "word": "a",
+   "start": 56.6,
+   "end": 56.8
+  },
+  {
+   "word": "deer.",
+   "start": 56.8,
+   "end": 57.82
+  }
+ ]
+}
