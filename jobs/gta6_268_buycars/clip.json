@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_DhUHgxuiUuJ.mp4",
+ "prep": {"game": "0,500,720,730", "cam": "0,0,720,370", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 34.0,
+ "trim_reason": "second half is GTA 5 footage, not GTA 6",
+ "streamer": "eyszo", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhUHgxuiUuJ/", "clip_no": 268,
+ "hook": "You can't *buy* cars in GTA 6",
+ "punches": [17.9, 24.0],
+ "title": "He Can't BUY Cars in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "ONLY *RENT*", "t": 25.0}
+}
