@@ -4464,9 +4464,10 @@
   "url": "https://www.instagram.com/reel/DhUCPheNz1L/"
  },
  "ig_DhTo0VnzuG-": {
-  "status": "skip: rocket re-judged 2026-12-24 from frames: GTA 5 footage/mod traffic comparison (not GTA 6 find), 64 s, same as earlier eyszo skips",
-  "found": "2026-12-24T08:44:16+00:00",
-  "url": "https://www.instagram.com/reel/DhTo0VnzuG-/"
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.instagram.com/reel/DhTo0VnzuG-/",
+  "again": true
  },
  "ig_DhUBN4giuzK": {
   "status": "taken: gta6_267_gwagon",
@@ -4487,5 +4488,55 @@
   "status": "skip: 104 s guide, Lucia body-focused shots (never-list doubt)",
   "found": "2026-12-24T08:44:16+00:00",
   "url": "https://www.instagram.com/reel/DhOP8Lmu4uR/"
+ },
+ "ig_DhUdm_2BrQc": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.instagram.com/reel/DhUdm_2BrQc/"
+ },
+ "ig_DhUVQ2TIWTW": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.instagram.com/reel/DhUVQ2TIWTW/"
+ },
+ "ig_DhUeZmjhypA": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.instagram.com/reel/DhUeZmjhypA/"
+ },
+ "ig_DhPWo-NI8J3": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.instagram.com/reel/DhPWo-NI8J3/"
+ },
+ "ig_DhQZkstKorU": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.instagram.com/reel/DhQZkstKorU/"
+ },
+ "tc_3084966560": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.twitch.tv/thebrog/clip/SuperEnchantingDeerAMPEnergy-ihsu7PiIN39sXZcM"
+ },
+ "tc_2944160449": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.twitch.tv/paigethewitch/clip/AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha"
+ },
+ "tc_2778609401": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD"
+ },
+ "tc_1911432520": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.twitch.tv/orakeloli/clip/AbstemiousRockyArtichokeVoteYea-So3o70GBO9t1K3LM"
+ },
+ "tc_1934624367": {
+  "status": "new",
+  "found": "2026-12-24T22:46:45+00:00",
+  "url": "https://www.twitch.tv/darkviperau/clip/UgliestYawningCaribouDatSheffy-Mt-k2PtY8QQuXVuZ"
  }
 }
