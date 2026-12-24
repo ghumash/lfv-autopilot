@@ -13,7 +13,7 @@
   "cam": "150,0,420,330",
   "clean": []
  },
- "end": 57.4,
+ "end": 56.15,
  "streamer": "itshipe_",
  "source_url": "https://www.instagram.com/reel/DhMOxlhBYi0/",
  "clip_no": 262,
@@ -27,5 +27,6 @@
  "cover": {
   "text": "*DEER* BANK HEIST",
   "t": 8.0
- }
+ },
+ "trim_reason": "source file cuts off the last word 'deer' mid-syllable; end on the complete phrase 'how you rob a bank'"
 }
