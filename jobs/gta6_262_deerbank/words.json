@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 57.4,
+ "end": 56.15,
  "words": [
   {
    "word": "So",
@@ -644,7 +644,7 @@
   },
   {
    "word": "Is",
-   "start": 28.96,
+   "start": 28.94,
    "end": 29.04
   },
   {
@@ -660,11 +660,11 @@
   {
    "word": "guy",
    "start": 29.4,
-   "end": 29.56
+   "end": 29.58
   },
   {
    "word": "at",
-   "start": 29.56,
+   "start": 29.58,
    "end": 29.78
   },
   {
@@ -675,51 +675,51 @@
   {
    "word": "door",
    "start": 29.92,
-   "end": 30.22
+   "end": 30.24
   },
   {
    "word": "here?",
-   "start": 30.22,
-   "end": 30.72
+   "start": 30.24,
+   "end": 30.76
   },
   {
    "word": "Yo,",
    "start": 31.04,
-   "end": 31.54
+   "end": 31.58
   },
   {
    "word": "I'd",
-   "start": 31.54,
-   "end": 31.7
+   "start": 31.58,
+   "end": 31.72
   },
   {
    "word": "probably",
-   "start": 31.7,
-   "end": 31.9
+   "start": 31.72,
+   "end": 31.92
   },
   {
    "word": "back",
-   "start": 31.9,
-   "end": 32.2
+   "start": 31.92,
+   "end": 32.22
   },
   {
    "word": "off,",
-   "start": 32.2,
-   "end": 32.6
+   "start": 32.22,
+   "end": 32.62
   },
   {
    "word": "dude.",
-   "start": 32.6,
-   "end": 32.82
+   "start": 32.62,
+   "end": 33
   },
   {
    "word": "You",
    "start": 33.58,
-   "end": 33.7
+   "end": 33.68
   },
   {
    "word": "got",
-   "start": 33.7,
+   "start": 33.68,
    "end": 33.86
   },
   {
@@ -734,67 +734,67 @@
   },
   {
    "word": "Yeah,",
-   "start": 35,
-   "end": 35.46
+   "start": 34.34,
+   "end": 35.48
   },
   {
    "word": "I'd",
-   "start": 35.46,
-   "end": 35.64
+   "start": 35.48,
+   "end": 35.66
   },
   {
    "word": "probably",
-   "start": 35.64,
-   "end": 35.82
+   "start": 35.66,
+   "end": 35.84
   },
   {
    "word": "back",
-   "start": 35.82,
-   "end": 36
+   "start": 35.84,
+   "end": 36.04
   },
   {
    "word": "off.",
-   "start": 36,
-   "end": 36.52
+   "start": 36.04,
+   "end": 36.62
   },
   {
-   "word": "Oh,",
-   "start": 38.3,
-   "end": 38.48
+   "word": "Oh",
+   "start": 38.36,
+   "end": 38.42
   },
   {
-   "word": "wait.",
-   "start": 38.48,
-   "end": 38.66
+   "word": "wait,",
+   "start": 38.42,
+   "end": 38.72
   },
   {
    "word": "Rudolph,",
-   "start": 38.28,
-   "end": 39.18
+   "start": 38.72,
+   "end": 39.2
   },
   {
    "word": "Rudolph.",
-   "start": 39.18,
-   "end": 39.28
+   "start": 39.2,
+   "end": 39.5
   },
   {
    "word": "I",
-   "start": 39.44,
-   "end": 39.54
+   "start": 39.1,
+   "end": 39.56
   },
   {
    "word": "can't",
-   "start": 39.54,
-   "end": 39.7
+   "start": 39.56,
+   "end": 39.72
   },
   {
    "word": "forget",
-   "start": 39.7,
-   "end": 39.9
+   "start": 39.72,
+   "end": 39.92
   },
   {
    "word": "about",
-   "start": 39.9,
+   "start": 39.92,
    "end": 40.12
   },
   {
@@ -804,7 +804,7 @@
   },
   {
    "word": "I'm",
-   "start": 40.44,
+   "start": 39.98,
    "end": 40.56
   },
   {
@@ -815,61 +815,61 @@
   {
    "word": "leaving",
    "start": 40.68,
-   "end": 40.86
+   "end": 40.88
   },
   {
    "word": "you",
-   "start": 40.86,
+   "start": 40.88,
    "end": 41.08
   },
   {
    "word": "here,",
    "start": 41.08,
-   "end": 41.3
+   "end": 41.34
   },
   {
    "word": "bro.",
-   "start": 41.3,
-   "end": 41.48
+   "start": 41.34,
+   "end": 41.6
   },
   {
    "word": "Santa",
-   "start": 41.76,
-   "end": 42.04
+   "start": 41.3,
+   "end": 42.06
   },
   {
    "word": "told",
-   "start": 42.04,
-   "end": 42.28
+   "start": 42.06,
+   "end": 42.3
   },
   {
    "word": "me",
-   "start": 42.28,
-   "end": 42.46
+   "start": 42.3,
+   "end": 42.48
   },
   {
    "word": "he",
-   "start": 42.46,
-   "end": 42.64
+   "start": 42.48,
+   "end": 42.68
   },
   {
    "word": "needs",
-   "start": 42.64,
-   "end": 42.86
+   "start": 42.68,
+   "end": 42.84
   },
   {
    "word": "you",
-   "start": 42.86,
-   "end": 43
+   "start": 42.84,
+   "end": 43.02
   },
   {
    "word": "back.",
-   "start": 43,
-   "end": 43.44
+   "start": 43.02,
+   "end": 43.5
   },
   {
    "word": "Christmas",
-   "start": 43.44,
+   "start": 42.98,
    "end": 43.72
   },
   {
@@ -880,91 +880,91 @@
   {
    "word": "almost",
    "start": 43.94,
-   "end": 44.1
+   "end": 44.12
   },
   {
    "word": "here.",
-   "start": 44.1,
-   "end": 44.42
+   "start": 44.12,
+   "end": 45.2
   },
   {
    "word": "Come",
-   "start": 44.82,
-   "end": 44.96
+   "start": 44.36,
+   "end": 44.98
   },
   {
    "word": "on,",
-   "start": 44.96,
-   "end": 45.12
+   "start": 44.98,
+   "end": 45.14
   },
   {
    "word": "buddy.",
-   "start": 45.12,
-   "end": 45.24
+   "start": 45.14,
+   "end": 45.42
   },
   {
    "word": "Let's",
-   "start": 45.84,
+   "start": 45.36,
    "end": 46.06
   },
   {
    "word": "do",
    "start": 46.06,
-   "end": 46.2
+   "end": 46.22
   },
   {
    "word": "this.",
-   "start": 46.2,
-   "end": 46.48
+   "start": 46.22,
+   "end": 47.14
   },
   {
    "word": "Oh,",
-   "start": 46.96,
-   "end": 47.16
+   "start": 46.48,
+   "end": 47.18
   },
   {
    "word": "there's",
-   "start": 47.16,
-   "end": 47.3
+   "start": 47.18,
+   "end": 47.32
   },
   {
    "word": "a",
-   "start": 47.3,
-   "end": 47.44
+   "start": 47.32,
+   "end": 47.46
   },
   {
    "word": "lot",
-   "start": 47.44,
+   "start": 47.46,
    "end": 47.48
   },
   {
    "word": "of",
    "start": 47.48,
-   "end": 47.58
+   "end": 47.6
   },
   {
    "word": "cops",
-   "start": 47.58,
-   "end": 47.82
+   "start": 47.6,
+   "end": 47.84
   },
   {
    "word": "outside.",
-   "start": 47.82,
-   "end": 48.28
+   "start": 47.84,
+   "end": 48.56
   },
   {
    "word": "We",
-   "start": 49.82,
-   "end": 50.24
+   "start": 49.1,
+   "end": 50.22
   },
   {
    "word": "got",
-   "start": 50.24,
-   "end": 50.4
+   "start": 50.22,
+   "end": 50.38
   },
   {
    "word": "to",
-   "start": 50.4,
+   "start": 50.38,
    "end": 50.46
   },
   {
@@ -975,137 +975,122 @@
   {
    "word": "quick.",
    "start": 50.58,
-   "end": 50.88
+   "end": 51.56
   },
   {
    "word": "Come",
-   "start": 51.1,
+   "start": 50.68,
    "end": 51.22
   },
   {
    "word": "on.",
    "start": 51.22,
-   "end": 51.38
+   "end": 51.78
   },
   {
    "word": "I've",
-   "start": 50.88,
-   "end": 51.52
+   "start": 51.58,
+   "end": 51.6
   },
   {
    "word": "got",
-   "start": 51.52,
-   "end": 51.62
+   "start": 51.6,
+   "end": 51.64
   },
   {
    "word": "you.",
-   "start": 51.62,
-   "end": 51.86
+   "start": 51.64,
+   "end": 52.82
   },
   {
    "word": "I'm",
-   "start": 51.52,
-   "end": 52.12
+   "start": 52.58,
+   "end": 52.6
   },
   {
    "word": "not",
-   "start": 52.12,
-   "end": 52.26
+   "start": 52.6,
+   "end": 52.62
   },
   {
    "word": "leaving",
-   "start": 52.26,
-   "end": 52.4
+   "start": 52.62,
+   "end": 52.64
   },
   {
    "word": "you",
-   "start": 52.4,
-   "end": 52.58
+   "start": 52.64,
+   "end": 52.66
   },
   {
    "word": "behind.",
-   "start": 52.58,
-   "end": 52.86
+   "start": 52.66,
+   "end": 54.08
   },
   {
    "word": "Let's",
-   "start": 53.18,
-   "end": 53.34
+   "start": 53.58,
+   "end": 53.6
   },
   {
    "word": "get",
-   "start": 53.34,
-   "end": 53.44
-  },
-  {
-   "word": "out",
-   "start": 53.44,
+   "start": 53.6,
    "end": 53.62
   },
   {
-   "word": "of",
+   "word": "out",
    "start": 53.62,
+   "end": 53.64
+  },
+  {
+   "word": "of",
+   "start": 53.64,
    "end": 53.72
   },
   {
    "word": "here.",
    "start": 53.72,
-   "end": 53.92
+   "end": 54.8
   },
   {
    "word": "And",
-   "start": 54.74,
-   "end": 54.88
+   "start": 54.68,
+   "end": 54.9
   },
   {
    "word": "that",
-   "start": 54.88,
-   "end": 55.02
+   "start": 54.9,
+   "end": 55.08
   },
   {
    "word": "is",
-   "start": 55.02,
+   "start": 55.08,
    "end": 55.22
   },
   {
    "word": "how",
    "start": 55.22,
-   "end": 55.32
+   "end": 55.34
   },
   {
    "word": "you",
-   "start": 55.32,
-   "end": 55.46
+   "start": 55.34,
+   "end": 55.48
   },
   {
    "word": "rob",
-   "start": 55.46,
-   "end": 55.64
+   "start": 55.48,
+   "end": 55.68
   },
   {
    "word": "a",
-   "start": 55.64,
-   "end": 55.82
+   "start": 55.68,
+   "end": 55.84
   },
   {
-   "word": "bank",
-   "start": 55.82,
-   "end": 56.12
-  },
-  {
-   "word": "with",
-   "start": 56.12,
-   "end": 56.6
-  },
-  {
-   "word": "a",
-   "start": 56.6,
-   "end": 56.8
-  },
-  {
-   "word": "deer.",
-   "start": 56.8,
-   "end": 57.82
+   "word": "bank.",
+   "start": 55.84,
+   "end": 56.64
   }
  ]
 }
