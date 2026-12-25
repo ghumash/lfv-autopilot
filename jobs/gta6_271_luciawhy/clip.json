@@ -1,0 +1,12 @@
+{
+ "src_asset": "tc_2778609401.mp4", "cam": [1546, 183, 346, 462],
+ "out": "clip.mp4", "src": "src.mp4",
+ "start": 0.0, "end": 31.5,
+ "streamer": "parkenharbor", "platform": "twitch",
+ "source_url": "https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD", "clip_no": 271,
+ "hook": "*Lucia*, why were you standing there?",
+ "punches": [14.0, 27.0], "cuts": [[9.0, 12.5], [17.5, 24.0]],
+ "title": "Lucia, WHY Were You Standing There?! 😭 GTA 6",
+ "mute_music": "keep_sfx", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "cover": {"text": "LUCIA *WHY*?", "t": 6.0}
+}

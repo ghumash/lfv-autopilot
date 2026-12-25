@@ -1,0 +1,14 @@
+{
+ "src_asset": "ig_DhPWo-NI8J3.mp4",
+ "prep": {"game": "0,460,720,820", "cam": "100,60,480,360", "clean": [], "hide": ["0,430,720,100@0-3.5"]},
+ "out": "clip.mp4", "src": "src.mp4",
+ "start": 0.0, "end": 43.0,
+ "trim_reason": "72 s guide trimmed to the find itself: house, Santa, dog and boat",
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhPWo-NI8J3/", "clip_no": 270,
+ "hook": "The hidden *Christmas house* in GTA 6",
+ "punches": [12.8, 31.6],
+ "title": "Find the Hidden CHRISTMAS House in GTA 6 🎄",
+ "mute_music": "mute", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "cover": {"text": "CHRISTMAS *HOUSE*", "t": 2.0}
+}

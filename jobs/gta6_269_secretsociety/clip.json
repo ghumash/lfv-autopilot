@@ -1,0 +1,15 @@
+{
+ "src_asset": "ig_DhUdm_2BrQc.mp4",
+ "prep": {"game": "0,450,720,830", "cam": "130,0,453,340", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4",
+ "start": 0.0, "end": 54.8,
+ "trim_reason": "drop the last second: censor-pixelated frame after the reveal",
+ "cuts": [[11.5, 14.9]],
+ "streamer": "itshipe_", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhUdm_2BrQc/", "clip_no": 269,
+ "hook": "He broke into GTA 6's *secret society* compound",
+ "punches": [22.0, 49.0],
+ "title": "He Broke Into GTA 6's SECRET Society Compound 😳",
+ "mute_music": "keep_sfx", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "cover": {"text": "SECRET *SOCIETY*", "t": 40.0}
+}

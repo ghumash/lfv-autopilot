@@ -3536,7 +3536,7 @@
   "url": "https://kick.com/oguzsasi/clips/clip_01M9J6R4TDSJC2K9W3R43FZ0XH"
  },
  "ig_Dg3aS0kvfxI": {
-  "status": "skip: rocket re-judged 2026-12-13 from frames: real-life gator fishing video, not GTA footage (streamer only reacts), 9.8 s",
+  "status": "skip: rocket re-judged 2026-12-25: real-life alligator video, no GTA footage at all (not a duplicate/never-list, but nothing to cut)",
   "found": "2026-12-13T20:03:35+00:00",
   "url": "https://www.instagram.com/reel/Dg3aS0kvfxI/",
   "again": true
@@ -4464,7 +4464,7 @@
   "url": "https://www.instagram.com/reel/DhUCPheNz1L/"
  },
  "ig_DhTo0VnzuG-": {
-  "status": "new",
+  "status": "skip: rocket 29x re-judged from frames: GTA 5 footage (modded night drive + GTA 5 traffic), not GTA 6 - same as eyszo skips ig_DgtlFEIidNq/ig_DhBjJW6ThhN",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.instagram.com/reel/DhTo0VnzuG-/",
   "again": true
@@ -4490,52 +4490,52 @@
   "url": "https://www.instagram.com/reel/DhOP8Lmu4uR/"
  },
  "ig_DhUdm_2BrQc": {
-  "status": "new",
+  "status": "taken: gta6_269_secretsociety",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.instagram.com/reel/DhUdm_2BrQc/"
  },
  "ig_DhUVQ2TIWTW": {
-  "status": "new",
+  "status": "skip: 116 s step-by-step penthouse-car guide, too long",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.instagram.com/reel/DhUVQ2TIWTW/"
  },
  "ig_DhUeZmjhypA": {
-  "status": "new",
+  "status": "skip: duplicate of gta6_250_planebomb / gta6_219_compoundloot (same plane-into-compound raid by itshipe_), 1.24x",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.instagram.com/reel/DhUeZmjhypA/"
  },
  "ig_DhPWo-NI8J3": {
-  "status": "new",
+  "status": "taken: gta6_270_christmashouse",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.instagram.com/reel/DhPWo-NI8J3/"
  },
  "ig_DhQZkstKorU": {
-  "status": "new",
+  "status": "skip: sponsored ad (Sure deodorant), no find",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.instagram.com/reel/DhQZkstKorU/"
  },
  "tc_3084966560": {
-  "status": "new",
+  "status": "skip: never-list (sex/nude scene)",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.twitch.tv/thebrog/clip/SuperEnchantingDeerAMPEnergy-ihsu7PiIN39sXZcM"
  },
  "tc_2944160449": {
-  "status": "new",
+  "status": "skip: 60 s standing at gas station, no payoff",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.twitch.tv/paigethewitch/clip/AmericanPoorHamPanicBasket-iO9QAgIHBu0Ke5Ha"
  },
  "tc_2778609401": {
-  "status": "new",
+  "status": "taken: gta6_271_luciawhy",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.twitch.tv/parkenharbor/clip/DarkZanyCarabeefPastaThat-kUbPHnZDulqpzjZD"
  },
  "tc_1911432520": {
-  "status": "new",
+  "status": "skip: non-English (Danish) streamer",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.twitch.tv/orakeloli/clip/AbstemiousRockyArtichokeVoteYea-So3o70GBO9t1K3LM"
  },
  "tc_1934624367": {
-  "status": "new",
+  "status": "skip: 15 s, no find",
   "found": "2026-12-24T22:46:45+00:00",
   "url": "https://www.twitch.tv/darkviperau/clip/UgliestYawningCaribouDatSheffy-Mt-k2PtY8QQuXVuZ"
  }
