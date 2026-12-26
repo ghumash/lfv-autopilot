@@ -1,0 +1,14 @@
+{
+ "src_asset": "ig_DhTo0VnzuG-.mp4",
+ "prep": {"game": "0,500,720,780", "cam": "60,60,560,340", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4",
+ "start": 32.0, "end": 63.9,
+ "trim_reason": "first half is modded GTA 5 footage for comparison; kept only the GTA 6 traffic part",
+ "streamer": "eyszo", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhTo0VnzuG-/", "clip_no": 272,
+ "hook": "GTA 6 traffic is *insane* compared to GTA 5",
+ "punches": [44.0, 55.6],
+ "title": "GTA 6 Traffic Is INSANE Compared to GTA 5 😭",
+ "mute_music": "keep_sfx", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "cover": {"text": "TOO MANY *CARS*", "t": 20.0}
+}
