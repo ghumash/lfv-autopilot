@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_DhXM16rBDWb.mp4",
+ "prep": {"game": "0,450,720,830", "cam": "0,0,720,385", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 36.1,
+ "streamer": "itshipe_", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhXM16rBDWb/", "clip_no": 279,
+ "hook": "He *robbed* a gang. Then a gangster saved him",
+ "punches": [23.0, 27.5],
+ "title": "He Robbed a Gang and a Gangster SAVED Him in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "GANG *HELPED*", "t": 28.0}
+}
