@@ -1,0 +1,32 @@
+{
+ "src_asset": "ig_DhYeyxlxYX2.mp4",
+ "prep": {
+  "game": "0,430,720,850",
+  "cam": "0,0,720,400",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 72.6,
+ "trim_reason": "outro 'like and follow' removed",
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhYeyxlxYX2/",
+ "clip_no": 276,
+ "hook": "2 *secret* locations with free loot in GTA 6",
+ "punches": [
+  18.8,
+  44.6,
+  63.9
+ ],
+ "title": "2 SECRET Locations With FREE Loot in GTA 6 💰",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "SECRET *CODE*",
+  "t": 45.0
+ }
+}

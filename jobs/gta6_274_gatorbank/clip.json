@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DhWjX0rRoDo.mp4",
+ "prep": {
+  "game": "0,510,720,770",
+  "cam": "40,0,640,430",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 14.9,
+ "streamer": "akaformula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhWjX0rRoDo/",
+ "clip_no": 274,
+ "hook": "Gators are *robbing* the bank in GTA 6",
+ "punches": [
+  2.4,
+  9.5
+ ],
+ "title": "Gators ROBBED the Bank in GTA 6 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "GATOR *BLOODBATH*",
+  "t": 3.0
+ }
+}

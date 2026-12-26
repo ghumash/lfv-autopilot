@@ -1,0 +1,32 @@
+{
+ "src_asset": "ig_DhZSiBmxtQ0.mp4",
+ "prep": {
+  "game": "0,430,720,850",
+  "cam": "0,0,720,400",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 75.3,
+ "trim_reason": "outro 'like and follow' removed",
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhZSiBmxtQ0/",
+ "clip_no": 277,
+ "hook": "Rob this *secret* lab for 20K in a minute",
+ "punches": [
+  24.4,
+  36.8,
+  62.6
+ ],
+ "title": "Secret Enemy Compound: 20K in 1 Minute in GTA 6 🤑",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "20K *LAB*",
+  "t": 37.0
+ }
+}

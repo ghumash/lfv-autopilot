@@ -1,0 +1,32 @@
+{
+ "src_asset": "ig_DhV2n58IkPp.mp4",
+ "prep": {
+  "game": "0,430,720,850",
+  "cam": "0,0,720,400",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 60.4,
+ "trim_reason": "outro 'like and follow' removed",
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhV2n58IkPp/",
+ "clip_no": 275,
+ "hook": "A *secret* Detroit: Become Human easter egg in GTA 6",
+ "punches": [
+  4.0,
+  43.1,
+  48.5
+ ],
+ "title": "Detroit: Become Human EASTER EGG Found in GTA 6 🤖",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "ROBOT *GRAVE*",
+  "t": 49.0
+ }
+}

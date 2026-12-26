@@ -1,0 +1,38 @@
+{
+ "src_asset": "ig_DhWlFhBIpDn.mp4",
+ "prep": {
+  "game": "0,430,720,850",
+  "cam": "0,0,720,400",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 92.8,
+ "cuts": [
+  [
+   43.2,
+   49.9
+  ]
+ ],
+ "trim_reason": "outro 'like and follow' removed",
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhWlFhBIpDn/",
+ "clip_no": 273,
+ "hook": "Secret *robbery* in a GTA 6 liquor store",
+ "punches": [
+  3.0,
+  27.2,
+  89.7
+ ],
+ "title": "How to Rob the Liquor Store and Get a ONE-OF-ONE Stinger in GTA 6 🔥",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "FREE *STINGER*",
+  "t": 80.0
+ }
+}
