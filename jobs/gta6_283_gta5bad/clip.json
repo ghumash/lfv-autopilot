@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_DhcA_eyCzdd.mp4",
+ "prep": {
+  "game": "0,515,720,765",
+  "cam": "0,0,720,365",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 36.8,
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhcA_eyCzdd/",
+ "clip_no": 283,
+ "hook": "GTA 6 made *GTA 5* look bad",
+ "punches": [
+  17.9,
+  28.9
+ ],
+ "title": "GTA 6 Made GTA 5 Look TRASH 😭",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "GTA 5 *EXPOSED*",
+  "t": 18.5
+ },
+ "trim_reason": "too long: cut the closing rant"
+}

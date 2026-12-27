@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_Dhb73T2iSCO.mp4",
+ "prep": {
+  "game": "0,545,720,735",
+  "cam": "0,0,720,460",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 31.0,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dhb73T2iSCO/",
+ "clip_no": 281,
+ "hook": "You can now *BUY HOUSES* in GTA 6",
+ "punches": [
+  13.5,
+  23.3
+ ],
+ "title": "How to BUY Any House in GTA 6 With This Mod 🏠",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "BUY *ANY* HOUSE",
+  "t": 9.5
+ },
+ "trim_reason": "too long: keep the core of the mod, cut the furniture editor tail"
+}

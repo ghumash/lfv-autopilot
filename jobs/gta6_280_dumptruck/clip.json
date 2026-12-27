@@ -1,0 +1,29 @@
+{
+ "src_asset": "ig_Dhbk5AnvKDI.mp4",
+ "prep": {
+  "game": "0,520,720,760",
+  "cam": "0,0,720,440",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 13.0,
+ "streamer": "akaformula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dhbk5AnvKDI/",
+ "clip_no": 280,
+ "hook": "Dump Truck vs *PLANE* in GTA 6",
+ "punches": [
+  10.3
+ ],
+ "title": "Dump Truck vs PLANE in GTA 6 💀",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "TRUCK VS *PLANE*",
+  "t": 10.3
+ }
+}
