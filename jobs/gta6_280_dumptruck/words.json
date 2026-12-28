@@ -1,0 +1,146 @@
+{
+ "start": 0.0,
+ "end": 12.88,
+ "words": [
+  {
+   "word": "We",
+   "start": 0,
+   "end": 0.1
+  },
+  {
+   "word": "got",
+   "start": 0.1,
+   "end": 0.24
+  },
+  {
+   "word": "the",
+   "start": 0.24,
+   "end": 0.42
+  },
+  {
+   "word": "dump",
+   "start": 0.42,
+   "end": 0.62
+  },
+  {
+   "word": "truck",
+   "start": 0.62,
+   "end": 0.94
+  },
+  {
+   "word": "versus",
+   "start": 0.94,
+   "end": 1.24
+  },
+  {
+   "word": "the",
+   "start": 1.24,
+   "end": 1.5
+  },
+  {
+   "word": "plane.",
+   "start": 1.5,
+   "end": 2.08
+  },
+  {
+   "word": "Oh,",
+   "start": 1.64,
+   "end": 2.2
+  },
+  {
+   "word": "here",
+   "start": 2.2,
+   "end": 2.32
+  },
+  {
+   "word": "it",
+   "start": 2.32,
+   "end": 2.4
+  },
+  {
+   "word": "comes.",
+   "start": 2.4,
+   "end": 2.8
+  },
+  {
+   "word": "I'm",
+   "start": 2.5,
+   "end": 3.34
+  },
+  {
+   "word": "gonna",
+   "start": 3.34,
+   "end": 3.36
+  },
+  {
+   "word": "lower",
+   "start": 3.36,
+   "end": 3.56
+  },
+  {
+   "word": "the",
+   "start": 3.56,
+   "end": 3.7
+  },
+  {
+   "word": "bed.",
+   "start": 3.7,
+   "end": 4.12
+  },
+  {
+   "word": "I'm",
+   "start": 4.76,
+   "end": 5.02
+  },
+  {
+   "word": "gonna",
+   "start": 5.02,
+   "end": 5.04
+  },
+  {
+   "word": "throw",
+   "start": 5.04,
+   "end": 5.08
+  },
+  {
+   "word": "the",
+   "start": 5.08,
+   "end": 5.2
+  },
+  {
+   "word": "box",
+   "start": 5.2,
+   "end": 5.4
+  },
+  {
+   "word": "in",
+   "start": 5.4,
+   "end": 5.56
+  },
+  {
+   "word": "the",
+   "start": 5.56,
+   "end": 5.58
+  },
+  {
+   "word": "runway.",
+   "start": 5.58,
+   "end": 6.12
+  },
+  {
+   "word": "Yo!",
+   "start": 8.66,
+   "end": 9.52
+  },
+  {
+   "word": "Oh!",
+   "start": 10.18,
+   "end": 10.96
+  },
+  {
+   "word": "Dude!",
+   "start": 10.5,
+   "end": 12.48
+  }
+ ]
+}
