@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 72.6,
+ "end": 69.4,
  "words": [
   {
    "word": "Hey",
@@ -1049,12 +1049,12 @@
   },
   {
    "word": "There",
-   "start": 57.5,
-   "end": 57.68
+   "start": 57.4,
+   "end": 57.66
   },
   {
    "word": "is",
-   "start": 57.68,
+   "start": 57.66,
    "end": 57.86
   },
   {
@@ -1065,22 +1065,22 @@
   {
    "word": "3,",
    "start": 58.16,
-   "end": 58.8
+   "end": 58.84
   },
   {
    "word": "5,",
-   "start": 58.8,
+   "start": 58.84,
    "end": 59.26
   },
   {
    "word": "5,",
    "start": 59.26,
-   "end": 59.7
+   "end": 59.92
   },
   {
    "word": "4.",
-   "start": 59.7,
-   "end": 60.14
+   "start": 59.92,
+   "end": 60.28
   },
   {
    "word": "Here",
@@ -1120,21 +1120,21 @@
   {
    "word": "of",
    "start": 62.28,
-   "end": 62.46
+   "end": 62.44
   },
   {
    "word": "cash.",
-   "start": 62.46,
-   "end": 62.98
+   "start": 62.44,
+   "end": 63.08
   },
   {
    "word": "And",
-   "start": 63.94,
-   "end": 64.08
+   "start": 63.9,
+   "end": 64.1
   },
   {
    "word": "this",
-   "start": 64.08,
+   "start": 64.1,
    "end": 64.44
   },
   {
@@ -1145,11 +1145,11 @@
   {
    "word": "rare",
    "start": 65.16,
-   "end": 65.68
+   "end": 65.66
   },
   {
    "word": "collectible",
-   "start": 65.68,
+   "start": 65.66,
    "end": 66.32
   },
   {
@@ -1160,21 +1160,21 @@
   {
    "word": "right",
    "start": 66.66,
-   "end": 66.94
+   "end": 66.96
   },
   {
    "word": "here.",
-   "start": 66.94,
+   "start": 66.96,
    "end": 67.4
   },
   {
    "word": "As",
    "start": 67.52,
-   "end": 67.7
+   "end": 67.72
   },
   {
    "word": "you",
-   "start": 67.7,
+   "start": 67.72,
    "end": 67.82
   },
   {
@@ -1215,82 +1215,12 @@
   {
    "word": "printed",
    "start": 68.74,
-   "end": 69.04
+   "end": 69.08
   },
   {
-   "word": "card",
-   "start": 69.04,
-   "end": 69.4
-  },
-  {
-   "word": "right",
-   "start": 69.4,
-   "end": 69.62
-  },
-  {
-   "word": "here.",
-   "start": 69.62,
-   "end": 69.92
-  },
-  {
-   "word": "And",
-   "start": 70.16,
-   "end": 70.3
-  },
-  {
-   "word": "to",
-   "start": 70.3,
-   "end": 70.38
-  },
-  {
-   "word": "go",
-   "start": 70.38,
-   "end": 70.54
-  },
-  {
-   "word": "outside,",
-   "start": 70.54,
-   "end": 71.1
-  },
-  {
-   "word": "you",
-   "start": 71.1,
-   "end": 71.18
-  },
-  {
-   "word": "scroll",
-   "start": 71.18,
-   "end": 71.34
-  },
-  {
-   "word": "from",
-   "start": 71.34,
-   "end": 71.68
-  },
-  {
-   "word": "where",
-   "start": 71.68,
-   "end": 71.88
-  },
-  {
-   "word": "you",
-   "start": 71.88,
-   "end": 72.04
-  },
-  {
-   "word": "came",
-   "start": 72.04,
-   "end": 72.22
-  },
-  {
-   "word": "in",
-   "start": 72.22,
-   "end": 72.42
-  },
-  {
-   "word": "from.",
-   "start": 72.42,
-   "end": 73.08
+   "word": "card.",
+   "start": 69.08,
+   "end": 69.88
   }
  ]
 }
