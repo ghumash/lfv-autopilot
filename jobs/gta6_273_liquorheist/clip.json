@@ -11,8 +11,12 @@
  "end": 92.8,
  "cuts": [
   [
+   8.6,
+   27.2
+  ],
+  [
    43.2,
-   49.9
+   60.0
   ]
  ],
  "trim_reason": "outro 'like and follow' removed",
@@ -23,7 +27,7 @@
  "hook": "Secret *robbery* in a GTA 6 liquor store",
  "punches": [
   3.0,
-  27.2,
+  36.0,
   89.7
  ],
  "title": "How to Rob the Liquor Store and Get a ONE-OF-ONE Stinger in GTA 6 🔥",
@@ -33,6 +37,6 @@
  "word_fixes": {},
  "cover": {
   "text": "FREE *STINGER*",
-  "t": 80.0
+  "t": 51.0
  }
 }

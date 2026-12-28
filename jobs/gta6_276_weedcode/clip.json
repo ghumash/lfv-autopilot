@@ -8,7 +8,7 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 72.6,
+ "end": 69.4,
  "trim_reason": "outro 'like and follow' removed",
  "streamer": "1chr1zz",
  "platform": "instagram",
@@ -27,6 +27,16 @@
  "word_fixes": {},
  "cover": {
   "text": "SECRET *CODE*",
-  "t": 45.0
- }
+  "t": 37.0
+ },
+ "cuts": [
+  [
+   22.9,
+   31.1
+  ],
+  [
+   57.4,
+   61.2
+  ]
+ ]
 }
