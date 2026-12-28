@@ -1,0 +1,686 @@
+{
+ "start": 0.0,
+ "end": 54.8,
+ "words": [
+  {
+   "word": "Hidden",
+   "start": 0.02,
+   "end": 0.26
+  },
+  {
+   "word": "deep",
+   "start": 0.26,
+   "end": 0.62
+  },
+  {
+   "word": "in",
+   "start": 0.62,
+   "end": 0.8
+  },
+  {
+   "word": "the",
+   "start": 0.8,
+   "end": 0.9
+  },
+  {
+   "word": "mountains",
+   "start": 0.9,
+   "end": 1.22
+  },
+  {
+   "word": "of",
+   "start": 1.22,
+   "end": 1.44
+  },
+  {
+   "word": "Mount",
+   "start": 1.44,
+   "end": 1.64
+  },
+  {
+   "word": "Kalaga",
+   "start": 1.64,
+   "end": 2.12
+  },
+  {
+   "word": "lies",
+   "start": 2.12,
+   "end": 2.5
+  },
+  {
+   "word": "one",
+   "start": 2.5,
+   "end": 2.68
+  },
+  {
+   "word": "of",
+   "start": 2.68,
+   "end": 2.74
+  },
+  {
+   "word": "the",
+   "start": 2.74,
+   "end": 2.86
+  },
+  {
+   "word": "darkest",
+   "start": 2.86,
+   "end": 3.3
+  },
+  {
+   "word": "secrets",
+   "start": 3.3,
+   "end": 3.74
+  },
+  {
+   "word": "in",
+   "start": 3.74,
+   "end": 3.96
+  },
+  {
+   "word": "GTA",
+   "start": 3.96,
+   "end": 4.34
+  },
+  {
+   "word": "6,",
+   "start": 4.34,
+   "end": 5.04
+  },
+  {
+   "word": "an",
+   "start": 5.28,
+   "end": 5.38
+  },
+  {
+   "word": "entire",
+   "start": 5.38,
+   "end": 5.9
+  },
+  {
+   "word": "secret",
+   "start": 5.9,
+   "end": 6.28
+  },
+  {
+   "word": "society",
+   "start": 6.28,
+   "end": 6.84
+  },
+  {
+   "word": "of",
+   "start": 6.84,
+   "end": 7.08
+  },
+  {
+   "word": "Leonidas",
+   "start": 7.08,
+   "end": 7.54
+  },
+  {
+   "word": "wealthiest",
+   "start": 7.54,
+   "end": 8.14
+  },
+  {
+   "word": "residents",
+   "start": 8.14,
+   "end": 8.6
+  },
+  {
+   "word": "living",
+   "start": 8.6,
+   "end": 9.36
+  },
+  {
+   "word": "in",
+   "start": 9.36,
+   "end": 9.6
+  },
+  {
+   "word": "a",
+   "start": 9.6,
+   "end": 9.7
+  },
+  {
+   "word": "massive",
+   "start": 9.7,
+   "end": 10.12
+  },
+  {
+   "word": "lakeside",
+   "start": 10.12,
+   "end": 10.68
+  },
+  {
+   "word": "compound.",
+   "start": 10.68,
+   "end": 11.2
+  },
+  {
+   "word": "And",
+   "start": 11.66,
+   "end": 11.8
+  },
+  {
+   "word": "today,",
+   "start": 11.8,
+   "end": 12.08
+  },
+  {
+   "word": "I'm",
+   "start": 12.08,
+   "end": 12.56
+  },
+  {
+   "word": "sneaking",
+   "start": 12.56,
+   "end": 12.84
+  },
+  {
+   "word": "in",
+   "start": 12.84,
+   "end": 13.12
+  },
+  {
+   "word": "and",
+   "start": 13.12,
+   "end": 13.24
+  },
+  {
+   "word": "exposing",
+   "start": 13.24,
+   "end": 13.64
+  },
+  {
+   "word": "all",
+   "start": 13.64,
+   "end": 13.98
+  },
+  {
+   "word": "of",
+   "start": 13.98,
+   "end": 14.14
+  },
+  {
+   "word": "it.",
+   "start": 14.14,
+   "end": 14.36
+  },
+  {
+   "word": "Oh",
+   "start": 14.7,
+   "end": 14.84
+  },
+  {
+   "word": "my",
+   "start": 14.84,
+   "end": 14.9
+  },
+  {
+   "word": "gosh,",
+   "start": 14.9,
+   "end": 15.1
+  },
+  {
+   "word": "wait,",
+   "start": 15.1,
+   "end": 15.3
+  },
+  {
+   "word": "I",
+   "start": 15.3,
+   "end": 15.38
+  },
+  {
+   "word": "see",
+   "start": 15.38,
+   "end": 15.5
+  },
+  {
+   "word": "his",
+   "start": 15.5,
+   "end": 15.64
+  },
+  {
+   "word": "knee,",
+   "start": 15.64,
+   "end": 15.82
+  },
+  {
+   "word": "I",
+   "start": 15.82,
+   "end": 15.92
+  },
+  {
+   "word": "see",
+   "start": 15.92,
+   "end": 16.04
+  },
+  {
+   "word": "his",
+   "start": 16.04,
+   "end": 16.16
+  },
+  {
+   "word": "knee.",
+   "start": 16.16,
+   "end": 16.42
+  },
+  {
+   "word": "Let's",
+   "start": 16.56,
+   "end": 16.72
+  },
+  {
+   "word": "just",
+   "start": 16.72,
+   "end": 16.78
+  },
+  {
+   "word": "take",
+   "start": 16.78,
+   "end": 16.9
+  },
+  {
+   "word": "it",
+   "start": 16.9,
+   "end": 16.96
+  },
+  {
+   "word": "out.",
+   "start": 16.96,
+   "end": 17.22
+  },
+  {
+   "word": "Give",
+   "start": 18,
+   "end": 18.1
+  },
+  {
+   "word": "me",
+   "start": 18.1,
+   "end": 18.18
+  },
+  {
+   "word": "that.",
+   "start": 18.18,
+   "end": 18.34
+  },
+  {
+   "word": "Appreciate",
+   "start": 19.08,
+   "end": 19.42
+  },
+  {
+   "word": "it.",
+   "start": 19.42,
+   "end": 19.9
+  },
+  {
+   "word": "Give",
+   "start": 19.98,
+   "end": 20.12
+  },
+  {
+   "word": "me",
+   "start": 20.12,
+   "end": 20.14
+  },
+  {
+   "word": "that",
+   "start": 20.14,
+   "end": 20.28
+  },
+  {
+   "word": "kneecap.",
+   "start": 20.28,
+   "end": 20.58
+  },
+  {
+   "word": "What",
+   "start": 20.88,
+   "end": 21.08
+  },
+  {
+   "word": "the",
+   "start": 21.08,
+   "end": 21.24
+  },
+  {
+   "word": "hell",
+   "start": 21.24,
+   "end": 21.42
+  },
+  {
+   "word": "are",
+   "start": 21.42,
+   "end": 21.62
+  },
+  {
+   "word": "these",
+   "start": 21.62,
+   "end": 21.78
+  },
+  {
+   "word": "people",
+   "start": 21.78,
+   "end": 21.98
+  },
+  {
+   "word": "hiding",
+   "start": 21.98,
+   "end": 22.34
+  },
+  {
+   "word": "that",
+   "start": 22.34,
+   "end": 22.56
+  },
+  {
+   "word": "requires",
+   "start": 22.56,
+   "end": 22.98
+  },
+  {
+   "word": "this",
+   "start": 22.98,
+   "end": 23.32
+  },
+  {
+   "word": "much",
+   "start": 23.32,
+   "end": 23.56
+  },
+  {
+   "word": "security?",
+   "start": 23.56,
+   "end": 24.08
+  },
+  {
+   "word": "Oh,",
+   "start": 30.7,
+   "end": 30.92
+  },
+  {
+   "word": "God.",
+   "start": 30.92,
+   "end": 31.06
+  },
+  {
+   "word": "What?",
+   "start": 31.2,
+   "end": 31.4
+  },
+  {
+   "word": "How",
+   "start": 31.94,
+   "end": 32.1
+  },
+  {
+   "word": "is",
+   "start": 32.1,
+   "end": 32.26
+  },
+  {
+   "word": "the",
+   "start": 32.26,
+   "end": 32.4
+  },
+  {
+   "word": "alarm",
+   "start": 32.4,
+   "end": 32.72
+  },
+  {
+   "word": "being",
+   "start": 32.72,
+   "end": 32.92
+  },
+  {
+   "word": "triggered?",
+   "start": 32.92,
+   "end": 33.3
+  },
+  {
+   "word": "All",
+   "start": 34.04,
+   "end": 34.2
+  },
+  {
+   "word": "right,",
+   "start": 34.2,
+   "end": 34.22
+  },
+  {
+   "word": "let's",
+   "start": 34.22,
+   "end": 34.38
+  },
+  {
+   "word": "just",
+   "start": 34.38,
+   "end": 34.48
+  },
+  {
+   "word": "be",
+   "start": 34.48,
+   "end": 34.58
+  },
+  {
+   "word": "quick,",
+   "start": 34.58,
+   "end": 34.94
+  },
+  {
+   "word": "bro.",
+   "start": 34.94,
+   "end": 35.06
+  },
+  {
+   "word": "But",
+   "start": 35.28,
+   "end": 35.46
+  },
+  {
+   "word": "wait,",
+   "start": 35.46,
+   "end": 35.64
+  },
+  {
+   "word": "why",
+   "start": 35.64,
+   "end": 36.24
+  },
+  {
+   "word": "does",
+   "start": 36.24,
+   "end": 36.52
+  },
+  {
+   "word": "the",
+   "start": 36.52,
+   "end": 36.68
+  },
+  {
+   "word": "master",
+   "start": 36.68,
+   "end": 36.98
+  },
+  {
+   "word": "bedroom",
+   "start": 36.98,
+   "end": 37.3
+  },
+  {
+   "word": "have",
+   "start": 37.3,
+   "end": 37.56
+  },
+  {
+   "word": "a",
+   "start": 37.56,
+   "end": 37.72
+  },
+  {
+   "word": "cage",
+   "start": 37.72,
+   "end": 38.32
+  },
+  {
+   "word": "door?",
+   "start": 38.32,
+   "end": 38.76
+  },
+  {
+   "word": "Okay,",
+   "start": 39.42,
+   "end": 39.64
+  },
+  {
+   "word": "we've",
+   "start": 39.64,
+   "end": 39.92
+  },
+  {
+   "word": "got",
+   "start": 39.92,
+   "end": 39.98
+  },
+  {
+   "word": "a",
+   "start": 39.98,
+   "end": 40.08
+  },
+  {
+   "word": "security",
+   "start": 40.08,
+   "end": 40.5
+  },
+  {
+   "word": "code",
+   "start": 40.5,
+   "end": 40.8
+  },
+  {
+   "word": "over",
+   "start": 40.8,
+   "end": 41
+  },
+  {
+   "word": "here.",
+   "start": 41,
+   "end": 41.28
+  },
+  {
+   "word": "Seven,",
+   "start": 41.76,
+   "end": 43.22
+  },
+  {
+   "word": "three,",
+   "start": 43.22,
+   "end": 44.56
+  },
+  {
+   "word": "zero.",
+   "start": 44.56,
+   "end": 44.88
+  },
+  {
+   "word": "All",
+   "start": 45.9,
+   "end": 46.06
+  },
+  {
+   "word": "right,",
+   "start": 46.06,
+   "end": 46.08
+  },
+  {
+   "word": "I'm",
+   "start": 46.08,
+   "end": 46.2
+  },
+  {
+   "word": "kind",
+   "start": 46.2,
+   "end": 46.4
+  },
+  {
+   "word": "of",
+   "start": 46.4,
+   "end": 46.5
+  },
+  {
+   "word": "scared",
+   "start": 46.5,
+   "end": 46.74
+  },
+  {
+   "word": "to",
+   "start": 46.74,
+   "end": 46.88
+  },
+  {
+   "word": "type",
+   "start": 46.88,
+   "end": 47.06
+  },
+  {
+   "word": "out",
+   "start": 47.06,
+   "end": 47.22
+  },
+  {
+   "word": "this",
+   "start": 47.22,
+   "end": 47.4
+  },
+  {
+   "word": "last",
+   "start": 47.4,
+   "end": 47.68
+  },
+  {
+   "word": "number.",
+   "start": 47.68,
+   "end": 47.96
+  },
+  {
+   "word": "Four.",
+   "start": 48.78,
+   "end": 49.08
+  },
+  {
+   "word": "What",
+   "start": 52.16,
+   "end": 52.34
+  },
+  {
+   "word": "the?",
+   "start": 52.34,
+   "end": 52.6
+  },
+  {
+   "word": "Yo,",
+   "start": 53.66,
+   "end": 54
+  },
+  {
+   "word": "what",
+   "start": 54,
+   "end": 54.24
+  },
+  {
+   "word": "is",
+   "start": 54.24,
+   "end": 54.48
+  },
+  {
+   "word": "this?",
+   "start": 54.48,
+   "end": 55.14
+  }
+ ]
+}

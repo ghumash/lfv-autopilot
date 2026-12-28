@@ -1,0 +1,686 @@
+{
+ "start": 0.0,
+ "end": 43.0,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0,
+   "end": 0.44
+  },
+  {
+   "word": "you",
+   "start": 0.44,
+   "end": 0.54
+  },
+  {
+   "word": "can",
+   "start": 0.54,
+   "end": 0.66
+  },
+  {
+   "word": "find",
+   "start": 0.66,
+   "end": 0.88
+  },
+  {
+   "word": "now",
+   "start": 0.88,
+   "end": 1.06
+  },
+  {
+   "word": "the",
+   "start": 1.06,
+   "end": 1.22
+  },
+  {
+   "word": "Christmas",
+   "start": 1.22,
+   "end": 1.54
+  },
+  {
+   "word": "house",
+   "start": 1.54,
+   "end": 1.9
+  },
+  {
+   "word": "in",
+   "start": 1.9,
+   "end": 2.1
+  },
+  {
+   "word": "GTA",
+   "start": 2.1,
+   "end": 2.42
+  },
+  {
+   "word": "6",
+   "start": 2.42,
+   "end": 2.82
+  },
+  {
+   "word": "and",
+   "start": 2.92,
+   "end": 3.28
+  },
+  {
+   "word": "in",
+   "start": 3.28,
+   "end": 3.46
+  },
+  {
+   "word": "there",
+   "start": 3.46,
+   "end": 3.58
+  },
+  {
+   "word": "you",
+   "start": 3.58,
+   "end": 3.7
+  },
+  {
+   "word": "will",
+   "start": 3.7,
+   "end": 3.8
+  },
+  {
+   "word": "find",
+   "start": 3.8,
+   "end": 4.06
+  },
+  {
+   "word": "a",
+   "start": 4.06,
+   "end": 4.2
+  },
+  {
+   "word": "Christmas",
+   "start": 4.2,
+   "end": 4.68
+  },
+  {
+   "word": "dog",
+   "start": 4.68,
+   "end": 4.96
+  },
+  {
+   "word": "with",
+   "start": 4.96,
+   "end": 5.14
+  },
+  {
+   "word": "a",
+   "start": 5.14,
+   "end": 5.32
+  },
+  {
+   "word": "full",
+   "start": 5.32,
+   "end": 5.54
+  },
+  {
+   "word": "Christmas",
+   "start": 5.54,
+   "end": 5.92
+  },
+  {
+   "word": "outfit",
+   "start": 5.92,
+   "end": 6.38
+  },
+  {
+   "word": "and",
+   "start": 6.2,
+   "end": 6.92
+  },
+  {
+   "word": "you",
+   "start": 6.92,
+   "end": 7.06
+  },
+  {
+   "word": "can",
+   "start": 7.06,
+   "end": 7.24
+  },
+  {
+   "word": "even",
+   "start": 7.24,
+   "end": 7.38
+  },
+  {
+   "word": "find",
+   "start": 7.38,
+   "end": 7.64
+  },
+  {
+   "word": "this",
+   "start": 7.64,
+   "end": 7.84
+  },
+  {
+   "word": "happy",
+   "start": 7.84,
+   "end": 8.16
+  },
+  {
+   "word": "holiday",
+   "start": 8.16,
+   "end": 8.52
+  },
+  {
+   "word": "Christmas",
+   "start": 8.52,
+   "end": 9.08
+  },
+  {
+   "word": "boat",
+   "start": 9.08,
+   "end": 9.5
+  },
+  {
+   "word": "that",
+   "start": 9.5,
+   "end": 9.68
+  },
+  {
+   "word": "you",
+   "start": 9.68,
+   "end": 9.8
+  },
+  {
+   "word": "can",
+   "start": 9.8,
+   "end": 9.94
+  },
+  {
+   "word": "drive",
+   "start": 9.94,
+   "end": 10.2
+  },
+  {
+   "word": "later",
+   "start": 10.2,
+   "end": 10.54
+  },
+  {
+   "word": "on",
+   "start": 10.54,
+   "end": 10.94
+  },
+  {
+   "word": "and",
+   "start": 10.5,
+   "end": 11.34
+  },
+  {
+   "word": "we",
+   "start": 11.34,
+   "end": 11.4
+  },
+  {
+   "word": "can't",
+   "start": 11.4,
+   "end": 11.64
+  },
+  {
+   "word": "forget",
+   "start": 11.64,
+   "end": 11.88
+  },
+  {
+   "word": "the",
+   "start": 11.88,
+   "end": 12.08
+  },
+  {
+   "word": "main",
+   "start": 12.08,
+   "end": 12.36
+  },
+  {
+   "word": "man,",
+   "start": 12.36,
+   "end": 12.76
+  },
+  {
+   "word": "Santa",
+   "start": 12.76,
+   "end": 13.34
+  },
+  {
+   "word": "Claus",
+   "start": 13.34,
+   "end": 13.6
+  },
+  {
+   "word": "himself",
+   "start": 13.6,
+   "end": 14.04
+  },
+  {
+   "word": "and",
+   "start": 14.38,
+   "end": 14.6
+  },
+  {
+   "word": "where",
+   "start": 14.6,
+   "end": 14.72
+  },
+  {
+   "word": "to",
+   "start": 14.72,
+   "end": 14.88
+  },
+  {
+   "word": "find",
+   "start": 14.88,
+   "end": 15.06
+  },
+  {
+   "word": "this",
+   "start": 15.06,
+   "end": 15.2
+  },
+  {
+   "word": "Christmas",
+   "start": 15.2,
+   "end": 15.48
+  },
+  {
+   "word": "house",
+   "start": 15.48,
+   "end": 15.84
+  },
+  {
+   "word": "is",
+   "start": 15.84,
+   "end": 16.06
+  },
+  {
+   "word": "gonna",
+   "start": 16.06,
+   "end": 16.2
+  },
+  {
+   "word": "be",
+   "start": 16.2,
+   "end": 16.38
+  },
+  {
+   "word": "right",
+   "start": 16.38,
+   "end": 16.72
+  },
+  {
+   "word": "here",
+   "start": 16.72,
+   "end": 16.92
+  },
+  {
+   "word": "in",
+   "start": 16.92,
+   "end": 17.16
+  },
+  {
+   "word": "Keilento",
+   "start": 17.16,
+   "end": 17.72
+  },
+  {
+   "word": "in",
+   "start": 17.78,
+   "end": 18.18
+  },
+  {
+   "word": "this",
+   "start": 18.18,
+   "end": 18.36
+  },
+  {
+   "word": "location",
+   "start": 18.36,
+   "end": 18.7
+  },
+  {
+   "word": "right",
+   "start": 18.7,
+   "end": 19.06
+  },
+  {
+   "word": "here",
+   "start": 19.06,
+   "end": 19.34
+  },
+  {
+   "word": "so",
+   "start": 18.94,
+   "end": 19.72
+  },
+  {
+   "word": "when",
+   "start": 19.72,
+   "end": 19.86
+  },
+  {
+   "word": "you",
+   "start": 19.86,
+   "end": 19.98
+  },
+  {
+   "word": "arrive",
+   "start": 19.98,
+   "end": 20.28
+  },
+  {
+   "word": "you're",
+   "start": 20.28,
+   "end": 20.72
+  },
+  {
+   "word": "gonna",
+   "start": 20.72,
+   "end": 20.74
+  },
+  {
+   "word": "see",
+   "start": 20.74,
+   "end": 20.92
+  },
+  {
+   "word": "Santa",
+   "start": 20.92,
+   "end": 21.26
+  },
+  {
+   "word": "Claus",
+   "start": 21.26,
+   "end": 21.54
+  },
+  {
+   "word": "himself",
+   "start": 21.54,
+   "end": 21.98
+  },
+  {
+   "word": "standing",
+   "start": 21.98,
+   "end": 22.46
+  },
+  {
+   "word": "right",
+   "start": 22.46,
+   "end": 22.76
+  },
+  {
+   "word": "in",
+   "start": 22.76,
+   "end": 23
+  },
+  {
+   "word": "here",
+   "start": 23,
+   "end": 23.16
+  },
+  {
+   "word": "in",
+   "start": 23.16,
+   "end": 23.36
+  },
+  {
+   "word": "front",
+   "start": 23.36,
+   "end": 23.44
+  },
+  {
+   "word": "of",
+   "start": 23.44,
+   "end": 23.6
+  },
+  {
+   "word": "the",
+   "start": 23.6,
+   "end": 23.78
+  },
+  {
+   "word": "house",
+   "start": 23.78,
+   "end": 24.04
+  },
+  {
+   "word": "and",
+   "start": 23.66,
+   "end": 24.4
+  },
+  {
+   "word": "as",
+   "start": 24.4,
+   "end": 24.6
+  },
+  {
+   "word": "you",
+   "start": 24.6,
+   "end": 24.72
+  },
+  {
+   "word": "walk",
+   "start": 24.72,
+   "end": 24.98
+  },
+  {
+   "word": "over",
+   "start": 24.98,
+   "end": 25.22
+  },
+  {
+   "word": "here",
+   "start": 25.22,
+   "end": 25.38
+  },
+  {
+   "word": "you",
+   "start": 25.38,
+   "end": 25.54
+  },
+  {
+   "word": "will",
+   "start": 25.54,
+   "end": 25.66
+  },
+  {
+   "word": "be",
+   "start": 25.66,
+   "end": 25.78
+  },
+  {
+   "word": "hearing",
+   "start": 25.78,
+   "end": 25.94
+  },
+  {
+   "word": "the",
+   "start": 25.94,
+   "end": 26.14
+  },
+  {
+   "word": "Christmas",
+   "start": 26.14,
+   "end": 26.52
+  },
+  {
+   "word": "song",
+   "start": 26.52,
+   "end": 26.78
+  },
+  {
+   "word": "right",
+   "start": 26.78,
+   "end": 27
+  },
+  {
+   "word": "here",
+   "start": 27,
+   "end": 27.26
+  },
+  {
+   "word": "And",
+   "start": 30.64,
+   "end": 30.8
+  },
+  {
+   "word": "even",
+   "start": 30.8,
+   "end": 31.16
+  },
+  {
+   "word": "you",
+   "start": 31.16,
+   "end": 31.36
+  },
+  {
+   "word": "can",
+   "start": 31.36,
+   "end": 31.56
+  },
+  {
+   "word": "find",
+   "start": 31.56,
+   "end": 32.02
+  },
+  {
+   "word": "this",
+   "start": 32.02,
+   "end": 32.32
+  },
+  {
+   "word": "Christmas",
+   "start": 32.32,
+   "end": 32.78
+  },
+  {
+   "word": "dog",
+   "start": 32.78,
+   "end": 33.24
+  },
+  {
+   "word": "right",
+   "start": 33.24,
+   "end": 33.72
+  },
+  {
+   "word": "here,",
+   "start": 33.72,
+   "end": 34.34
+  },
+  {
+   "word": "like",
+   "start": 34.34,
+   "end": 34.46
+  },
+  {
+   "word": "look",
+   "start": 34.46,
+   "end": 34.74
+  },
+  {
+   "word": "at",
+   "start": 34.74,
+   "end": 34.96
+  },
+  {
+   "word": "him.",
+   "start": 34.96,
+   "end": 35.48
+  },
+  {
+   "word": "Hehehehe.",
+   "start": 34.5,
+   "end": 36.4
+  },
+  {
+   "word": "You",
+   "start": 36.5,
+   "end": 36.78
+  },
+  {
+   "word": "can",
+   "start": 36.78,
+   "end": 36.86
+  },
+  {
+   "word": "even",
+   "start": 36.86,
+   "end": 37.04
+  },
+  {
+   "word": "pay",
+   "start": 37.04,
+   "end": 37.22
+  },
+  {
+   "word": "him",
+   "start": 37.22,
+   "end": 37.42
+  },
+  {
+   "word": "everything.",
+   "start": 37.42,
+   "end": 38.12
+  },
+  {
+   "word": "And",
+   "start": 38.58,
+   "end": 39.9
+  },
+  {
+   "word": "you",
+   "start": 39.9,
+   "end": 40.06
+  },
+  {
+   "word": "can",
+   "start": 40.06,
+   "end": 40.22
+  },
+  {
+   "word": "even",
+   "start": 40.22,
+   "end": 40.36
+  },
+  {
+   "word": "find",
+   "start": 40.36,
+   "end": 40.66
+  },
+  {
+   "word": "his",
+   "start": 40.66,
+   "end": 40.92
+  },
+  {
+   "word": "happy",
+   "start": 40.92,
+   "end": 41.26
+  },
+  {
+   "word": "holidays",
+   "start": 41.26,
+   "end": 41.8
+  },
+  {
+   "word": "boat",
+   "start": 41.8,
+   "end": 42.08
+  },
+  {
+   "word": "right",
+   "start": 42.08,
+   "end": 42.34
+  },
+  {
+   "word": "here.",
+   "start": 42.34,
+   "end": 43.48
+  }
+ ]
+}
