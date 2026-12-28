@@ -21,6 +21,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import clips_store
 import ig_publish
 import yt_upload
 
@@ -32,8 +33,8 @@ def download(folder: str) -> Path:
     d = WORK / folder
     d.mkdir(parents=True, exist_ok=True)
     for name, target in ((f"{folder}_full.mp4", "clip.mp4"), (f"{folder}_yt.jpg", "cover_yt.jpg"), (f"{folder}.jpg", "cover.jpg")):
-        if not (d / target).exists():
-            subprocess.run(["gh", "release", "download", "clips", "-p", name, "-O", str(d / target)], check=True)
+        if not (d / target).exists() and not clips_store.download(name, d / target):
+            raise FileNotFoundError(f"{name}: нет в релизах clips")
     for f in ("clip.json", "words.json"):
         if (REPO / "jobs" / folder / f).exists():
             (d / f).write_bytes((REPO / "jobs" / folder / f).read_bytes())
@@ -137,8 +138,7 @@ def covers(yt) -> None:
         d.mkdir(parents=True, exist_ok=True)
         if not (d / "cover_yt.jpg").exists():
             for name, target in ((f"{job.name}_yt.jpg", "cover_yt.jpg"), (f"{job.name}.jpg", "cover.jpg")):
-                if subprocess.run(["gh", "release", "download", "clips", "-p", name, "-O", str(d / target), "--clobber"],
-                                  capture_output=True).returncode == 0:
+                if clips_store.download(name, d / target):
                     break
         try:
             ok = yt_upload.set_thumb(yt, pub["youtube"], d)

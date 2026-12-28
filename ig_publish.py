@@ -17,7 +17,6 @@ import json
 import os
 import re
 import struct
-import subprocess
 import sys
 import time
 import uuid
@@ -26,6 +25,8 @@ import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+import clips_store
 
 IG_USER = "17841429263285122"                      # @livefromvice
 API = "https://graph.facebook.com/v21.0"
@@ -92,7 +93,7 @@ def cover_path(folder: str, yt: bool = False) -> Path | None:
         return p if p.exists() else None
     p = Path(videos) / f"{folder}{'_yt' if yt else ''}.jpg"
     if not p.exists() and os.environ.get("LFV_RELEASE"):
-        subprocess.run(["gh", "release", "download", os.environ["LFV_RELEASE"], "-p", p.name, "-D", videos])
+        clips_store.download(p.name, p)
     return p if p.exists() else None
 
 
@@ -105,8 +106,9 @@ def cover_url(folder: str) -> str | None:
 
 def release_url(name: str) -> str | None:
     """Публичная ссылка на файл в релизе облачного репозитория (локально - None)."""
-    repo, release = os.environ.get("GITHUB_REPOSITORY"), os.environ.get("LFV_RELEASE")
-    return f"https://github.com/{repo}/releases/download/{release}/{name}" if repo and release else None
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    tag = clips_store.tag_of(name) if repo and os.environ.get("LFV_RELEASE") else None
+    return f"https://github.com/{repo}/releases/download/{tag}/{name}" if tag else None
 
 
 def fb_thumbnail(video_id: str, folder: str, page: str):
@@ -134,7 +136,8 @@ def clip_path(folder: str) -> Path:
         return ROOT / "clips" / folder / "clip.mp4"
     p = Path(videos) / f"{folder}.mp4"
     if not p.exists() and os.environ.get("LFV_RELEASE"):       # облако: видео лежит в релизе репозитория
-        subprocess.run(["gh", "release", "download", os.environ["LFV_RELEASE"], "-p", p.name, "-D", videos], check=True)
+        if not clips_store.download(p.name, p):
+            raise FileNotFoundError(f"{p.name}: нет в релизах clips")
     return p
 
 

@@ -17,10 +17,10 @@ import tempfile
 import time
 from pathlib import Path
 
+import clips_store
 import ig_publish
 
 REPO = "ghumash/lfv-autopilot"
-RELEASE = "clips"
 HERE = Path(__file__).parent
 ROOT = HERE.parent
 CLONE = Path(os.environ.get("LOCALAPPDATA", ".")) / "claude-tools" / "lfv-autopilot"
@@ -94,11 +94,11 @@ SYNC_STATE = HERE / "cloud" / "sync_state.json"   # отпечатки файл�
 def sync_pairs() -> list[tuple[Path, Path]]:
     """(файл на компьютере, файл в облаке). Облачный Claude (разбор, доктор) правит облачную копию - она приезжает сюда."""
     render = CLONE / "render"
-    pairs = [(HERE / f, CLONE / f) for f in ("ig_publish.py", "yt_upload.py", "analytics.py", "cloud_publish.py", "release_cleanup.py")]
+    pairs = [(HERE / f, CLONE / f) for f in ("ig_publish.py", "yt_upload.py", "analytics.py", "cloud_publish.py", "release_cleanup.py", "clips_store.py")]
     pairs += [(f, CLONE / ".github" / "workflows" / f.name) for f in sorted((HERE / "cloud").glob("*.yml"))]
     pairs += [(HERE / f, render / f) for f in ("make_clip.py", "check_clip.py", "cutout_cam.py", "mute_music.py",
                                                "make_cover.py", "make_intro_fx.py", "ig_cloud.py", "ig_publish.py",
-                                               "scout.py", "find_moments.py", "vertical_to_wide.py")]
+                                               "scout.py", "find_moments.py", "vertical_to_wide.py", "clips_store.py")]
     pairs += [(HERE / "cloud" / "render_requirements.txt", render / "requirements.txt"),
               (HERE / "cloud" / "scout_guide.md", CLONE / "docs" / "scout_guide.md"),
               (HERE / "cloud" / "scout_sources.json", CLONE / "scout" / "sources.json")]
@@ -185,7 +185,7 @@ def push(folder: str, at: str, q: list | None = None, commit: bool = True) -> li
         if clip.with_name("cover_yt.jpg").exists():          # обложка для YouTube (рамка дальше от краёв)
             shutil.copy2(clip.with_name("cover_yt.jpg"), Path(tmp) / f"{folder}_yt.jpg")
             files.append(str(Path(tmp) / f"{folder}_yt.jpg"))
-        run(GH, "release", "upload", RELEASE, *files, "--clobber", "-R", REPO)
+        clips_store.upload(files, REPO)
     (CLONE / "captions").mkdir(exist_ok=True)
     shutil.copy2(cap, CLONE / "captions" / cap.name)
     q.append({"folder": folder, "at": at})
@@ -242,7 +242,7 @@ def main():
                 if clip.with_name("cover_yt.jpg").exists():      # обложка YouTube - всегда вместе (иначе thumbs её не найдёт)
                     shutil.copy2(clip.with_name("cover_yt.jpg"), Path(tmp) / f"{i['folder']}_yt.jpg")
                     files.append(str(Path(tmp) / f"{i['folder']}_yt.jpg"))
-                run(GH, "release", "upload", RELEASE, *files, "--clobber", "-R", REPO)
+                clips_store.upload(files, REPO)
             print("ok:", i["folder"])
         sync_code()
         save(q, "refresh videos and covers")

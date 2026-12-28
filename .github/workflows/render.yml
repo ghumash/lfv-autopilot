@@ -91,7 +91,7 @@ jobs:
           social_copy(w / "clip.mp4", w / f"{f}.mp4")
           PY
             cp "$w/clip.mp4" "$w/${f}_full.mp4"; cp "$w/cover.jpg" "$w/${f}.jpg"; cp "$w/cover_yt.jpg" "$w/${f}_yt.jpg"
-            gh release upload clips "$w/${f}_full.mp4" "$w/${f}.mp4" "$w/${f}.jpg" "$w/${f}_yt.jpg" --clobber
+            python -X utf8 render/clips_store.py upload "$w/${f}_full.mp4" "$w/${f}.mp4" "$w/${f}.jpg" "$w/${f}_yt.jpg"   # полон «clips» - сам заведёт clips-2
             for x in check.json story.jpg check.jpg cover.jpg words.json; do [ -f "$w/$x" ] && cp "$w/$x" "jobs/$f/"; done
             date -u +%FT%TZ > "jobs/$f/rendered.txt"
           done
