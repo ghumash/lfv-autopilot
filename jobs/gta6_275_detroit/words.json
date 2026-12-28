@@ -1,0 +1,1091 @@
+{
+ "start": 0.0,
+ "end": 60.4,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0,
+   "end": 0.44
+  },
+  {
+   "word": "did",
+   "start": 0.44,
+   "end": 0.54
+  },
+  {
+   "word": "you",
+   "start": 0.54,
+   "end": 0.62
+  },
+  {
+   "word": "know",
+   "start": 0.62,
+   "end": 0.72
+  },
+  {
+   "word": "you",
+   "start": 0.72,
+   "end": 0.86
+  },
+  {
+   "word": "can",
+   "start": 0.86,
+   "end": 0.98
+  },
+  {
+   "word": "find",
+   "start": 0.98,
+   "end": 1.2
+  },
+  {
+   "word": "Detroit",
+   "start": 1.2,
+   "end": 1.52
+  },
+  {
+   "word": "Becomes",
+   "start": 1.52,
+   "end": 1.94
+  },
+  {
+   "word": "Human",
+   "start": 1.94,
+   "end": 2.32
+  },
+  {
+   "word": "Easter",
+   "start": 2.32,
+   "end": 2.7
+  },
+  {
+   "word": "Egg",
+   "start": 2.7,
+   "end": 2.86
+  },
+  {
+   "word": "in",
+   "start": 2.86,
+   "end": 3.04
+  },
+  {
+   "word": "GTA",
+   "start": 3.04,
+   "end": 3.36
+  },
+  {
+   "word": "6?",
+   "start": 3.36,
+   "end": 3.9
+  },
+  {
+   "word": "Because",
+   "start": 3.98,
+   "end": 4.24
+  },
+  {
+   "word": "we",
+   "start": 4.24,
+   "end": 4.44
+  },
+  {
+   "word": "found",
+   "start": 4.44,
+   "end": 4.64
+  },
+  {
+   "word": "somebody",
+   "start": 4.64,
+   "end": 5
+  },
+  {
+   "word": "has",
+   "start": 5,
+   "end": 5.2
+  },
+  {
+   "word": "been",
+   "start": 5.2,
+   "end": 5.34
+  },
+  {
+   "word": "digging",
+   "start": 5.34,
+   "end": 5.64
+  },
+  {
+   "word": "down",
+   "start": 5.64,
+   "end": 5.94
+  },
+  {
+   "word": "some",
+   "start": 5.94,
+   "end": 6.12
+  },
+  {
+   "word": "robots",
+   "start": 6.12,
+   "end": 6.46
+  },
+  {
+   "word": "right",
+   "start": 6.46,
+   "end": 6.76
+  },
+  {
+   "word": "here",
+   "start": 6.76,
+   "end": 6.98
+  },
+  {
+   "word": "under",
+   "start": 6.98,
+   "end": 7.32
+  },
+  {
+   "word": "this",
+   "start": 7.32,
+   "end": 7.6
+  },
+  {
+   "word": "container",
+   "start": 7.6,
+   "end": 8.08
+  },
+  {
+   "word": "that",
+   "start": 7.66,
+   "end": 8.5
+  },
+  {
+   "word": "you",
+   "start": 8.5,
+   "end": 8.6
+  },
+  {
+   "word": "have",
+   "start": 8.6,
+   "end": 8.72
+  },
+  {
+   "word": "to",
+   "start": 8.72,
+   "end": 8.86
+  },
+  {
+   "word": "move",
+   "start": 8.86,
+   "end": 9.04
+  },
+  {
+   "word": "away",
+   "start": 9.04,
+   "end": 9.36
+  },
+  {
+   "word": "to",
+   "start": 9.36,
+   "end": 9.56
+  },
+  {
+   "word": "find",
+   "start": 9.56,
+   "end": 9.84
+  },
+  {
+   "word": "these",
+   "start": 9.84,
+   "end": 10.08
+  },
+  {
+   "word": "robots.",
+   "start": 10.08,
+   "end": 10.36
+  },
+  {
+   "word": "So",
+   "start": 10.56,
+   "end": 10.76
+  },
+  {
+   "word": "I'm",
+   "start": 10.76,
+   "end": 10.84
+  },
+  {
+   "word": "going",
+   "start": 10.84,
+   "end": 10.96
+  },
+  {
+   "word": "to",
+   "start": 10.96,
+   "end": 11.02
+  },
+  {
+   "word": "show",
+   "start": 11.02,
+   "end": 11.24
+  },
+  {
+   "word": "you",
+   "start": 11.24,
+   "end": 11.34
+  },
+  {
+   "word": "how",
+   "start": 11.34,
+   "end": 11.68
+  },
+  {
+   "word": "and",
+   "start": 11.68,
+   "end": 11.96
+  },
+  {
+   "word": "where",
+   "start": 11.96,
+   "end": 12.16
+  },
+  {
+   "word": "you",
+   "start": 12.16,
+   "end": 12.32
+  },
+  {
+   "word": "can",
+   "start": 12.32,
+   "end": 12.46
+  },
+  {
+   "word": "find",
+   "start": 12.46,
+   "end": 12.72
+  },
+  {
+   "word": "this.",
+   "start": 12.72,
+   "end": 13.14
+  },
+  {
+   "word": "And",
+   "start": 13.12,
+   "end": 13.3
+  },
+  {
+   "word": "the",
+   "start": 13.3,
+   "end": 13.34
+  },
+  {
+   "word": "location",
+   "start": 13.34,
+   "end": 13.7
+  },
+  {
+   "word": "where",
+   "start": 13.7,
+   "end": 13.88
+  },
+  {
+   "word": "to",
+   "start": 13.88,
+   "end": 14
+  },
+  {
+   "word": "find",
+   "start": 14,
+   "end": 14.26
+  },
+  {
+   "word": "the",
+   "start": 14.26,
+   "end": 14.4
+  },
+  {
+   "word": "Detroit",
+   "start": 14.4,
+   "end": 14.68
+  },
+  {
+   "word": "Becomes",
+   "start": 14.68,
+   "end": 15.08
+  },
+  {
+   "word": "Human",
+   "start": 15.08,
+   "end": 15.5
+  },
+  {
+   "word": "Easter",
+   "start": 15.5,
+   "end": 15.86
+  },
+  {
+   "word": "Egg",
+   "start": 15.86,
+   "end": 16.12
+  },
+  {
+   "word": "will",
+   "start": 16.12,
+   "end": 16.26
+  },
+  {
+   "word": "be",
+   "start": 16.26,
+   "end": 16.38
+  },
+  {
+   "word": "right",
+   "start": 16.38,
+   "end": 16.64
+  },
+  {
+   "word": "here,",
+   "start": 16.64,
+   "end": 16.98
+  },
+  {
+   "word": "West",
+   "start": 16.88,
+   "end": 17.24
+  },
+  {
+   "word": "Vice",
+   "start": 17.24,
+   "end": 17.52
+  },
+  {
+   "word": "Daly",
+   "start": 17.52,
+   "end": 17.9
+  },
+  {
+   "word": "County,",
+   "start": 17.9,
+   "end": 18.6
+  },
+  {
+   "word": "in",
+   "start": 18.6,
+   "end": 18.74
+  },
+  {
+   "word": "this",
+   "start": 18.74,
+   "end": 18.88
+  },
+  {
+   "word": "location",
+   "start": 18.88,
+   "end": 19.26
+  },
+  {
+   "word": "right",
+   "start": 19.26,
+   "end": 19.72
+  },
+  {
+   "word": "here.",
+   "start": 19.72,
+   "end": 20.16
+  },
+  {
+   "word": "So",
+   "start": 20.38,
+   "end": 20.58
+  },
+  {
+   "word": "when",
+   "start": 20.58,
+   "end": 20.7
+  },
+  {
+   "word": "you",
+   "start": 20.7,
+   "end": 20.76
+  },
+  {
+   "word": "come",
+   "start": 20.76,
+   "end": 20.94
+  },
+  {
+   "word": "to",
+   "start": 20.94,
+   "end": 21
+  },
+  {
+   "word": "the",
+   "start": 21,
+   "end": 21.12
+  },
+  {
+   "word": "location",
+   "start": 21.12,
+   "end": 21.46
+  },
+  {
+   "word": "right",
+   "start": 21.46,
+   "end": 21.7
+  },
+  {
+   "word": "here,",
+   "start": 21.7,
+   "end": 21.96
+  },
+  {
+   "word": "you're",
+   "start": 21.96,
+   "end": 22.14
+  },
+  {
+   "word": "going",
+   "start": 22.14,
+   "end": 22.18
+  },
+  {
+   "word": "to",
+   "start": 22.18,
+   "end": 22.3
+  },
+  {
+   "word": "see",
+   "start": 22.3,
+   "end": 22.46
+  },
+  {
+   "word": "it's",
+   "start": 22.46,
+   "end": 22.76
+  },
+  {
+   "word": "going",
+   "start": 22.76,
+   "end": 22.86
+  },
+  {
+   "word": "to",
+   "start": 22.86,
+   "end": 22.94
+  },
+  {
+   "word": "be",
+   "start": 22.94,
+   "end": 23.08
+  },
+  {
+   "word": "a",
+   "start": 23.08,
+   "end": 23.18
+  },
+  {
+   "word": "container",
+   "start": 23.18,
+   "end": 23.58
+  },
+  {
+   "word": "over",
+   "start": 23.58,
+   "end": 24.08
+  },
+  {
+   "word": "the",
+   "start": 24.08,
+   "end": 24.28
+  },
+  {
+   "word": "top",
+   "start": 24.28,
+   "end": 24.42
+  },
+  {
+   "word": "of",
+   "start": 24.42,
+   "end": 24.58
+  },
+  {
+   "word": "it.",
+   "start": 24.58,
+   "end": 24.96
+  },
+  {
+   "word": "But",
+   "start": 24.88,
+   "end": 25.1
+  },
+  {
+   "word": "after",
+   "start": 25.1,
+   "end": 25.22
+  },
+  {
+   "word": "you",
+   "start": 25.22,
+   "end": 25.34
+  },
+  {
+   "word": "go",
+   "start": 25.34,
+   "end": 25.44
+  },
+  {
+   "word": "around,",
+   "start": 25.44,
+   "end": 25.94
+  },
+  {
+   "word": "you",
+   "start": 25.94,
+   "end": 26.34
+  },
+  {
+   "word": "can",
+   "start": 26.34,
+   "end": 26.5
+  },
+  {
+   "word": "see",
+   "start": 26.5,
+   "end": 26.76
+  },
+  {
+   "word": "her",
+   "start": 26.76,
+   "end": 26.96
+  },
+  {
+   "word": "being",
+   "start": 26.96,
+   "end": 27.3
+  },
+  {
+   "word": "right",
+   "start": 27.3,
+   "end": 28.06
+  },
+  {
+   "word": "there.",
+   "start": 28.06,
+   "end": 28.66
+  },
+  {
+   "word": "So",
+   "start": 28.58,
+   "end": 28.8
+  },
+  {
+   "word": "now",
+   "start": 28.8,
+   "end": 28.94
+  },
+  {
+   "word": "we",
+   "start": 28.94,
+   "end": 29.1
+  },
+  {
+   "word": "have",
+   "start": 29.1,
+   "end": 29.22
+  },
+  {
+   "word": "to",
+   "start": 29.22,
+   "end": 29.36
+  },
+  {
+   "word": "find",
+   "start": 29.36,
+   "end": 29.54
+  },
+  {
+   "word": "something",
+   "start": 29.54,
+   "end": 29.98
+  },
+  {
+   "word": "that",
+   "start": 29.98,
+   "end": 30.2
+  },
+  {
+   "word": "we",
+   "start": 30.2,
+   "end": 30.32
+  },
+  {
+   "word": "can",
+   "start": 30.32,
+   "end": 30.44
+  },
+  {
+   "word": "push",
+   "start": 30.44,
+   "end": 30.7
+  },
+  {
+   "word": "this",
+   "start": 30.7,
+   "end": 30.92
+  },
+  {
+   "word": "container",
+   "start": 30.92,
+   "end": 31.26
+  },
+  {
+   "word": "away.",
+   "start": 31.26,
+   "end": 31.8
+  },
+  {
+   "word": "So",
+   "start": 31.42,
+   "end": 31.92
+  },
+  {
+   "word": "let's",
+   "start": 31.92,
+   "end": 32.12
+  },
+  {
+   "word": "go.",
+   "start": 32.12,
+   "end": 32.36
+  },
+  {
+   "word": "And",
+   "start": 32.48,
+   "end": 32.74
+  },
+  {
+   "word": "if",
+   "start": 32.74,
+   "end": 32.94
+  },
+  {
+   "word": "you",
+   "start": 32.94,
+   "end": 33.04
+  },
+  {
+   "word": "head",
+   "start": 33.04,
+   "end": 33.18
+  },
+  {
+   "word": "over",
+   "start": 33.18,
+   "end": 33.38
+  },
+  {
+   "word": "here,",
+   "start": 33.38,
+   "end": 33.74
+  },
+  {
+   "word": "you're",
+   "start": 33.74,
+   "end": 33.86
+  },
+  {
+   "word": "gonna",
+   "start": 33.86,
+   "end": 33.94
+  },
+  {
+   "word": "see",
+   "start": 33.94,
+   "end": 34.1
+  },
+  {
+   "word": "it's",
+   "start": 34.1,
+   "end": 34.24
+  },
+  {
+   "word": "gonna",
+   "start": 34.24,
+   "end": 34.32
+  },
+  {
+   "word": "be",
+   "start": 34.32,
+   "end": 34.46
+  },
+  {
+   "word": "a",
+   "start": 34.46,
+   "end": 34.6
+  },
+  {
+   "word": "yellow",
+   "start": 34.6,
+   "end": 34.8
+  },
+  {
+   "word": "truck",
+   "start": 34.8,
+   "end": 35.12
+  },
+  {
+   "word": "right",
+   "start": 35.12,
+   "end": 35.34
+  },
+  {
+   "word": "here.",
+   "start": 35.34,
+   "end": 35.7
+  },
+  {
+   "word": "Just",
+   "start": 35.2,
+   "end": 35.98
+  },
+  {
+   "word": "take",
+   "start": 35.98,
+   "end": 36.28
+  },
+  {
+   "word": "it",
+   "start": 36.28,
+   "end": 36.48
+  },
+  {
+   "word": "and",
+   "start": 36.48,
+   "end": 36.66
+  },
+  {
+   "word": "drive",
+   "start": 36.66,
+   "end": 36.8
+  },
+  {
+   "word": "back",
+   "start": 36.8,
+   "end": 37.06
+  },
+  {
+   "word": "to",
+   "start": 37.06,
+   "end": 37.26
+  },
+  {
+   "word": "the",
+   "start": 37.26,
+   "end": 37.34
+  },
+  {
+   "word": "container.",
+   "start": 37.34,
+   "end": 38
+  },
+  {
+   "word": "Now",
+   "start": 37.44,
+   "end": 38.16
+  },
+  {
+   "word": "come",
+   "start": 38.16,
+   "end": 38.38
+  },
+  {
+   "word": "back",
+   "start": 38.38,
+   "end": 38.58
+  },
+  {
+   "word": "to",
+   "start": 38.58,
+   "end": 38.74
+  },
+  {
+   "word": "the",
+   "start": 38.74,
+   "end": 38.8
+  },
+  {
+   "word": "container",
+   "start": 38.8,
+   "end": 39.36
+  },
+  {
+   "word": "and",
+   "start": 39.36,
+   "end": 39.88
+  },
+  {
+   "word": "just",
+   "start": 39.88,
+   "end": 40.08
+  },
+  {
+   "word": "move",
+   "start": 40.08,
+   "end": 40.28
+  },
+  {
+   "word": "it",
+   "start": 40.28,
+   "end": 40.42
+  },
+  {
+   "word": "away",
+   "start": 40.42,
+   "end": 40.64
+  },
+  {
+   "word": "like",
+   "start": 40.64,
+   "end": 40.84
+  },
+  {
+   "word": "this.",
+   "start": 40.84,
+   "end": 41.44
+  },
+  {
+   "word": "Now",
+   "start": 43.1,
+   "end": 43.32
+  },
+  {
+   "word": "under",
+   "start": 43.32,
+   "end": 43.76
+  },
+  {
+   "word": "here",
+   "start": 43.76,
+   "end": 44.02
+  },
+  {
+   "word": "you",
+   "start": 44.02,
+   "end": 44.24
+  },
+  {
+   "word": "will",
+   "start": 44.24,
+   "end": 44.46
+  },
+  {
+   "word": "find",
+   "start": 44.46,
+   "end": 44.74
+  },
+  {
+   "word": "a",
+   "start": 44.74,
+   "end": 44.94
+  },
+  {
+   "word": "secret",
+   "start": 44.94,
+   "end": 45.44
+  },
+  {
+   "word": "Detroit",
+   "start": 45.44,
+   "end": 45.88
+  },
+  {
+   "word": "becomes",
+   "start": 45.88,
+   "end": 46.4
+  },
+  {
+   "word": "human",
+   "start": 46.4,
+   "end": 46.86
+  },
+  {
+   "word": "easter",
+   "start": 46.86,
+   "end": 47.38
+  },
+  {
+   "word": "egg",
+   "start": 47.38,
+   "end": 47.54
+  },
+  {
+   "word": "right",
+   "start": 47.54,
+   "end": 47.82
+  },
+  {
+   "word": "here.",
+   "start": 47.82,
+   "end": 48.3
+  },
+  {
+   "word": "Like",
+   "start": 47.92,
+   "end": 48.72
+  },
+  {
+   "word": "look",
+   "start": 48.72,
+   "end": 48.96
+  },
+  {
+   "word": "at",
+   "start": 48.96,
+   "end": 49.2
+  },
+  {
+   "word": "it.",
+   "start": 49.2,
+   "end": 49.6
+  },
+  {
+   "word": "What",
+   "start": 51.7,
+   "end": 52.02
+  },
+  {
+   "word": "the",
+   "start": 52.02,
+   "end": 52.5
+  },
+  {
+   "word": "hell?",
+   "start": 52.5,
+   "end": 53.26
+  },
+  {
+   "word": "What",
+   "start": 52.8,
+   "end": 53.56
+  },
+  {
+   "word": "is",
+   "start": 53.56,
+   "end": 53.86
+  },
+  {
+   "word": "this?",
+   "start": 53.86,
+   "end": 54.36
+  },
+  {
+   "word": "Like",
+   "start": 53.92,
+   "end": 54.76
+  },
+  {
+   "word": "look",
+   "start": 54.76,
+   "end": 55.06
+  },
+  {
+   "word": "at",
+   "start": 55.06,
+   "end": 55.48
+  },
+  {
+   "word": "this.",
+   "start": 55.48,
+   "end": 55.84
+  },
+  {
+   "word": "What",
+   "start": 55.36,
+   "end": 56.14
+  },
+  {
+   "word": "the",
+   "start": 56.14,
+   "end": 56.6
+  },
+  {
+   "word": "fuck?",
+   "start": 56.6,
+   "end": 57.54
+  },
+  {
+   "word": "So",
+   "start": 57.68,
+   "end": 57.82
+  },
+  {
+   "word": "yeah,",
+   "start": 57.82,
+   "end": 58.12
+  },
+  {
+   "word": "this",
+   "start": 58.12,
+   "end": 58.2
+  },
+  {
+   "word": "has",
+   "start": 58.2,
+   "end": 58.42
+  },
+  {
+   "word": "to",
+   "start": 58.42,
+   "end": 58.56
+  },
+  {
+   "word": "be",
+   "start": 58.56,
+   "end": 58.66
+  },
+  {
+   "word": "one",
+   "start": 58.66,
+   "end": 58.86
+  },
+  {
+   "word": "of",
+   "start": 58.86,
+   "end": 58.98
+  },
+  {
+   "word": "the",
+   "start": 58.98,
+   "end": 59.1
+  },
+  {
+   "word": "newest",
+   "start": 59.1,
+   "end": 59.36
+  },
+  {
+   "word": "Easter",
+   "start": 59.36,
+   "end": 59.68
+  },
+  {
+   "word": "egg",
+   "start": 59.68,
+   "end": 59.9
+  },
+  {
+   "word": "that",
+   "start": 59.9,
+   "end": 60.02
+  },
+  {
+   "word": "we",
+   "start": 60.02,
+   "end": 60.18
+  },
+  {
+   "word": "found.",
+   "start": 60.18,
+   "end": 60.88
+  }
+ ]
+}

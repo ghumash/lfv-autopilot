@@ -1,0 +1,1631 @@
+{
+ "start": 0.0,
+ "end": 75.3,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0.02,
+   "end": 0.6
+  },
+  {
+   "word": "do",
+   "start": 0.6,
+   "end": 0.66
+  },
+  {
+   "word": "you",
+   "start": 0.66,
+   "end": 0.74
+  },
+  {
+   "word": "know",
+   "start": 0.74,
+   "end": 0.88
+  },
+  {
+   "word": "GTA",
+   "start": 0.88,
+   "end": 1.28
+  },
+  {
+   "word": "6",
+   "start": 1.28,
+   "end": 1.56
+  },
+  {
+   "word": "if",
+   "start": 1.56,
+   "end": 1.78
+  },
+  {
+   "word": "you",
+   "start": 1.78,
+   "end": 1.88
+  },
+  {
+   "word": "come",
+   "start": 1.88,
+   "end": 2.02
+  },
+  {
+   "word": "to",
+   "start": 2.02,
+   "end": 2.16
+  },
+  {
+   "word": "this",
+   "start": 2.16,
+   "end": 2.3
+  },
+  {
+   "word": "location",
+   "start": 2.3,
+   "end": 2.64
+  },
+  {
+   "word": "right",
+   "start": 2.64,
+   "end": 2.94
+  },
+  {
+   "word": "here",
+   "start": 2.94,
+   "end": 3.14
+  },
+  {
+   "word": "on",
+   "start": 3.14,
+   "end": 3.28
+  },
+  {
+   "word": "Ocean",
+   "start": 3.28,
+   "end": 3.58
+  },
+  {
+   "word": "Beach",
+   "start": 3.58,
+   "end": 3.8
+  },
+  {
+   "word": "You",
+   "start": 3.36,
+   "end": 4
+  },
+  {
+   "word": "can",
+   "start": 4,
+   "end": 4.16
+  },
+  {
+   "word": "find",
+   "start": 4.16,
+   "end": 4.42
+  },
+  {
+   "word": "this",
+   "start": 4.42,
+   "end": 4.64
+  },
+  {
+   "word": "secret",
+   "start": 4.64,
+   "end": 5
+  },
+  {
+   "word": "enemy",
+   "start": 5,
+   "end": 5.38
+  },
+  {
+   "word": "compound",
+   "start": 5.38,
+   "end": 5.76
+  },
+  {
+   "word": "where",
+   "start": 5.76,
+   "end": 6.08
+  },
+  {
+   "word": "you",
+   "start": 6.08,
+   "end": 6.18
+  },
+  {
+   "word": "can",
+   "start": 6.18,
+   "end": 6.32
+  },
+  {
+   "word": "make",
+   "start": 6.32,
+   "end": 6.5
+  },
+  {
+   "word": "20k",
+   "start": 6.5,
+   "end": 7.08
+  },
+  {
+   "word": "in",
+   "start": 7.08,
+   "end": 7.34
+  },
+  {
+   "word": "one",
+   "start": 7.34,
+   "end": 7.52
+  },
+  {
+   "word": "minute",
+   "start": 7.52,
+   "end": 7.78
+  },
+  {
+   "word": "and",
+   "start": 7.78,
+   "end": 8.04
+  },
+  {
+   "word": "even",
+   "start": 8.04,
+   "end": 8.28
+  },
+  {
+   "word": "get",
+   "start": 8.28,
+   "end": 8.5
+  },
+  {
+   "word": "a",
+   "start": 8.5,
+   "end": 8.64
+  },
+  {
+   "word": "legendary",
+   "start": 8.64,
+   "end": 8.86
+  },
+  {
+   "word": "weapon",
+   "start": 8.86,
+   "end": 9.4
+  },
+  {
+   "word": "So",
+   "start": 9.02,
+   "end": 9.76
+  },
+  {
+   "word": "I'm",
+   "start": 9.76,
+   "end": 9.84
+  },
+  {
+   "word": "going",
+   "start": 9.84,
+   "end": 9.98
+  },
+  {
+   "word": "to",
+   "start": 9.98,
+   "end": 10.12
+  },
+  {
+   "word": "show",
+   "start": 10.12,
+   "end": 10.26
+  },
+  {
+   "word": "you",
+   "start": 10.26,
+   "end": 10.36
+  },
+  {
+   "word": "the",
+   "start": 10.36,
+   "end": 10.48
+  },
+  {
+   "word": "best",
+   "start": 10.48,
+   "end": 10.66
+  },
+  {
+   "word": "way",
+   "start": 10.66,
+   "end": 10.84
+  },
+  {
+   "word": "to",
+   "start": 10.84,
+   "end": 11.02
+  },
+  {
+   "word": "rob",
+   "start": 11.02,
+   "end": 11.2
+  },
+  {
+   "word": "this",
+   "start": 11.2,
+   "end": 11.46
+  },
+  {
+   "word": "compound",
+   "start": 11.46,
+   "end": 11.84
+  },
+  {
+   "word": "So",
+   "start": 11.44,
+   "end": 12.2
+  },
+  {
+   "word": "when",
+   "start": 12.2,
+   "end": 12.36
+  },
+  {
+   "word": "you",
+   "start": 12.36,
+   "end": 12.42
+  },
+  {
+   "word": "come",
+   "start": 12.42,
+   "end": 12.56
+  },
+  {
+   "word": "to",
+   "start": 12.56,
+   "end": 12.7
+  },
+  {
+   "word": "the",
+   "start": 12.7,
+   "end": 12.8
+  },
+  {
+   "word": "location,",
+   "start": 12.8,
+   "end": 13.3
+  },
+  {
+   "word": "you're",
+   "start": 13.3,
+   "end": 13.46
+  },
+  {
+   "word": "gonna",
+   "start": 13.46,
+   "end": 13.48
+  },
+  {
+   "word": "see",
+   "start": 13.48,
+   "end": 13.68
+  },
+  {
+   "word": "somebody",
+   "start": 13.68,
+   "end": 14
+  },
+  {
+   "word": "securing",
+   "start": 14,
+   "end": 14.42
+  },
+  {
+   "word": "the",
+   "start": 14.42,
+   "end": 14.62
+  },
+  {
+   "word": "place",
+   "start": 14.62,
+   "end": 14.84
+  },
+  {
+   "word": "right",
+   "start": 14.84,
+   "end": 15.08
+  },
+  {
+   "word": "there",
+   "start": 15.08,
+   "end": 15.22
+  },
+  {
+   "word": "by",
+   "start": 15.22,
+   "end": 15.42
+  },
+  {
+   "word": "the",
+   "start": 15.42,
+   "end": 15.54
+  },
+  {
+   "word": "door",
+   "start": 15.54,
+   "end": 15.76
+  },
+  {
+   "word": "Ignore",
+   "start": 15.9,
+   "end": 16.36
+  },
+  {
+   "word": "him",
+   "start": 16.36,
+   "end": 16.54
+  },
+  {
+   "word": "because",
+   "start": 16.54,
+   "end": 16.84
+  },
+  {
+   "word": "we",
+   "start": 16.84,
+   "end": 17.04
+  },
+  {
+   "word": "ain't",
+   "start": 17.04,
+   "end": 17.22
+  },
+  {
+   "word": "gonna",
+   "start": 17.22,
+   "end": 17.36
+  },
+  {
+   "word": "go",
+   "start": 17.36,
+   "end": 17.56
+  },
+  {
+   "word": "in",
+   "start": 17.56,
+   "end": 17.84
+  },
+  {
+   "word": "from",
+   "start": 17.84,
+   "end": 18.02
+  },
+  {
+   "word": "the",
+   "start": 18.02,
+   "end": 18.14
+  },
+  {
+   "word": "front",
+   "start": 18.14,
+   "end": 18.4
+  },
+  {
+   "word": "Instead,",
+   "start": 18.56,
+   "end": 19.14
+  },
+  {
+   "word": "we're",
+   "start": 19.14,
+   "end": 19.28
+  },
+  {
+   "word": "gonna",
+   "start": 19.28,
+   "end": 19.34
+  },
+  {
+   "word": "go",
+   "start": 19.34,
+   "end": 19.58
+  },
+  {
+   "word": "to",
+   "start": 19.58,
+   "end": 19.8
+  },
+  {
+   "word": "the",
+   "start": 19.8,
+   "end": 19.92
+  },
+  {
+   "word": "left",
+   "start": 19.92,
+   "end": 20.16
+  },
+  {
+   "word": "side",
+   "start": 20.16,
+   "end": 20.52
+  },
+  {
+   "word": "of",
+   "start": 20.52,
+   "end": 20.74
+  },
+  {
+   "word": "the",
+   "start": 20.74,
+   "end": 20.86
+  },
+  {
+   "word": "building",
+   "start": 20.86,
+   "end": 21.2
+  },
+  {
+   "word": "and",
+   "start": 21.2,
+   "end": 21.48
+  },
+  {
+   "word": "right",
+   "start": 21.48,
+   "end": 21.72
+  },
+  {
+   "word": "here",
+   "start": 21.72,
+   "end": 21.92
+  },
+  {
+   "word": "you",
+   "start": 21.92,
+   "end": 22.04
+  },
+  {
+   "word": "will",
+   "start": 22.04,
+   "end": 22.18
+  },
+  {
+   "word": "find",
+   "start": 22.18,
+   "end": 22.42
+  },
+  {
+   "word": "a",
+   "start": 22.42,
+   "end": 22.62
+  },
+  {
+   "word": "door",
+   "start": 22.62,
+   "end": 22.76
+  },
+  {
+   "word": "that",
+   "start": 22.76,
+   "end": 22.98
+  },
+  {
+   "word": "you",
+   "start": 22.98,
+   "end": 23.1
+  },
+  {
+   "word": "can",
+   "start": 23.1,
+   "end": 23.24
+  },
+  {
+   "word": "open",
+   "start": 23.24,
+   "end": 23.56
+  },
+  {
+   "word": "And",
+   "start": 23.16,
+   "end": 23.92
+  },
+  {
+   "word": "as",
+   "start": 23.92,
+   "end": 24.08
+  },
+  {
+   "word": "you",
+   "start": 24.08,
+   "end": 24.2
+  },
+  {
+   "word": "walk",
+   "start": 24.2,
+   "end": 24.42
+  },
+  {
+   "word": "in,",
+   "start": 24.42,
+   "end": 24.64
+  },
+  {
+   "word": "you're",
+   "start": 24.64,
+   "end": 24.78
+  },
+  {
+   "word": "gonna",
+   "start": 24.78,
+   "end": 24.8
+  },
+  {
+   "word": "see",
+   "start": 24.8,
+   "end": 24.96
+  },
+  {
+   "word": "the",
+   "start": 24.96,
+   "end": 25.12
+  },
+  {
+   "word": "legendary",
+   "start": 25.12,
+   "end": 25.48
+  },
+  {
+   "word": "soldier",
+   "start": 25.48,
+   "end": 26.06
+  },
+  {
+   "word": "nipper",
+   "start": 26.06,
+   "end": 26.62
+  },
+  {
+   "word": "pistol",
+   "start": 26.62,
+   "end": 27.12
+  },
+  {
+   "word": "right",
+   "start": 27.12,
+   "end": 27.72
+  },
+  {
+   "word": "there",
+   "start": 27.72,
+   "end": 27.92
+  },
+  {
+   "word": "that",
+   "start": 27.92,
+   "end": 28.06
+  },
+  {
+   "word": "you",
+   "start": 28.06,
+   "end": 28.16
+  },
+  {
+   "word": "can",
+   "start": 28.16,
+   "end": 28.32
+  },
+  {
+   "word": "take",
+   "start": 28.32,
+   "end": 28.56
+  },
+  {
+   "word": "After",
+   "start": 28.76,
+   "end": 29
+  },
+  {
+   "word": "you",
+   "start": 29,
+   "end": 29.14
+  },
+  {
+   "word": "took",
+   "start": 29.14,
+   "end": 29.26
+  },
+  {
+   "word": "the",
+   "start": 29.26,
+   "end": 29.38
+  },
+  {
+   "word": "legendary",
+   "start": 29.38,
+   "end": 29.64
+  },
+  {
+   "word": "weapon,",
+   "start": 29.64,
+   "end": 30.36
+  },
+  {
+   "word": "come",
+   "start": 30.36,
+   "end": 30.5
+  },
+  {
+   "word": "to",
+   "start": 30.5,
+   "end": 30.64
+  },
+  {
+   "word": "this",
+   "start": 30.64,
+   "end": 30.82
+  },
+  {
+   "word": "door",
+   "start": 30.82,
+   "end": 31.02
+  },
+  {
+   "word": "right",
+   "start": 31.02,
+   "end": 31.22
+  },
+  {
+   "word": "here.",
+   "start": 31.22,
+   "end": 31.68
+  },
+  {
+   "word": "As",
+   "start": 31.78,
+   "end": 31.96
+  },
+  {
+   "word": "you",
+   "start": 31.96,
+   "end": 32.06
+  },
+  {
+   "word": "walk",
+   "start": 32.06,
+   "end": 32.34
+  },
+  {
+   "word": "in,",
+   "start": 32.34,
+   "end": 32.58
+  },
+  {
+   "word": "you're",
+   "start": 32.58,
+   "end": 32.7
+  },
+  {
+   "word": "going",
+   "start": 32.7,
+   "end": 32.8
+  },
+  {
+   "word": "to",
+   "start": 32.8,
+   "end": 33.04
+  },
+  {
+   "word": "come",
+   "start": 33.04,
+   "end": 33.2
+  },
+  {
+   "word": "across",
+   "start": 33.2,
+   "end": 33.46
+  },
+  {
+   "word": "to",
+   "start": 33.46,
+   "end": 33.68
+  },
+  {
+   "word": "this",
+   "start": 33.68,
+   "end": 33.88
+  },
+  {
+   "word": "lab",
+   "start": 33.88,
+   "end": 34.08
+  },
+  {
+   "word": "right",
+   "start": 34.08,
+   "end": 34.28
+  },
+  {
+   "word": "here",
+   "start": 34.28,
+   "end": 34.56
+  },
+  {
+   "word": "where",
+   "start": 34.56,
+   "end": 34.72
+  },
+  {
+   "word": "you're",
+   "start": 34.72,
+   "end": 34.92
+  },
+  {
+   "word": "going",
+   "start": 34.92,
+   "end": 34.98
+  },
+  {
+   "word": "to",
+   "start": 34.98,
+   "end": 35.06
+  },
+  {
+   "word": "see",
+   "start": 35.06,
+   "end": 35.18
+  },
+  {
+   "word": "two",
+   "start": 35.18,
+   "end": 35.4
+  },
+  {
+   "word": "guys",
+   "start": 35.4,
+   "end": 35.62
+  },
+  {
+   "word": "working",
+   "start": 35.62,
+   "end": 36
+  },
+  {
+   "word": "on",
+   "start": 36,
+   "end": 36.2
+  },
+  {
+   "word": "the",
+   "start": 36.2,
+   "end": 36.32
+  },
+  {
+   "word": "product.",
+   "start": 36.32,
+   "end": 36.86
+  },
+  {
+   "word": "So",
+   "start": 36.78,
+   "end": 36.94
+  },
+  {
+   "word": "you",
+   "start": 36.94,
+   "end": 37.04
+  },
+  {
+   "word": "just",
+   "start": 37.04,
+   "end": 37.18
+  },
+  {
+   "word": "take",
+   "start": 37.18,
+   "end": 37.36
+  },
+  {
+   "word": "out",
+   "start": 37.36,
+   "end": 37.58
+  },
+  {
+   "word": "these",
+   "start": 37.58,
+   "end": 37.82
+  },
+  {
+   "word": "two",
+   "start": 37.82,
+   "end": 37.98
+  },
+  {
+   "word": "guys",
+   "start": 37.98,
+   "end": 38.26
+  },
+  {
+   "word": "right",
+   "start": 38.26,
+   "end": 38.5
+  },
+  {
+   "word": "here.",
+   "start": 38.5,
+   "end": 38.9
+  },
+  {
+   "word": "And",
+   "start": 39,
+   "end": 39.16
+  },
+  {
+   "word": "then",
+   "start": 39.16,
+   "end": 39.26
+  },
+  {
+   "word": "you're",
+   "start": 39.26,
+   "end": 39.44
+  },
+  {
+   "word": "going",
+   "start": 39.44,
+   "end": 39.5
+  },
+  {
+   "word": "to",
+   "start": 39.5,
+   "end": 39.56
+  },
+  {
+   "word": "see",
+   "start": 39.56,
+   "end": 39.7
+  },
+  {
+   "word": "one",
+   "start": 39.7,
+   "end": 39.94
+  },
+  {
+   "word": "more",
+   "start": 39.94,
+   "end": 40.18
+  },
+  {
+   "word": "to",
+   "start": 40.18,
+   "end": 40.36
+  },
+  {
+   "word": "the",
+   "start": 40.36,
+   "end": 40.48
+  },
+  {
+   "word": "left.",
+   "start": 40.48,
+   "end": 40.84
+  },
+  {
+   "word": "You",
+   "start": 41.02,
+   "end": 41.18
+  },
+  {
+   "word": "just",
+   "start": 41.18,
+   "end": 41.28
+  },
+  {
+   "word": "take",
+   "start": 41.28,
+   "end": 41.48
+  },
+  {
+   "word": "him",
+   "start": 41.48,
+   "end": 41.64
+  },
+  {
+   "word": "out",
+   "start": 41.64,
+   "end": 41.86
+  },
+  {
+   "word": "too.",
+   "start": 41.86,
+   "end": 42.1
+  },
+  {
+   "word": "So",
+   "start": 42.3,
+   "end": 42.46
+  },
+  {
+   "word": "after",
+   "start": 42.46,
+   "end": 42.6
+  },
+  {
+   "word": "you",
+   "start": 42.6,
+   "end": 42.68
+  },
+  {
+   "word": "took",
+   "start": 42.68,
+   "end": 42.84
+  },
+  {
+   "word": "out",
+   "start": 42.84,
+   "end": 43.02
+  },
+  {
+   "word": "the",
+   "start": 43.02,
+   "end": 43.2
+  },
+  {
+   "word": "three",
+   "start": 43.2,
+   "end": 43.34
+  },
+  {
+   "word": "guys",
+   "start": 43.34,
+   "end": 43.6
+  },
+  {
+   "word": "right",
+   "start": 43.6,
+   "end": 43.82
+  },
+  {
+   "word": "beside",
+   "start": 43.82,
+   "end": 44.14
+  },
+  {
+   "word": "the",
+   "start": 44.14,
+   "end": 44.32
+  },
+  {
+   "word": "lab,",
+   "start": 44.32,
+   "end": 44.84
+  },
+  {
+   "word": "you're",
+   "start": 44.84,
+   "end": 45.04
+  },
+  {
+   "word": "going",
+   "start": 45.04,
+   "end": 45.1
+  },
+  {
+   "word": "to",
+   "start": 45.1,
+   "end": 45.16
+  },
+  {
+   "word": "see",
+   "start": 45.16,
+   "end": 45.28
+  },
+  {
+   "word": "one",
+   "start": 45.28,
+   "end": 45.48
+  },
+  {
+   "word": "more",
+   "start": 45.48,
+   "end": 45.64
+  },
+  {
+   "word": "guy",
+   "start": 45.64,
+   "end": 45.84
+  },
+  {
+   "word": "inside",
+   "start": 45.84,
+   "end": 46.18
+  },
+  {
+   "word": "of",
+   "start": 46.18,
+   "end": 46.4
+  },
+  {
+   "word": "the",
+   "start": 46.4,
+   "end": 46.52
+  },
+  {
+   "word": "office.",
+   "start": 46.52,
+   "end": 46.82
+  },
+  {
+   "word": "You",
+   "start": 47.18,
+   "end": 47.34
+  },
+  {
+   "word": "just",
+   "start": 47.34,
+   "end": 47.5
+  },
+  {
+   "word": "take",
+   "start": 47.5,
+   "end": 47.72
+  },
+  {
+   "word": "him",
+   "start": 47.72,
+   "end": 47.88
+  },
+  {
+   "word": "out",
+   "start": 47.88,
+   "end": 48.04
+  },
+  {
+   "word": "too.",
+   "start": 48.04,
+   "end": 48.3
+  },
+  {
+   "word": "So",
+   "start": 48.58,
+   "end": 48.7
+  },
+  {
+   "word": "after",
+   "start": 48.7,
+   "end": 48.9
+  },
+  {
+   "word": "you",
+   "start": 48.9,
+   "end": 49
+  },
+  {
+   "word": "took",
+   "start": 49,
+   "end": 49.14
+  },
+  {
+   "word": "out",
+   "start": 49.14,
+   "end": 49.34
+  },
+  {
+   "word": "everybody",
+   "start": 49.34,
+   "end": 49.7
+  },
+  {
+   "word": "in",
+   "start": 49.7,
+   "end": 50.02
+  },
+  {
+   "word": "the",
+   "start": 50.02,
+   "end": 50.16
+  },
+  {
+   "word": "lab,",
+   "start": 50.16,
+   "end": 50.68
+  },
+  {
+   "word": "now",
+   "start": 50.68,
+   "end": 50.88
+  },
+  {
+   "word": "you",
+   "start": 50.88,
+   "end": 51.14
+  },
+  {
+   "word": "will",
+   "start": 51.14,
+   "end": 51.36
+  },
+  {
+   "word": "have",
+   "start": 51.36,
+   "end": 51.58
+  },
+  {
+   "word": "all",
+   "start": 51.58,
+   "end": 52
+  },
+  {
+   "word": "the",
+   "start": 52,
+   "end": 52.2
+  },
+  {
+   "word": "products",
+   "start": 52.2,
+   "end": 52.7
+  },
+  {
+   "word": "for",
+   "start": 52.7,
+   "end": 52.98
+  },
+  {
+   "word": "yourself.",
+   "start": 52.98,
+   "end": 53.42
+  },
+  {
+   "word": "So",
+   "start": 53.68,
+   "end": 53.86
+  },
+  {
+   "word": "now",
+   "start": 53.86,
+   "end": 53.98
+  },
+  {
+   "word": "take",
+   "start": 53.98,
+   "end": 54.26
+  },
+  {
+   "word": "every",
+   "start": 54.26,
+   "end": 54.64
+  },
+  {
+   "word": "single",
+   "start": 54.64,
+   "end": 54.92
+  },
+  {
+   "word": "product",
+   "start": 54.92,
+   "end": 55.28
+  },
+  {
+   "word": "that",
+   "start": 55.28,
+   "end": 55.5
+  },
+  {
+   "word": "you",
+   "start": 55.5,
+   "end": 55.64
+  },
+  {
+   "word": "can",
+   "start": 55.64,
+   "end": 55.8
+  },
+  {
+   "word": "find",
+   "start": 55.8,
+   "end": 56.1
+  },
+  {
+   "word": "there.",
+   "start": 56.1,
+   "end": 56.4
+  },
+  {
+   "word": "So",
+   "start": 56.34,
+   "end": 56.5
+  },
+  {
+   "word": "after",
+   "start": 56.5,
+   "end": 56.62
+  },
+  {
+   "word": "you",
+   "start": 56.62,
+   "end": 56.74
+  },
+  {
+   "word": "took",
+   "start": 56.74,
+   "end": 56.86
+  },
+  {
+   "word": "every",
+   "start": 56.86,
+   "end": 57.06
+  },
+  {
+   "word": "product",
+   "start": 57.06,
+   "end": 57.4
+  },
+  {
+   "word": "in",
+   "start": 57.4,
+   "end": 57.6
+  },
+  {
+   "word": "the",
+   "start": 57.6,
+   "end": 57.76
+  },
+  {
+   "word": "lab,",
+   "start": 57.76,
+   "end": 58.3
+  },
+  {
+   "word": "go",
+   "start": 58.3,
+   "end": 58.34
+  },
+  {
+   "word": "inside",
+   "start": 58.34,
+   "end": 58.78
+  },
+  {
+   "word": "of",
+   "start": 58.78,
+   "end": 58.96
+  },
+  {
+   "word": "the",
+   "start": 58.96,
+   "end": 59.1
+  },
+  {
+   "word": "office",
+   "start": 59.1,
+   "end": 59.46
+  },
+  {
+   "word": "where",
+   "start": 59.46,
+   "end": 59.7
+  },
+  {
+   "word": "you",
+   "start": 59.7,
+   "end": 59.84
+  },
+  {
+   "word": "shot",
+   "start": 59.84,
+   "end": 60.06
+  },
+  {
+   "word": "the",
+   "start": 60.06,
+   "end": 60.28
+  },
+  {
+   "word": "guy.",
+   "start": 60.28,
+   "end": 60.66
+  },
+  {
+   "word": "And",
+   "start": 60.78,
+   "end": 60.92
+  },
+  {
+   "word": "right",
+   "start": 60.92,
+   "end": 61.08
+  },
+  {
+   "word": "here",
+   "start": 61.08,
+   "end": 61.3
+  },
+  {
+   "word": "in",
+   "start": 61.3,
+   "end": 61.52
+  },
+  {
+   "word": "his",
+   "start": 61.52,
+   "end": 61.74
+  },
+  {
+   "word": "counter,",
+   "start": 61.74,
+   "end": 62.16
+  },
+  {
+   "word": "you",
+   "start": 62.16,
+   "end": 62.2
+  },
+  {
+   "word": "will",
+   "start": 62.2,
+   "end": 62.36
+  },
+  {
+   "word": "find",
+   "start": 62.36,
+   "end": 62.58
+  },
+  {
+   "word": "some",
+   "start": 62.58,
+   "end": 62.74
+  },
+  {
+   "word": "cash.",
+   "start": 62.74,
+   "end": 63.3
+  },
+  {
+   "word": "As",
+   "start": 63.4,
+   "end": 63.6
+  },
+  {
+   "word": "you",
+   "start": 63.6,
+   "end": 63.78
+  },
+  {
+   "word": "turn",
+   "start": 63.78,
+   "end": 64
+  },
+  {
+   "word": "around,",
+   "start": 64,
+   "end": 64.4
+  },
+  {
+   "word": "you're",
+   "start": 64.4,
+   "end": 64.54
+  },
+  {
+   "word": "going",
+   "start": 64.54,
+   "end": 64.6
+  },
+  {
+   "word": "to",
+   "start": 64.6,
+   "end": 64.64
+  },
+  {
+   "word": "find",
+   "start": 64.64,
+   "end": 64.9
+  },
+  {
+   "word": "a",
+   "start": 64.9,
+   "end": 65.08
+  },
+  {
+   "word": "safe",
+   "start": 65.08,
+   "end": 65.38
+  },
+  {
+   "word": "that",
+   "start": 65.38,
+   "end": 65.56
+  },
+  {
+   "word": "you",
+   "start": 65.56,
+   "end": 65.66
+  },
+  {
+   "word": "can",
+   "start": 65.66,
+   "end": 65.76
+  },
+  {
+   "word": "break",
+   "start": 65.76,
+   "end": 65.98
+  },
+  {
+   "word": "open.",
+   "start": 65.98,
+   "end": 66.36
+  },
+  {
+   "word": "And",
+   "start": 66.54,
+   "end": 66.68
+  },
+  {
+   "word": "inside",
+   "start": 66.68,
+   "end": 67
+  },
+  {
+   "word": "there,",
+   "start": 67,
+   "end": 67.3
+  },
+  {
+   "word": "you",
+   "start": 67.3,
+   "end": 67.4
+  },
+  {
+   "word": "will",
+   "start": 67.4,
+   "end": 67.58
+  },
+  {
+   "word": "find",
+   "start": 67.58,
+   "end": 67.82
+  },
+  {
+   "word": "some",
+   "start": 67.82,
+   "end": 68
+  },
+  {
+   "word": "more",
+   "start": 68,
+   "end": 68.26
+  },
+  {
+   "word": "cash.",
+   "start": 68.26,
+   "end": 68.76
+  },
+  {
+   "word": "And",
+   "start": 68.86,
+   "end": 68.98
+  },
+  {
+   "word": "after",
+   "start": 68.98,
+   "end": 69.2
+  },
+  {
+   "word": "you",
+   "start": 69.2,
+   "end": 69.3
+  },
+  {
+   "word": "took",
+   "start": 69.3,
+   "end": 69.48
+  },
+  {
+   "word": "everything,",
+   "start": 69.48,
+   "end": 70.08
+  },
+  {
+   "word": "just",
+   "start": 70.08,
+   "end": 70.18
+  },
+  {
+   "word": "walk",
+   "start": 70.18,
+   "end": 70.54
+  },
+  {
+   "word": "out",
+   "start": 70.54,
+   "end": 70.8
+  },
+  {
+   "word": "from",
+   "start": 70.8,
+   "end": 71
+  },
+  {
+   "word": "the",
+   "start": 71,
+   "end": 71.12
+  },
+  {
+   "word": "same",
+   "start": 71.12,
+   "end": 71.44
+  },
+  {
+   "word": "way",
+   "start": 71.44,
+   "end": 71.66
+  },
+  {
+   "word": "you",
+   "start": 71.66,
+   "end": 71.8
+  },
+  {
+   "word": "came",
+   "start": 71.8,
+   "end": 72.02
+  },
+  {
+   "word": "in.",
+   "start": 72.02,
+   "end": 72.4
+  },
+  {
+   "word": "And",
+   "start": 72.44,
+   "end": 72.62
+  },
+  {
+   "word": "you",
+   "start": 72.62,
+   "end": 72.74
+  },
+  {
+   "word": "will",
+   "start": 72.74,
+   "end": 72.9
+  },
+  {
+   "word": "come",
+   "start": 72.9,
+   "end": 73.08
+  },
+  {
+   "word": "out",
+   "start": 73.08,
+   "end": 73.28
+  },
+  {
+   "word": "with",
+   "start": 73.28,
+   "end": 73.42
+  },
+  {
+   "word": "20k",
+   "start": 73.42,
+   "end": 73.98
+  },
+  {
+   "word": "of",
+   "start": 73.98,
+   "end": 74.2
+  },
+  {
+   "word": "product",
+   "start": 74.2,
+   "end": 74.64
+  },
+  {
+   "word": "and",
+   "start": 74.64,
+   "end": 74.98
+  },
+  {
+   "word": "cash.",
+   "start": 74.98,
+   "end": 75.78
+  }
+ ]
+}
