@@ -1,0 +1,14 @@
+{
+ "out": "clip.mp4", "src": "src.mp4", "platform": "instagram", "clip_no": 284,
+ "mute_music": "keep_sfx", "tighten": false, "game_center_x": 960, "word_fixes": {},
+ "src_asset": "ig_DhRrgefz05j.mp4",
+ "prep": {"game": "0,490,720,790", "cam": "100,40,420,310", "clean": []},
+ "start": 0.0, "end": 55.7,
+ "trim_reason": "full Reel is 62 s; cut ends after 'what's the point', before the comment-bait sign-off",
+ "streamer": "eyszo",
+ "source_url": "https://www.instagram.com/reel/DhRrgefz05j/",
+ "hook": "GTA 5 countryside is *dead* after GTA 6",
+ "punches": [26.6, 35.9, 44.6],
+ "title": "GTA 5 Countryside Feels DEAD After GTA 6 😭",
+ "cover": {"text": "CAN'T *ENTER*", "t": 27.0}
+}
