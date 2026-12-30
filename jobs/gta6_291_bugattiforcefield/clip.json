@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_Dhj2zH7C1Dx.mp4",
+ "prep": {"game": "0,600,720,680", "cam": "100,0,520,420", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 34.6,
+ "streamer": "nixstahh",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dhj2zH7C1Dx/",
+ "clip_no": 291,
+ "hook": "A secret *force field* for the Bugatti",
+ "punches": [23.4, 28.0],
+ "title": "How to Make Your Car INDESTRUCTIBLE in GTA 6 💥",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "FORCE *FIELD*", "t": 28.5}
+}
