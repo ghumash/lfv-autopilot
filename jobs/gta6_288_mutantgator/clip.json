@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_DhjHrNyvkU4.mp4",
+ "prep": {
+  "game": "0,540,720,740",
+  "cam": "40,0,640,440",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 19.2,
+ "streamer": "akaformula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhjHrNyvkU4/",
+ "clip_no": 288,
+ "hook": "*Mutant gator* in GTA 6",
+ "punches": [
+  3.7,
+  8.3
+ ],
+ "title": "Mutant GATOR With 4 Eyes in GTA 6 😳",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "MUTANT *GATOR*",
+  "t": 10.0
+ }
+}

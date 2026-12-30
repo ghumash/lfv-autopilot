@@ -1,0 +1,30 @@
+{
+ "src_asset": "ig_Dhgp8vHPfgn.mp4",
+ "prep": {
+  "game": "0,520,720,760",
+  "cam": "40,0,640,440",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 11.6,
+ "streamer": "akaformula",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dhgp8vHPfgn/",
+ "clip_no": 289,
+ "hook": "Someone is walking a *flamingo* in GTA 6",
+ "punches": [
+  3.6,
+  8.6
+ ],
+ "title": "Pet FLAMINGO on a Leash in GTA 6 🦩",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "PET *FLAMINGO*",
+  "t": 9.0
+ }
+}

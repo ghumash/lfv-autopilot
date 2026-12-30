@@ -1,0 +1,31 @@
+{
+ "src_asset": "ig_Dhg6_s9izA1.mp4",
+ "prep": {
+  "game": "0,490,720,790",
+  "cam": "120,0,480,385",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 70.8,
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dhg6_s9izA1/",
+ "clip_no": 287,
+ "hook": "GTA 5 looks so *fake* after GTA 6",
+ "punches": [
+  13.0,
+  37.0,
+  56.4
+ ],
+ "title": "GTA 5 Looks SO FAKE After GTA 6 💀",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "GTA 5 IS *FAKE*",
+  "t": 12.0
+ }
+}
