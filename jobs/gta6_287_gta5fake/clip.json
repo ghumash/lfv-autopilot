@@ -8,7 +8,7 @@
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 70.8,
+ "end": 59.7,
  "streamer": "eyszo",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/Dhg6_s9izA1/",
@@ -27,5 +27,6 @@
  "cover": {
   "text": "GTA 5 IS *FAKE*",
   "t": 12.0
- }
+ },
+ "trim_reason": "source is 70.8 s (>60 s limit); end on the complete sentence 'worst looking NPC of all time, I'm not gonna lie.'"
 }
