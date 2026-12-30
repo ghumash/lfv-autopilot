@@ -1,0 +1,21 @@
+{
+ "src_asset": "ig_DhjwsvdILzk.mp4",
+ "prep": {"game": "0,460,720,820", "cam": "120,0,560,380", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 59.2,
+ "streamer": "1chr1zz",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhjwsvdILzk/",
+ "clip_no": 290,
+ "hook": "Open the *bank vault* with NO money truck",
+ "punches": [25.4, 33.6, 49.1],
+ "title": "How to Open the Bank VAULT With NO Money Truck in GTA 6 💰",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "SECRET *VAULT*", "t": 30.0},
+ "trim_reason": "cut the final 'like and follow' outro with SUBSCRIBE/FOLLOW stickers; end on the complete phrase 'in just one minute'"
+}
