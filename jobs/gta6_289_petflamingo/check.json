@@ -1,0 +1,29 @@
+{
+ "ok": true,
+ "errors": [],
+ "warnings": [
+  "длина 11.5 с - короче 12 с",
+  "первое слово только на 3.6 с - зрители уходят до начала действия, начать раньше"
+ ],
+ "info": {
+  "duration": 11.5,
+  "subtitle_words": 16,
+  "intro_purple": [
+   0.72,
+   0.03
+  ],
+  "lufs": -14.1,
+  "true_peak": -2.3,
+  "first_sub": 3.58,
+  "last_sub_end": 11.5,
+  "watermark": {
+   "text": "@LIVEFROMVICE",
+   "box": [
+    419,
+    638,
+    661,
+    673
+   ]
+  }
+ }
+}

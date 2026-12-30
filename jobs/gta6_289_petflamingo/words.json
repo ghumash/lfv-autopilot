@@ -1,0 +1,121 @@
+{
+ "start": 0.0,
+ "end": 11.52,
+ "words": [
+  {
+   "word": "Yo,",
+   "start": 0,
+   "end": 0.2
+  },
+  {
+   "word": "is",
+   "start": 0.2,
+   "end": 0.3
+  },
+  {
+   "word": "this",
+   "start": 0.3,
+   "end": 0.46
+  },
+  {
+   "word": "guy",
+   "start": 0.46,
+   "end": 0.66
+  },
+  {
+   "word": "walking",
+   "start": 0.66,
+   "end": 1
+  },
+  {
+   "word": "a",
+   "start": 1,
+   "end": 1.22
+  },
+  {
+   "word": "flamingo?",
+   "start": 1.22,
+   "end": 1.88
+  },
+  {
+   "word": "There",
+   "start": 3.58,
+   "end": 3.8
+  },
+  {
+   "word": "is",
+   "start": 3.8,
+   "end": 4.04
+  },
+  {
+   "word": "no",
+   "start": 4.04,
+   "end": 4.36
+  },
+  {
+   "word": "way.",
+   "start": 4.36,
+   "end": 5.3
+  },
+  {
+   "word": "Dog.",
+   "start": 7.2,
+   "end": 7.94
+  },
+  {
+   "word": "He's",
+   "start": 8.6,
+   "end": 8.78
+  },
+  {
+   "word": "got",
+   "start": 8.78,
+   "end": 8.88
+  },
+  {
+   "word": "a",
+   "start": 8.88,
+   "end": 8.98
+  },
+  {
+   "word": "flamingo",
+   "start": 8.98,
+   "end": 9.48
+  },
+  {
+   "word": "on",
+   "start": 9.48,
+   "end": 9.66
+  },
+  {
+   "word": "a",
+   "start": 9.66,
+   "end": 9.76
+  },
+  {
+   "word": "leash",
+   "start": 9.76,
+   "end": 10.1
+  },
+  {
+   "word": "down",
+   "start": 10.1,
+   "end": 10.36
+  },
+  {
+   "word": "by",
+   "start": 10.36,
+   "end": 10.56
+  },
+  {
+   "word": "the",
+   "start": 10.56,
+   "end": 10.66
+  },
+  {
+   "word": "beach.",
+   "start": 10.66,
+   "end": 11.16
+  }
+ ]
+}

@@ -1,0 +1,1311 @@
+{
+ "start": 0.0,
+ "end": 70.72,
+ "words": [
+  {
+   "word": "Oh",
+   "start": 0,
+   "end": 0.18
+  },
+  {
+   "word": "my",
+   "start": 0.18,
+   "end": 0.5
+  },
+  {
+   "word": "gosh,",
+   "start": 0.5,
+   "end": 1.38
+  },
+  {
+   "word": "this",
+   "start": 1.38,
+   "end": 1.54
+  },
+  {
+   "word": "game",
+   "start": 1.54,
+   "end": 1.72
+  },
+  {
+   "word": "looks",
+   "start": 1.72,
+   "end": 2.02
+  },
+  {
+   "word": "horrible,",
+   "start": 2.02,
+   "end": 2.88
+  },
+  {
+   "word": "bro.",
+   "start": 2.88,
+   "end": 3.28
+  },
+  {
+   "word": "Now,",
+   "start": 3.28,
+   "end": 3.56
+  },
+  {
+   "word": "GTA",
+   "start": 3.56,
+   "end": 3.84
+  },
+  {
+   "word": "V",
+   "start": 3.84,
+   "end": 4.1
+  },
+  {
+   "word": "graphics",
+   "start": 4.1,
+   "end": 4.58
+  },
+  {
+   "word": "look",
+   "start": 4.58,
+   "end": 4.94
+  },
+  {
+   "word": "so",
+   "start": 4.94,
+   "end": 5.18
+  },
+  {
+   "word": "fake",
+   "start": 5.18,
+   "end": 5.58
+  },
+  {
+   "word": "after",
+   "start": 5.58,
+   "end": 5.86
+  },
+  {
+   "word": "GTA",
+   "start": 5.86,
+   "end": 6.22
+  },
+  {
+   "word": "VI,",
+   "start": 6.22,
+   "end": 6.64
+  },
+  {
+   "word": "so",
+   "start": 6.58,
+   "end": 6.76
+  },
+  {
+   "word": "in",
+   "start": 6.76,
+   "end": 6.88
+  },
+  {
+   "word": "this",
+   "start": 6.88,
+   "end": 7
+  },
+  {
+   "word": "video,",
+   "start": 7,
+   "end": 7.26
+  },
+  {
+   "word": "I'm",
+   "start": 7.26,
+   "end": 7.38
+  },
+  {
+   "word": "gonna",
+   "start": 7.38,
+   "end": 7.44
+  },
+  {
+   "word": "show",
+   "start": 7.44,
+   "end": 7.62
+  },
+  {
+   "word": "you",
+   "start": 7.62,
+   "end": 7.74
+  },
+  {
+   "word": "some",
+   "start": 7.74,
+   "end": 7.92
+  },
+  {
+   "word": "examples.",
+   "start": 7.92,
+   "end": 8.32
+  },
+  {
+   "word": "Now,",
+   "start": 8.64,
+   "end": 8.84
+  },
+  {
+   "word": "the",
+   "start": 8.84,
+   "end": 8.98
+  },
+  {
+   "word": "first",
+   "start": 8.98,
+   "end": 9.18
+  },
+  {
+   "word": "thing",
+   "start": 9.18,
+   "end": 9.4
+  },
+  {
+   "word": "is",
+   "start": 9.4,
+   "end": 9.64
+  },
+  {
+   "word": "we're",
+   "start": 9.64,
+   "end": 9.8
+  },
+  {
+   "word": "at",
+   "start": 9.8,
+   "end": 9.92
+  },
+  {
+   "word": "Franklin's",
+   "start": 9.92,
+   "end": 10.4
+  },
+  {
+   "word": "house,",
+   "start": 10.4,
+   "end": 10.72
+  },
+  {
+   "word": "all",
+   "start": 10.72,
+   "end": 10.78
+  },
+  {
+   "word": "right?",
+   "start": 10.78,
+   "end": 10.92
+  },
+  {
+   "word": "The",
+   "start": 10.58,
+   "end": 11.24
+  },
+  {
+   "word": "door",
+   "start": 11.24,
+   "end": 11.52
+  },
+  {
+   "word": "isn't",
+   "start": 11.52,
+   "end": 11.98
+  },
+  {
+   "word": "even",
+   "start": 11.98,
+   "end": 12.14
+  },
+  {
+   "word": "a",
+   "start": 12.14,
+   "end": 12.32
+  },
+  {
+   "word": "real",
+   "start": 12.32,
+   "end": 12.54
+  },
+  {
+   "word": "door.",
+   "start": 12.54,
+   "end": 12.88
+  },
+  {
+   "word": "It's",
+   "start": 13.14,
+   "end": 13.42
+  },
+  {
+   "word": "just",
+   "start": 13.42,
+   "end": 13.52
+  },
+  {
+   "word": "a",
+   "start": 13.52,
+   "end": 13.74
+  },
+  {
+   "word": "picture",
+   "start": 13.74,
+   "end": 14.08
+  },
+  {
+   "word": "of",
+   "start": 14.08,
+   "end": 14.34
+  },
+  {
+   "word": "a",
+   "start": 14.34,
+   "end": 14.48
+  },
+  {
+   "word": "door",
+   "start": 14.48,
+   "end": 14.72
+  },
+  {
+   "word": "slapped",
+   "start": 14.72,
+   "end": 15.14
+  },
+  {
+   "word": "onto",
+   "start": 15.14,
+   "end": 15.46
+  },
+  {
+   "word": "a",
+   "start": 15.46,
+   "end": 15.66
+  },
+  {
+   "word": "door.",
+   "start": 15.66,
+   "end": 16.02
+  },
+  {
+   "word": "Like,",
+   "start": 16.02,
+   "end": 16.64
+  },
+  {
+   "word": "the",
+   "start": 16.64,
+   "end": 16.76
+  },
+  {
+   "word": "doorknob",
+   "start": 16.76,
+   "end": 17.12
+  },
+  {
+   "word": "right",
+   "start": 17.12,
+   "end": 17.44
+  },
+  {
+   "word": "there",
+   "start": 17.44,
+   "end": 17.58
+  },
+  {
+   "word": "is",
+   "start": 17.58,
+   "end": 17.72
+  },
+  {
+   "word": "not",
+   "start": 17.72,
+   "end": 17.88
+  },
+  {
+   "word": "real",
+   "start": 17.88,
+   "end": 18.16
+  },
+  {
+   "word": "at",
+   "start": 18.16,
+   "end": 18.5
+  },
+  {
+   "word": "all.",
+   "start": 18.5,
+   "end": 18.78
+  },
+  {
+   "word": "On",
+   "start": 18.94,
+   "end": 19.16
+  },
+  {
+   "word": "top",
+   "start": 19.16,
+   "end": 19.36
+  },
+  {
+   "word": "of",
+   "start": 19.36,
+   "end": 19.56
+  },
+  {
+   "word": "everything,",
+   "start": 19.56,
+   "end": 20.06
+  },
+  {
+   "word": "it's",
+   "start": 20.06,
+   "end": 20.28
+  },
+  {
+   "word": "pixelated.",
+   "start": 20.28,
+   "end": 21
+  },
+  {
+   "word": "Now,",
+   "start": 21.3,
+   "end": 21.6
+  },
+  {
+   "word": "let's",
+   "start": 21.6,
+   "end": 21.78
+  },
+  {
+   "word": "look",
+   "start": 21.78,
+   "end": 21.96
+  },
+  {
+   "word": "at",
+   "start": 21.96,
+   "end": 22.1
+  },
+  {
+   "word": "any",
+   "start": 22.1,
+   "end": 22.38
+  },
+  {
+   "word": "store",
+   "start": 22.38,
+   "end": 22.68
+  },
+  {
+   "word": "that's",
+   "start": 22.68,
+   "end": 22.98
+  },
+  {
+   "word": "around",
+   "start": 22.98,
+   "end": 23.12
+  },
+  {
+   "word": "the",
+   "start": 23.12,
+   "end": 23.28
+  },
+  {
+   "word": "map,",
+   "start": 23.28,
+   "end": 23.58
+  },
+  {
+   "word": "right?",
+   "start": 23.58,
+   "end": 23.84
+  },
+  {
+   "word": "This",
+   "start": 23.96,
+   "end": 24.2
+  },
+  {
+   "word": "is",
+   "start": 24.2,
+   "end": 24.3
+  },
+  {
+   "word": "supposed",
+   "start": 24.3,
+   "end": 24.5
+  },
+  {
+   "word": "to",
+   "start": 24.5,
+   "end": 24.68
+  },
+  {
+   "word": "be",
+   "start": 24.68,
+   "end": 24.84
+  },
+  {
+   "word": "a",
+   "start": 24.84,
+   "end": 25.14
+  },
+  {
+   "word": "uniform",
+   "start": 25.14,
+   "end": 25.72
+  },
+  {
+   "word": "store.",
+   "start": 25.72,
+   "end": 26.28
+  },
+  {
+   "word": "There's",
+   "start": 26.2,
+   "end": 26.44
+  },
+  {
+   "word": "no",
+   "start": 26.44,
+   "end": 26.68
+  },
+  {
+   "word": "inside.",
+   "start": 26.68,
+   "end": 27.1
+  },
+  {
+   "word": "It's",
+   "start": 27.42,
+   "end": 27.66
+  },
+  {
+   "word": "literally",
+   "start": 27.66,
+   "end": 27.94
+  },
+  {
+   "word": "just",
+   "start": 27.94,
+   "end": 28.24
+  },
+  {
+   "word": "a",
+   "start": 28.24,
+   "end": 28.4
+  },
+  {
+   "word": "picture",
+   "start": 28.4,
+   "end": 28.66
+  },
+  {
+   "word": "slapped",
+   "start": 28.66,
+   "end": 29
+  },
+  {
+   "word": "onto",
+   "start": 29,
+   "end": 29.28
+  },
+  {
+   "word": "a",
+   "start": 29.28,
+   "end": 29.46
+  },
+  {
+   "word": "window.",
+   "start": 29.46,
+   "end": 29.98
+  },
+  {
+   "word": "Alright,",
+   "start": 29.94,
+   "end": 30.16
+  },
+  {
+   "word": "now",
+   "start": 30.16,
+   "end": 30.3
+  },
+  {
+   "word": "we're",
+   "start": 30.3,
+   "end": 30.46
+  },
+  {
+   "word": "on",
+   "start": 30.46,
+   "end": 30.6
+  },
+  {
+   "word": "top",
+   "start": 30.6,
+   "end": 30.72
+  },
+  {
+   "word": "of",
+   "start": 30.72,
+   "end": 30.9
+  },
+  {
+   "word": "Mount",
+   "start": 30.9,
+   "end": 31.06
+  },
+  {
+   "word": "Chiliad,",
+   "start": 31.06,
+   "end": 31.62
+  },
+  {
+   "word": "okay?",
+   "start": 31.62,
+   "end": 31.86
+  },
+  {
+   "word": "And",
+   "start": 31.84,
+   "end": 32.02
+  },
+  {
+   "word": "I",
+   "start": 32.02,
+   "end": 32.12
+  },
+  {
+   "word": "want",
+   "start": 32.12,
+   "end": 32.3
+  },
+  {
+   "word": "you",
+   "start": 32.3,
+   "end": 32.44
+  },
+  {
+   "word": "to",
+   "start": 32.44,
+   "end": 32.56
+  },
+  {
+   "word": "keep",
+   "start": 32.56,
+   "end": 32.8
+  },
+  {
+   "word": "in",
+   "start": 32.8,
+   "end": 33
+  },
+  {
+   "word": "mind",
+   "start": 33,
+   "end": 33.26
+  },
+  {
+   "word": "GTA",
+   "start": 33.26,
+   "end": 33.68
+  },
+  {
+   "word": "6.",
+   "start": 33.68,
+   "end": 34.3
+  },
+  {
+   "word": "Look",
+   "start": 34.44,
+   "end": 34.64
+  },
+  {
+   "word": "how",
+   "start": 34.64,
+   "end": 34.8
+  },
+  {
+   "word": "this",
+   "start": 34.8,
+   "end": 35.06
+  },
+  {
+   "word": "rock",
+   "start": 35.06,
+   "end": 35.36
+  },
+  {
+   "word": "looks",
+   "start": 35.36,
+   "end": 35.66
+  },
+  {
+   "word": "compared",
+   "start": 35.66,
+   "end": 35.92
+  },
+  {
+   "word": "to",
+   "start": 35.92,
+   "end": 36.1
+  },
+  {
+   "word": "GTA",
+   "start": 36.1,
+   "end": 36.42
+  },
+  {
+   "word": "6.",
+   "start": 36.42,
+   "end": 36.92
+  },
+  {
+   "word": "It's",
+   "start": 37.16,
+   "end": 37.38
+  },
+  {
+   "word": "literally",
+   "start": 37.38,
+   "end": 37.64
+  },
+  {
+   "word": "a",
+   "start": 37.64,
+   "end": 37.92
+  },
+  {
+   "word": "rock",
+   "start": 37.92,
+   "end": 38.26
+  },
+  {
+   "word": "picture",
+   "start": 38.26,
+   "end": 38.72
+  },
+  {
+   "word": "slapped",
+   "start": 38.72,
+   "end": 39.28
+  },
+  {
+   "word": "onto",
+   "start": 39.28,
+   "end": 39.7
+  },
+  {
+   "word": "a",
+   "start": 39.7,
+   "end": 39.92
+  },
+  {
+   "word": "rock.",
+   "start": 39.92,
+   "end": 40.26
+  },
+  {
+   "word": "Everything",
+   "start": 40.62,
+   "end": 40.86
+  },
+  {
+   "word": "in",
+   "start": 40.86,
+   "end": 41.08
+  },
+  {
+   "word": "this",
+   "start": 41.08,
+   "end": 41.22
+  },
+  {
+   "word": "game",
+   "start": 41.22,
+   "end": 41.46
+  },
+  {
+   "word": "is",
+   "start": 41.46,
+   "end": 41.76
+  },
+  {
+   "word": "just",
+   "start": 41.76,
+   "end": 41.98
+  },
+  {
+   "word": "PNG",
+   "start": 41.98,
+   "end": 42.36
+  },
+  {
+   "word": "pictures",
+   "start": 42.36,
+   "end": 42.84
+  },
+  {
+   "word": "slapped",
+   "start": 42.84,
+   "end": 43.28
+  },
+  {
+   "word": "onto",
+   "start": 43.28,
+   "end": 43.66
+  },
+  {
+   "word": "things.",
+   "start": 43.66,
+   "end": 44.06
+  },
+  {
+   "word": "Like,",
+   "start": 44.16,
+   "end": 44.66
+  },
+  {
+   "word": "look",
+   "start": 44.66,
+   "end": 44.8
+  },
+  {
+   "word": "how",
+   "start": 44.8,
+   "end": 44.96
+  },
+  {
+   "word": "blurry",
+   "start": 44.96,
+   "end": 45.3
+  },
+  {
+   "word": "it",
+   "start": 45.3,
+   "end": 45.56
+  },
+  {
+   "word": "is.",
+   "start": 45.56,
+   "end": 45.82
+  },
+  {
+   "word": "You",
+   "start": 46.04,
+   "end": 46.2
+  },
+  {
+   "word": "can",
+   "start": 46.2,
+   "end": 46.36
+  },
+  {
+   "word": "tell",
+   "start": 46.36,
+   "end": 46.6
+  },
+  {
+   "word": "this",
+   "start": 46.6,
+   "end": 46.82
+  },
+  {
+   "word": "is",
+   "start": 46.82,
+   "end": 46.98
+  },
+  {
+   "word": "just",
+   "start": 46.98,
+   "end": 47.08
+  },
+  {
+   "word": "a",
+   "start": 47.08,
+   "end": 47.22
+  },
+  {
+   "word": "picture",
+   "start": 47.22,
+   "end": 47.42
+  },
+  {
+   "word": "warped",
+   "start": 47.42,
+   "end": 47.9
+  },
+  {
+   "word": "around",
+   "start": 47.9,
+   "end": 48.26
+  },
+  {
+   "word": "the",
+   "start": 48.26,
+   "end": 48.52
+  },
+  {
+   "word": "actual",
+   "start": 48.52,
+   "end": 48.86
+  },
+  {
+   "word": "rock",
+   "start": 48.86,
+   "end": 49.22
+  },
+  {
+   "word": "itself.",
+   "start": 49.22,
+   "end": 49.56
+  },
+  {
+   "word": "Even",
+   "start": 49.92,
+   "end": 50.16
+  },
+  {
+   "word": "with",
+   "start": 50.16,
+   "end": 50.36
+  },
+  {
+   "word": "the",
+   "start": 50.36,
+   "end": 50.5
+  },
+  {
+   "word": "dirt,",
+   "start": 50.5,
+   "end": 50.96
+  },
+  {
+   "word": "it's",
+   "start": 50.96,
+   "end": 51.02
+  },
+  {
+   "word": "the",
+   "start": 51.02,
+   "end": 51.16
+  },
+  {
+   "word": "same",
+   "start": 51.16,
+   "end": 51.36
+  },
+  {
+   "word": "exact",
+   "start": 51.36,
+   "end": 51.64
+  },
+  {
+   "word": "thing.",
+   "start": 51.64,
+   "end": 52.02
+  },
+  {
+   "word": "It's",
+   "start": 51.94,
+   "end": 52.16
+  },
+  {
+   "word": "just",
+   "start": 52.16,
+   "end": 52.26
+  },
+  {
+   "word": "pictures",
+   "start": 52.26,
+   "end": 52.58
+  },
+  {
+   "word": "of",
+   "start": 52.58,
+   "end": 52.8
+  },
+  {
+   "word": "dirt",
+   "start": 52.8,
+   "end": 53.08
+  },
+  {
+   "word": "just",
+   "start": 53.08,
+   "end": 53.46
+  },
+  {
+   "word": "slapped",
+   "start": 53.46,
+   "end": 53.66
+  },
+  {
+   "word": "across.",
+   "start": 53.66,
+   "end": 54.38
+  },
+  {
+   "word": "And",
+   "start": 54.3,
+   "end": 54.5
+  },
+  {
+   "word": "honestly,",
+   "start": 54.5,
+   "end": 54.76
+  },
+  {
+   "word": "just",
+   "start": 54.76,
+   "end": 55.06
+  },
+  {
+   "word": "look",
+   "start": 55.06,
+   "end": 55.22
+  },
+  {
+   "word": "at",
+   "start": 55.22,
+   "end": 55.34
+  },
+  {
+   "word": "this",
+   "start": 55.34,
+   "end": 55.5
+  },
+  {
+   "word": "NPC,",
+   "start": 55.5,
+   "end": 56.14
+  },
+  {
+   "word": "gang.",
+   "start": 56.14,
+   "end": 56.34
+  },
+  {
+   "word": "This",
+   "start": 56.52,
+   "end": 56.82
+  },
+  {
+   "word": "gotta",
+   "start": 56.82,
+   "end": 56.98
+  },
+  {
+   "word": "be",
+   "start": 56.98,
+   "end": 57.18
+  },
+  {
+   "word": "the",
+   "start": 57.18,
+   "end": 57.34
+  },
+  {
+   "word": "worst",
+   "start": 57.34,
+   "end": 57.56
+  },
+  {
+   "word": "looking",
+   "start": 57.56,
+   "end": 57.72
+  },
+  {
+   "word": "NPC",
+   "start": 57.72,
+   "end": 58.08
+  },
+  {
+   "word": "of",
+   "start": 58.08,
+   "end": 58.34
+  },
+  {
+   "word": "all",
+   "start": 58.34,
+   "end": 58.48
+  },
+  {
+   "word": "time,",
+   "start": 58.48,
+   "end": 58.74
+  },
+  {
+   "word": "I'm",
+   "start": 58.74,
+   "end": 58.88
+  },
+  {
+   "word": "not",
+   "start": 58.88,
+   "end": 59
+  },
+  {
+   "word": "gonna",
+   "start": 59,
+   "end": 59.06
+  },
+  {
+   "word": "lie.",
+   "start": 59.06,
+   "end": 59.68
+  },
+  {
+   "word": "Look",
+   "start": 59.56,
+   "end": 59.68
+  },
+  {
+   "word": "at",
+   "start": 59.68,
+   "end": 59.82
+  },
+  {
+   "word": "this",
+   "start": 59.82,
+   "end": 60
+  },
+  {
+   "word": "man,",
+   "start": 60,
+   "end": 60.38
+  },
+  {
+   "word": "bro.",
+   "start": 60.38,
+   "end": 60.7
+  },
+  {
+   "word": "Like,",
+   "start": 60.9,
+   "end": 61.44
+  },
+  {
+   "word": "nah,",
+   "start": 61.44,
+   "end": 61.6
+  },
+  {
+   "word": "this",
+   "start": 61.6,
+   "end": 61.74
+  },
+  {
+   "word": "is",
+   "start": 61.74,
+   "end": 61.82
+  },
+  {
+   "word": "not",
+   "start": 61.82,
+   "end": 61.92
+  },
+  {
+   "word": "even",
+   "start": 61.92,
+   "end": 62.08
+  },
+  {
+   "word": "real",
+   "start": 62.08,
+   "end": 62.32
+  },
+  {
+   "word": "at",
+   "start": 62.32,
+   "end": 62.48
+  },
+  {
+   "word": "this",
+   "start": 62.48,
+   "end": 62.64
+  },
+  {
+   "word": "point.",
+   "start": 62.64,
+   "end": 62.9
+  },
+  {
+   "word": "And",
+   "start": 63.08,
+   "end": 63.18
+  },
+  {
+   "word": "before",
+   "start": 63.18,
+   "end": 63.38
+  },
+  {
+   "word": "you",
+   "start": 63.38,
+   "end": 63.52
+  },
+  {
+   "word": "guys",
+   "start": 63.52,
+   "end": 63.68
+  },
+  {
+   "word": "get",
+   "start": 63.68,
+   "end": 63.82
+  },
+  {
+   "word": "in",
+   "start": 63.82,
+   "end": 63.92
+  },
+  {
+   "word": "the",
+   "start": 63.92,
+   "end": 63.98
+  },
+  {
+   "word": "comments",
+   "start": 63.98,
+   "end": 64.26
+  },
+  {
+   "word": "and",
+   "start": 64.26,
+   "end": 64.42
+  },
+  {
+   "word": "it",
+   "start": 64.42,
+   "end": 64.56
+  },
+  {
+   "word": "is",
+   "start": 64.56,
+   "end": 64.74
+  },
+  {
+   "word": "a",
+   "start": 64.74,
+   "end": 64.84
+  },
+  {
+   "word": "2013",
+   "start": 64.84,
+   "end": 65.14
+  },
+  {
+   "word": "game,",
+   "start": 65.14,
+   "end": 65.64
+  },
+  {
+   "word": "I",
+   "start": 65.64,
+   "end": 65.84
+  },
+  {
+   "word": "do",
+   "start": 65.84,
+   "end": 65.98
+  },
+  {
+   "word": "not",
+   "start": 65.98,
+   "end": 66.12
+  },
+  {
+   "word": "care.",
+   "start": 66.12,
+   "end": 66.38
+  },
+  {
+   "word": "How",
+   "start": 66.6,
+   "end": 66.74
+  },
+  {
+   "word": "is",
+   "start": 66.74,
+   "end": 66.92
+  },
+  {
+   "word": "Roblox",
+   "start": 66.92,
+   "end": 67.36
+  },
+  {
+   "word": "graphics",
+   "start": 67.36,
+   "end": 67.7
+  },
+  {
+   "word": "better",
+   "start": 67.7,
+   "end": 67.98
+  },
+  {
+   "word": "than",
+   "start": 67.98,
+   "end": 68.06
+  },
+  {
+   "word": "GTA",
+   "start": 68.06,
+   "end": 68.38
+  },
+  {
+   "word": "5,",
+   "start": 68.38,
+   "end": 68.86
+  },
+  {
+   "word": "bro?",
+   "start": 68.86,
+   "end": 69.04
+  },
+  {
+   "word": "This",
+   "start": 69.04,
+   "end": 69.24
+  },
+  {
+   "word": "should",
+   "start": 69.24,
+   "end": 69.36
+  },
+  {
+   "word": "not",
+   "start": 69.36,
+   "end": 69.48
+  },
+  {
+   "word": "have",
+   "start": 69.48,
+   "end": 69.62
+  },
+  {
+   "word": "been",
+   "start": 69.62,
+   "end": 69.74
+  },
+  {
+   "word": "a",
+   "start": 69.74,
+   "end": 69.88
+  },
+  {
+   "word": "GTA",
+   "start": 69.88,
+   "end": 70.18
+  },
+  {
+   "word": "game.",
+   "start": 70.18,
+   "end": 70.54
+  }
+ ]
+}
