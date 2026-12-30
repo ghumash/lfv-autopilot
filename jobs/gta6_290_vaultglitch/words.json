@@ -1,0 +1,1311 @@
+{
+ "start": 0.0,
+ "end": 59.2,
+ "words": [
+  {
+   "word": "Guys,",
+   "start": 0.04,
+   "end": 0.44
+  },
+  {
+   "word": "do",
+   "start": 0.44,
+   "end": 0.5
+  },
+  {
+   "word": "you",
+   "start": 0.5,
+   "end": 0.58
+  },
+  {
+   "word": "know",
+   "start": 0.58,
+   "end": 0.72
+  },
+  {
+   "word": "in",
+   "start": 0.72,
+   "end": 0.92
+  },
+  {
+   "word": "GTA",
+   "start": 0.92,
+   "end": 1.04
+  },
+  {
+   "word": "6",
+   "start": 1.04,
+   "end": 1.3
+  },
+  {
+   "word": "you",
+   "start": 1.3,
+   "end": 1.46
+  },
+  {
+   "word": "can",
+   "start": 1.46,
+   "end": 1.62
+  },
+  {
+   "word": "now",
+   "start": 1.62,
+   "end": 1.76
+  },
+  {
+   "word": "open",
+   "start": 1.76,
+   "end": 2.02
+  },
+  {
+   "word": "up",
+   "start": 2.02,
+   "end": 2.22
+  },
+  {
+   "word": "the",
+   "start": 2.22,
+   "end": 2.38
+  },
+  {
+   "word": "vault",
+   "start": 2.38,
+   "end": 2.6
+  },
+  {
+   "word": "at",
+   "start": 2.6,
+   "end": 2.84
+  },
+  {
+   "word": "Fleesa",
+   "start": 2.84,
+   "end": 3.16
+  },
+  {
+   "word": "Bank",
+   "start": 3.16,
+   "end": 3.46
+  },
+  {
+   "word": "without",
+   "start": 3.46,
+   "end": 3.76
+  },
+  {
+   "word": "having",
+   "start": 3.76,
+   "end": 4.12
+  },
+  {
+   "word": "the",
+   "start": 4.12,
+   "end": 4.28
+  },
+  {
+   "word": "scout",
+   "start": 4.28,
+   "end": 4.58
+  },
+  {
+   "word": "van",
+   "start": 4.58,
+   "end": 4.84
+  },
+  {
+   "word": "delivery",
+   "start": 4.84,
+   "end": 5.2
+  },
+  {
+   "word": "around",
+   "start": 5.2,
+   "end": 5.74
+  },
+  {
+   "word": "us.",
+   "start": 5.74,
+   "end": 6.18
+  },
+  {
+   "word": "So",
+   "start": 6.16,
+   "end": 6.34
+  },
+  {
+   "word": "I'm",
+   "start": 6.34,
+   "end": 6.38
+  },
+  {
+   "word": "going",
+   "start": 6.38,
+   "end": 6.5
+  },
+  {
+   "word": "to",
+   "start": 6.5,
+   "end": 6.64
+  },
+  {
+   "word": "show",
+   "start": 6.64,
+   "end": 6.8
+  },
+  {
+   "word": "you",
+   "start": 6.8,
+   "end": 6.9
+  },
+  {
+   "word": "exactly",
+   "start": 6.9,
+   "end": 7.24
+  },
+  {
+   "word": "how",
+   "start": 7.24,
+   "end": 7.56
+  },
+  {
+   "word": "to",
+   "start": 7.56,
+   "end": 7.74
+  },
+  {
+   "word": "do",
+   "start": 7.74,
+   "end": 7.9
+  },
+  {
+   "word": "it.",
+   "start": 7.9,
+   "end": 8.14
+  },
+  {
+   "word": "So",
+   "start": 8.2,
+   "end": 8.38
+  },
+  {
+   "word": "first",
+   "start": 8.38,
+   "end": 8.56
+  },
+  {
+   "word": "you",
+   "start": 8.56,
+   "end": 8.68
+  },
+  {
+   "word": "have",
+   "start": 8.68,
+   "end": 8.82
+  },
+  {
+   "word": "to",
+   "start": 8.82,
+   "end": 8.94
+  },
+  {
+   "word": "make",
+   "start": 8.94,
+   "end": 9.12
+  },
+  {
+   "word": "yourself",
+   "start": 9.12,
+   "end": 9.36
+  },
+  {
+   "word": "to",
+   "start": 9.36,
+   "end": 9.56
+  },
+  {
+   "word": "this",
+   "start": 9.56,
+   "end": 9.8
+  },
+  {
+   "word": "Fleesa",
+   "start": 9.8,
+   "end": 10.16
+  },
+  {
+   "word": "Bank",
+   "start": 10.16,
+   "end": 10.4
+  },
+  {
+   "word": "right",
+   "start": 10.4,
+   "end": 10.66
+  },
+  {
+   "word": "here",
+   "start": 10.66,
+   "end": 10.9
+  },
+  {
+   "word": "in",
+   "start": 10.9,
+   "end": 11.06
+  },
+  {
+   "word": "Ocean",
+   "start": 11.06,
+   "end": 11.4
+  },
+  {
+   "word": "Beach.",
+   "start": 11.4,
+   "end": 11.82
+  },
+  {
+   "word": "And",
+   "start": 11.88,
+   "end": 12.08
+  },
+  {
+   "word": "then",
+   "start": 12.08,
+   "end": 12.16
+  },
+  {
+   "word": "you",
+   "start": 12.16,
+   "end": 12.28
+  },
+  {
+   "word": "just",
+   "start": 12.28,
+   "end": 12.4
+  },
+  {
+   "word": "make",
+   "start": 12.4,
+   "end": 12.52
+  },
+  {
+   "word": "yourself",
+   "start": 12.52,
+   "end": 12.82
+  },
+  {
+   "word": "to",
+   "start": 12.82,
+   "end": 13.04
+  },
+  {
+   "word": "the",
+   "start": 13.04,
+   "end": 13.16
+  },
+  {
+   "word": "vault",
+   "start": 13.16,
+   "end": 13.38
+  },
+  {
+   "word": "as",
+   "start": 13.38,
+   "end": 13.62
+  },
+  {
+   "word": "usual,",
+   "start": 13.62,
+   "end": 14.14
+  },
+  {
+   "word": "take",
+   "start": 14.14,
+   "end": 14.28
+  },
+  {
+   "word": "down",
+   "start": 14.28,
+   "end": 14.48
+  },
+  {
+   "word": "every",
+   "start": 14.48,
+   "end": 14.8
+  },
+  {
+   "word": "security",
+   "start": 14.8,
+   "end": 15.2
+  },
+  {
+   "word": "guide",
+   "start": 15.2,
+   "end": 15.52
+  },
+  {
+   "word": "that",
+   "start": 15.52,
+   "end": 15.68
+  },
+  {
+   "word": "you",
+   "start": 15.68,
+   "end": 15.78
+  },
+  {
+   "word": "see.",
+   "start": 15.78,
+   "end": 16.04
+  },
+  {
+   "word": "So",
+   "start": 16.12,
+   "end": 16.3
+  },
+  {
+   "word": "now",
+   "start": 16.3,
+   "end": 16.4
+  },
+  {
+   "word": "I'm",
+   "start": 16.4,
+   "end": 16.54
+  },
+  {
+   "word": "going",
+   "start": 16.54,
+   "end": 16.66
+  },
+  {
+   "word": "to",
+   "start": 16.66,
+   "end": 16.76
+  },
+  {
+   "word": "show",
+   "start": 16.76,
+   "end": 16.94
+  },
+  {
+   "word": "you",
+   "start": 16.94,
+   "end": 17.02
+  },
+  {
+   "word": "exactly",
+   "start": 17.02,
+   "end": 17.32
+  },
+  {
+   "word": "how",
+   "start": 17.32,
+   "end": 17.54
+  },
+  {
+   "word": "to",
+   "start": 17.54,
+   "end": 17.74
+  },
+  {
+   "word": "do",
+   "start": 17.74,
+   "end": 17.88
+  },
+  {
+   "word": "it.",
+   "start": 17.88,
+   "end": 18
+  },
+  {
+   "word": "The",
+   "start": 18,
+   "end": 18.14
+  },
+  {
+   "word": "only",
+   "start": 18.14,
+   "end": 18.28
+  },
+  {
+   "word": "thing",
+   "start": 18.28,
+   "end": 18.42
+  },
+  {
+   "word": "you",
+   "start": 18.42,
+   "end": 18.5
+  },
+  {
+   "word": "need",
+   "start": 18.5,
+   "end": 18.74
+  },
+  {
+   "word": "is",
+   "start": 18.74,
+   "end": 18.96
+  },
+  {
+   "word": "a",
+   "start": 18.96,
+   "end": 19.1
+  },
+  {
+   "word": "LMG",
+   "start": 19.1,
+   "end": 19.58
+  },
+  {
+   "word": "with",
+   "start": 19.58,
+   "end": 19.84
+  },
+  {
+   "word": "100",
+   "start": 19.84,
+   "end": 20.12
+  },
+  {
+   "word": "bullets.",
+   "start": 20.12,
+   "end": 20.42
+  },
+  {
+   "word": "And",
+   "start": 20.6,
+   "end": 20.8
+  },
+  {
+   "word": "just",
+   "start": 20.8,
+   "end": 20.88
+  },
+  {
+   "word": "come",
+   "start": 20.88,
+   "end": 21.1
+  },
+  {
+   "word": "to",
+   "start": 21.1,
+   "end": 21.26
+  },
+  {
+   "word": "this",
+   "start": 21.26,
+   "end": 21.42
+  },
+  {
+   "word": "corner",
+   "start": 21.42,
+   "end": 21.74
+  },
+  {
+   "word": "right",
+   "start": 21.74,
+   "end": 22.06
+  },
+  {
+   "word": "here,",
+   "start": 22.06,
+   "end": 22.46
+  },
+  {
+   "word": "right",
+   "start": 22.46,
+   "end": 22.6
+  },
+  {
+   "word": "beside",
+   "start": 22.6,
+   "end": 22.88
+  },
+  {
+   "word": "the",
+   "start": 22.88,
+   "end": 23.1
+  },
+  {
+   "word": "vault",
+   "start": 23.1,
+   "end": 23.36
+  },
+  {
+   "word": "and",
+   "start": 23.36,
+   "end": 23.58
+  },
+  {
+   "word": "shoot",
+   "start": 23.58,
+   "end": 23.84
+  },
+  {
+   "word": "at",
+   "start": 23.84,
+   "end": 24.06
+  },
+  {
+   "word": "the",
+   "start": 24.06,
+   "end": 24.12
+  },
+  {
+   "word": "door",
+   "start": 24.12,
+   "end": 24.36
+  },
+  {
+   "word": "handle",
+   "start": 24.36,
+   "end": 24.64
+  },
+  {
+   "word": "right",
+   "start": 24.64,
+   "end": 24.88
+  },
+  {
+   "word": "here.",
+   "start": 24.88,
+   "end": 25.34
+  },
+  {
+   "word": "And",
+   "start": 25.36,
+   "end": 25.5
+  },
+  {
+   "word": "as",
+   "start": 25.5,
+   "end": 25.68
+  },
+  {
+   "word": "you",
+   "start": 25.68,
+   "end": 25.8
+  },
+  {
+   "word": "see",
+   "start": 25.8,
+   "end": 25.92
+  },
+  {
+   "word": "it's",
+   "start": 25.92,
+   "end": 26.12
+  },
+  {
+   "word": "gonna",
+   "start": 26.12,
+   "end": 26.22
+  },
+  {
+   "word": "slowly",
+   "start": 26.22,
+   "end": 26.76
+  },
+  {
+   "word": "open",
+   "start": 26.76,
+   "end": 27.24
+  },
+  {
+   "word": "up",
+   "start": 27.24,
+   "end": 27.58
+  },
+  {
+   "word": "and",
+   "start": 27.58,
+   "end": 27.88
+  },
+  {
+   "word": "now",
+   "start": 27.88,
+   "end": 28
+  },
+  {
+   "word": "you",
+   "start": 28,
+   "end": 28.14
+  },
+  {
+   "word": "start",
+   "start": 28.14,
+   "end": 28.36
+  },
+  {
+   "word": "to",
+   "start": 28.36,
+   "end": 28.58
+  },
+  {
+   "word": "shoot",
+   "start": 28.58,
+   "end": 28.72
+  },
+  {
+   "word": "a",
+   "start": 28.72,
+   "end": 28.88
+  },
+  {
+   "word": "little",
+   "start": 28.88,
+   "end": 28.98
+  },
+  {
+   "word": "bit",
+   "start": 28.98,
+   "end": 29.12
+  },
+  {
+   "word": "carefully",
+   "start": 29.12,
+   "end": 29.54
+  },
+  {
+   "word": "like",
+   "start": 29.54,
+   "end": 29.88
+  },
+  {
+   "word": "this.",
+   "start": 29.88,
+   "end": 30.42
+  },
+  {
+   "word": "As",
+   "start": 30.46,
+   "end": 30.68
+  },
+  {
+   "word": "you",
+   "start": 30.68,
+   "end": 30.76
+  },
+  {
+   "word": "see",
+   "start": 30.76,
+   "end": 30.86
+  },
+  {
+   "word": "it's",
+   "start": 30.86,
+   "end": 30.98
+  },
+  {
+   "word": "starting",
+   "start": 30.98,
+   "end": 31.16
+  },
+  {
+   "word": "to",
+   "start": 31.16,
+   "end": 31.32
+  },
+  {
+   "word": "open",
+   "start": 31.32,
+   "end": 31.52
+  },
+  {
+   "word": "up",
+   "start": 31.52,
+   "end": 31.76
+  },
+  {
+   "word": "completely.",
+   "start": 31.76,
+   "end": 32.54
+  },
+  {
+   "word": "Now",
+   "start": 31.8,
+   "end": 32.6
+  },
+  {
+   "word": "you",
+   "start": 32.6,
+   "end": 32.74
+  },
+  {
+   "word": "can",
+   "start": 32.74,
+   "end": 32.84
+  },
+  {
+   "word": "just",
+   "start": 32.84,
+   "end": 33.02
+  },
+  {
+   "word": "push",
+   "start": 33.02,
+   "end": 33.3
+  },
+  {
+   "word": "the",
+   "start": 33.3,
+   "end": 33.5
+  },
+  {
+   "word": "door",
+   "start": 33.5,
+   "end": 33.62
+  },
+  {
+   "word": "open.",
+   "start": 33.62,
+   "end": 34.06
+  },
+  {
+   "word": "And",
+   "start": 33.64,
+   "end": 34.42
+  },
+  {
+   "word": "now",
+   "start": 34.42,
+   "end": 34.54
+  },
+  {
+   "word": "you",
+   "start": 34.54,
+   "end": 34.72
+  },
+  {
+   "word": "got",
+   "start": 34.72,
+   "end": 34.86
+  },
+  {
+   "word": "the",
+   "start": 34.86,
+   "end": 35.06
+  },
+  {
+   "word": "vault",
+   "start": 35.06,
+   "end": 35.34
+  },
+  {
+   "word": "open",
+   "start": 35.34,
+   "end": 35.7
+  },
+  {
+   "word": "without",
+   "start": 35.7,
+   "end": 36.06
+  },
+  {
+   "word": "having",
+   "start": 36.06,
+   "end": 36.4
+  },
+  {
+   "word": "the",
+   "start": 36.4,
+   "end": 36.58
+  },
+  {
+   "word": "money",
+   "start": 36.58,
+   "end": 36.84
+  },
+  {
+   "word": "truck",
+   "start": 36.84,
+   "end": 37.12
+  },
+  {
+   "word": "around",
+   "start": 37.12,
+   "end": 37.42
+  },
+  {
+   "word": "you.",
+   "start": 37.42,
+   "end": 37.88
+  },
+  {
+   "word": "So",
+   "start": 37.16,
+   "end": 37.94
+  },
+  {
+   "word": "now",
+   "start": 37.94,
+   "end": 38.1
+  },
+  {
+   "word": "you",
+   "start": 38.1,
+   "end": 38.26
+  },
+  {
+   "word": "just",
+   "start": 38.26,
+   "end": 38.36
+  },
+  {
+   "word": "take",
+   "start": 38.36,
+   "end": 38.6
+  },
+  {
+   "word": "all",
+   "start": 38.6,
+   "end": 38.82
+  },
+  {
+   "word": "the",
+   "start": 38.82,
+   "end": 39.02
+  },
+  {
+   "word": "money",
+   "start": 39.02,
+   "end": 39.28
+  },
+  {
+   "word": "that",
+   "start": 39.28,
+   "end": 39.52
+  },
+  {
+   "word": "you",
+   "start": 39.52,
+   "end": 39.66
+  },
+  {
+   "word": "can",
+   "start": 39.66,
+   "end": 39.8
+  },
+  {
+   "word": "take.",
+   "start": 39.8,
+   "end": 40.36
+  },
+  {
+   "word": "And",
+   "start": 39.72,
+   "end": 40.46
+  },
+  {
+   "word": "of",
+   "start": 40.46,
+   "end": 40.6
+  },
+  {
+   "word": "course",
+   "start": 40.6,
+   "end": 40.76
+  },
+  {
+   "word": "the",
+   "start": 40.76,
+   "end": 40.96
+  },
+  {
+   "word": "alarm",
+   "start": 40.96,
+   "end": 41.18
+  },
+  {
+   "word": "is",
+   "start": 41.18,
+   "end": 41.36
+  },
+  {
+   "word": "gonna",
+   "start": 41.36,
+   "end": 41.52
+  },
+  {
+   "word": "go",
+   "start": 41.52,
+   "end": 41.7
+  },
+  {
+   "word": "off",
+   "start": 41.7,
+   "end": 41.96
+  },
+  {
+   "word": "eventually",
+   "start": 41.96,
+   "end": 42.36
+  },
+  {
+   "word": "so",
+   "start": 42.36,
+   "end": 42.7
+  },
+  {
+   "word": "you",
+   "start": 42.7,
+   "end": 42.82
+  },
+  {
+   "word": "just",
+   "start": 42.82,
+   "end": 42.94
+  },
+  {
+   "word": "take",
+   "start": 42.94,
+   "end": 43.14
+  },
+  {
+   "word": "down",
+   "start": 43.14,
+   "end": 43.3
+  },
+  {
+   "word": "every",
+   "start": 43.3,
+   "end": 43.56
+  },
+  {
+   "word": "security",
+   "start": 43.56,
+   "end": 43.9
+  },
+  {
+   "word": "guard",
+   "start": 43.9,
+   "end": 44.24
+  },
+  {
+   "word": "that",
+   "start": 44.24,
+   "end": 44.4
+  },
+  {
+   "word": "comes",
+   "start": 44.4,
+   "end": 44.56
+  },
+  {
+   "word": "to",
+   "start": 44.56,
+   "end": 44.78
+  },
+  {
+   "word": "you.",
+   "start": 44.78,
+   "end": 45.08
+  },
+  {
+   "word": "And",
+   "start": 44.44,
+   "end": 45.16
+  },
+  {
+   "word": "now",
+   "start": 45.16,
+   "end": 45.32
+  },
+  {
+   "word": "you",
+   "start": 45.32,
+   "end": 45.54
+  },
+  {
+   "word": "just",
+   "start": 45.54,
+   "end": 45.74
+  },
+  {
+   "word": "can",
+   "start": 45.74,
+   "end": 45.86
+  },
+  {
+   "word": "run",
+   "start": 45.86,
+   "end": 46.08
+  },
+  {
+   "word": "away.",
+   "start": 46.08,
+   "end": 46.72
+  },
+  {
+   "word": "And",
+   "start": 46.12,
+   "end": 46.86
+  },
+  {
+   "word": "if",
+   "start": 46.86,
+   "end": 47
+  },
+  {
+   "word": "you",
+   "start": 47,
+   "end": 47.12
+  },
+  {
+   "word": "want",
+   "start": 47.12,
+   "end": 47.24
+  },
+  {
+   "word": "to",
+   "start": 47.24,
+   "end": 47.38
+  },
+  {
+   "word": "take",
+   "start": 47.38,
+   "end": 47.56
+  },
+  {
+   "word": "all",
+   "start": 47.56,
+   "end": 47.74
+  },
+  {
+   "word": "the",
+   "start": 47.74,
+   "end": 47.88
+  },
+  {
+   "word": "money",
+   "start": 47.88,
+   "end": 48.1
+  },
+  {
+   "word": "in",
+   "start": 48.1,
+   "end": 48.2
+  },
+  {
+   "word": "the",
+   "start": 48.2,
+   "end": 48.32
+  },
+  {
+   "word": "bank",
+   "start": 48.32,
+   "end": 48.54
+  },
+  {
+   "word": "bring",
+   "start": 48.54,
+   "end": 48.84
+  },
+  {
+   "word": "Jason",
+   "start": 48.84,
+   "end": 49.1
+  },
+  {
+   "word": "with",
+   "start": 49.1,
+   "end": 49.36
+  },
+  {
+   "word": "you.",
+   "start": 49.36,
+   "end": 49.74
+  },
+  {
+   "word": "But",
+   "start": 49.08,
+   "end": 49.86
+  },
+  {
+   "word": "right",
+   "start": 49.86,
+   "end": 50.08
+  },
+  {
+   "word": "now",
+   "start": 50.08,
+   "end": 50.3
+  },
+  {
+   "word": "I",
+   "start": 50.3,
+   "end": 50.4
+  },
+  {
+   "word": "have",
+   "start": 50.4,
+   "end": 50.58
+  },
+  {
+   "word": "72k",
+   "start": 50.58,
+   "end": 51.54
+  },
+  {
+   "word": "by",
+   "start": 51.54,
+   "end": 51.78
+  },
+  {
+   "word": "doing",
+   "start": 51.78,
+   "end": 52.08
+  },
+  {
+   "word": "that.",
+   "start": 52.08,
+   "end": 52.6
+  },
+  {
+   "word": "And",
+   "start": 52.58,
+   "end": 52.7
+  },
+  {
+   "word": "as",
+   "start": 52.7,
+   "end": 52.84
+  },
+  {
+   "word": "you",
+   "start": 52.84,
+   "end": 52.96
+  },
+  {
+   "word": "see",
+   "start": 52.96,
+   "end": 53.08
+  },
+  {
+   "word": "when",
+   "start": 53.08,
+   "end": 53.24
+  },
+  {
+   "word": "I",
+   "start": 53.24,
+   "end": 53.36
+  },
+  {
+   "word": "put",
+   "start": 53.36,
+   "end": 53.5
+  },
+  {
+   "word": "the",
+   "start": 53.5,
+   "end": 53.66
+  },
+  {
+   "word": "bags",
+   "start": 53.66,
+   "end": 53.92
+  },
+  {
+   "word": "on",
+   "start": 53.92,
+   "end": 54.04
+  },
+  {
+   "word": "the",
+   "start": 54.04,
+   "end": 54.14
+  },
+  {
+   "word": "storage",
+   "start": 54.14,
+   "end": 54.5
+  },
+  {
+   "word": "I",
+   "start": 54.5,
+   "end": 54.68
+  },
+  {
+   "word": "will",
+   "start": 54.68,
+   "end": 54.84
+  },
+  {
+   "word": "have",
+   "start": 54.84,
+   "end": 54.98
+  },
+  {
+   "word": "22k",
+   "start": 54.98,
+   "end": 55.76
+  },
+  {
+   "word": "and",
+   "start": 55.76,
+   "end": 55.96
+  },
+  {
+   "word": "49k",
+   "start": 55.96,
+   "end": 56.62
+  },
+  {
+   "word": "of",
+   "start": 56.62,
+   "end": 56.86
+  },
+  {
+   "word": "money.",
+   "start": 56.86,
+   "end": 57.32
+  },
+  {
+   "word": "And",
+   "start": 56.72,
+   "end": 57.4
+  },
+  {
+   "word": "I",
+   "start": 57.4,
+   "end": 57.5
+  },
+  {
+   "word": "just",
+   "start": 57.5,
+   "end": 57.68
+  },
+  {
+   "word": "did",
+   "start": 57.68,
+   "end": 57.82
+  },
+  {
+   "word": "everything",
+   "start": 57.82,
+   "end": 58.2
+  },
+  {
+   "word": "in",
+   "start": 58.2,
+   "end": 58.42
+  },
+  {
+   "word": "just",
+   "start": 58.42,
+   "end": 58.54
+  },
+  {
+   "word": "one",
+   "start": 58.54,
+   "end": 58.72
+  },
+  {
+   "word": "minute.",
+   "start": 58.72,
+   "end": 59.56
+  }
+ ]
+}
