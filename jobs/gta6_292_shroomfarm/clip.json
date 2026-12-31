@@ -1,22 +1,41 @@
 {
  "src_asset": "ig_DhlS4WUuGvm.mp4",
- "prep": {"game": "0,135,720,1010", "cam": "0,0,720,365", "clean": []},
+ "prep": {
+  "game": "0,135,720,1010",
+  "cam": "0,0,720,365",
+  "clean": []
+ },
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
- "end": 98.5,
- "cuts": [[8.5, 19.5], [30.5, 47.0]],
+ "end": 99.0,
+ "cuts": [
+  [
+   8.5,
+   20.0
+  ],
+  [
+   28.0,
+   57.5
+  ]
+ ],
  "streamer": "1chr1zz",
  "platform": "instagram",
  "source_url": "https://www.instagram.com/reel/DhlS4WUuGvm/",
  "clip_no": 292,
  "hook": "The best *secret loot* spot in GTA 6",
- "punches": [66.0, 86.0],
- "title": "The BEST Secret Loot Farm in GTA 6 💰",
+ "punches": [
+  66.0,
+  86.0
+ ],
+ "title": "The BEST Secret Loot Farm in GTA 6 \ud83d\udcb0",
  "mute_music": "keep_sfx",
  "tighten": false,
  "game_center_x": 960,
  "word_fixes": {},
- "cover": {"text": "SECRET *LOOT*", "t": 40.0},
+ "cover": {
+  "text": "SECRET *LOOT*",
+  "t": 44.0
+ },
  "trim_reason": "too long: cut the drive-away outro and dead walking time"
 }
