@@ -1,6 +1,13 @@
 {
  "src_asset": "ig_DhmeZPbiZ0Z.mp4",
- "prep": {"game": "0,550,720,730", "cam": "0,0,720,500", "clean": []},
+ "prep": {
+  "game": "0,550,720,730",
+  "cam": "0,0,720,500",
+  "clean": [],
+  "hide": [
+   "0,545,720,50@0-5"
+  ]
+ },
  "out": "clip.mp4",
  "src": "src.mp4",
  "start": 0.0,
@@ -10,11 +17,28 @@
  "source_url": "https://www.instagram.com/reel/DhmeZPbiZ0Z/",
  "clip_no": 294,
  "hook": "The *meteorite* secret in GTA 6",
- "punches": [4.9, 29.7, 45.1],
- "title": "The METEORITE Conspiracy in GTA 6 Is REAL 💀",
+ "punches": [
+  4.9,
+  29.7,
+  43.1
+ ],
+ "title": "The METEORITE Conspiracy in GTA 6 Is REAL \ud83d\udc80",
  "mute_music": "keep_sfx",
  "tighten": false,
  "game_center_x": 960,
  "word_fixes": {},
- "cover": {"text": "*METEORITES*", "t": 30.0}
+ "cover": {
+  "text": "*METEORITES*",
+  "t": 30.0
+ },
+ "cuts": [
+  [
+   11.5,
+   14.6
+  ],
+  [
+   34.3,
+   40.8
+  ]
+ ]
 }
