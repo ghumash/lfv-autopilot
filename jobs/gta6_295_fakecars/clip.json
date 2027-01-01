@@ -1,11 +1,33 @@
 {
  "src_asset": "ig_Dhl7nJfiCDh.mp4",
- "prep": {"game": "0,490,720,790", "cam": "120,0,480,385", "clean": []},
- "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 61.3,
- "streamer": "eyszo", "platform": "instagram",
- "source_url": "https://www.instagram.com/reel/Dhl7nJfiCDh/", "clip_no": 295,
+ "prep": {
+  "game": "0,490,720,790",
+  "cam": "120,0,480,385",
+  "clean": []
+ },
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 59.4,
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dhl7nJfiCDh/",
+ "clip_no": 295,
  "hook": "GTA 5 cars feel so *fake* after GTA 6",
- "punches": [11.5, 24.0, 43.8],
- "title": "GTA 5 Cars Feel SO FAKE After GTA 6 😂", "mute_music": "keep_sfx", "tighten": false,
- "game_center_x": 960, "word_fixes": {}, "cover": {"text": "FAKE *CARS*", "t": 12.5}
+ "punches": [
+  11.5,
+  24.0,
+  43.8
+ ],
+ "title": "GTA 5 Cars Feel SO FAKE After GTA 6 😂",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {
+  "text": "FAKE *CARS*",
+  "t": 26.0,
+  "face": "right"
+ },
+ "trim_reason": "source is 61.3 s (>60 s limit); end on the complete question 'GTA 5 cars or GTA 6 cars.'"
 }
