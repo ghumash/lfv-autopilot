@@ -1,0 +1,291 @@
+{
+ "start": 0.0,
+ "end": 17.08,
+ "words": [
+  {
+   "word": "Oh,",
+   "start": 0,
+   "end": 0.46
+  },
+  {
+   "word": "no",
+   "start": 0.46,
+   "end": 0.48
+  },
+  {
+   "word": "way.",
+   "start": 0.48,
+   "end": 0.88
+  },
+  {
+   "word": "There's",
+   "start": 1.14,
+   "end": 1.4
+  },
+  {
+   "word": "a",
+   "start": 1.4,
+   "end": 1.54
+  },
+  {
+   "word": "raft",
+   "start": 1.54,
+   "end": 1.86
+  },
+  {
+   "word": "in",
+   "start": 1.86,
+   "end": 2.08
+  },
+  {
+   "word": "the",
+   "start": 2.08,
+   "end": 2.16
+  },
+  {
+   "word": "middle",
+   "start": 2.16,
+   "end": 2.38
+  },
+  {
+   "word": "of",
+   "start": 2.38,
+   "end": 2.56
+  },
+  {
+   "word": "the",
+   "start": 2.56,
+   "end": 2.64
+  },
+  {
+   "word": "ocean.",
+   "start": 2.64,
+   "end": 2.98
+  },
+  {
+   "word": "Wait,",
+   "start": 3.34,
+   "end": 3.54
+  },
+  {
+   "word": "I",
+   "start": 3.54,
+   "end": 3.68
+  },
+  {
+   "word": "got",
+   "start": 3.68,
+   "end": 3.8
+  },
+  {
+   "word": "to",
+   "start": 3.8,
+   "end": 3.86
+  },
+  {
+   "word": "check",
+   "start": 3.86,
+   "end": 4.06
+  },
+  {
+   "word": "this",
+   "start": 4.06,
+   "end": 4.22
+  },
+  {
+   "word": "out.",
+   "start": 4.22,
+   "end": 4.56
+  },
+  {
+   "word": "Oh",
+   "start": 5.26,
+   "end": 5.58
+  },
+  {
+   "word": "my",
+   "start": 5.58,
+   "end": 5.8
+  },
+  {
+   "word": "God.",
+   "start": 5.8,
+   "end": 6.16
+  },
+  {
+   "word": "There's",
+   "start": 6.32,
+   "end": 6.58
+  },
+  {
+   "word": "a",
+   "start": 6.58,
+   "end": 6.7
+  },
+  {
+   "word": "volleyball",
+   "start": 6.7,
+   "end": 7.2
+  },
+  {
+   "word": "on",
+   "start": 7.2,
+   "end": 7.72
+  },
+  {
+   "word": "the",
+   "start": 7.72,
+   "end": 7.86
+  },
+  {
+   "word": "raft.",
+   "start": 7.86,
+   "end": 8.22
+  },
+  {
+   "word": "Yeah,",
+   "start": 8.7,
+   "end": 8.94
+  },
+  {
+   "word": "that",
+   "start": 8.94,
+   "end": 9.14
+  },
+  {
+   "word": "is",
+   "start": 9.14,
+   "end": 9.34
+  },
+  {
+   "word": "elite",
+   "start": 9.34,
+   "end": 9.8
+  },
+  {
+   "word": "ball",
+   "start": 9.8,
+   "end": 10.12
+  },
+  {
+   "word": "knowledge",
+   "start": 10.12,
+   "end": 10.46
+  },
+  {
+   "word": "if",
+   "start": 10.46,
+   "end": 10.7
+  },
+  {
+   "word": "you",
+   "start": 10.7,
+   "end": 10.78
+  },
+  {
+   "word": "know",
+   "start": 10.78,
+   "end": 10.86
+  },
+  {
+   "word": "where",
+   "start": 10.86,
+   "end": 10.96
+  },
+  {
+   "word": "that's",
+   "start": 10.96,
+   "end": 11.26
+  },
+  {
+   "word": "from.",
+   "start": 11.26,
+   "end": 11.66
+  },
+  {
+   "word": "But",
+   "start": 11.62,
+   "end": 11.74
+  },
+  {
+   "word": "what",
+   "start": 11.74,
+   "end": 11.84
+  },
+  {
+   "word": "does",
+   "start": 11.84,
+   "end": 11.94
+  },
+  {
+   "word": "that",
+   "start": 11.94,
+   "end": 12.04
+  },
+  {
+   "word": "say?",
+   "start": 12.04,
+   "end": 12.22
+  },
+  {
+   "word": "Get",
+   "start": 12.28,
+   "end": 12.58
+  },
+  {
+   "word": "aboard",
+   "start": 12.58,
+   "end": 13.08
+  },
+  {
+   "word": "the",
+   "start": 13.08,
+   "end": 13.36
+  },
+  {
+   "word": "freedom",
+   "start": 13.36,
+   "end": 13.86
+  },
+  {
+   "word": "raft.",
+   "start": 13.86,
+   "end": 14.36
+  },
+  {
+   "word": "We",
+   "start": 14.52,
+   "end": 14.72
+  },
+  {
+   "word": "really",
+   "start": 14.72,
+   "end": 15
+  },
+  {
+   "word": "got",
+   "start": 15,
+   "end": 15.2
+  },
+  {
+   "word": "Wilson",
+   "start": 15.2,
+   "end": 15.54
+  },
+  {
+   "word": "in",
+   "start": 15.54,
+   "end": 15.78
+  },
+  {
+   "word": "GTA",
+   "start": 15.78,
+   "end": 16.26
+  },
+  {
+   "word": "6.",
+   "start": 16.26,
+   "end": 16.76
+  }
+ ]
+}
