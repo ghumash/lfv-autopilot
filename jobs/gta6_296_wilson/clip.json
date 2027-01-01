@@ -1,0 +1,11 @@
+{
+ "src_asset": "ig_Dhn-XtVvHVv.mp4",
+ "prep": {"game": "0,450,720,830", "cam": "0,0,720,440", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 17.2,
+ "streamer": "akaformula", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/Dhn-XtVvHVv/", "clip_no": 296,
+ "hook": "GTA 6 has a *Wilson* Easter egg",
+ "punches": [6.3, 14.5],
+ "title": "Wilson From CAST AWAY Is in GTA 6 😭", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "*WILSON* IN GTA 6", "t": 7.0}
+}

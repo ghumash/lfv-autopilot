@@ -1,0 +1,12 @@
+{
+ "src_asset": "ig_DhoC7weOs4a.mp4",
+ "prep": {"game": "0,430,720,850", "cam": "0,0,720,420", "clean": []},
+ "out": "clip.mp4", "src": "src.mp4", "start": 0.0, "end": 59.7,
+ "streamer": "1chr1zz", "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhoC7weOs4a/", "clip_no": 297,
+ "hook": "Super rare *Skyline* spot in GTA 6",
+ "punches": [7.0, 28.5, 44.0],
+ "title": "Where to Find a SUPER RARE Nissan Skyline in GTA 6 🌙", "mute_music": "keep_sfx", "tighten": false,
+ "game_center_x": 960, "word_fixes": {}, "cover": {"text": "RARE *SKYLINE*", "t": 24.0},
+ "trim_reason": "source is 68.3 s (>60 s limit); end on the complete sentence 'it will cost you 12k to register.'"
+}
