@@ -1,15 +1,13 @@
 {
- "ok": false,
- "errors": [
-  "длина 62.0 с > 60 с"
- ],
+ "ok": true,
+ "errors": [],
  "warnings": [
-  "длина 62.0 с > 45 с - досмотр падает, ужать до 15-35 с",
+  "длина 59.3 с > 45 с - досмотр падает, ужать до 15-35 с",
   "первое слово только на 3.0 с - зрители уходят до начала действия, начать раньше"
  ],
  "info": {
-  "duration": 62.0,
-  "subtitle_words": 186,
+  "duration": 59.3,
+  "subtitle_words": 175,
   "intro_purple": [
    0.72,
    0.02
@@ -17,7 +15,7 @@
   "lufs": -13.6,
   "true_peak": -1.6,
   "first_sub": 3.02,
-  "last_sub_end": 61.82,
+  "last_sub_end": 59.12,
   "watermark": {
    "text": "@LIVEFROMVICE",
    "box": [
