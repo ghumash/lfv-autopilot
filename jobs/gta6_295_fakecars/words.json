@@ -1,6 +1,6 @@
 {
  "start": 0.0,
- "end": 61.24,
+ "end": 59.4,
  "words": [
   {
    "word": "Oh",
@@ -1254,17 +1254,17 @@
   },
   {
    "word": "What",
-   "start": 57.12,
-   "end": 57.22
+   "start": 57.08,
+   "end": 57.24
   },
   {
    "word": "do",
-   "start": 57.22,
-   "end": 57.34
+   "start": 57.24,
+   "end": 57.3
   },
   {
    "word": "you",
-   "start": 57.34,
+   "start": 57.3,
    "end": 57.4
   },
   {
@@ -1273,33 +1273,33 @@
    "end": 57.48
   },
   {
-   "word": "prefer",
+   "word": "prefer?",
    "start": 57.48,
-   "end": 57.82
+   "end": 58.06
   },
   {
    "word": "GTA",
-   "start": 57.82,
+   "start": 58.06,
    "end": 58.1
   },
   {
    "word": "5",
    "start": 58.1,
-   "end": 58.38
+   "end": 58.36
   },
   {
    "word": "cars",
-   "start": 58.38,
-   "end": 58.62
+   "start": 58.36,
+   "end": 58.6
   },
   {
    "word": "or",
-   "start": 58.62,
-   "end": 58.76
+   "start": 58.6,
+   "end": 58.74
   },
   {
    "word": "GTA",
-   "start": 58.76,
+   "start": 58.74,
    "end": 58.98
   },
   {
@@ -1308,54 +1308,9 @@
    "end": 59.24
   },
   {
-   "word": "cars",
+   "word": "cars?",
    "start": 59.24,
-   "end": 59.52
-  },
-  {
-   "word": "bro?",
-   "start": 59.52,
-   "end": 59.82
-  },
-  {
-   "word": "Let",
-   "start": 59.62,
    "end": 59.88
-  },
-  {
-   "word": "me",
-   "start": 59.88,
-   "end": 59.94
-  },
-  {
-   "word": "know",
-   "start": 59.94,
-   "end": 60.08
-  },
-  {
-   "word": "down",
-   "start": 60.08,
-   "end": 60.24
-  },
-  {
-   "word": "in",
-   "start": 60.24,
-   "end": 60.34
-  },
-  {
-   "word": "the",
-   "start": 60.34,
-   "end": 60.36
-  },
-  {
-   "word": "comments",
-   "start": 60.36,
-   "end": 60.54
-  },
-  {
-   "word": "below.",
-   "start": 60.54,
-   "end": 60.9
   }
  ]
 }
