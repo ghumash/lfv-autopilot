@@ -1,0 +1,20 @@
+{
+ "src_asset": "ig_DhpDkHiiai3.mp4",
+ "prep": {"game": "0,510,720,770", "cam": "0,0,720,390", "clean": []},
+ "out": "clip.mp4",
+ "src": "src.mp4",
+ "start": 0.0,
+ "end": 62.5,
+ "streamer": "eyszo",
+ "platform": "instagram",
+ "source_url": "https://www.instagram.com/reel/DhpDkHiiai3/",
+ "clip_no": 299,
+ "hook": "*Dr Doom* and *Godzilla* in Vice City",
+ "punches": [5.5, 22.6, 34.3],
+ "title": "Dr DOOM and GODZILLA Just Took Over Vice City in GTA 6 😱",
+ "mute_music": "keep_sfx",
+ "tighten": false,
+ "game_center_x": 960,
+ "word_fixes": {},
+ "cover": {"text": "DR *DOOM*", "t": 26.0}
+}
