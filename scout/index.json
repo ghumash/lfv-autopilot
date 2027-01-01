@@ -4775,9 +4775,10 @@
   "url": "https://www.instagram.com/reel/DhlS4WUuGvm/"
  },
  "ig_Dhl7nJfiCDh": {
-  "status": "skip: GTA 5 footage comparison, not a GTA 6 find",
-  "found": "2026-12-31T12:10:42+00:00",
-  "url": "https://www.instagram.com/reel/Dhl7nJfiCDh/"
+  "status": "new",
+  "found": "2027-01-01T02:40:41+00:00",
+  "url": "https://www.instagram.com/reel/Dhl7nJfiCDh/",
+  "again": true
  },
  "ig_DhmeZPbiZ0Z": {
   "status": "taken: gta6_294_meteorites",
@@ -4798,5 +4799,15 @@
   "status": "skip: GTA 5 footage, not a GTA 6 find",
   "found": "2026-12-31T12:10:42+00:00",
   "url": "https://www.instagram.com/reel/DhmSZ1zi3oO/"
+ },
+ "ig_Dhn-XtVvHVv": {
+  "status": "new",
+  "found": "2027-01-01T02:40:41+00:00",
+  "url": "https://www.instagram.com/reel/Dhn-XtVvHVv/"
+ },
+ "ig_DhoC7weOs4a": {
+  "status": "new",
+  "found": "2027-01-01T02:40:41+00:00",
+  "url": "https://www.instagram.com/reel/DhoC7weOs4a/"
  }
 }
