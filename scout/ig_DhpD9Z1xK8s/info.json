@@ -4,16 +4,16 @@
  "handle": "akaformula",
  "url": "https://www.instagram.com/reel/DhpD9Z1xK8s/",
  "caption": "New Year in Vice City 🎊\n\n#gta6 #gaming",
- "views": 335652,
- "likes": 28787,
- "comments": 89,
+ "views": 566211,
+ "likes": 50274,
+ "comments": 152,
  "posted": "2027-01-01T05:34:55+0000",
- "hours": 7.1,
- "views_per_hour": 47406,
- "views_vs_usual": 1.0,
- "rocket": false,
- "again": false,
- "followers": 394945,
+ "hours": 21.1,
+ "views_per_hour": 26868,
+ "views_vs_usual": 1.59,
+ "rocket": true,
+ "again": true,
+ "followers": 395000,
  "duration_s": 11.7,
  "size": [
   720,
@@ -21,5 +21,5 @@
  ],
  "src_asset": "ig_DhpD9Z1xK8s.mp4",
  "status": "new",
- "found": "2027-01-01T12:39:44+00:00"
+ "found": "2027-01-02T02:39:18+00:00"
 }
