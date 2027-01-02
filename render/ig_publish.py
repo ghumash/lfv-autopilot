@@ -4,6 +4,7 @@
   python ig_publish.py check                       # токен и аккаунт
   python ig_publish.py up <папка клипа> [--dry]   # выложить clip.mp4 сейчас, подпись из Документы/instagram/<папка>.txt
   python ig_publish.py queue                       # очередь queue.json: выкладывает то, у чего наступило время (ET)
+  python ig_publish.py wait                        # для сторожа instagram.yml: секунды до следующей попытки, -1 - очередь пуста
 Сбой ролика (ProcessingFailedError и т.п.) не держит очередь: ролик откладывается с паузой 0.5-12 ч (`ig_retry_at`),
 после MAX_FAILS сбоев - в сторону (`ig_skipped`, Доктор сообщит); вернуть в очередь - убрать `ig_skipped` и `ig_fails`.
 Общий сбой (токен, лимит запросов Meta, сеть) ролику не засчитывается. Для Facebook то же с приставкой `fb_`.
@@ -248,6 +249,35 @@ def backoff(fails: int) -> timedelta:
     return timedelta(minutes=min(30 * 2 ** (fails - 1), 12 * 60))
 
 
+GAP = timedelta(minutes=30)                          # между Reels: догоняем отставание по одному, не пачкой
+HOURS = range(9, 24)                                 # ET, те же часы, что у слотов канала
+
+
+def can_post(q: list, now: datetime) -> bool:
+    """Темп: только 9-23 ET и не чаще GAP после прошлого Reels."""
+    last = max((datetime.strptime(i["posted"], UTC_FMT).replace(tzinfo=timezone.utc) for i in q if i.get("posted")), default=None)
+    return now.astimezone(ET).hour in HOURS and (last is None or now - last >= GAP)
+
+
+def next_wait(q: list, now: datetime) -> int:
+    """Секунды до следующей попытки (шаг 1 мин), -1 - ждать нечего. Нужен запуску-сторожу в instagram.yml: расписание
+    GitHub срабатывает раз в 4-8 ч вместо 30 мин, при одном ролике за запуск очередь копилась (2026-12-30..2027-01-02)."""
+    ready = []
+    for i in q:
+        for key, pre in (("url", "ig"), ("fb", "fb")):
+            if i.get(key) or i.get(f"{pre}_skipped"):
+                continue
+            at = datetime.strptime(i["at"], "%Y-%m-%d %H:%M").replace(tzinfo=ET)
+            retry = i.get(f"{pre}_retry_at")
+            ready.append(max(at, datetime.strptime(retry, UTC_FMT).replace(tzinfo=timezone.utc)) if retry else at)
+    if not ready:
+        return -1
+    t = max(now, min(ready))
+    while not can_post(q, t):
+        t += timedelta(minutes=1)
+    return int((t - now).total_seconds())
+
+
 def run_queue(now: datetime | None = None):
     """Каждый запуск - не больше одной попытки на площадку (Instagram, Facebook), только то, чему пришло время.
     Сбой ролика не держит очередь: он откладывается (backoff), безнадёжный - в сторону, следующий идёт своим ходом."""
@@ -287,7 +317,7 @@ def run_queue(now: datetime | None = None):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["check", "up", "queue"])
+    ap.add_argument("cmd", choices=["check", "up", "queue", "wait"])
     ap.add_argument("folder", nargs="?")
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--no-publish", action="store_true", help="загрузить и дождаться обработки, но не публиковать (тест)")
@@ -297,7 +327,13 @@ def main():
     elif a.cmd == "up":
         upload(a.folder, a.dry, a.no_publish)
     else:
-        run_queue()
+        q, now = json.loads(QUEUE.read_text(encoding="utf-8")), datetime.now(timezone.utc)
+        if a.cmd == "wait":
+            print(next_wait(q, now))
+        elif can_post(q, now):
+            run_queue(now)
+        else:
+            print(f"не сейчас: только 9-23 ET и не чаще раза в {GAP}")
 
 
 if __name__ == "__main__":
